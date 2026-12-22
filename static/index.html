@@ -155,7 +155,9 @@ const TIERS = [
 const S = { cfg: { rounds: 5, goal_deg: 180, max_answer_deg: 72, niche_exponent: 1,
                    niche_exponents: [1, 0.8, 0.6, 0.4, 0.2], max_answer: 80, prompt_seconds: 30 },
             name: "", runId: "", prompts: [], round: 0, answers: [], climbed: 0, reveal: null,
-            busy: false, timer: 0, deadline: 0, prompt: "", attempt: 0 };
+            busy: false, timer: 0, deadline: 0, prompt: "", attempt: 0, phase: "loading" };
+const CLIENT_ID = (crypto.randomUUID ? crypto.randomUUID()
+                   : Math.random().toString(36).slice(2) + Date.now().toString(36));
 
 const $ = (id) => document.getElementById(id);
 const world = $("world"), box = $("box"), svg = d3.select("#map");
@@ -397,15 +399,60 @@ async function api(path, body) {
 }
 const err = (msg) => { const e = $("error"); if (e) e.textContent = msg || ""; };
 
+/* ================= live presence for /admin ================= */
+let presenceTimer = 0;
+function presenceSnapshot() {
+  const input = $("answer");
+  const last = S.answers.length ? S.answers[S.answers.length - 1] : null;
+  return {
+    client_id: CLIENT_ID,
+    name: S.name,
+    phase: S.phase,
+    round: S.phase === "playing" ? S.round + 1 : 0,
+    prompt: S.phase === "playing" ? S.prompt : "",
+    typed: input ? input.value.slice(0, S.cfg.max_answer) : "",
+    last_answer: last ? String(last.answer).slice(0, S.cfg.max_answer) : "",
+    box_lat: boxLat,
+    climbed: S.climbed,
+    tier: tierOf(boxLat + 90).name,
+    attempt: S.attempt,
+    run_id: S.runId,
+    seconds_left: S.timer ? Math.max(0, (S.deadline - performance.now()) / 1000) : null,
+  };
+}
+function sendPresence() {
+  return fetch("/api/presence", {
+    method: "POST", headers: { "Content-Type": "application/json" },
+    body: JSON.stringify(presenceSnapshot()), keepalive: true,
+  }).catch(() => {});
+}
+function startPresence() {
+  sendPresence();
+  presenceTimer = setInterval(sendPresence, 1000);
+  document.addEventListener("visibilitychange", sendPresence);
+  addEventListener("focus", sendPresence);
+  addEventListener("pagehide", () => {
+    clearInterval(presenceTimer);
+    const body = JSON.stringify({ client_id: CLIENT_ID });
+    if (navigator.sendBeacon)
+      navigator.sendBeacon("/api/presence/leave", new Blob([body], { type: "application/json" }));
+    else
+      fetch("/api/presence/leave", { method: "POST", headers: { "Content-Type": "application/json" },
+                                     body, keepalive: true }).catch(() => {});
+  });
+}
+
 /* ================= box screens ================= */
 const h = (html) => { box.innerHTML = html + '<div class="error" id="error"></div>'; frame(); };
 const meter = () => `<div class="meter"><i style="width:${S.climbed / S.cfg.goal_deg * 100}%"></i></div>`;
 
 function screenName(names) {
+  S.phase = "name"; S.round = 0; S.prompt = "";
   h(`<h1>Ninety North</h1>
      <p class="sub">Your gift is waiting at the North Pole. Name niche things to climb there.</p>
      <select id="name"><option value="">Choose your name…</option></select>
      <button id="go">Continue</button>`);
+  sendPresence();
   for (const n of names) $("name").add(new Option(n, n));
   if (S.name) $("name").value = S.name;
   $("go").onclick = async () => {
@@ -421,6 +468,7 @@ function screenName(names) {
 }
 
 function screenRules() {
+  S.phase = "rules"; sendPresence();
   const c = S.cfg, maxPer = c.max_answer_deg;
   h(`<h2>How to climb</h2>
      <p class="sub">Attempt ${S.attempt}</p>
@@ -448,8 +496,9 @@ async function startRun() {
     clearChips();
     if (boxLat > -89.9) { box.style.visibility = "hidden"; await travel(-90, 1400); box.style.visibility = ""; }
     S.cfg.niche_exponent = r.exponent; S.attempt = r.attempt;
-    Object.assign(S, { runId: r.run_id, round: 0, answers: [], climbed: 0, reveal: null });
-    hudClimb(); screenRound();
+    Object.assign(S, { runId: r.run_id, round: 0, answers: [], climbed: 0, reveal: null,
+                       phase: "playing", prompt: "" });
+    hudClimb(); screenRound(); sendPresence();
   } catch (e) { err(e.message); }
 }
 
@@ -471,6 +520,7 @@ async function screenRound() {
     $("go").onclick = () => submit();
     $("answer").addEventListener("keydown", (e) => { if (e.key === "Enter") submit(); });
     startCountdown(r.remaining);
+    sendPresence();
   } catch (e) { err(e.message); }
 }
 
@@ -495,6 +545,7 @@ async function submit(timedOut = false) {
     $("answer").remove(); frame();
     await travel(latOf(S.climbed));                          // then the box climbs north
     hudClimb();
+    sendPresence();
     box.querySelector(".meter i").style.width = `${S.climbed / S.cfg.goal_deg * 100}%`;
     $("k-togo").textContent = `${fmtDeg(S.cfg.goal_deg - S.climbed)} to the pole`;
     if (v.done && S.climbed >= S.cfg.goal_deg) { S.busy = false; return finish(); }   // made it: reveal now
@@ -515,6 +566,7 @@ async function finish() {
   try {
     const r = await api(`/api/challenge/${S.runId}/result`);
     if (r.passed) { S.reveal = r.reveal; return screenReveal(r); }
+    S.phase = "finished"; S.prompt = ""; sendPresence();
     const t = tierOf(r.climbed);
     h(`<div class="kicker"><span>Out of answers at</span><span>${fmtLat(latOf(r.climbed))}</span></div>
        <h2>${t.name}</h2>
@@ -539,6 +591,7 @@ function recap() {
 }
 
 function screenReveal(r) {
+  S.phase = "revealed"; S.prompt = ""; sendPresence();
   h(`<div class="kicker"><span>North Pole · ${r.answers_used} answer${r.answers_used === 1 ? "" : "s"}</span><span>${fmtLat(90)}</span></div>
      <h2 id="for"></h2>
      <div class="giftbox"><h3>Your gift</h3><p id="gift"></p></div>
@@ -551,6 +604,7 @@ function screenReveal(r) {
 /* ================= boot ================= */
 (async function init() {
   layout();
+  startPresence();
   // keep the card on the right side of the latitude line when its height changes (e.g. recap rows)
   new ResizeObserver(() => frame()).observe(box);
   let names = [];

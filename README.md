@@ -26,6 +26,7 @@ The settings are `ROUNDS`, `GOAL_DEG`, `MAX_ANSWER_DEG` and `NICHE_EXPONENT` in 
 | `answer_bank.py` | loads the lists and matches typed answers to them |
 | `build_answers.py` | builds the lists with Claude |
 | `static/index.html` | the whole UI |
+| `static/admin.html` | live `/admin` dashboard of connected players |
 
 ## Answer lists
 Every prompt has a list in `answers/<slug>.json` of up to 100 valid answers. Claude rated each one from 1 to 100 for how niche it is, using the same scale as the judge. Each answer also has aliases (other names for the same thing). An answer is scored like this:
@@ -46,6 +47,8 @@ uv run python build_answers.py --only "Name a cheese" --force   # rebuild one li
 To add a prompt, add it to `prompts.json` and run `build_answers.py`. You can hand-edit a list file to change a score or add an alias. Restart the server afterwards, because the lists are cached.
 
 ## API
+- `GET /admin` — live dashboard of every connected page: player name, prompt, typed answer, map position, attempt, and clock.
+- `POST /api/presence` / `POST /api/presence/leave` — pages report their live state once a second; `GET /api/admin/live` feeds the dashboard. Presence is in memory and drops a page after 30s without a report.
 - `GET /api/names`, `GET /api/config`
 - `POST /api/challenge/start {name}` → `{run_id}`. Prompts are not sent up front.
 - `POST /api/challenge/{run_id}/round/{n}/open` → `{prompt, seconds, remaining}`. This shows round *n* and starts its countdown. Opening it again, for example after a refresh, returns the time left and does not reset the clock.

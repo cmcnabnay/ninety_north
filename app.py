@@ -32,6 +32,7 @@ EXPONENTS = (1.0, 0.8, 0.6, 0.4, 0.2)
 MAX_ANSWER = 80
 PROMPT_SECONDS = 30    # each prompt expires this long after it is shown; a late answer scores 0
 GRACE_SECONDS = 1.5    # allowance for network delay on an answer sent just before the buzzer
+PRESENCE_TTL = 30.0    # a connected page is dropped from the live view after this many silent seconds
 
 
 def degrees_for(niche: float, exponent: float = EXPONENTS[0]) -> float:
@@ -50,7 +51,9 @@ app.mount("/static", StaticFiles(directory=HERE / "static"), name="static")
 # In memory: a restart clears runs and difficulty progress.
 RUNS: dict[str, dict] = {}
 FAILS: dict[str, int] = {}   # name -> number of failed runs so far
+CLIENTS: dict[str, dict] = {}  # client_id -> live presence reported by a connected page
 LOCK = threading.Lock()
+PRESENCE_LOCK = threading.Lock()
 
 db.init()
 
@@ -63,6 +66,26 @@ class AnswerRequest(BaseModel):
     round: int = Field(ge=0, lt=ROUNDS)
     answer: str = ""
     timed_out: bool = False  # the page's countdown hit zero
+
+
+class PresenceRequest(BaseModel):
+    client_id: str = Field(min_length=1, max_length=80)
+    name: str = Field(default="", max_length=120)
+    phase: str = Field(default="loading", max_length=40)
+    round: int = Field(default=0, ge=0, le=ROUNDS)
+    prompt: str = Field(default="", max_length=200)
+    typed: str = Field(default="", max_length=MAX_ANSWER)
+    last_answer: str = Field(default="", max_length=MAX_ANSWER)
+    box_lat: float = Field(default=-90.0, ge=-90.0, le=90.0)
+    climbed: float = Field(default=0.0, ge=0.0, le=GOAL_DEG)
+    tier: str = Field(default="", max_length=40)
+    attempt: int = Field(default=0, ge=0, le=10000)
+    run_id: str = Field(default="", max_length=80)
+    seconds_left: float | None = Field(default=None, ge=0.0, le=PROMPT_SECONDS)
+
+
+class LeaveRequest(BaseModel):
+    client_id: str = Field(min_length=1, max_length=80)
 
 
 TIMES_UP = {"valid": False, "niche": 0, "comment": "Time's up! The prompt expired.", "expired": True,
@@ -127,6 +150,11 @@ def index() -> FileResponse:
     return FileResponse(HERE / "static" / "index.html")
 
 
+@app.get("/admin")
+def admin() -> FileResponse:
+    return FileResponse(HERE / "static" / "admin.html")
+
+
 @app.get("/api/names")
 def names() -> list[str]:
     return NAMES
@@ -138,6 +166,54 @@ def config() -> dict:
             "max_answer_deg": MAX_ANSWER_DEG, "niche_exponent": EXPONENTS[0],
             "niche_exponents": list(EXPONENTS),
             "max_answer": MAX_ANSWER, "prompt_seconds": PROMPT_SECONDS}
+
+
+@app.post("/api/presence")
+def presence(req: PresenceRequest) -> dict:
+    """Record what a connected page is doing, for the live /admin view."""
+    now = time.time()
+    with PRESENCE_LOCK:
+        prev = CLIENTS.get(req.client_id)
+        CLIENTS[req.client_id] = {
+            "client_id": req.client_id,
+            "connected_since": prev["connected_since"] if prev else now,
+            "last_seen": now,
+            "name": req.name.strip(),
+            "phase": req.phase,
+            "round": req.round,
+            "prompt": req.prompt,
+            "typed": req.typed,
+            "last_answer": req.last_answer,
+            "box_lat": round(req.box_lat, 1),
+            "climbed": round(req.climbed, 1),
+            "tier": req.tier,
+            "attempt": req.attempt,
+            "run_id": req.run_id,
+            "seconds_left": round(req.seconds_left, 1) if req.seconds_left is not None else None,
+        }
+    return {"ok": True}
+
+
+@app.post("/api/presence/leave")
+def presence_leave(req: LeaveRequest) -> dict:
+    """Remove a page immediately when it closes or navigates away."""
+    with PRESENCE_LOCK:
+        CLIENTS.pop(req.client_id, None)
+    return {"ok": True}
+
+
+@app.get("/api/admin/live")
+def admin_live() -> dict:
+    now = time.time()
+    with PRESENCE_LOCK:
+        stale = [cid for cid, c in CLIENTS.items() if now - c["last_seen"] > PRESENCE_TTL]
+        for cid in stale:
+            CLIENTS.pop(cid, None)
+        clients = sorted(CLIENTS.values(), key=lambda c: (
+            {"playing": 0, "rules": 1, "name": 2, "finished": 3, "revealed": 4}.get(c["phase"], 5),
+            c["name"].lower(), c["connected_since"]))
+    return {"now": now, "rounds": ROUNDS, "goal_deg": GOAL_DEG,
+            "prompt_seconds": PROMPT_SECONDS, "clients": clients}
 
 
 @app.get("/api/level")

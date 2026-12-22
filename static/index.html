@@ -156,8 +156,15 @@ const S = { cfg: { rounds: 5, goal_deg: 180, max_answer_deg: 72, niche_exponent:
                    niche_exponents: [1, 0.8, 0.6, 0.4, 0.2], max_answer: 80, prompt_seconds: 30 },
             name: "", runId: "", prompts: [], round: 0, answers: [], climbed: 0, reveal: null,
             busy: false, timer: 0, deadline: 0, prompt: "", attempt: 0, phase: "loading" };
-const CLIENT_ID = (crypto.randomUUID ? crypto.randomUUID()
-                   : Math.random().toString(36).slice(2) + Date.now().toString(36));
+const CLIENT_ID = (() => {
+  const fresh = () => (crypto.randomUUID ? crypto.randomUUID()
+                       : Math.random().toString(36).slice(2) + Date.now().toString(36));
+  try {  // one id per browser tab, kept across refreshes; a new tab or browser is a new session
+    let id = sessionStorage.getItem("ninety-north-client-id");
+    if (!id) { id = fresh(); sessionStorage.setItem("ninety-north-client-id", id); }
+    return id;
+  } catch { return fresh(); }
+})();
 
 const $ = (id) => document.getElementById(id);
 const world = $("world"), box = $("box"), svg = d3.select("#map");
@@ -403,7 +410,6 @@ const err = (msg) => { const e = $("error"); if (e) e.textContent = msg || ""; }
 let presenceTimer = 0;
 function presenceSnapshot() {
   const input = $("answer");
-  const last = S.answers.length ? S.answers[S.answers.length - 1] : null;
   return {
     client_id: CLIENT_ID,
     name: S.name,
@@ -411,7 +417,14 @@ function presenceSnapshot() {
     round: S.phase === "playing" ? S.round + 1 : 0,
     prompt: S.phase === "playing" ? S.prompt : "",
     typed: input ? input.value.slice(0, S.cfg.max_answer) : "",
-    last_answer: last ? String(last.answer).slice(0, S.cfg.max_answer) : "",
+    history: S.answers.map((a, i) => ({
+      round: i + 1,
+      prompt: String(a.prompt || "").slice(0, 200),
+      answer: String(a.answer || "").slice(0, 120),
+      valid: !!a.valid,
+      expired: !!a.expired,
+      degrees: Number(a.degrees) || 0,
+    })),
     box_lat: boxLat,
     climbed: S.climbed,
     tier: tierOf(boxLat + 90).name,
@@ -536,6 +549,7 @@ async function submit(timedOut = false) {
     const v = await api(`/api/challenge/${S.runId}/answer`, { round: S.round, answer, timed_out: timedOut });
     const fromLat = boxLat, label = answer || "No answer";
     S.answers.push({ prompt: S.prompt, ...v, answer: label }); S.climbed = v.climbed;
+    S.prompt = ""; sendPresence();                          // answer moves into the history list
     go.textContent = v.expired ? "Time's up: 0°" : v.valid ? `+${fmtDeg(v.degrees)} north` : "Not valid: 0°";
     await isolate(label, v, fromLat);                        // the answer lifts out of the box
     const vd = $("verdict"); vd.className = "verdict" + (v.valid ? "" : " invalid");

@@ -68,6 +68,15 @@ class AnswerRequest(BaseModel):
     timed_out: bool = False  # the page's countdown hit zero
 
 
+class PresenceAnswer(BaseModel):
+    round: int = Field(default=0, ge=0, le=ROUNDS)
+    prompt: str = Field(default="", max_length=200)
+    answer: str = Field(default="", max_length=120)
+    valid: bool = False
+    expired: bool = False
+    degrees: float = Field(default=0.0, ge=0.0, le=GOAL_DEG)
+
+
 class PresenceRequest(BaseModel):
     client_id: str = Field(min_length=1, max_length=80)
     name: str = Field(default="", max_length=120)
@@ -75,7 +84,7 @@ class PresenceRequest(BaseModel):
     round: int = Field(default=0, ge=0, le=ROUNDS)
     prompt: str = Field(default="", max_length=200)
     typed: str = Field(default="", max_length=MAX_ANSWER)
-    last_answer: str = Field(default="", max_length=MAX_ANSWER)
+    history: list[PresenceAnswer] = Field(default_factory=list)
     box_lat: float = Field(default=-90.0, ge=-90.0, le=90.0)
     climbed: float = Field(default=0.0, ge=0.0, le=GOAL_DEG)
     tier: str = Field(default="", max_length=40)
@@ -183,7 +192,7 @@ def presence(req: PresenceRequest) -> dict:
             "round": req.round,
             "prompt": req.prompt,
             "typed": req.typed,
-            "last_answer": req.last_answer,
+            "history": [h.model_dump() for h in req.history[:ROUNDS]],
             "box_lat": round(req.box_lat, 1),
             "climbed": round(req.climbed, 1),
             "tier": req.tier,

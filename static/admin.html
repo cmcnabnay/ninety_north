@@ -44,6 +44,7 @@
   .badge.revealed { background: #d9f0e3; color: #1d6b43; }
   .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px 14px; margin-bottom: 10px; }
   .field { min-width: 0; }
+  .field.wide { grid-column: 1 / -1; }
   .label { display: block; font: 700 10px/1.2 var(--sans); letter-spacing: 1.2px;
            text-transform: uppercase; color: var(--muted); margin-bottom: 3px; }
   .value { font-size: 14px; overflow-wrap: anywhere; }
@@ -158,6 +159,10 @@ function card(c, data) {
       <div class="field"><span class="label">Question</span><div class="value">${esc(question)}</div></div>
       <div class="field"><span class="label">Clock</span>${seconds}</div>
       <div class="field"><span class="label">On site</span><div class="value">${esc(connected)}</div></div>
+      <div class="field wide"><span class="label">Device</span>
+        <div class="value">${esc(c.device || "Unknown")}</div></div>
+      <div class="field wide"><span class="label">IP address</span>
+        <div class="value mono">${esc(c.ip || "unknown")}</div></div>
     </div>
     <span class="label">Current prompt</span>
     ${prompt}

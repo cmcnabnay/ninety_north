@@ -12,7 +12,7 @@ import time
 import uuid
 from pathlib import Path
 
-from fastapi import FastAPI, HTTPException
+from fastapi import FastAPI, HTTPException, Request
 from fastapi.responses import FileResponse
 from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, Field
@@ -177,14 +177,61 @@ def config() -> dict:
             "max_answer": MAX_ANSWER, "prompt_seconds": PROMPT_SECONDS}
 
 
+def _client_ip(request: Request) -> str:
+    """The visitor's IP, preferring the proxy headers Caddy sets in production."""
+    for header in ("x-forwarded-for", "x-real-ip"):
+        value = request.headers.get(header, "")
+        if value.strip():
+            return value.split(",")[0].strip()[:64]
+    return request.client.host[:64] if request.client else "unknown"
+
+
+def _device_label(user_agent: str) -> str:
+    """A short friendly label like 'iPhone · Safari' from the User-Agent header."""
+    ua = user_agent or ""
+    if "iPhone" in ua:
+        device = "iPhone"
+    elif "iPad" in ua:
+        device = "iPad"
+    elif "Android" in ua:
+        device = "Android"
+    elif "Windows" in ua:
+        device = "Windows"
+    elif "Macintosh" in ua or "Mac OS X" in ua:
+        device = "Mac"
+    elif "CrOS" in ua:
+        device = "Chromebook"
+    elif "Linux" in ua:
+        device = "Linux"
+    else:
+        device = "Unknown device"
+    if "Edg/" in ua or "EdgA/" in ua or "EdgiOS/" in ua:
+        browser = "Edge"
+    elif "OPR/" in ua or "Opera" in ua:
+        browser = "Opera"
+    elif "SamsungBrowser/" in ua:
+        browser = "Samsung Internet"
+    elif "Firefox/" in ua or "FxiOS/" in ua:
+        browser = "Firefox"
+    elif "Chrome/" in ua or "CriOS/" in ua:
+        browser = "Chrome"
+    elif "Safari/" in ua:
+        browser = "Safari"
+    else:
+        browser = "Unknown browser"
+    return f"{device} · {browser}"
+
+
 @app.post("/api/presence")
-def presence(req: PresenceRequest) -> dict:
+def presence(req: PresenceRequest, request: Request) -> dict:
     """Record what a connected page is doing, for the live /admin view."""
     now = time.time()
     with PRESENCE_LOCK:
         prev = CLIENTS.get(req.client_id)
         CLIENTS[req.client_id] = {
             "client_id": req.client_id,
+            "ip": _client_ip(request),
+            "device": _device_label(request.headers.get("user-agent", "")),
             "connected_since": prev["connected_since"] if prev else now,
             "last_seen": now,
             "name": req.name.strip(),

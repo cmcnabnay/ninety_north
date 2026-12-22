@@ -159,8 +159,11 @@ const S = { cfg: { rounds: 5, goal_deg: 180, max_answer_deg: 72, niche_exponent:
 const CLIENT_ID = (() => {
   const fresh = () => (crypto.randomUUID ? crypto.randomUUID()
                        : Math.random().toString(36).slice(2) + Date.now().toString(36));
-  try {  // one id per browser tab, kept across refreshes; a new tab or browser is a new session
-    let id = sessionStorage.getItem("ninety-north-client-id");
+  try {  // one id per open page, kept across refreshes; every new tab/window/browser is a new session
+    const nav = performance.getEntriesByType?.("navigation")[0]?.type
+      ?? (performance.navigation?.type === 1 ? "reload" : "navigate");
+    const keep = nav === "reload" || nav === "back_forward";
+    let id = keep ? sessionStorage.getItem("ninety-north-client-id") : null;
     if (!id) { id = fresh(); sessionStorage.setItem("ninety-north-client-id", id); }
     return id;
   } catch { return fresh(); }

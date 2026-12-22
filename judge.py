@@ -83,8 +83,8 @@ def claude_bin() -> str | None:
     return shutil.which("claude")
 
 
-def run_claude(text: str, model: str, timeout: float) -> str:
-    """Run headless Claude Code on `text` and return its reply text."""
+def _run_claude(text: str, model: str, timeout: float) -> dict:
+    """Run headless Claude Code on `text` and return its reply and any exposed reasoning."""
     exe = claude_bin()
     if not exe:
         raise JudgeError("Claude Code (`claude`) isn't installed or isn't on PATH.")
@@ -97,13 +97,28 @@ def run_claude(text: str, model: str, timeout: float) -> str:
     if proc.returncode != 0:
         raise JudgeError(f"claude exited {proc.returncode}: {proc.stderr.strip()[:200]}")
     try:
-        return json.loads(proc.stdout).get("result", "")
+        data = json.loads(proc.stdout)
     except (json.JSONDecodeError, AttributeError) as e:
         raise JudgeError("Couldn't read Claude's reply.") from e
+    if not isinstance(data, dict):
+        raise JudgeError("Couldn't read Claude's reply.")
+    reasoning = ""
+    for field in ("reasoning", "thinking", "analysis"):
+        value = data.get(field)
+        if value:
+            reasoning = value if isinstance(value, str) else json.dumps(value, ensure_ascii=False)
+            break
+    return {"response": str(data.get("result", "")), "reasoning": reasoning,
+            "provider": "claude", "model": model}
 
 
-def run_openrouter(text: str, model: str, timeout: float) -> str:
-    """Run an OpenRouter chat model on `text` and return its reply text."""
+def run_claude(text: str, model: str, timeout: float) -> str:
+    """Run headless Claude Code on `text` and return its reply text."""
+    return _run_claude(text, model, timeout)["response"]
+
+
+def _run_openrouter(text: str, model: str, timeout: float) -> dict:
+    """Run an OpenRouter chat model on `text` and return its reply and exposed reasoning."""
     key = os.environ.get("OPENROUTER_API_KEY")
     if not key:
         raise JudgeError("OPENROUTER_API_KEY isn't set.")
@@ -111,7 +126,7 @@ def run_openrouter(text: str, model: str, timeout: float) -> str:
         "model": model,
         "messages": [{"role": "user", "content": text}],
         "temperature": 0,
-        "max_tokens": 1024,
+        "max_tokens": 4096,
         "response_format": {"type": "json_object"},
     }
     req = urllib.request.Request(
@@ -129,23 +144,43 @@ def run_openrouter(text: str, model: str, timeout: float) -> str:
     except (urllib.error.URLError, TimeoutError, OSError, json.JSONDecodeError) as e:
         raise JudgeError(f"OpenRouter request failed: {e}") from e
     try:
-        content = data["choices"][0]["message"].get("content")
+        message = data["choices"][0]["message"]
     except (KeyError, IndexError, TypeError) as e:
         raise JudgeError("Couldn't read OpenRouter's reply.") from e
+    content = message.get("content")
     if not isinstance(content, str):
         raise JudgeError("Couldn't read OpenRouter's reply.")
-    return content
+    reasoning = message.get("reasoning")
+    if not isinstance(reasoning, str) or not reasoning:
+        details = message.get("reasoning_details")
+        if isinstance(details, str):
+            reasoning = details
+        elif details:
+            reasoning = json.dumps(details, ensure_ascii=False)
+        else:
+            reasoning = ""
+    return {"response": content, "reasoning": reasoning, "provider": "openrouter", "model": model}
+
+
+def run_openrouter(text: str, model: str, timeout: float) -> str:
+    """Run an OpenRouter chat model on `text` and return its reply text."""
+    return _run_openrouter(text, model, timeout)["response"]
+
+
+def run_llm_detail(text: str, model: str, timeout: float) -> dict:
+    """Run the primary Claude judge, falling back to OpenRouter, keeping reasoning/response."""
+    try:
+        return _run_claude(text, model, timeout)
+    except JudgeError as primary:
+        try:
+            return _run_openrouter(text, FALLBACK_MODEL, timeout)
+        except JudgeError as fallback:
+            raise JudgeError(f"Claude failed: {primary}; fallback failed: {fallback}") from fallback
 
 
 def run_llm(text: str, model: str, timeout: float) -> str:
     """Run the primary Claude judge, falling back to OpenRouter if Claude fails."""
-    try:
-        return run_claude(text, model, timeout)
-    except JudgeError as primary:
-        try:
-            return run_openrouter(text, FALLBACK_MODEL, timeout)
-        except JudgeError as fallback:
-            raise JudgeError(f"Claude failed: {primary}; fallback failed: {fallback}") from fallback
+    return run_llm_detail(text, model, timeout)["response"]
 
 
 def extract_json(text: str) -> dict:
@@ -158,13 +193,19 @@ def extract_json(text: str) -> dict:
         raise JudgeError("Reply had broken JSON.") from e
 
 
-def _from_list(entry: dict, answer: str, source: str) -> dict:
-    return {"valid": True, "niche": entry["niche"], "matched": entry["name"], "source": source,
-            "comment": answer_bank.comment_for(entry, answer)}
+def _from_list(entry: dict, answer: str, source: str, llm: dict | None = None) -> dict:
+    out = {"valid": True, "niche": entry["niche"], "matched": entry["name"], "source": source,
+           "comment": answer_bank.comment_for(entry, answer),
+           "llm_provider": "", "llm_model": "", "llm_reasoning": "", "llm_response": ""}
+    if llm:
+        out.update({"llm_provider": llm["provider"], "llm_model": llm["model"],
+                    "llm_reasoning": llm["reasoning"], "llm_response": llm["response"]})
+    return out
 
 
 def score(prompt: str, answer: str) -> dict:
-    """Return {"valid", "niche" 0-100, "comment", "matched" (list entry or None), "source"}.
+    """Return {"valid", "niche" 0-100, "comment", "matched" (list entry or None), "source"}
+    plus the LLM provider/model, reasoning and raw response when the LLM was called.
 
     source is "list" (matched locally), "list+ai" (Claude matched it to the list) or "ai" (ad hoc).
     """
@@ -180,11 +221,12 @@ def score(prompt: str, answer: str) -> dict:
         list_block, fields = LIST_BLOCK.format(lines=lines), '"match": null, '
     text = INSTRUCTIONS.format(prompt=prompt, answer=answer.replace("<", "‹").replace(">", "›"),
                                list_block=list_block, bands=BANDS, fields=fields)
-    verdict = extract_json(run_llm(text, MODEL, TIMEOUT_S))
+    detail = run_llm_detail(text, MODEL, TIMEOUT_S)
+    verdict = extract_json(detail["response"])
 
     match = verdict.get("match")
     if bank and isinstance(match, str) and match in bank.by_name:
-        return _from_list(bank.by_name[match], answer, "list+ai")
+        return _from_list(bank.by_name[match], answer, "list+ai", detail)
 
     valid = bool(verdict.get("valid"))
     try:
@@ -193,4 +235,6 @@ def score(prompt: str, answer: str) -> dict:
         niche = 0
     niche = max(0, min(100, niche)) if valid else 0
     comment = str(verdict.get("comment", ""))[:200]
-    return {"valid": valid, "niche": niche, "comment": comment, "matched": None, "source": "ai"}
+    return {"valid": valid, "niche": niche, "comment": comment, "matched": None, "source": "ai",
+            "llm_provider": detail["provider"], "llm_model": detail["model"],
+            "llm_reasoning": detail["reasoning"], "llm_response": detail["response"]}

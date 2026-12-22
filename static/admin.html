@@ -66,6 +66,20 @@
                    display: flex; justify-content: space-between; gap: 8px; }
   .past .panswer .score { flex: none; color: var(--gold-ink); }
   .past .panswer.bad .score { color: var(--red); }
+  .past .src { display: inline-block; margin-top: 6px; padding: 2px 7px; border-radius: 999px;
+               font: 700 9px/1.4 var(--sans); letter-spacing: .5px; text-transform: uppercase; }
+  .past .src.list { background: #d9f0e3; color: #1d6b43; }
+  .past .src.list-ai { background: #f6e7b8; color: var(--gold-ink); }
+  .past .src.ai { background: #dce9f2; color: #27506b; }
+  .past .src.timeout { background: #f6dcd8; color: var(--red); }
+  .past .matched, .past .comment { font-size: 12px; margin-top: 4px; color: var(--muted); }
+  .past .comment { font-style: italic; }
+  .llm { margin-top: 8px; padding-top: 8px; border-top: 1px dashed var(--line); }
+  .llm .plabel { margin-top: 5px; }
+  .llm pre { margin: 3px 0 0; padding: 7px 9px; border-radius: 8px; background: #f4efe3;
+             border: 1px solid var(--line); font: 11px/1.4 var(--mono); white-space: pre-wrap;
+             overflow-wrap: anywhere; max-height: 180px; overflow: auto; }
+  .llm .none { font-size: 11px; color: var(--muted); font-style: italic; }
   .history .none { font-size: 12px; color: var(--muted); font-style: italic; }
   .position { margin-top: 10px; padding-top: 10px; border-top: 1px solid var(--line); }
   .posrow { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; }
@@ -132,12 +146,35 @@ function card(c, data) {
     const n = h.round || i + 1;
     const score = h.valid ? `+${Number(h.degrees).toFixed(1)}°` : h.expired ? "⏱ 0°" : "✗ 0°";
     const bad = !h.valid;
+    const route = h.expired || h.source === "timeout" ? ["timeout", "Timed out"]
+      : h.source === "list" ? ["list", "List match · no LLM"]
+      : h.source === "list+ai" ? ["list-ai", "LLM matched list entry"]
+      : h.source === "ai" ? ["ai", "Not on list · LLM scored"]
+      : ["", h.source || "Unknown source"];
+    const matched = h.matched
+      ? `<div class="matched">Matched: <b>${esc(h.matched)}</b></div>` : "";
+    const comment = h.comment ? `<div class="comment">${esc(h.comment)}</div>` : "";
+    const usedLlm = !!(h.llm_response || h.llm_reasoning || h.llm_provider);
+    const llmMeta = [h.llm_provider, h.llm_model].filter(Boolean).join(" · ");
+    const llm = usedLlm ? `<div class="llm">
+      ${llmMeta ? `<div class="plabel">LLM · ${esc(llmMeta)}</div>` : ""}
+      <div class="plabel">LLM reasoning</div>
+      ${h.llm_reasoning
+        ? `<pre>${esc(h.llm_reasoning)}</pre>`
+        : '<div class="none">Not exposed by this provider</div>'}
+      <div class="plabel">LLM response</div>
+      ${h.llm_response
+        ? `<pre>${esc(h.llm_response)}</pre>`
+        : '<div class="none">No response recorded</div>'}
+    </div>` : "";
     return `<div class="past">
       <div class="plabel">Prompt ${esc(n)}</div>
       <div class="pprompt">${esc(h.prompt || "—")}</div>
       <div class="plabel">Answer ${esc(n)}</div>
       <div class="panswer${bad ? " bad" : ""}"><span>${esc(h.answer || "—")}</span>
         <span class="score">${esc(score)}</span></div>
+      <span class="src ${esc(route[0])}">${esc(route[1])}</span>
+      ${matched}${comment}${llm}
     </div>`;
   }).join("");
   const history = `<div class="history">

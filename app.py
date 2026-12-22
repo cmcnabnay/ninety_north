@@ -75,6 +75,13 @@ class PresenceAnswer(BaseModel):
     valid: bool = False
     expired: bool = False
     degrees: float = Field(default=0.0, ge=0.0, le=GOAL_DEG)
+    matched: str = Field(default="", max_length=200)
+    source: str = Field(default="", max_length=40)
+    comment: str = Field(default="", max_length=300)
+    llm_provider: str = Field(default="", max_length=60)
+    llm_model: str = Field(default="", max_length=120)
+    llm_reasoning: str = Field(default="", max_length=4000)
+    llm_response: str = Field(default="", max_length=2000)
 
 
 class PresenceRequest(BaseModel):

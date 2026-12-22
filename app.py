@@ -113,6 +113,8 @@ def _record(run: dict, rnd: int, text: str, verdict: dict) -> dict:
                 run["finished"] = time.time()
                 if _climbed(run) < GOAL_DEG:
                     FAILS[run["name"]] = FAILS.get(run["name"], 0) + 1
+                else:
+                    FAILS.pop(run["name"], None)
         return run["scores"][rnd]
 
 

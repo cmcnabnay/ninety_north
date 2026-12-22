@@ -1,0 +1,424 @@
+{
+ "prompt": "Name a city in the UK",
+ "model": "deepseek/deepseek-v4.1-flash-1214",
+ "complete_set": true,
+ "answers": [
+  {
+   "name": "London",
+   "niche": 1,
+   "aliases": []
+  },
+  {
+   "name": "Birmingham",
+   "niche": 10,
+   "aliases": [
+    "Brum",
+    "Brummagem"
+   ]
+  },
+  {
+   "name": "Manchester",
+   "niche": 11,
+   "aliases": [
+    "Manc"
+   ]
+  },
+  {
+   "name": "Liverpool",
+   "niche": 12,
+   "aliases": []
+  },
+  {
+   "name": "Edinburgh",
+   "niche": 13,
+   "aliases": []
+  },
+  {
+   "name": "Glasgow",
+   "niche": 14,
+   "aliases": []
+  },
+  {
+   "name": "Cardiff",
+   "niche": 15,
+   "aliases": []
+  },
+  {
+   "name": "Belfast",
+   "niche": 16,
+   "aliases": []
+  },
+  {
+   "name": "Leeds",
+   "niche": 17,
+   "aliases": []
+  },
+  {
+   "name": "Bristol",
+   "niche": 18,
+   "aliases": []
+  },
+  {
+   "name": "Newcastle upon Tyne",
+   "niche": 19,
+   "aliases": [
+    "Newcastle"
+   ]
+  },
+  {
+   "name": "Sheffield",
+   "niche": 20,
+   "aliases": []
+  },
+  {
+   "name": "Nottingham",
+   "niche": 21,
+   "aliases": []
+  },
+  {
+   "name": "Leicester",
+   "niche": 22,
+   "aliases": []
+  },
+  {
+   "name": "Coventry",
+   "niche": 23,
+   "aliases": []
+  },
+  {
+   "name": "Southampton",
+   "niche": 24,
+   "aliases": []
+  },
+  {
+   "name": "Portsmouth",
+   "niche": 25,
+   "aliases": [
+    "Pompey"
+   ]
+  },
+  {
+   "name": "Brighton and Hove",
+   "niche": 26,
+   "aliases": [
+    "Brighton"
+   ]
+  },
+  {
+   "name": "Plymouth",
+   "niche": 27,
+   "aliases": []
+  },
+  {
+   "name": "Derby",
+   "niche": 28,
+   "aliases": []
+  },
+  {
+   "name": "York",
+   "niche": 29,
+   "aliases": []
+  },
+  {
+   "name": "Oxford",
+   "niche": 30,
+   "aliases": []
+  },
+  {
+   "name": "Cambridge",
+   "niche": 31,
+   "aliases": []
+  },
+  {
+   "name": "Bath",
+   "niche": 32,
+   "aliases": []
+  },
+  {
+   "name": "Norwich",
+   "niche": 33,
+   "aliases": []
+  },
+  {
+   "name": "Exeter",
+   "niche": 34,
+   "aliases": []
+  },
+  {
+   "name": "Aberdeen",
+   "niche": 35,
+   "aliases": []
+  },
+  {
+   "name": "Dundee",
+   "niche": 36,
+   "aliases": []
+  },
+  {
+   "name": "Swansea",
+   "niche": 37,
+   "aliases": []
+  },
+  {
+   "name": "Newport",
+   "niche": 38,
+   "aliases": []
+  },
+  {
+   "name": "Sunderland",
+   "niche": 39,
+   "aliases": []
+  },
+  {
+   "name": "Wolverhampton",
+   "niche": 40,
+   "aliases": []
+  },
+  {
+   "name": "Stoke-on-Trent",
+   "niche": 41,
+   "aliases": [
+    "Stoke"
+   ]
+  },
+  {
+   "name": "Kingston upon Hull",
+   "niche": 42,
+   "aliases": [
+    "Hull"
+   ]
+  },
+  {
+   "name": "Preston",
+   "niche": 43,
+   "aliases": []
+  },
+  {
+   "name": "Bradford",
+   "niche": 44,
+   "aliases": []
+  },
+  {
+   "name": "Milton Keynes",
+   "niche": 45,
+   "aliases": [
+    "MK"
+   ]
+  },
+  {
+   "name": "Doncaster",
+   "niche": 46,
+   "aliases": [
+    "Donny"
+   ]
+  },
+  {
+   "name": "Colchester",
+   "niche": 47,
+   "aliases": []
+  },
+  {
+   "name": "Southend-on-Sea",
+   "niche": 48,
+   "aliases": [
+    "Southend"
+   ]
+  },
+  {
+   "name": "Salford",
+   "niche": 49,
+   "aliases": []
+  },
+  {
+   "name": "Wakefield",
+   "niche": 50,
+   "aliases": []
+  },
+  {
+   "name": "Lincoln",
+   "niche": 51,
+   "aliases": []
+  },
+  {
+   "name": "Worcester",
+   "niche": 52,
+   "aliases": []
+  },
+  {
+   "name": "Gloucester",
+   "niche": 53,
+   "aliases": []
+  },
+  {
+   "name": "Chester",
+   "niche": 54,
+   "aliases": []
+  },
+  {
+   "name": "Canterbury",
+   "niche": 55,
+   "aliases": []
+  },
+  {
+   "name": "Salisbury",
+   "niche": 56,
+   "aliases": []
+  },
+  {
+   "name": "Winchester",
+   "niche": 57,
+   "aliases": []
+  },
+  {
+   "name": "Durham",
+   "niche": 58,
+   "aliases": []
+  },
+  {
+   "name": "Carlisle",
+   "niche": 59,
+   "aliases": []
+  },
+  {
+   "name": "Lancaster",
+   "niche": 60,
+   "aliases": []
+  },
+  {
+   "name": "Peterborough",
+   "niche": 61,
+   "aliases": []
+  },
+  {
+   "name": "Hereford",
+   "niche": 62,
+   "aliases": []
+  },
+  {
+   "name": "Truro",
+   "niche": 63,
+   "aliases": []
+  },
+  {
+   "name": "Ely",
+   "niche": 64,
+   "aliases": []
+  },
+  {
+   "name": "Ripon",
+   "niche": 65,
+   "aliases": []
+  },
+  {
+   "name": "Wells",
+   "niche": 66,
+   "aliases": []
+  },
+  {
+   "name": "Lichfield",
+   "niche": 67,
+   "aliases": []
+  },
+  {
+   "name": "Chichester",
+   "niche": 68,
+   "aliases": []
+  },
+  {
+   "name": "St Albans",
+   "niche": 69,
+   "aliases": [
+    "Saint Albans"
+   ]
+  },
+  {
+   "name": "Westminster",
+   "niche": 70,
+   "aliases": [
+    "City of Westminster"
+   ]
+  },
+  {
+   "name": "City of London",
+   "niche": 71,
+   "aliases": [
+    "the Square Mile"
+   ]
+  },
+  {
+   "name": "Inverness",
+   "niche": 72,
+   "aliases": []
+  },
+  {
+   "name": "Perth",
+   "niche": 73,
+   "aliases": []
+  },
+  {
+   "name": "Stirling",
+   "niche": 74,
+   "aliases": []
+  },
+  {
+   "name": "Dunfermline",
+   "niche": 75,
+   "aliases": []
+  },
+  {
+   "name": "Bangor (Wales)",
+   "niche": 76,
+   "aliases": [
+    "Bangor, Gwynedd"
+   ]
+  },
+  {
+   "name": "St Asaph",
+   "niche": 77,
+   "aliases": [
+    "Saint Asaph"
+   ]
+  },
+  {
+   "name": "St Davids",
+   "niche": 78,
+   "aliases": [
+    "Saint Davids"
+   ]
+  },
+  {
+   "name": "Armagh",
+   "niche": 79,
+   "aliases": []
+  },
+  {
+   "name": "Lisburn",
+   "niche": 80,
+   "aliases": []
+  },
+  {
+   "name": "Newry",
+   "niche": 81,
+   "aliases": []
+  },
+  {
+   "name": "Derry",
+   "niche": 82,
+   "aliases": [
+    "Londonderry"
+   ]
+  },
+  {
+   "name": "Wrexham",
+   "niche": 83,
+   "aliases": []
+  },
+  {
+   "name": "Bangor (Northern Ireland)",
+   "niche": 84,
+   "aliases": [
+    "Bangor, County Down"
+   ]
+  }
+ ]
+}

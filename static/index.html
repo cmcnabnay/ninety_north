@@ -51,8 +51,10 @@
   /* ---------- the climbing box ---------- */
   #box { position: absolute; left: 50%; width: min(440px, calc(100vw - 28px));
          transform: translate(-50%, calc(-100% - 14px)); cursor: auto; user-select: text;
+         touch-action: none;
          background: var(--card); border-radius: 16px; padding: 24px 24px 20px;
          box-shadow: 0 24px 60px rgba(0,0,0,.45); }
+  #box.panning { user-select: none; -webkit-user-select: none; }
   #box::after { content: ""; position: absolute; left: 50%; bottom: -8px; width: 16px; height: 16px;
                 background: var(--card); transform: translateX(-50%) rotate(45deg); border-radius: 2px; }
   #box.below { transform: translate(-50%, 14px); }                 /* near the top: hang under the line */
@@ -107,6 +109,23 @@
          color: #fff; font: 12px var(--sans); display: none; z-index: 5; }
   #hint { position: fixed; bottom: 12px; left: 50%; transform: translateX(-50%); color: rgba(255,255,255,.55);
           font: 12px var(--sans); pointer-events: none; white-space: nowrap; }
+
+  /* ---------- phones: compact HUD, full-width card ---------- */
+  @media (max-width: 640px) {
+    .hud { top: 8px; padding: 6px 10px; border-radius: 8px; font-size: 11px; line-height: 1.25; }
+    .hud .v { font-size: 16px; }
+    #hud-lat { left: 8px; }
+    #hud-climb { right: 8px; }
+    #attempt-v, #left-v { display: inline; }
+    #attempt-v:not(:empty)::after { content: " · "; }
+    #box { width: calc(100vw - 20px); padding: 18px 16px 16px; }
+    #box h1 { font-size: 26px; }
+    #box h2 { font-size: 21px; }
+    .prompt { font-size: 22px; }
+    .big { font-size: 38px; }
+    #home.top { top: 72px; }
+    #hint { display: none; }
+  }
 </style>
 </head>
 <body>
@@ -155,8 +174,16 @@ let vw, vh, Hm;                      // viewport, map height pole to pole (= the
 let lon0 = -65;                      // map centre longitude (start under the Americas)
 let boxLat = -90, camLat = -90;      // where the box is, where the camera is looking
 let nudge = 0;                       // extra vertical px from the player dragging the map
+let hudInset = 0;                    // on phones, space kept below the fixed HUDs at the top
 const yOf = (lat) => (90 - lat) / 180 * Hm;
 const baseTy = () => vh * 0.68 - yOf(camLat);
+const topLimit = () => hudInset;
+function measureHud() {
+  if (vw > 640) { hudInset = 0; return; }
+  const bottom = Math.max($("hud-lat").getBoundingClientRect().bottom,
+                          $("hud-climb").getBoundingClientRect().bottom);
+  hudInset = Math.ceil(bottom) + 10;
+}
 const proj = d3.geoEquirectangular(), geoPath = d3.geoPath(proj);
 let countries = [];
 
@@ -172,7 +199,7 @@ function layout() {
   svg.attr("width", vw).attr("height", Hm);
   gOcean.attr("width", vw).attr("height", Hm);
   proj.scale(Hm / Math.PI).translate([vw / 2, Hm / 2]);
-  drawLand(); drawLines(); placeChips(); frame();
+  measureHud(); drawLand(); drawLines(); placeChips(); frame();
 }
 
 function drawLand() {
@@ -213,12 +240,12 @@ function drawLines() {
 
 /* camera + everything that follows latitude; the camera never shows past either pole */
 function frame() {
-  const ty = clamp(baseTy() + nudge, vh - Hm, 0);
+  const ty = clamp(baseTy() + nudge, vh - Hm, topLimit());
   scrollTo(0, 0);   // focus() must never scroll the page itself
   world.style.transform = `translate3d(0, ${ty}px, 0)`;
   const y = yOf(boxLat);
   box.style.top = y + "px";
-  box.classList.toggle("below", y + ty - box.offsetHeight - 14 < 8);
+  box.classList.toggle("below", y + ty - box.offsetHeight - 14 < (topLimit() ? topLimit() + 8 : 8));
   $("here").style.top = y + "px";
   $("trail").style.top = y + "px";
   $("trail").style.height = (Hm - y) + "px";
@@ -248,7 +275,7 @@ function travel(toLat, ms = 1900) {
 
 /* ================= map interaction ================= */
 let drag = null, raf = 0;
-const clampNudge = (n) => clamp(n, vh - Hm - baseTy(), -baseTy());
+const clampNudge = (n) => clamp(n, vh - Hm - baseTy(), topLimit() - baseTy());
 world.addEventListener("pointerdown", (e) => {
   if (e.target.closest("#box")) return;
   nudge = clampNudge(nudge);
@@ -264,6 +291,29 @@ world.addEventListener("pointermove", (e) => {
 const endDrag = () => { drag = null; world.classList.remove("dragging"); };
 world.addEventListener("pointerup", endDrag);
 world.addEventListener("pointercancel", endDrag);
+
+/* touch-dragging the card scrolls the world up/down too, so tall cards stay reachable */
+let boxPan = null;
+box.addEventListener("pointerdown", (e) => {
+  if (e.pointerType === "mouse") return;
+  if (e.target.closest("input, select, button, textarea, a")) return;
+  nudge = clampNudge(nudge);
+  boxPan = { id: e.pointerId, y: e.clientY, nudge };
+  box.classList.add("panning");
+  box.setPointerCapture(e.pointerId);
+});
+box.addEventListener("pointermove", (e) => {
+  if (!boxPan || e.pointerId !== boxPan.id) return;
+  nudge = clampNudge(boxPan.nudge + (e.clientY - boxPan.y));
+  if (!raf) raf = requestAnimationFrame(() => { raf = 0; frame(); });
+});
+const endBoxPan = (e) => {
+  if (!boxPan || (e && e.pointerId !== undefined && e.pointerId !== boxPan.id)) return;
+  boxPan = null;
+  box.classList.remove("panning");
+};
+box.addEventListener("pointerup", endBoxPan);
+box.addEventListener("pointercancel", endBoxPan);
 addEventListener("wheel", (e) => {
   if (e.target.closest && e.target.closest("#box")) return;
   nudge = clampNudge(nudge - e.deltaY); frame();
@@ -334,6 +384,7 @@ function hudClimb() {
   $("attempt-v").textContent = S.attempt ? `Attempt ${S.attempt}` : "";
   const left = S.cfg.rounds - S.answers.length;
   $("left-v").textContent = `${left} answer${left === 1 ? "" : "s"} left`;
+  measureHud();
 }
 
 /* ================= API ================= */

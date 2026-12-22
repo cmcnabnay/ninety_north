@@ -1,0 +1,737 @@
+{
+ "prompt": "Name a national park",
+ "model": "deepseek-v4.1-flash-free",
+ "complete_set": false,
+ "answers": [
+  {
+   "name": "Yellowstone National Park",
+   "niche": 1,
+   "aliases": [
+    "Yellowstone"
+   ]
+  },
+  {
+   "name": "Yosemite National Park",
+   "niche": 11,
+   "aliases": [
+    "Yosemite"
+   ]
+  },
+  {
+   "name": "Grand Canyon National Park",
+   "niche": 12,
+   "aliases": [
+    "Grand Canyon",
+    "GCNP"
+   ]
+  },
+  {
+   "name": "Great Smoky Mountains National Park",
+   "niche": 13,
+   "aliases": [
+    "Great Smoky Mountains",
+    "Great Smokies",
+    "Smokies",
+    "GSMNP"
+   ]
+  },
+  {
+   "name": "Zion National Park",
+   "niche": 14,
+   "aliases": [
+    "Zion"
+   ]
+  },
+  {
+   "name": "Rocky Mountain National Park",
+   "niche": 15,
+   "aliases": [
+    "Rocky Mountain",
+    "RMNP"
+   ]
+  },
+  {
+   "name": "Glacier National Park",
+   "niche": 16,
+   "aliases": [
+    "Glacier"
+   ]
+  },
+  {
+   "name": "Acadia National Park",
+   "niche": 17,
+   "aliases": [
+    "Acadia"
+   ]
+  },
+  {
+   "name": "Olympic National Park",
+   "niche": 18,
+   "aliases": [
+    "Olympic"
+   ]
+  },
+  {
+   "name": "Banff National Park",
+   "niche": 19,
+   "aliases": [
+    "Banff"
+   ]
+  },
+  {
+   "name": "Grand Teton National Park",
+   "niche": 20,
+   "aliases": [
+    "Grand Teton"
+   ]
+  },
+  {
+   "name": "Joshua Tree National Park",
+   "niche": 21,
+   "aliases": [
+    "Joshua Tree"
+   ]
+  },
+  {
+   "name": "Bryce Canyon National Park",
+   "niche": 22,
+   "aliases": [
+    "Bryce Canyon",
+    "Bryce"
+   ]
+  },
+  {
+   "name": "Arches National Park",
+   "niche": 23,
+   "aliases": [
+    "Arches"
+   ]
+  },
+  {
+   "name": "Serengeti National Park",
+   "niche": 24,
+   "aliases": [
+    "Serengeti"
+   ]
+  },
+  {
+   "name": "Kruger National Park",
+   "niche": 25,
+   "aliases": [
+    "Kruger"
+   ]
+  },
+  {
+   "name": "Everglades National Park",
+   "niche": 26,
+   "aliases": [
+    "Everglades"
+   ]
+  },
+  {
+   "name": "Sequoia National Park",
+   "niche": 27,
+   "aliases": [
+    "Sequoia"
+   ]
+  },
+  {
+   "name": "Redwood National Park",
+   "niche": 28,
+   "aliases": [
+    "Redwood",
+    "Redwood National and State Parks"
+   ]
+  },
+  {
+   "name": "Shenandoah National Park",
+   "niche": 29,
+   "aliases": [
+    "Shenandoah"
+   ]
+  },
+  {
+   "name": "Denali National Park",
+   "niche": 29,
+   "aliases": [
+    "Denali",
+    "Denali National Park and Preserve"
+   ]
+  },
+  {
+   "name": "Death Valley National Park",
+   "niche": 30,
+   "aliases": [
+    "Death Valley"
+   ]
+  },
+  {
+   "name": "Plitvice Lakes National Park",
+   "niche": 31,
+   "aliases": [
+    "Plitvice Lakes",
+    "Plitvice"
+   ]
+  },
+  {
+   "name": "Galapagos National Park",
+   "niche": 32,
+   "aliases": [
+    "Galapagos"
+   ]
+  },
+  {
+   "name": "Torres del Paine National Park",
+   "niche": 33,
+   "aliases": [
+    "Torres del Paine"
+   ]
+  },
+  {
+   "name": "Hawaii Volcanoes National Park",
+   "niche": 34,
+   "aliases": [
+    "Hawaii Volcanoes"
+   ]
+  },
+  {
+   "name": "Canyonlands National Park",
+   "niche": 35,
+   "aliases": [
+    "Canyonlands"
+   ]
+  },
+  {
+   "name": "Mount Rainier National Park",
+   "niche": 36,
+   "aliases": [
+    "Mount Rainier",
+    "Mt Rainier"
+   ]
+  },
+  {
+   "name": "Petrified Forest National Park",
+   "niche": 37,
+   "aliases": [
+    "Petrified Forest"
+   ]
+  },
+  {
+   "name": "Badlands National Park",
+   "niche": 38,
+   "aliases": [
+    "Badlands"
+   ]
+  },
+  {
+   "name": "Glacier Bay National Park",
+   "niche": 39,
+   "aliases": [
+    "Glacier Bay",
+    "Glacier Bay National Park and Preserve"
+   ]
+  },
+  {
+   "name": "Kilimanjaro National Park",
+   "niche": 39,
+   "aliases": [
+    "Kilimanjaro"
+   ]
+  },
+  {
+   "name": "Big Bend National Park",
+   "niche": 40,
+   "aliases": [
+    "Big Bend"
+   ]
+  },
+  {
+   "name": "Table Mountain National Park",
+   "niche": 41,
+   "aliases": [
+    "Table Mountain"
+   ]
+  },
+  {
+   "name": "Mesa Verde National Park",
+   "niche": 42,
+   "aliases": [
+    "Mesa Verde"
+   ]
+  },
+  {
+   "name": "Theodore Roosevelt National Park",
+   "niche": 43,
+   "aliases": [
+    "Theodore Roosevelt"
+   ]
+  },
+  {
+   "name": "Kenai Fjords National Park",
+   "niche": 44,
+   "aliases": [
+    "Kenai Fjords"
+   ]
+  },
+  {
+   "name": "Capitol Reef National Park",
+   "niche": 45,
+   "aliases": [
+    "Capitol Reef"
+   ]
+  },
+  {
+   "name": "Kings Canyon National Park",
+   "niche": 46,
+   "aliases": [
+    "Kings Canyon"
+   ]
+  },
+  {
+   "name": "North Cascades National Park",
+   "niche": 47,
+   "aliases": [
+    "North Cascades"
+   ]
+  },
+  {
+   "name": "Lake District National Park",
+   "niche": 48,
+   "aliases": [
+    "Lake District"
+   ]
+  },
+  {
+   "name": "Jasper National Park",
+   "niche": 48,
+   "aliases": [
+    "Jasper"
+   ]
+  },
+  {
+   "name": "Great Sand Dunes National Park",
+   "niche": 49,
+   "aliases": [
+    "Great Sand Dunes",
+    "Great Sand Dunes National Park and Preserve"
+   ]
+  },
+  {
+   "name": "Carlsbad Caverns National Park",
+   "niche": 49,
+   "aliases": [
+    "Carlsbad Caverns"
+   ]
+  },
+  {
+   "name": "Crater Lake National Park",
+   "niche": 50,
+   "aliases": [
+    "Crater Lake"
+   ]
+  },
+  {
+   "name": "Fiordland National Park",
+   "niche": 51,
+   "aliases": [
+    "Fiordland"
+   ]
+  },
+  {
+   "name": "Uluru-Kata Tjuta National Park",
+   "niche": 52,
+   "aliases": [
+    "Uluru-Kata Tjuta",
+    "Uluru",
+    "Ayers Rock",
+    "Kata Tjuta"
+   ]
+  },
+  {
+   "name": "Vatnajökull National Park",
+   "niche": 53,
+   "aliases": [
+    "Vatnajokull"
+   ]
+  },
+  {
+   "name": "Saguaro National Park",
+   "niche": 54,
+   "aliases": [
+    "Saguaro"
+   ]
+  },
+  {
+   "name": "Cinque Terre National Park",
+   "niche": 55,
+   "aliases": [
+    "Cinque Terre"
+   ]
+  },
+  {
+   "name": "Sagarmatha National Park",
+   "niche": 56,
+   "aliases": [
+    "Sagarmatha",
+    "Everest National Park",
+    "Mount Everest National Park"
+   ]
+  },
+  {
+   "name": "Mammoth Cave National Park",
+   "niche": 56,
+   "aliases": [
+    "Mammoth Cave"
+   ]
+  },
+  {
+   "name": "Teide National Park",
+   "niche": 57,
+   "aliases": [
+    "Teide"
+   ]
+  },
+  {
+   "name": "Haleakala National Park",
+   "niche": 58,
+   "aliases": [
+    "Haleakala"
+   ]
+  },
+  {
+   "name": "Los Glaciares National Park",
+   "niche": 59,
+   "aliases": [
+    "Los Glaciares"
+   ]
+  },
+  {
+   "name": "Komodo National Park",
+   "niche": 59,
+   "aliases": [
+    "Komodo"
+   ]
+  },
+  {
+   "name": "Gateway Arch National Park",
+   "niche": 60,
+   "aliases": [
+    "Gateway Arch"
+   ]
+  },
+  {
+   "name": "Hot Springs National Park",
+   "niche": 61,
+   "aliases": [
+    "Hot Springs"
+   ]
+  },
+  {
+   "name": "White Sands National Park",
+   "niche": 62,
+   "aliases": [
+    "White Sands"
+   ]
+  },
+  {
+   "name": "New River Gorge National Park",
+   "niche": 63,
+   "aliases": [
+    "New River Gorge",
+    "New River Gorge National Park and Preserve"
+   ]
+  },
+  {
+   "name": "Indiana Dunes National Park",
+   "niche": 63,
+   "aliases": [
+    "Indiana Dunes"
+   ]
+  },
+  {
+   "name": "Biscayne National Park",
+   "niche": 64,
+   "aliases": [
+    "Biscayne"
+   ]
+  },
+  {
+   "name": "Tongariro National Park",
+   "niche": 65,
+   "aliases": [
+    "Tongariro"
+   ]
+  },
+  {
+   "name": "Aoraki/Mount Cook National Park",
+   "niche": 66,
+   "aliases": [
+    "Aoraki/Mount Cook",
+    "Mount Cook National Park",
+    "Aoraki National Park",
+    "Mount Cook"
+   ]
+  },
+  {
+   "name": "Kakadu National Park",
+   "niche": 67,
+   "aliases": [
+    "Kakadu"
+   ]
+  },
+  {
+   "name": "Triglav National Park",
+   "niche": 68,
+   "aliases": [
+    "Triglav"
+   ]
+  },
+  {
+   "name": "Peak District National Park",
+   "niche": 69,
+   "aliases": [
+    "Peak District"
+   ]
+  },
+  {
+   "name": "Picos de Europa National Park",
+   "niche": 69,
+   "aliases": [
+    "Picos de Europa"
+   ]
+  },
+  {
+   "name": "Etosha National Park",
+   "niche": 70,
+   "aliases": [
+    "Etosha"
+   ]
+  },
+  {
+   "name": "Chitwan National Park",
+   "niche": 71,
+   "aliases": [
+    "Chitwan"
+   ]
+  },
+  {
+   "name": "Corcovado National Park",
+   "niche": 72,
+   "aliases": [
+    "Corcovado"
+   ]
+  },
+  {
+   "name": "Kaziranga National Park",
+   "niche": 73,
+   "aliases": [
+    "Kaziranga"
+   ]
+  },
+  {
+   "name": "Gran Paradiso National Park",
+   "niche": 74,
+   "aliases": [
+    "Gran Paradiso"
+   ]
+  },
+  {
+   "name": "Calanques National Park",
+   "niche": 75,
+   "aliases": [
+    "Calanques"
+   ]
+  },
+  {
+   "name": "Wind Cave National Park",
+   "niche": 75,
+   "aliases": [
+    "Wind Cave"
+   ]
+  },
+  {
+   "name": "Cuyahoga Valley National Park",
+   "niche": 76,
+   "aliases": [
+    "Cuyahoga Valley"
+   ]
+  },
+  {
+   "name": "Voyageurs National Park",
+   "niche": 77,
+   "aliases": [
+    "Voyageurs"
+   ]
+  },
+  {
+   "name": "Great Basin National Park",
+   "niche": 78,
+   "aliases": [
+    "Great Basin"
+   ]
+  },
+  {
+   "name": "Guadalupe Mountains National Park",
+   "niche": 79,
+   "aliases": [
+    "Guadalupe Mountains"
+   ]
+  },
+  {
+   "name": "Lassen Volcanic National Park",
+   "niche": 79,
+   "aliases": [
+    "Lassen Volcanic",
+    "Lassen"
+   ]
+  },
+  {
+   "name": "Black Canyon of the Gunnison National Park",
+   "niche": 80,
+   "aliases": [
+    "Black Canyon of the Gunnison",
+    "Black Canyon"
+   ]
+  },
+  {
+   "name": "Isle Royale National Park",
+   "niche": 81,
+   "aliases": [
+    "Isle Royale"
+   ]
+  },
+  {
+   "name": "Pinnacles National Park",
+   "niche": 82,
+   "aliases": [
+    "Pinnacles"
+   ]
+  },
+  {
+   "name": "Channel Islands National Park",
+   "niche": 83,
+   "aliases": [
+    "Channel Islands"
+   ]
+  },
+  {
+   "name": "Dry Tortugas National Park",
+   "niche": 84,
+   "aliases": [
+    "Dry Tortugas"
+   ]
+  },
+  {
+   "name": "Bwindi Impenetrable National Park",
+   "niche": 85,
+   "aliases": [
+    "Bwindi Impenetrable",
+    "Bwindi",
+    "Bwindi Impenetrable Forest"
+   ]
+  },
+  {
+   "name": "Virunga National Park",
+   "niche": 86,
+   "aliases": [
+    "Virunga"
+   ]
+  },
+  {
+   "name": "Garajonay National Park",
+   "niche": 87,
+   "aliases": [
+    "Garajonay"
+   ]
+  },
+  {
+   "name": "Congaree National Park",
+   "niche": 88,
+   "aliases": [
+    "Congaree"
+   ]
+  },
+  {
+   "name": "Virgin Islands National Park",
+   "niche": 89,
+   "aliases": [
+    "Virgin Islands"
+   ]
+  },
+  {
+   "name": "Sarek National Park",
+   "niche": 90,
+   "aliases": [
+    "Sarek"
+   ]
+  },
+  {
+   "name": "Auyuittuq National Park",
+   "niche": 91,
+   "aliases": [
+    "Auyuittuq"
+   ]
+  },
+  {
+   "name": "Wrangell-St. Elias National Park",
+   "niche": 92,
+   "aliases": [
+    "Wrangell-St. Elias",
+    "Wrangell-St. Elias National Park and Preserve"
+   ]
+  },
+  {
+   "name": "Katmai National Park",
+   "niche": 93,
+   "aliases": [
+    "Katmai",
+    "Katmai National Park and Preserve"
+   ]
+  },
+  {
+   "name": "Lake Clark National Park",
+   "niche": 94,
+   "aliases": [
+    "Lake Clark",
+    "Lake Clark National Park and Preserve"
+   ]
+  },
+  {
+   "name": "Manu National Park",
+   "niche": 95,
+   "aliases": [
+    "Manu"
+   ]
+  },
+  {
+   "name": "Morne Trois Pitons National Park",
+   "niche": 96,
+   "aliases": [
+    "Morne Trois Pitons"
+   ]
+  },
+  {
+   "name": "National Park of American Samoa",
+   "niche": 98,
+   "aliases": [
+    "American Samoa National Park",
+    "American Samoa"
+   ]
+  },
+  {
+   "name": "Kobuk Valley National Park",
+   "niche": 99,
+   "aliases": [
+    "Kobuk Valley"
+   ]
+  },
+  {
+   "name": "Gates of the Arctic National Park",
+   "niche": 100,
+   "aliases": [
+    "Gates of the Arctic",
+    "Gates of the Arctic National Park and Preserve"
+   ]
+  }
+ ]
+}

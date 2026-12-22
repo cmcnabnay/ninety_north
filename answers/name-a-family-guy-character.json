@@ -1,0 +1,669 @@
+{
+ "prompt": "Name a Family Guy character",
+ "model": "sonnet",
+ "complete_set": false,
+ "answers": [
+  {
+   "name": "Peter Griffin",
+   "niche": 2,
+   "aliases": [
+    "Peter",
+    "Petah"
+   ]
+  },
+  {
+   "name": "Stewie Griffin",
+   "niche": 8,
+   "aliases": [
+    "Stewie",
+    "Stewart Griffin",
+    "Stewart Gilligan Griffin"
+   ]
+  },
+  {
+   "name": "Brian Griffin",
+   "niche": 11,
+   "aliases": [
+    "Brian",
+    "Brian the dog"
+   ]
+  },
+  {
+   "name": "Lois Griffin",
+   "niche": 13,
+   "aliases": [
+    "Lois",
+    "Lois Pewterschmidt"
+   ]
+  },
+  {
+   "name": "Glenn Quagmire",
+   "niche": 16,
+   "aliases": [
+    "Quagmire",
+    "Glen Quagmire"
+   ]
+  },
+  {
+   "name": "Meg Griffin",
+   "niche": 18,
+   "aliases": [
+    "Meg",
+    "Megan Griffin"
+   ]
+  },
+  {
+   "name": "Chris Griffin",
+   "niche": 20,
+   "aliases": [
+    "Chris",
+    "Christopher Griffin"
+   ]
+  },
+  {
+   "name": "Joe Swanson",
+   "niche": 24,
+   "aliases": [
+    "Joe",
+    "Joseph Swanson"
+   ]
+  },
+  {
+   "name": "Cleveland Brown",
+   "niche": 24,
+   "aliases": [
+    "Cleveland"
+   ]
+  },
+  {
+   "name": "Herbert",
+   "niche": 32,
+   "aliases": [
+    "Herbert the Pervert",
+    "John Herbert",
+    "Mr. Herbert"
+   ]
+  },
+  {
+   "name": "Mayor Adam West",
+   "niche": 33,
+   "aliases": [
+    "Adam West",
+    "Mayor West"
+   ]
+  },
+  {
+   "name": "Giant Chicken",
+   "niche": 36,
+   "aliases": [
+    "Ernie the Giant Chicken",
+    "Ernie",
+    "The Chicken"
+   ]
+  },
+  {
+   "name": "Mort Goldman",
+   "niche": 40,
+   "aliases": [
+    "Mort"
+   ]
+  },
+  {
+   "name": "Bonnie Swanson",
+   "niche": 40,
+   "aliases": [
+    "Bonnie"
+   ]
+  },
+  {
+   "name": "Consuela",
+   "niche": 41,
+   "aliases": [
+    "Consuela the maid"
+   ]
+  },
+  {
+   "name": "Death",
+   "niche": 44,
+   "aliases": [
+    "Grim Reaper"
+   ]
+  },
+  {
+   "name": "Tom Tucker",
+   "niche": 45,
+   "aliases": [
+    "Tom"
+   ]
+  },
+  {
+   "name": "Evil Monkey",
+   "niche": 45,
+   "aliases": [
+    "Monkey in the closet"
+   ]
+  },
+  {
+   "name": "Carter Pewterschmidt",
+   "niche": 47,
+   "aliases": [
+    "Carter"
+   ]
+  },
+  {
+   "name": "Rupert",
+   "niche": 49,
+   "aliases": [
+    "Rupert the bear"
+   ]
+  },
+  {
+   "name": "Tricia Takanawa",
+   "niche": 53,
+   "aliases": [
+    "Trisha Takanawa",
+    "Tricia"
+   ]
+  },
+  {
+   "name": "Diane Simmons",
+   "niche": 54,
+   "aliases": [
+    "Diane"
+   ]
+  },
+  {
+   "name": "James Woods",
+   "niche": 54,
+   "aliases": []
+  },
+  {
+   "name": "Neil Goldman",
+   "niche": 54,
+   "aliases": [
+    "Neil"
+   ]
+  },
+  {
+   "name": "Cleveland Brown Jr.",
+   "niche": 54,
+   "aliases": [
+    "Cleveland Jr",
+    "Junior Brown"
+   ]
+  },
+  {
+   "name": "Seamus",
+   "niche": 55,
+   "aliases": [
+    "Seamus Levine",
+    "Seamus the sailor"
+   ]
+  },
+  {
+   "name": "Greased-up Deaf Guy",
+   "niche": 55,
+   "aliases": []
+  },
+  {
+   "name": "Jesus",
+   "niche": 55,
+   "aliases": [
+    "Jesus Christ"
+   ]
+  },
+  {
+   "name": "Jerome",
+   "niche": 57,
+   "aliases": []
+  },
+  {
+   "name": "Barbara Pewterschmidt",
+   "niche": 57,
+   "aliases": [
+    "Babs Pewterschmidt",
+    "Babs"
+   ]
+  },
+  {
+   "name": "Kevin Swanson",
+   "niche": 57,
+   "aliases": [
+    "Kevin"
+   ]
+  },
+  {
+   "name": "Donna Tubbs-Brown",
+   "niche": 57,
+   "aliases": [
+    "Donna",
+    "Donna Tubbs"
+   ]
+  },
+  {
+   "name": "God",
+   "niche": 57,
+   "aliases": []
+  },
+  {
+   "name": "Bertram",
+   "niche": 58,
+   "aliases": []
+  },
+  {
+   "name": "Jillian Russell",
+   "niche": 59,
+   "aliases": [
+    "Jillian",
+    "Jillian Russell-Wilcox"
+   ]
+  },
+  {
+   "name": "Susie Swanson",
+   "niche": 59,
+   "aliases": [
+    "Susie"
+   ]
+  },
+  {
+   "name": "Bruce",
+   "niche": 60,
+   "aliases": [
+    "Bruce the performance artist"
+   ]
+  },
+  {
+   "name": "Dr. Elmer Hartman",
+   "niche": 60,
+   "aliases": [
+    "Dr. Hartman",
+    "Elmer Hartman"
+   ]
+  },
+  {
+   "name": "Francis Griffin",
+   "niche": 61,
+   "aliases": [
+    "Francis"
+   ]
+  },
+  {
+   "name": "Carl",
+   "niche": 62,
+   "aliases": [
+    "Carl the clerk"
+   ]
+  },
+  {
+   "name": "Opie",
+   "niche": 62,
+   "aliases": []
+  },
+  {
+   "name": "Connie D'Amico",
+   "niche": 63,
+   "aliases": [
+    "Connie"
+   ]
+  },
+  {
+   "name": "Angela",
+   "niche": 64,
+   "aliases": [
+    "Opie's boss Angela"
+   ]
+  },
+  {
+   "name": "Vinny",
+   "niche": 64,
+   "aliases": [
+    "Vinny Griffin"
+   ]
+  },
+  {
+   "name": "Jake Tucker",
+   "niche": 65,
+   "aliases": [
+    "Jake"
+   ]
+  },
+  {
+   "name": "Joyce Kinney",
+   "niche": 66,
+   "aliases": [
+    "Joyce"
+   ]
+  },
+  {
+   "name": "Conway Twitty",
+   "niche": 66,
+   "aliases": []
+  },
+  {
+   "name": "Thelma Griffin",
+   "niche": 67,
+   "aliases": [
+    "Thelma"
+   ]
+  },
+  {
+   "name": "Principal Shepherd",
+   "niche": 67,
+   "aliases": [
+    "Principal Shepard"
+   ]
+  },
+  {
+   "name": "Rallo Tubbs",
+   "niche": 67,
+   "aliases": [
+    "Rallo"
+   ]
+  },
+  {
+   "name": "New Brian",
+   "niche": 68,
+   "aliases": []
+  },
+  {
+   "name": "Ida Davis",
+   "niche": 68,
+   "aliases": [
+    "Ida Quagmire",
+    "Dan Quagmire"
+   ]
+  },
+  {
+   "name": "Muriel Goldman",
+   "niche": 68,
+   "aliases": [
+    "Muriel"
+   ]
+  },
+  {
+   "name": "Jasper",
+   "niche": 72,
+   "aliases": []
+  },
+  {
+   "name": "Mickey McFinnigan",
+   "niche": 73,
+   "aliases": [
+    "Mickey McFinnegan"
+   ]
+  },
+  {
+   "name": "Carol Pewterschmidt",
+   "niche": 73,
+   "aliases": [
+    "Carol",
+    "Carol West"
+   ]
+  },
+  {
+   "name": "Al Harrington",
+   "niche": 73,
+   "aliases": [
+    "Al Harrington the wacky waving inflatable arm man"
+   ]
+  },
+  {
+   "name": "Olivia Fuller",
+   "niche": 73,
+   "aliases": [
+    "Olivia"
+   ]
+  },
+  {
+   "name": "Patrick Pewterschmidt",
+   "niche": 75,
+   "aliases": [
+    "Patrick"
+   ]
+  },
+  {
+   "name": "Brenda Quagmire",
+   "niche": 75,
+   "aliases": [
+    "Brenda"
+   ]
+  },
+  {
+   "name": "Roberta Tubbs",
+   "niche": 75,
+   "aliases": [
+    "Roberta"
+   ]
+  },
+  {
+   "name": "Horace",
+   "niche": 76,
+   "aliases": [
+    "Horace the bartender"
+   ]
+  },
+  {
+   "name": "Fat Guy Strangler",
+   "niche": 76,
+   "aliases": []
+  },
+  {
+   "name": "Mr. Weed",
+   "niche": 76,
+   "aliases": [
+    "Jonathan Weed"
+   ]
+  },
+  {
+   "name": "Mr. Washee Washee",
+   "niche": 78,
+   "aliases": [
+    "Washee Washee"
+   ]
+  },
+  {
+   "name": "Penny",
+   "niche": 79,
+   "aliases": []
+  },
+  {
+   "name": "Patty",
+   "niche": 80,
+   "aliases": []
+  },
+  {
+   "name": "Fouad",
+   "niche": 82,
+   "aliases": []
+  },
+  {
+   "name": "Luke Perry",
+   "niche": 82,
+   "aliases": []
+  },
+  {
+   "name": "Derek Wilcox",
+   "niche": 82,
+   "aliases": [
+    "Derek"
+   ]
+  },
+  {
+   "name": "Big Fat Paulie",
+   "niche": 83,
+   "aliases": [
+    "Fat Paulie"
+   ]
+  },
+  {
+   "name": "Liam Neeson",
+   "niche": 83,
+   "aliases": []
+  },
+  {
+   "name": "Esther",
+   "niche": 84,
+   "aliases": []
+  },
+  {
+   "name": "Joan Quagmire",
+   "niche": 84,
+   "aliases": [
+    "Joan"
+   ]
+  },
+  {
+   "name": "Jeff Fecalman",
+   "niche": 85,
+   "aliases": [
+    "Jeff Campbell"
+   ]
+  },
+  {
+   "name": "Doug",
+   "niche": 86,
+   "aliases": []
+  },
+  {
+   "name": "Mr. Berler",
+   "niche": 86,
+   "aliases": [
+    "Berler"
+   ]
+  },
+  {
+   "name": "Peter's Vestigial Twin Chip",
+   "niche": 86,
+   "aliases": [
+    "Chip Griffin",
+    "Chip"
+   ]
+  },
+  {
+   "name": "Performance Art Bruce's partner Jeffrey",
+   "niche": 87,
+   "aliases": [
+    "Jeffrey"
+   ]
+  },
+  {
+   "name": "Dylan Flannigan",
+   "niche": 88,
+   "aliases": [
+    "Dylan"
+   ]
+  },
+  {
+   "name": "Jeremy",
+   "niche": 88,
+   "aliases": []
+  },
+  {
+   "name": "Nate Griffin",
+   "niche": 88,
+   "aliases": [
+    "Nate"
+   ]
+  },
+  {
+   "name": "Ernie the Giant Chicken's wife Nicole",
+   "niche": 89,
+   "aliases": [
+    "Nicole"
+   ]
+  },
+  {
+   "name": "Carrie Fisher's Angela",
+   "niche": 90,
+   "aliases": []
+  },
+  {
+   "name": "Anthony",
+   "niche": 91,
+   "aliases": []
+  },
+  {
+   "name": "Ruth Cochamer",
+   "niche": 92,
+   "aliases": [
+    "Ruth"
+   ]
+  },
+  {
+   "name": "Miss Tammy",
+   "niche": 92,
+   "aliases": []
+  },
+  {
+   "name": "Santos",
+   "niche": 92,
+   "aliases": [
+    "Santos and Pasqual"
+   ]
+  },
+  {
+   "name": "Scott Bernstein",
+   "niche": 93,
+   "aliases": []
+  },
+  {
+   "name": "Jim Kaplan",
+   "niche": 93,
+   "aliases": []
+  },
+  {
+   "name": "Sheila",
+   "niche": 93,
+   "aliases": []
+  },
+  {
+   "name": "Pasqual",
+   "niche": 93,
+   "aliases": []
+  },
+  {
+   "name": "Frank West",
+   "niche": 95,
+   "aliases": []
+  },
+  {
+   "name": "Priscilla",
+   "niche": 95,
+   "aliases": []
+  },
+  {
+   "name": "Sonja",
+   "niche": 95,
+   "aliases": []
+  },
+  {
+   "name": "Lloyd",
+   "niche": 95,
+   "aliases": []
+  },
+  {
+   "name": "Gloria Ironbachs",
+   "niche": 95,
+   "aliases": [
+    "Gloria Ironbox"
+   ]
+  },
+  {
+   "name": "Lando",
+   "niche": 96,
+   "aliases": []
+  },
+  {
+   "name": "Bert",
+   "niche": 96,
+   "aliases": [
+    "Bert Griffin"
+   ]
+  },
+  {
+   "name": "Harvey the Clown",
+   "niche": 97,
+   "aliases": []
+  }
+ ]
+}

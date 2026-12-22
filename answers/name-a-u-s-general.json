@@ -1,0 +1,746 @@
+{
+ "prompt": "Name a U.S. general",
+ "model": "sonnet",
+ "complete_set": false,
+ "answers": [
+  {
+   "name": "George Washington",
+   "niche": 3,
+   "aliases": [
+    "Washington",
+    "General Washington"
+   ]
+  },
+  {
+   "name": "George S. Patton",
+   "niche": 7,
+   "aliases": [
+    "Patton",
+    "George Patton",
+    "Old Blood and Guts"
+   ]
+  },
+  {
+   "name": "Ulysses S. Grant",
+   "niche": 11,
+   "aliases": [
+    "Grant",
+    "Ulysses Grant",
+    "U.S. Grant"
+   ]
+  },
+  {
+   "name": "Robert E. Lee",
+   "niche": 12,
+   "aliases": [
+    "Lee",
+    "Robert E Lee",
+    "Robert Lee"
+   ]
+  },
+  {
+   "name": "Douglas MacArthur",
+   "niche": 13,
+   "aliases": [
+    "MacArthur",
+    "McArthur"
+   ]
+  },
+  {
+   "name": "Dwight D. Eisenhower",
+   "niche": 17,
+   "aliases": [
+    "Eisenhower",
+    "Ike",
+    "Dwight Eisenhower"
+   ]
+  },
+  {
+   "name": "William Tecumseh Sherman",
+   "niche": 22,
+   "aliases": [
+    "Sherman",
+    "William T. Sherman",
+    "W.T. Sherman"
+   ]
+  },
+  {
+   "name": "Colin Powell",
+   "niche": 24,
+   "aliases": [
+    "Powell",
+    "Colin L. Powell"
+   ]
+  },
+  {
+   "name": "George C. Marshall",
+   "niche": 30,
+   "aliases": [
+    "Marshall",
+    "George Marshall"
+   ]
+  },
+  {
+   "name": "Norman Schwarzkopf Jr.",
+   "niche": 30,
+   "aliases": [
+    "Schwarzkopf",
+    "Norman Schwarzkopf",
+    "Stormin' Norman"
+   ]
+  },
+  {
+   "name": "Omar Bradley",
+   "niche": 32,
+   "aliases": [
+    "Bradley",
+    "Omar N. Bradley"
+   ]
+  },
+  {
+   "name": "Andrew Jackson",
+   "niche": 35,
+   "aliases": [
+    "Jackson",
+    "Old Hickory"
+   ]
+  },
+  {
+   "name": "James Mattis",
+   "niche": 36,
+   "aliases": [
+    "Mattis",
+    "Jim Mattis",
+    "Mad Dog Mattis"
+   ]
+  },
+  {
+   "name": "George Armstrong Custer",
+   "niche": 36,
+   "aliases": [
+    "Custer",
+    "George Custer"
+   ]
+  },
+  {
+   "name": "David Petraeus",
+   "niche": 39,
+   "aliases": [
+    "Petraeus",
+    "David H. Petraeus"
+   ]
+  },
+  {
+   "name": "John J. Pershing",
+   "niche": 41,
+   "aliases": [
+    "Pershing",
+    "Black Jack Pershing",
+    "John Pershing"
+   ]
+  },
+  {
+   "name": "Mark Milley",
+   "niche": 42,
+   "aliases": [
+    "Milley",
+    "Mark A. Milley"
+   ]
+  },
+  {
+   "name": "Benedict Arnold",
+   "niche": 42,
+   "aliases": [
+    "Arnold"
+   ]
+  },
+  {
+   "name": "George B. McClellan",
+   "niche": 45,
+   "aliases": [
+    "McClellan",
+    "George McClellan"
+   ]
+  },
+  {
+   "name": "Michael Flynn",
+   "niche": 47,
+   "aliases": [
+    "Flynn",
+    "Mike Flynn"
+   ]
+  },
+  {
+   "name": "Lloyd Austin",
+   "niche": 49,
+   "aliases": [
+    "Austin",
+    "Lloyd J. Austin III"
+   ]
+  },
+  {
+   "name": "George Meade",
+   "niche": 50,
+   "aliases": [
+    "Meade",
+    "George G. Meade"
+   ]
+  },
+  {
+   "name": "Zachary Taylor",
+   "niche": 52,
+   "aliases": [
+    "Taylor",
+    "Old Rough and Ready"
+   ]
+  },
+  {
+   "name": "Winfield Scott",
+   "niche": 52,
+   "aliases": [
+    "Old Fuss and Feathers"
+   ]
+  },
+  {
+   "name": "Philip Sheridan",
+   "niche": 52,
+   "aliases": [
+    "Sheridan",
+    "Phil Sheridan"
+   ]
+  },
+  {
+   "name": "Stanley McChrystal",
+   "niche": 54,
+   "aliases": [
+    "McChrystal"
+   ]
+  },
+  {
+   "name": "Jimmy Doolittle",
+   "niche": 54,
+   "aliases": [
+    "Doolittle",
+    "James H. Doolittle"
+   ]
+  },
+  {
+   "name": "William Westmoreland",
+   "niche": 54,
+   "aliases": [
+    "Westmoreland"
+   ]
+  },
+  {
+   "name": "William Henry Harrison",
+   "niche": 55,
+   "aliases": [
+    "Harrison"
+   ]
+  },
+  {
+   "name": "John F. Kelly",
+   "niche": 55,
+   "aliases": [
+    "John Kelly"
+   ]
+  },
+  {
+   "name": "Marquis de Lafayette",
+   "niche": 55,
+   "aliases": [
+    "Lafayette"
+   ]
+  },
+  {
+   "name": "Curtis LeMay",
+   "niche": 56,
+   "aliases": [
+    "LeMay"
+   ]
+  },
+  {
+   "name": "H. R. McMaster",
+   "niche": 57,
+   "aliases": [
+    "McMaster"
+   ]
+  },
+  {
+   "name": "Chesty Puller",
+   "niche": 57,
+   "aliases": [
+    "Lewis Puller"
+   ]
+  },
+  {
+   "name": "Wesley Clark",
+   "niche": 58,
+   "aliases": [
+    "Wes Clark"
+   ]
+  },
+  {
+   "name": "Ambrose Burnside",
+   "niche": 58,
+   "aliases": [
+    "Burnside"
+   ]
+  },
+  {
+   "name": "Tommy Franks",
+   "niche": 59,
+   "aliases": [
+    "Franks"
+   ]
+  },
+  {
+   "name": "Nathanael Greene",
+   "niche": 60,
+   "aliases": [
+    "Nathaniel Greene",
+    "Greene"
+   ]
+  },
+  {
+   "name": "Joseph Hooker",
+   "niche": 61,
+   "aliases": [
+    "Hooker",
+    "Fighting Joe Hooker"
+   ]
+  },
+  {
+   "name": "Henry Knox",
+   "niche": 61,
+   "aliases": [
+    "Knox"
+   ]
+  },
+  {
+   "name": "Chuck Yeager",
+   "niche": 61,
+   "aliases": [
+    "Yeager",
+    "Charles Yeager"
+   ]
+  },
+  {
+   "name": "Alexander Haig",
+   "niche": 62,
+   "aliases": [
+    "Haig",
+    "Al Haig"
+   ]
+  },
+  {
+   "name": "Matthew Ridgway",
+   "niche": 63,
+   "aliases": [
+    "Ridgway",
+    "Matthew B. Ridgway"
+   ]
+  },
+  {
+   "name": "Hap Arnold",
+   "niche": 63,
+   "aliases": [
+    "Henry H. Arnold"
+   ]
+  },
+  {
+   "name": "Smedley Butler",
+   "niche": 63,
+   "aliases": [
+    "Butler"
+   ]
+  },
+  {
+   "name": "Francis Marion",
+   "niche": 63,
+   "aliases": [
+    "Swamp Fox",
+    "Marion"
+   ]
+  },
+  {
+   "name": "Anthony Wayne",
+   "niche": 64,
+   "aliases": [
+    "Mad Anthony Wayne"
+   ]
+  },
+  {
+   "name": "James A. Garfield",
+   "niche": 65,
+   "aliases": [
+    "James Garfield",
+    "Garfield"
+   ]
+  },
+  {
+   "name": "Charles Q. Brown Jr.",
+   "niche": 65,
+   "aliases": [
+    "CQ Brown",
+    "Charles Brown"
+   ]
+  },
+  {
+   "name": "Joseph Stilwell",
+   "niche": 66,
+   "aliases": [
+    "Stilwell",
+    "Vinegar Joe"
+   ]
+  },
+  {
+   "name": "Creighton Abrams",
+   "niche": 67,
+   "aliases": [
+    "Abrams"
+   ]
+  },
+  {
+   "name": "Mark W. Clark",
+   "niche": 68,
+   "aliases": [
+    "Mark Clark"
+   ]
+  },
+  {
+   "name": "Franklin Pierce",
+   "niche": 68,
+   "aliases": [
+    "Pierce"
+   ]
+  },
+  {
+   "name": "Martin Dempsey",
+   "niche": 68,
+   "aliases": [
+    "Dempsey"
+   ]
+  },
+  {
+   "name": "Anthony McAuliffe",
+   "niche": 68,
+   "aliases": [
+    "McAuliffe"
+   ]
+  },
+  {
+   "name": "Benjamin O. Davis Jr.",
+   "niche": 68,
+   "aliases": [
+    "Benjamin Davis Jr."
+   ]
+  },
+  {
+   "name": "George Thomas",
+   "niche": 68,
+   "aliases": [
+    "George H. Thomas",
+    "Rock of Chickamauga"
+   ]
+  },
+  {
+   "name": "Winfield Scott Hancock",
+   "niche": 68,
+   "aliases": [
+    "Hancock"
+   ]
+  },
+  {
+   "name": "Joseph Dunford",
+   "niche": 69,
+   "aliases": [
+    "Dunford"
+   ]
+  },
+  {
+   "name": "Theodore Roosevelt Jr.",
+   "niche": 69,
+   "aliases": [
+    "Ted Roosevelt Jr."
+   ]
+  },
+  {
+   "name": "Friedrich Wilhelm von Steuben",
+   "niche": 69,
+   "aliases": [
+    "Baron von Steuben",
+    "Steuben"
+   ]
+  },
+  {
+   "name": "Rutherford B. Hayes",
+   "niche": 70,
+   "aliases": [
+    "Hayes"
+   ]
+  },
+  {
+   "name": "Maxwell Taylor",
+   "niche": 70,
+   "aliases": [
+    "Maxwell D. Taylor"
+   ]
+  },
+  {
+   "name": "Daniel Morgan",
+   "niche": 70,
+   "aliases": []
+  },
+  {
+   "name": "Sam Houston",
+   "niche": 70,
+   "aliases": [
+    "Houston"
+   ]
+  },
+  {
+   "name": "Benjamin Harrison",
+   "niche": 72,
+   "aliases": []
+  },
+  {
+   "name": "Richard Myers",
+   "niche": 72,
+   "aliases": [
+    "Richard B. Myers"
+   ]
+  },
+  {
+   "name": "Keith Kellogg",
+   "niche": 72,
+   "aliases": [
+    "Kellogg"
+   ]
+  },
+  {
+   "name": "Jimmy Stewart",
+   "niche": 72,
+   "aliases": [
+    "James Stewart"
+   ]
+  },
+  {
+   "name": "John Shalikashvili",
+   "niche": 73,
+   "aliases": [
+    "Shalikashvili"
+   ]
+  },
+  {
+   "name": "Peter Pace",
+   "niche": 73,
+   "aliases": [
+    "Pace"
+   ]
+  },
+  {
+   "name": "Brent Scowcroft",
+   "niche": 73,
+   "aliases": [
+    "Scowcroft"
+   ]
+  },
+  {
+   "name": "Irvin McDowell",
+   "niche": 73,
+   "aliases": [
+    "McDowell"
+   ]
+  },
+  {
+   "name": "William Rosecrans",
+   "niche": 76,
+   "aliases": [
+    "Rosecrans"
+   ]
+  },
+  {
+   "name": "Israel Putnam",
+   "niche": 77,
+   "aliases": [
+    "Putnam"
+   ]
+  },
+  {
+   "name": "Charles Lee",
+   "niche": 77,
+   "aliases": []
+  },
+  {
+   "name": "John Sedgwick",
+   "niche": 77,
+   "aliases": [
+    "Sedgwick"
+   ]
+  },
+  {
+   "name": "Chester A. Arthur",
+   "niche": 78,
+   "aliases": [
+    "Chester Arthur"
+   ]
+  },
+  {
+   "name": "John F. Reynolds",
+   "niche": 78,
+   "aliases": [
+    "John Reynolds"
+   ]
+  },
+  {
+   "name": "Oliver O. Howard",
+   "niche": 78,
+   "aliases": [
+    "O.O. Howard"
+   ]
+  },
+  {
+   "name": "James Gavin",
+   "niche": 78,
+   "aliases": [
+    "Jim Gavin",
+    "James M. Gavin"
+   ]
+  },
+  {
+   "name": "Ann E. Dunwoody",
+   "niche": 79,
+   "aliases": [
+    "Ann Dunwoody"
+   ]
+  },
+  {
+   "name": "John Stark",
+   "niche": 79,
+   "aliases": []
+  },
+  {
+   "name": "Don Carlos Buell",
+   "niche": 79,
+   "aliases": [
+    "Buell"
+   ]
+  },
+  {
+   "name": "Carl Spaatz",
+   "niche": 79,
+   "aliases": [
+    "Spaatz"
+   ]
+  },
+  {
+   "name": "George Crook",
+   "niche": 80,
+   "aliases": [
+    "Crook"
+   ]
+  },
+  {
+   "name": "Leonard Wood",
+   "niche": 80,
+   "aliases": []
+  },
+  {
+   "name": "Nelson A. Miles",
+   "niche": 81,
+   "aliases": [
+    "Nelson Miles"
+   ]
+  },
+  {
+   "name": "Walter Bedell Smith",
+   "niche": 82,
+   "aliases": [
+    "Beetle Smith"
+   ]
+  },
+  {
+   "name": "Stephen W. Kearny",
+   "niche": 83,
+   "aliases": [
+    "Stephen Kearny"
+   ]
+  },
+  {
+   "name": "Lucian Truscott",
+   "niche": 85,
+   "aliases": [
+    "Truscott"
+   ]
+  },
+  {
+   "name": "Norman Cota",
+   "niche": 85,
+   "aliases": [
+    "Dutch Cota"
+   ]
+  },
+  {
+   "name": "Courtney Hodges",
+   "niche": 86,
+   "aliases": [
+    "Hodges"
+   ]
+  },
+  {
+   "name": "J. Lawton Collins",
+   "niche": 86,
+   "aliases": [
+    "Lightning Joe Collins"
+   ]
+  },
+  {
+   "name": "Jacob Devers",
+   "niche": 89,
+   "aliases": [
+    "Devers"
+   ]
+  },
+  {
+   "name": "Walter Krueger",
+   "niche": 89,
+   "aliases": [
+    "Krueger"
+   ]
+  },
+  {
+   "name": "Lesley J. McNair",
+   "niche": 89,
+   "aliases": [
+    "Lesley McNair"
+   ]
+  },
+  {
+   "name": "Robert Eichelberger",
+   "niche": 91,
+   "aliases": [
+    "Eichelberger"
+   ]
+  },
+  {
+   "name": "Troy Middleton",
+   "niche": 91,
+   "aliases": [
+    "Troy H. Middleton"
+   ]
+  },
+  {
+   "name": "Fox Conner",
+   "niche": 93,
+   "aliases": []
+  },
+  {
+   "name": "Peyton C. March",
+   "niche": 94,
+   "aliases": [
+    "Peyton March"
+   ]
+  }
+ ]
+}

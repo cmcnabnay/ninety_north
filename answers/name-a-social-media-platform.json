@@ -1,0 +1,594 @@
+{
+ "prompt": "Name a social media platform",
+ "model": "sonnet",
+ "complete_set": false,
+ "answers": [
+  {
+   "name": "Facebook",
+   "niche": 1,
+   "aliases": [
+    "FB",
+    "Meta Facebook"
+   ]
+  },
+  {
+   "name": "Instagram",
+   "niche": 4,
+   "aliases": [
+    "IG",
+    "Insta",
+    "The Gram"
+   ]
+  },
+  {
+   "name": "X",
+   "niche": 8,
+   "aliases": [
+    "Twitter",
+    "X (Twitter)"
+   ]
+  },
+  {
+   "name": "TikTok",
+   "niche": 9,
+   "aliases": []
+  },
+  {
+   "name": "Snapchat",
+   "niche": 14,
+   "aliases": [
+    "Snap"
+   ]
+  },
+  {
+   "name": "YouTube",
+   "niche": 17,
+   "aliases": [
+    "YT"
+   ]
+  },
+  {
+   "name": "Reddit",
+   "niche": 22,
+   "aliases": []
+  },
+  {
+   "name": "LinkedIn",
+   "niche": 24,
+   "aliases": []
+  },
+  {
+   "name": "WhatsApp",
+   "niche": 27,
+   "aliases": []
+  },
+  {
+   "name": "Pinterest",
+   "niche": 28,
+   "aliases": []
+  },
+  {
+   "name": "Threads",
+   "niche": 31,
+   "aliases": [
+    "Instagram Threads",
+    "Meta Threads"
+   ]
+  },
+  {
+   "name": "Discord",
+   "niche": 33,
+   "aliases": []
+  },
+  {
+   "name": "Tumblr",
+   "niche": 35,
+   "aliases": []
+  },
+  {
+   "name": "Myspace",
+   "niche": 36,
+   "aliases": []
+  },
+  {
+   "name": "Telegram",
+   "niche": 37,
+   "aliases": []
+  },
+  {
+   "name": "Bluesky",
+   "niche": 39,
+   "aliases": [
+    "bsky"
+   ]
+  },
+  {
+   "name": "BeReal",
+   "niche": 40,
+   "aliases": []
+  },
+  {
+   "name": "Twitch",
+   "niche": 40,
+   "aliases": [
+    "Twitch.tv"
+   ]
+  },
+  {
+   "name": "WeChat",
+   "niche": 41,
+   "aliases": [
+    "Weixin"
+   ]
+  },
+  {
+   "name": "Vine",
+   "niche": 41,
+   "aliases": []
+  },
+  {
+   "name": "Messenger",
+   "niche": 42,
+   "aliases": [
+    "Facebook Messenger",
+    "FB Messenger"
+   ]
+  },
+  {
+   "name": "Truth Social",
+   "niche": 47,
+   "aliases": [
+    "Truth"
+   ]
+  },
+  {
+   "name": "Quora",
+   "niche": 48,
+   "aliases": []
+  },
+  {
+   "name": "Mastodon",
+   "niche": 49,
+   "aliases": []
+  },
+  {
+   "name": "Google+",
+   "niche": 49,
+   "aliases": [
+    "Google Plus",
+    "G+"
+   ]
+  },
+  {
+   "name": "OnlyFans",
+   "niche": 49,
+   "aliases": []
+  },
+  {
+   "name": "Signal",
+   "niche": 50,
+   "aliases": [
+    "Signal Messenger"
+   ]
+  },
+  {
+   "name": "Sina Weibo",
+   "niche": 54,
+   "aliases": [
+    "Weibo"
+   ]
+  },
+  {
+   "name": "Kik",
+   "niche": 55,
+   "aliases": [
+    "Kik Messenger"
+   ]
+  },
+  {
+   "name": "Viber",
+   "niche": 56,
+   "aliases": []
+  },
+  {
+   "name": "Nextdoor",
+   "niche": 56,
+   "aliases": []
+  },
+  {
+   "name": "Line",
+   "niche": 57,
+   "aliases": [
+    "LINE app"
+   ]
+  },
+  {
+   "name": "Flickr",
+   "niche": 57,
+   "aliases": []
+  },
+  {
+   "name": "Skype",
+   "niche": 57,
+   "aliases": []
+  },
+  {
+   "name": "Musical.ly",
+   "niche": 57,
+   "aliases": []
+  },
+  {
+   "name": "Parler",
+   "niche": 58,
+   "aliases": []
+  },
+  {
+   "name": "Letterboxd",
+   "niche": 58,
+   "aliases": []
+  },
+  {
+   "name": "SoundCloud",
+   "niche": 58,
+   "aliases": []
+  },
+  {
+   "name": "Clubhouse",
+   "niche": 59,
+   "aliases": []
+  },
+  {
+   "name": "Vimeo",
+   "niche": 59,
+   "aliases": []
+  },
+  {
+   "name": "4chan",
+   "niche": 59,
+   "aliases": []
+  },
+  {
+   "name": "Goodreads",
+   "niche": 59,
+   "aliases": []
+  },
+  {
+   "name": "Substack",
+   "niche": 59,
+   "aliases": [
+    "Substack Notes"
+   ]
+  },
+  {
+   "name": "QQ",
+   "niche": 60,
+   "aliases": [
+    "Tencent QQ"
+   ]
+  },
+  {
+   "name": "RedNote",
+   "niche": 60,
+   "aliases": [
+    "Xiaohongshu",
+    "Little Red Book"
+   ]
+  },
+  {
+   "name": "Strava",
+   "niche": 60,
+   "aliases": []
+  },
+  {
+   "name": "Yik Yak",
+   "niche": 61,
+   "aliases": []
+  },
+  {
+   "name": "DeviantArt",
+   "niche": 61,
+   "aliases": []
+  },
+  {
+   "name": "Imgur",
+   "niche": 61,
+   "aliases": []
+  },
+  {
+   "name": "Douyin",
+   "niche": 62,
+   "aliases": []
+  },
+  {
+   "name": "Lemon8",
+   "niche": 62,
+   "aliases": []
+  },
+  {
+   "name": "Medium",
+   "niche": 62,
+   "aliases": []
+  },
+  {
+   "name": "Bebo",
+   "niche": 65,
+   "aliases": []
+  },
+  {
+   "name": "Meetup",
+   "niche": 65,
+   "aliases": [
+    "Meetup.com"
+   ]
+  },
+  {
+   "name": "KakaoTalk",
+   "niche": 65,
+   "aliases": [
+    "Kakao"
+   ]
+  },
+  {
+   "name": "Periscope",
+   "niche": 66,
+   "aliases": []
+  },
+  {
+   "name": "Foursquare",
+   "niche": 66,
+   "aliases": [
+    "Swarm"
+   ]
+  },
+  {
+   "name": "Steam Community",
+   "niche": 68,
+   "aliases": [
+    "Steam"
+   ]
+  },
+  {
+   "name": "Bilibili",
+   "niche": 68,
+   "aliases": [
+    "B站"
+   ]
+  },
+  {
+   "name": "LiveJournal",
+   "niche": 69,
+   "aliases": [
+    "LJ"
+   ]
+  },
+  {
+   "name": "Orkut",
+   "niche": 71,
+   "aliases": []
+  },
+  {
+   "name": "Triller",
+   "niche": 71,
+   "aliases": []
+  },
+  {
+   "name": "Kuaishou",
+   "niche": 72,
+   "aliases": [
+    "Kwai"
+   ]
+  },
+  {
+   "name": "Hi5",
+   "niche": 73,
+   "aliases": []
+  },
+  {
+   "name": "Likee",
+   "niche": 73,
+   "aliases": []
+  },
+  {
+   "name": "Classmates.com",
+   "niche": 74,
+   "aliases": [
+    "Classmates"
+   ]
+  },
+  {
+   "name": "Vero",
+   "niche": 74,
+   "aliases": [
+    "Vero True Social"
+   ]
+  },
+  {
+   "name": "Yubo",
+   "niche": 75,
+   "aliases": [
+    "Yellow"
+   ]
+  },
+  {
+   "name": "MeWe",
+   "niche": 75,
+   "aliases": []
+  },
+  {
+   "name": "Xanga",
+   "niche": 76,
+   "aliases": []
+  },
+  {
+   "name": "Gettr",
+   "niche": 76,
+   "aliases": []
+  },
+  {
+   "name": "Zalo",
+   "niche": 77,
+   "aliases": []
+  },
+  {
+   "name": "Amino",
+   "niche": 77,
+   "aliases": [
+    "Amino Apps"
+   ]
+  },
+  {
+   "name": "Renren",
+   "niche": 78,
+   "aliases": [
+    "Xiaonei"
+   ]
+  },
+  {
+   "name": "Qzone",
+   "niche": 79,
+   "aliases": [
+    "QQ Zone"
+   ]
+  },
+  {
+   "name": "Minds",
+   "niche": 79,
+   "aliases": [
+    "Minds.com"
+   ]
+  },
+  {
+   "name": "Lemmy",
+   "niche": 79,
+   "aliases": []
+  },
+  {
+   "name": "Odnoklassniki",
+   "niche": 80,
+   "aliases": [
+    "OK.ru",
+    "Classmates Russia"
+   ]
+  },
+  {
+   "name": "Path",
+   "niche": 80,
+   "aliases": []
+  },
+  {
+   "name": "Hive Social",
+   "niche": 81,
+   "aliases": [
+    "Hive"
+   ]
+  },
+  {
+   "name": "Untappd",
+   "niche": 81,
+   "aliases": []
+  },
+  {
+   "name": "Ello",
+   "niche": 82,
+   "aliases": []
+  },
+  {
+   "name": "Pixelfed",
+   "niche": 82,
+   "aliases": []
+  },
+  {
+   "name": "Gaia Online",
+   "niche": 82,
+   "aliases": []
+  },
+  {
+   "name": "Diaspora",
+   "niche": 83,
+   "aliases": []
+  },
+  {
+   "name": "Nostr",
+   "niche": 83,
+   "aliases": []
+  },
+  {
+   "name": "Ravelry",
+   "niche": 85,
+   "aliases": []
+  },
+  {
+   "name": "Peach",
+   "niche": 86,
+   "aliases": []
+  },
+  {
+   "name": "Yo",
+   "niche": 86,
+   "aliases": []
+  },
+  {
+   "name": "Cohost",
+   "niche": 86,
+   "aliases": []
+  },
+  {
+   "name": "SixDegrees",
+   "niche": 88,
+   "aliases": [
+    "SixDegrees.com"
+   ]
+  },
+  {
+   "name": "Spoutible",
+   "niche": 89,
+   "aliases": []
+  },
+  {
+   "name": "Warpcast",
+   "niche": 89,
+   "aliases": [
+    "Farcaster"
+   ]
+  },
+  {
+   "name": "Tuenti",
+   "niche": 89,
+   "aliases": []
+  },
+  {
+   "name": "Hyves",
+   "niche": 90,
+   "aliases": []
+  },
+  {
+   "name": "Plurk",
+   "niche": 90,
+   "aliases": []
+  },
+  {
+   "name": "Taringa!",
+   "niche": 91,
+   "aliases": []
+  },
+  {
+   "name": "Friendica",
+   "niche": 92,
+   "aliases": []
+  },
+  {
+   "name": "StudiVZ",
+   "niche": 93,
+   "aliases": [
+    "meinVZ"
+   ]
+  },
+  {
+   "name": "Nasza Klasa",
+   "niche": 93,
+   "aliases": [
+    "NK.pl"
+   ]
+  }
+ ]
+}

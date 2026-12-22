@@ -1,0 +1,645 @@
+{
+ "prompt": "Name an AI model",
+ "model": "sonnet",
+ "complete_set": false,
+ "answers": [
+  {
+   "name": "ChatGPT",
+   "niche": 2,
+   "aliases": []
+  },
+  {
+   "name": "Gemini",
+   "niche": 12,
+   "aliases": [
+    "Google Gemini"
+   ]
+  },
+  {
+   "name": "Claude",
+   "niche": 15,
+   "aliases": [
+    "Claude AI",
+    "Anthropic Claude"
+   ]
+  },
+  {
+   "name": "GPT-4",
+   "niche": 17,
+   "aliases": []
+  },
+  {
+   "name": "Grok",
+   "niche": 23,
+   "aliases": [
+    "xAI Grok"
+   ]
+  },
+  {
+   "name": "DeepSeek",
+   "niche": 24,
+   "aliases": []
+  },
+  {
+   "name": "Llama",
+   "niche": 27,
+   "aliases": [
+    "Meta Llama"
+   ]
+  },
+  {
+   "name": "GPT-5",
+   "niche": 27,
+   "aliases": []
+  },
+  {
+   "name": "GPT-3",
+   "niche": 29,
+   "aliases": []
+  },
+  {
+   "name": "DALL-E",
+   "niche": 30,
+   "aliases": []
+  },
+  {
+   "name": "Midjourney",
+   "niche": 31,
+   "aliases": []
+  },
+  {
+   "name": "GPT-4o",
+   "niche": 33,
+   "aliases": [
+    "4o"
+   ]
+  },
+  {
+   "name": "Bard",
+   "niche": 35,
+   "aliases": [
+    "Google Bard"
+   ]
+  },
+  {
+   "name": "Sora",
+   "niche": 37,
+   "aliases": [
+    "OpenAI Sora"
+   ]
+  },
+  {
+   "name": "Stable Diffusion",
+   "niche": 38,
+   "aliases": []
+  },
+  {
+   "name": "Mistral",
+   "niche": 41,
+   "aliases": [
+    "Mistral AI"
+   ]
+  },
+  {
+   "name": "GPT-3.5",
+   "niche": 42,
+   "aliases": []
+  },
+  {
+   "name": "Claude Opus",
+   "niche": 47,
+   "aliases": [
+    "Opus"
+   ]
+  },
+  {
+   "name": "GPT-2",
+   "niche": 48,
+   "aliases": []
+  },
+  {
+   "name": "Claude Sonnet",
+   "niche": 48,
+   "aliases": [
+    "Sonnet"
+   ]
+  },
+  {
+   "name": "Qwen",
+   "niche": 49,
+   "aliases": [
+    "Tongyi Qianwen"
+   ]
+  },
+  {
+   "name": "AlphaGo",
+   "niche": 49,
+   "aliases": []
+  },
+  {
+   "name": "Nano Banana",
+   "niche": 49,
+   "aliases": [
+    "Gemini 2.5 Flash Image"
+   ]
+  },
+  {
+   "name": "Veo",
+   "niche": 50,
+   "aliases": [
+    "Google Veo"
+   ]
+  },
+  {
+   "name": "Suno",
+   "niche": 53,
+   "aliases": [
+    "Suno AI"
+   ]
+  },
+  {
+   "name": "AlphaFold",
+   "niche": 54,
+   "aliases": []
+  },
+  {
+   "name": "OpenAI o1",
+   "niche": 54,
+   "aliases": [
+    "o1"
+   ]
+  },
+  {
+   "name": "BERT",
+   "niche": 55,
+   "aliases": [
+    "Google BERT"
+   ]
+  },
+  {
+   "name": "Claude Haiku",
+   "niche": 57,
+   "aliases": [
+    "Haiku"
+   ]
+  },
+  {
+   "name": "OpenAI o3",
+   "niche": 58,
+   "aliases": [
+    "o3"
+   ]
+  },
+  {
+   "name": "Gemma",
+   "niche": 60,
+   "aliases": [
+    "Google Gemma"
+   ]
+  },
+  {
+   "name": "Kimi",
+   "niche": 61,
+   "aliases": [
+    "Kimi K2",
+    "Moonshot Kimi"
+   ]
+  },
+  {
+   "name": "Whisper",
+   "niche": 61,
+   "aliases": [
+    "OpenAI Whisper"
+   ]
+  },
+  {
+   "name": "Imagen",
+   "niche": 63,
+   "aliases": [
+    "Google Imagen"
+   ]
+  },
+  {
+   "name": "Codex",
+   "niche": 63,
+   "aliases": [
+    "OpenAI Codex"
+   ]
+  },
+  {
+   "name": "PaLM",
+   "niche": 64,
+   "aliases": [
+    "Pathways Language Model",
+    "PaLM 2"
+   ]
+  },
+  {
+   "name": "Kling",
+   "niche": 64,
+   "aliases": [
+    "Kling AI"
+   ]
+  },
+  {
+   "name": "LaMDA",
+   "niche": 65,
+   "aliases": []
+  },
+  {
+   "name": "Phi",
+   "niche": 65,
+   "aliases": [
+    "Microsoft Phi"
+   ]
+  },
+  {
+   "name": "AlphaZero",
+   "niche": 65,
+   "aliases": []
+  },
+  {
+   "name": "Flux",
+   "niche": 67,
+   "aliases": [
+    "FLUX.1"
+   ]
+  },
+  {
+   "name": "Runway Gen-3",
+   "niche": 67,
+   "aliases": [
+    "Gen-3 Alpha",
+    "Gen-3"
+   ]
+  },
+  {
+   "name": "Mixtral",
+   "niche": 68,
+   "aliases": []
+  },
+  {
+   "name": "Udio",
+   "niche": 70,
+   "aliases": []
+  },
+  {
+   "name": "Falcon",
+   "niche": 72,
+   "aliases": [
+    "Falcon LLM"
+   ]
+  },
+  {
+   "name": "Amazon Nova",
+   "niche": 72,
+   "aliases": [
+    "AWS Nova"
+   ]
+  },
+  {
+   "name": "YOLO",
+   "niche": 72,
+   "aliases": [
+    "You Only Look Once"
+   ]
+  },
+  {
+   "name": "ERNIE",
+   "niche": 73,
+   "aliases": [
+    "Ernie Bot",
+    "Baidu ERNIE"
+   ]
+  },
+  {
+   "name": "CLIP",
+   "niche": 74,
+   "aliases": [
+    "OpenAI CLIP"
+   ]
+  },
+  {
+   "name": "Command R",
+   "niche": 75,
+   "aliases": [
+    "Cohere Command R"
+   ]
+  },
+  {
+   "name": "GLM",
+   "niche": 75,
+   "aliases": [
+    "ChatGLM",
+    "GLM-4"
+   ]
+  },
+  {
+   "name": "MiniMax",
+   "niche": 75,
+   "aliases": [
+    "MiniMax M1",
+    "MiniMax M2"
+   ]
+  },
+  {
+   "name": "Vicuna",
+   "niche": 75,
+   "aliases": []
+  },
+  {
+   "name": "Amazon Titan",
+   "niche": 76,
+   "aliases": [
+    "Titan"
+   ]
+  },
+  {
+   "name": "Nemotron",
+   "niche": 76,
+   "aliases": [
+    "Nvidia Nemotron"
+   ]
+  },
+  {
+   "name": "Alpaca",
+   "niche": 76,
+   "aliases": [
+    "Stanford Alpaca"
+   ]
+  },
+  {
+   "name": "T5",
+   "niche": 76,
+   "aliases": [
+    "Text-to-Text Transfer Transformer"
+   ]
+  },
+  {
+   "name": "RoBERTa",
+   "niche": 77,
+   "aliases": []
+  },
+  {
+   "name": "ResNet",
+   "niche": 77,
+   "aliases": [
+    "Residual Network"
+   ]
+  },
+  {
+   "name": "Granite",
+   "niche": 78,
+   "aliases": [
+    "IBM Granite"
+   ]
+  },
+  {
+   "name": "Segment Anything Model",
+   "niche": 78,
+   "aliases": [
+    "SAM",
+    "Segment Anything"
+   ]
+  },
+  {
+   "name": "Doubao",
+   "niche": 78,
+   "aliases": []
+  },
+  {
+   "name": "BLOOM",
+   "niche": 79,
+   "aliases": [
+    "BigScience BLOOM"
+   ]
+  },
+  {
+   "name": "AlexNet",
+   "niche": 79,
+   "aliases": []
+  },
+  {
+   "name": "DistilBERT",
+   "niche": 81,
+   "aliases": []
+  },
+  {
+   "name": "ELMo",
+   "niche": 81,
+   "aliases": [
+    "Embeddings from Language Models"
+   ]
+  },
+  {
+   "name": "GPT-J",
+   "niche": 81,
+   "aliases": [
+    "GPT-J-6B"
+   ]
+  },
+  {
+   "name": "WaveNet",
+   "niche": 82,
+   "aliases": []
+  },
+  {
+   "name": "StyleGAN",
+   "niche": 82,
+   "aliases": []
+  },
+  {
+   "name": "AlphaStar",
+   "niche": 82,
+   "aliases": []
+  },
+  {
+   "name": "Hunyuan",
+   "niche": 82,
+   "aliases": [
+    "Tencent Hunyuan"
+   ]
+  },
+  {
+   "name": "Chinchilla",
+   "niche": 83,
+   "aliases": []
+  },
+  {
+   "name": "Galactica",
+   "niche": 83,
+   "aliases": [
+    "Meta Galactica"
+   ]
+  },
+  {
+   "name": "OpenAI Five",
+   "niche": 83,
+   "aliases": []
+  },
+  {
+   "name": "BART",
+   "niche": 84,
+   "aliases": []
+  },
+  {
+   "name": "StarCoder",
+   "niche": 84,
+   "aliases": []
+  },
+  {
+   "name": "Vision Transformer",
+   "niche": 84,
+   "aliases": [
+    "ViT"
+   ]
+  },
+  {
+   "name": "U-Net",
+   "niche": 86,
+   "aliases": []
+  },
+  {
+   "name": "Mamba",
+   "niche": 86,
+   "aliases": []
+  },
+  {
+   "name": "ELECTRA",
+   "niche": 87,
+   "aliases": []
+  },
+  {
+   "name": "DeBERTa",
+   "niche": 87,
+   "aliases": []
+  },
+  {
+   "name": "OPT",
+   "niche": 87,
+   "aliases": [
+    "Open Pretrained Transformer"
+   ]
+  },
+  {
+   "name": "Jamba",
+   "niche": 87,
+   "aliases": [
+    "AI21 Jamba"
+   ]
+  },
+  {
+   "name": "VGG",
+   "niche": 87,
+   "aliases": [
+    "VGGNet",
+    "VGG16"
+   ]
+  },
+  {
+   "name": "DBRX",
+   "niche": 88,
+   "aliases": [
+    "Databricks DBRX"
+   ]
+  },
+  {
+   "name": "Megatron-Turing NLG",
+   "niche": 89,
+   "aliases": [
+    "MT-NLG"
+   ]
+  },
+  {
+   "name": "Pythia",
+   "niche": 89,
+   "aliases": []
+  },
+  {
+   "name": "MPT",
+   "niche": 89,
+   "aliases": [
+    "MosaicML MPT"
+   ]
+  },
+  {
+   "name": "Inception",
+   "niche": 89,
+   "aliases": [
+    "GoogLeNet"
+   ]
+  },
+  {
+   "name": "EfficientNet",
+   "niche": 90,
+   "aliases": []
+  },
+  {
+   "name": "LeNet",
+   "niche": 90,
+   "aliases": [
+    "LeNet-5"
+   ]
+  },
+  {
+   "name": "Gato",
+   "niche": 90,
+   "aliases": [
+    "DeepMind Gato"
+   ]
+  },
+  {
+   "name": "Jurassic-1",
+   "niche": 91,
+   "aliases": [
+    "AI21 Jurassic"
+   ]
+  },
+  {
+   "name": "Flamingo",
+   "niche": 91,
+   "aliases": [
+    "DeepMind Flamingo"
+   ]
+  },
+  {
+   "name": "Yi",
+   "niche": 91,
+   "aliases": [
+    "01.AI Yi"
+   ]
+  },
+  {
+   "name": "PanGu",
+   "niche": 91,
+   "aliases": [
+    "Huawei PanGu",
+    "Pangu-Alpha"
+   ]
+  },
+  {
+   "name": "BigGAN",
+   "niche": 92,
+   "aliases": []
+  },
+  {
+   "name": "Baichuan",
+   "niche": 92,
+   "aliases": []
+  },
+  {
+   "name": "Solar",
+   "niche": 93,
+   "aliases": [
+    "Upstage Solar"
+   ]
+  },
+  {
+   "name": "EXAONE",
+   "niche": 94,
+   "aliases": [
+    "LG EXAONE"
+   ]
+  }
+ ]
+}

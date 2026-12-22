@@ -1,0 +1,633 @@
+{
+ "prompt": "Name a type of boat or ship",
+ "model": "sonnet",
+ "complete_set": false,
+ "answers": [
+  {
+   "name": "Sailboat",
+   "niche": 3,
+   "aliases": [
+    "sailing boat"
+   ]
+  },
+  {
+   "name": "Yacht",
+   "niche": 8,
+   "aliases": []
+  },
+  {
+   "name": "Canoe",
+   "niche": 10,
+   "aliases": []
+  },
+  {
+   "name": "Cruise ship",
+   "niche": 10,
+   "aliases": [
+    "cruise liner"
+   ]
+  },
+  {
+   "name": "Speedboat",
+   "niche": 12,
+   "aliases": []
+  },
+  {
+   "name": "Kayak",
+   "niche": 14,
+   "aliases": []
+  },
+  {
+   "name": "Submarine",
+   "niche": 17,
+   "aliases": [
+    "sub",
+    "U-boat"
+   ]
+  },
+  {
+   "name": "Ferry",
+   "niche": 18,
+   "aliases": [
+    "ferryboat"
+   ]
+  },
+  {
+   "name": "Rowboat",
+   "niche": 19,
+   "aliases": [
+    "rowing boat"
+   ]
+  },
+  {
+   "name": "Cargo ship",
+   "niche": 23,
+   "aliases": [
+    "freighter"
+   ]
+  },
+  {
+   "name": "Aircraft carrier",
+   "niche": 24,
+   "aliases": [
+    "carrier",
+    "flattop"
+   ]
+  },
+  {
+   "name": "Battleship",
+   "niche": 24,
+   "aliases": []
+  },
+  {
+   "name": "Fishing boat",
+   "niche": 27,
+   "aliases": [
+    "fishing vessel"
+   ]
+  },
+  {
+   "name": "Tugboat",
+   "niche": 28,
+   "aliases": [
+    "tug"
+   ]
+  },
+  {
+   "name": "Destroyer",
+   "niche": 32,
+   "aliases": []
+  },
+  {
+   "name": "Catamaran",
+   "niche": 32,
+   "aliases": [
+    "cat"
+   ]
+  },
+  {
+   "name": "Oil tanker",
+   "niche": 33,
+   "aliases": [
+    "tanker"
+   ]
+  },
+  {
+   "name": "Dinghy",
+   "niche": 33,
+   "aliases": [
+    "dingy"
+   ]
+  },
+  {
+   "name": "Raft",
+   "niche": 34,
+   "aliases": []
+  },
+  {
+   "name": "Container ship",
+   "niche": 34,
+   "aliases": [
+    "boxship"
+   ]
+  },
+  {
+   "name": "Pontoon boat",
+   "niche": 35,
+   "aliases": [
+    "pontoon"
+   ]
+  },
+  {
+   "name": "Gondola",
+   "niche": 35,
+   "aliases": []
+  },
+  {
+   "name": "Houseboat",
+   "niche": 36,
+   "aliases": []
+  },
+  {
+   "name": "Galleon",
+   "niche": 38,
+   "aliases": []
+  },
+  {
+   "name": "Lifeboat",
+   "niche": 38,
+   "aliases": []
+  },
+  {
+   "name": "Barge",
+   "niche": 41,
+   "aliases": []
+  },
+  {
+   "name": "Steamboat",
+   "niche": 41,
+   "aliases": [
+    "steamship",
+    "steamer"
+   ]
+  },
+  {
+   "name": "Frigate",
+   "niche": 42,
+   "aliases": []
+  },
+  {
+   "name": "Cruiser",
+   "niche": 42,
+   "aliases": []
+  },
+  {
+   "name": "Jet ski",
+   "niche": 45,
+   "aliases": [
+    "personal watercraft",
+    "PWC",
+    "WaveRunner"
+   ]
+  },
+  {
+   "name": "Ocean liner",
+   "niche": 45,
+   "aliases": [
+    "liner"
+   ]
+  },
+  {
+   "name": "Schooner",
+   "niche": 48,
+   "aliases": []
+  },
+  {
+   "name": "Hovercraft",
+   "niche": 48,
+   "aliases": [
+    "air-cushion vehicle"
+   ]
+  },
+  {
+   "name": "Longship",
+   "niche": 48,
+   "aliases": [
+    "Viking ship",
+    "Viking longship",
+    "drakkar"
+   ]
+  },
+  {
+   "name": "Trawler",
+   "niche": 50,
+   "aliases": []
+  },
+  {
+   "name": "Icebreaker",
+   "niche": 52,
+   "aliases": []
+  },
+  {
+   "name": "Clipper",
+   "niche": 52,
+   "aliases": [
+    "clipper ship"
+   ]
+  },
+  {
+   "name": "Gunboat",
+   "niche": 52,
+   "aliases": []
+  },
+  {
+   "name": "Skiff",
+   "niche": 52,
+   "aliases": []
+  },
+  {
+   "name": "Paddle steamer",
+   "niche": 54,
+   "aliases": [
+    "paddleboat",
+    "paddlewheeler"
+   ]
+  },
+  {
+   "name": "Sloop",
+   "niche": 54,
+   "aliases": []
+  },
+  {
+   "name": "Patrol boat",
+   "niche": 54,
+   "aliases": [
+    "patrol vessel"
+   ]
+  },
+  {
+   "name": "Corvette",
+   "niche": 55,
+   "aliases": []
+  },
+  {
+   "name": "Minesweeper",
+   "niche": 55,
+   "aliases": []
+  },
+  {
+   "name": "Cutter",
+   "niche": 55,
+   "aliases": []
+  },
+  {
+   "name": "Junk",
+   "niche": 57,
+   "aliases": [
+    "Chinese junk"
+   ]
+  },
+  {
+   "name": "Airboat",
+   "niche": 57,
+   "aliases": [
+    "fanboat",
+    "swamp boat"
+   ]
+  },
+  {
+   "name": "Caravel",
+   "niche": 58,
+   "aliases": [
+    "caravela"
+   ]
+  },
+  {
+   "name": "Hydrofoil",
+   "niche": 58,
+   "aliases": []
+  },
+  {
+   "name": "Galley",
+   "niche": 58,
+   "aliases": []
+  },
+  {
+   "name": "Whaler",
+   "niche": 58,
+   "aliases": [
+    "whaling ship",
+    "whaleboat"
+   ]
+  },
+  {
+   "name": "Fireboat",
+   "niche": 58,
+   "aliases": []
+  },
+  {
+   "name": "Trimaran",
+   "niche": 60,
+   "aliases": []
+  },
+  {
+   "name": "Man-of-war",
+   "niche": 60,
+   "aliases": [
+    "man o' war"
+   ]
+  },
+  {
+   "name": "Dreadnought",
+   "niche": 60,
+   "aliases": []
+  },
+  {
+   "name": "Dugout",
+   "niche": 60,
+   "aliases": [
+    "dugout canoe",
+    "logboat",
+    "pirogue"
+   ]
+  },
+  {
+   "name": "Hospital ship",
+   "niche": 60,
+   "aliases": []
+  },
+  {
+   "name": "Brig",
+   "niche": 62,
+   "aliases": []
+  },
+  {
+   "name": "Punt",
+   "niche": 62,
+   "aliases": []
+  },
+  {
+   "name": "Bass boat",
+   "niche": 62,
+   "aliases": []
+  },
+  {
+   "name": "Bulk carrier",
+   "niche": 62,
+   "aliases": [
+    "bulker"
+   ]
+  },
+  {
+   "name": "Landing craft",
+   "niche": 62,
+   "aliases": [
+    "Higgins boat",
+    "LCVP"
+   ]
+  },
+  {
+   "name": "Dory",
+   "niche": 65,
+   "aliases": []
+  },
+  {
+   "name": "Pilot boat",
+   "niche": 65,
+   "aliases": []
+  },
+  {
+   "name": "Barque",
+   "niche": 66,
+   "aliases": [
+    "bark"
+   ]
+  },
+  {
+   "name": "Sampan",
+   "niche": 66,
+   "aliases": []
+  },
+  {
+   "name": "Dredger",
+   "niche": 66,
+   "aliases": [
+    "dredge"
+   ]
+  },
+  {
+   "name": "Yawl",
+   "niche": 68,
+   "aliases": []
+  },
+  {
+   "name": "Carrack",
+   "niche": 68,
+   "aliases": [
+    "nao"
+   ]
+  },
+  {
+   "name": "LNG carrier",
+   "niche": 68,
+   "aliases": [
+    "LNG tanker",
+    "gas carrier"
+   ]
+  },
+  {
+   "name": "PT boat",
+   "niche": 68,
+   "aliases": [
+    "patrol torpedo boat",
+    "torpedo boat"
+   ]
+  },
+  {
+   "name": "Jon boat",
+   "niche": 70,
+   "aliases": [
+    "johnboat"
+   ]
+  },
+  {
+   "name": "Sternwheeler",
+   "niche": 70,
+   "aliases": []
+  },
+  {
+   "name": "Coracle",
+   "niche": 72,
+   "aliases": []
+  },
+  {
+   "name": "Swamp-going amphibious vehicle",
+   "niche": 72,
+   "aliases": [
+    "amphibious vehicle",
+    "duck boat",
+    "DUKW"
+   ]
+  },
+  {
+   "name": "Ro-Ro",
+   "niche": 72,
+   "aliases": [
+    "roll-on/roll-off ship"
+   ]
+  },
+  {
+   "name": "Windjammer",
+   "niche": 74,
+   "aliases": []
+  },
+  {
+   "name": "Frigate-built East Indiaman",
+   "niche": 75,
+   "aliases": [
+    "East Indiaman"
+   ]
+  },
+  {
+   "name": "Lightship",
+   "niche": 76,
+   "aliases": [
+    "lightvessel"
+   ]
+  },
+  {
+   "name": "Reefer ship",
+   "niche": 76,
+   "aliases": [
+    "reefer",
+    "refrigerated cargo ship"
+   ]
+  },
+  {
+   "name": "Wherry",
+   "niche": 76,
+   "aliases": []
+  },
+  {
+   "name": "Barquentine",
+   "niche": 77,
+   "aliases": [
+    "barkentine"
+   ]
+  },
+  {
+   "name": "Felucca",
+   "niche": 78,
+   "aliases": []
+  },
+  {
+   "name": "Cog",
+   "niche": 78,
+   "aliases": []
+  },
+  {
+   "name": "Vaporetto",
+   "niche": 78,
+   "aliases": [
+    "water bus"
+   ]
+  },
+  {
+   "name": "Lugger",
+   "niche": 80,
+   "aliases": []
+  },
+  {
+   "name": "Bireme",
+   "niche": 80,
+   "aliases": []
+  },
+  {
+   "name": "Pinnace",
+   "niche": 80,
+   "aliases": []
+  },
+  {
+   "name": "Knarr",
+   "niche": 82,
+   "aliases": [
+    "knorr"
+   ]
+  },
+  {
+   "name": "Smack",
+   "niche": 82,
+   "aliases": [
+    "fishing smack"
+   ]
+  },
+  {
+   "name": "Currach",
+   "niche": 82,
+   "aliases": [
+    "curragh"
+   ]
+  },
+  {
+   "name": "Umiak",
+   "niche": 84,
+   "aliases": [
+    "umiaq"
+   ]
+  },
+  {
+   "name": "Xebec",
+   "niche": 85,
+   "aliases": [
+    "chebec"
+   ]
+  },
+  {
+   "name": "Fluyt",
+   "niche": 85,
+   "aliases": [
+    "fluit",
+    "flute"
+   ]
+  },
+  {
+   "name": "Proa",
+   "niche": 85,
+   "aliases": [
+    "prahu",
+    "perahu"
+   ]
+  },
+  {
+   "name": "Gulet",
+   "niche": 85,
+   "aliases": [
+    "goleta"
+   ]
+  },
+  {
+   "name": "Quinquereme",
+   "niche": 86,
+   "aliases": []
+  },
+  {
+   "name": "Galleass",
+   "niche": 87,
+   "aliases": [
+    "galliass"
+   ]
+  },
+  {
+   "name": "Bangka",
+   "niche": 88,
+   "aliases": [
+    "banca"
+   ]
+  },
+  {
+   "name": "Luzzu",
+   "niche": 92,
+   "aliases": []
+  }
+ ]
+}

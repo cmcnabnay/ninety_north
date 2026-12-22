@@ -1,0 +1,753 @@
+{
+ "prompt": "Name a poker hand",
+ "model": "sonnet",
+ "complete_set": false,
+ "answers": [
+  {
+   "name": "Royal flush",
+   "niche": 2,
+   "aliases": [
+    "royal straight flush",
+    "royal"
+   ]
+  },
+  {
+   "name": "Full house",
+   "niche": 8,
+   "aliases": [
+    "full boat",
+    "boat",
+    "full barn"
+   ]
+  },
+  {
+   "name": "Flush",
+   "niche": 11,
+   "aliases": []
+  },
+  {
+   "name": "Straight",
+   "niche": 13,
+   "aliases": [
+    "run"
+   ]
+  },
+  {
+   "name": "Straight flush",
+   "niche": 16,
+   "aliases": []
+  },
+  {
+   "name": "Four of a kind",
+   "niche": 18,
+   "aliases": [
+    "quads",
+    "poker",
+    "4 of a kind"
+   ]
+  },
+  {
+   "name": "Three of a kind",
+   "niche": 22,
+   "aliases": [
+    "trips",
+    "set",
+    "3 of a kind"
+   ]
+  },
+  {
+   "name": "Two pair",
+   "niche": 23,
+   "aliases": [
+    "two pairs",
+    "2 pair"
+   ]
+  },
+  {
+   "name": "One pair",
+   "niche": 26,
+   "aliases": [
+    "pair"
+   ]
+  },
+  {
+   "name": "High card",
+   "niche": 32,
+   "aliases": [
+    "no pair",
+    "nothing"
+   ]
+  },
+  {
+   "name": "Pocket aces",
+   "niche": 35,
+   "aliases": [
+    "pocket rockets",
+    "American Airlines",
+    "bullets",
+    "AA"
+   ]
+  },
+  {
+   "name": "Dead man's hand",
+   "niche": 44,
+   "aliases": [
+    "aces and eights",
+    "A8"
+   ]
+  },
+  {
+   "name": "Pocket kings",
+   "niche": 48,
+   "aliases": [
+    "cowboys",
+    "King Kong",
+    "KK"
+   ]
+  },
+  {
+   "name": "Ace-king",
+   "niche": 50,
+   "aliases": [
+    "Big Slick",
+    "AK",
+    "Anna Kournikova"
+   ]
+  },
+  {
+   "name": "Five of a kind",
+   "niche": 52,
+   "aliases": [
+    "5 of a kind",
+    "quints"
+   ]
+  },
+  {
+   "name": "Pocket pair",
+   "niche": 52,
+   "aliases": [
+    "wired pair"
+   ]
+  },
+  {
+   "name": "Pocket queens",
+   "niche": 55,
+   "aliases": [
+    "ladies",
+    "QQ",
+    "Siegfried and Roy"
+   ]
+  },
+  {
+   "name": "Pocket jacks",
+   "niche": 56,
+   "aliases": [
+    "fishhooks",
+    "JJ",
+    "hooks"
+   ]
+  },
+  {
+   "name": "Seven-deuce",
+   "niche": 60,
+   "aliases": [
+    "7-2 offsuit",
+    "beer hand",
+    "the hammer"
+   ]
+  },
+  {
+   "name": "The nuts",
+   "niche": 62,
+   "aliases": [
+    "nut hand"
+   ]
+  },
+  {
+   "name": "Broadway",
+   "niche": 63,
+   "aliases": [
+    "Broadway straight",
+    "ace-high straight"
+   ]
+  },
+  {
+   "name": "Wheel",
+   "niche": 65,
+   "aliases": [
+    "bicycle",
+    "five-high straight",
+    "A-2-3-4-5"
+   ]
+  },
+  {
+   "name": "Pocket tens",
+   "niche": 65,
+   "aliases": [
+    "TT",
+    "dimes"
+   ]
+  },
+  {
+   "name": "Flush draw",
+   "niche": 65,
+   "aliases": []
+  },
+  {
+   "name": "Top pair",
+   "niche": 65,
+   "aliases": []
+  },
+  {
+   "name": "Suited connectors",
+   "niche": 66,
+   "aliases": []
+  },
+  {
+   "name": "Pocket deuces",
+   "niche": 67,
+   "aliases": [
+    "ducks",
+    "pocket twos",
+    "22"
+   ]
+  },
+  {
+   "name": "Pocket eights",
+   "niche": 68,
+   "aliases": [
+    "snowmen",
+    "88"
+   ]
+  },
+  {
+   "name": "Nut flush",
+   "niche": 68,
+   "aliases": [
+    "ace-high flush"
+   ]
+  },
+  {
+   "name": "Ace-jack",
+   "niche": 69,
+   "aliases": [
+    "Ajax",
+    "blackjack",
+    "AJ"
+   ]
+  },
+  {
+   "name": "Ace-queen",
+   "niche": 70,
+   "aliases": [
+    "Big Chick",
+    "Little Slick",
+    "AQ"
+   ]
+  },
+  {
+   "name": "Six-nine",
+   "niche": 70,
+   "aliases": [
+    "big lick",
+    "dinner for two",
+    "69"
+   ]
+  },
+  {
+   "name": "Pocket nines",
+   "niche": 72,
+   "aliases": [
+    "German virgin",
+    "99",
+    "Wayne Gretzky"
+   ]
+  },
+  {
+   "name": "King-queen",
+   "niche": 72,
+   "aliases": [
+    "marriage",
+    "royal couple",
+    "KQ"
+   ]
+  },
+  {
+   "name": "Gutshot straight draw",
+   "niche": 72,
+   "aliases": [
+    "inside straight draw",
+    "belly buster"
+   ]
+  },
+  {
+   "name": "Pocket sevens",
+   "niche": 73,
+   "aliases": [
+    "walking sticks",
+    "hockey sticks",
+    "77"
+   ]
+  },
+  {
+   "name": "Overpair",
+   "niche": 73,
+   "aliases": []
+  },
+  {
+   "name": "Open-ended straight draw",
+   "niche": 74,
+   "aliases": [
+    "outside straight draw",
+    "up and down"
+   ]
+  },
+  {
+   "name": "Pocket fives",
+   "niche": 75,
+   "aliases": [
+    "speed limit",
+    "55",
+    "nickels",
+    "presto"
+   ]
+  },
+  {
+   "name": "Ten-deuce",
+   "niche": 75,
+   "aliases": [
+    "Doyle Brunson",
+    "Texas Dolly",
+    "T2"
+   ]
+  },
+  {
+   "name": "Straight flush draw",
+   "niche": 75,
+   "aliases": []
+  },
+  {
+   "name": "Pocket sixes",
+   "niche": 76,
+   "aliases": [
+    "route 66",
+    "66",
+    "boots"
+   ]
+  },
+  {
+   "name": "Middle pair",
+   "niche": 76,
+   "aliases": [
+    "second pair"
+   ]
+  },
+  {
+   "name": "Bottom pair",
+   "niche": 76,
+   "aliases": []
+  },
+  {
+   "name": "Top two pair",
+   "niche": 76,
+   "aliases": []
+  },
+  {
+   "name": "Pocket fours",
+   "niche": 77,
+   "aliases": [
+    "sailboats",
+    "44",
+    "magnum"
+   ]
+  },
+  {
+   "name": "Pocket threes",
+   "niche": 78,
+   "aliases": [
+    "crabs",
+    "33"
+   ]
+  },
+  {
+   "name": "Nut straight",
+   "niche": 78,
+   "aliases": []
+  },
+  {
+   "name": "Top set",
+   "niche": 79,
+   "aliases": []
+  },
+  {
+   "name": "Steel wheel",
+   "niche": 80,
+   "aliases": [
+    "five-high straight flush"
+   ]
+  },
+  {
+   "name": "King-jack",
+   "niche": 80,
+   "aliases": [
+    "kojak",
+    "KJ"
+   ]
+  },
+  {
+   "name": "Ace-ten",
+   "niche": 82,
+   "aliases": [
+    "Johnny Moss",
+    "AT"
+   ]
+  },
+  {
+   "name": "King-nine",
+   "niche": 82,
+   "aliases": [
+    "canine",
+    "dog",
+    "K9"
+   ]
+  },
+  {
+   "name": "Nine-five",
+   "niche": 82,
+   "aliases": [
+    "Dolly Parton",
+    "95"
+   ]
+  },
+  {
+   "name": "Bottom set",
+   "niche": 82,
+   "aliases": []
+  },
+  {
+   "name": "Jack-five",
+   "niche": 83,
+   "aliases": [
+    "Motown",
+    "Jackson Five",
+    "J5"
+   ]
+  },
+  {
+   "name": "Backdoor flush draw",
+   "niche": 83,
+   "aliases": [
+    "runner-runner flush draw"
+   ]
+  },
+  {
+   "name": "Queen-jack",
+   "niche": 84,
+   "aliases": [
+    "maverick",
+    "QJ"
+   ]
+  },
+  {
+   "name": "Flush house",
+   "niche": 84,
+   "aliases": []
+  },
+  {
+   "name": "Four deuces",
+   "niche": 84,
+   "aliases": [
+    "four ducks"
+   ]
+  },
+  {
+   "name": "Queen-seven",
+   "niche": 85,
+   "aliases": [
+    "computer hand",
+    "Q7"
+   ]
+  },
+  {
+   "name": "Five-ten",
+   "niche": 85,
+   "aliases": [
+    "Woolworth",
+    "five and dime",
+    "T5"
+   ]
+  },
+  {
+   "name": "Four flush",
+   "niche": 86,
+   "aliases": []
+  },
+  {
+   "name": "Flush five",
+   "niche": 86,
+   "aliases": []
+  },
+  {
+   "name": "Four-five",
+   "niche": 87,
+   "aliases": [
+    "Colt 45",
+    "Jesse James",
+    "45"
+   ]
+  },
+  {
+   "name": "Natural royal flush",
+   "niche": 87,
+   "aliases": [
+    "natural royal"
+   ]
+  },
+  {
+   "name": "Queen-three",
+   "niche": 88,
+   "aliases": [
+    "San Francisco busboy",
+    "gay waiter",
+    "Q3"
+   ]
+  },
+  {
+   "name": "Five-seven",
+   "niche": 88,
+   "aliases": [
+    "Heinz",
+    "57"
+   ]
+  },
+  {
+   "name": "Ten-four",
+   "niche": 88,
+   "aliases": [
+    "broderick crawford",
+    "trucker hand",
+    "T4"
+   ]
+  },
+  {
+   "name": "Round-the-corner straight",
+   "niche": 88,
+   "aliases": [
+    "wraparound straight"
+   ]
+  },
+  {
+   "name": "Wild royal flush",
+   "niche": 88,
+   "aliases": [
+    "deuces wild royal"
+   ]
+  },
+  {
+   "name": "Bluff catcher",
+   "niche": 89,
+   "aliases": []
+  },
+  {
+   "name": "Skip straight",
+   "niche": 89,
+   "aliases": [
+    "Dutch straight",
+    "kilter"
+   ]
+  },
+  {
+   "name": "Eight-or-better low",
+   "niche": 89,
+   "aliases": [
+    "qualifying low"
+   ]
+  },
+  {
+   "name": "Jack-four",
+   "niche": 90,
+   "aliases": [
+    "flat tire",
+    "J4"
+   ]
+  },
+  {
+   "name": "Queen-ten",
+   "niche": 90,
+   "aliases": [
+    "Quint",
+    "Robert Varkonyi",
+    "QT"
+   ]
+  },
+  {
+   "name": "Seven-five low",
+   "niche": 90,
+   "aliases": [
+    "number one",
+    "2-3-4-5-7"
+   ]
+  },
+  {
+   "name": "Three-card flush",
+   "niche": 90,
+   "aliases": []
+  },
+  {
+   "name": "King-three",
+   "niche": 91,
+   "aliases": [
+    "King Crab",
+    "K3"
+   ]
+  },
+  {
+   "name": "Five-four",
+   "niche": 91,
+   "aliases": [
+    "Moneymaker",
+    "54"
+   ]
+  },
+  {
+   "name": "Three-eight",
+   "niche": 92,
+   "aliases": [
+    "Raquel Welch",
+    "38"
+   ]
+  },
+  {
+   "name": "Nine-eight",
+   "niche": 92,
+   "aliases": [
+    "Oldsmobile",
+    "98"
+   ]
+  },
+  {
+   "name": "Three-nine",
+   "niche": 92,
+   "aliases": [
+    "Jack Benny",
+    "39"
+   ]
+  },
+  {
+   "name": "Ace-nine",
+   "niche": 92,
+   "aliases": [
+    "Chris Ferguson hand",
+    "Rounders hand",
+    "A9"
+   ]
+  },
+  {
+   "name": "Ace-four",
+   "niche": 92,
+   "aliases": [
+    "Transvestite",
+    "A4"
+   ]
+  },
+  {
+   "name": "Three-card straight flush",
+   "niche": 92,
+   "aliases": [
+    "mini royal"
+   ]
+  },
+  {
+   "name": "Nine-four",
+   "niche": 93,
+   "aliases": [
+    "Joe Montana hand",
+    "94"
+   ]
+  },
+  {
+   "name": "Eight-jack",
+   "niche": 95,
+   "aliases": [
+    "J8",
+    "Jeffrey hand"
+   ]
+  },
+  {
+   "name": "Ace-six",
+   "niche": 95,
+   "aliases": [
+    "Ax six",
+    "A6"
+   ]
+  },
+  {
+   "name": "Smooth low",
+   "niche": 95,
+   "aliases": []
+  },
+  {
+   "name": "Big tiger",
+   "niche": 96,
+   "aliases": [
+    "big cat"
+   ]
+  },
+  {
+   "name": "Big dog",
+   "niche": 96,
+   "aliases": []
+  },
+  {
+   "name": "Prial of threes",
+   "niche": 96,
+   "aliases": [
+    "prial"
+   ]
+  },
+  {
+   "name": "Little tiger",
+   "niche": 97,
+   "aliases": [
+    "little cat"
+   ]
+  },
+  {
+   "name": "Little dog",
+   "niche": 97,
+   "aliases": []
+  },
+  {
+   "name": "Dirty low",
+   "niche": 97,
+   "aliases": [
+    "rough low"
+   ]
+  },
+  {
+   "name": "Big bobtail",
+   "niche": 98,
+   "aliases": [
+    "bobtail"
+   ]
+  },
+  {
+   "name": "Skeet",
+   "niche": 98,
+   "aliases": [
+    "pelter",
+    "bracket"
+   ]
+  },
+  {
+   "name": "Flash",
+   "niche": 99,
+   "aliases": []
+  },
+  {
+   "name": "Alternate straight",
+   "niche": 99,
+   "aliases": []
+  }
+ ]
+}

@@ -1,0 +1,654 @@
+{
+ "prompt": "Name an NFL team's former stadium",
+ "model": "sonnet",
+ "complete_set": false,
+ "answers": [
+  {
+   "name": "Candlestick Park",
+   "niche": 8,
+   "aliases": [
+    "The Stick",
+    "3Com Park",
+    "Monster Park"
+   ]
+  },
+  {
+   "name": "Giants Stadium",
+   "niche": 13,
+   "aliases": [
+    "The Meadowlands",
+    "Meadowlands Stadium"
+   ]
+  },
+  {
+   "name": "Texas Stadium",
+   "niche": 14,
+   "aliases": []
+  },
+  {
+   "name": "Oakland Coliseum",
+   "niche": 16,
+   "aliases": [
+    "O.co Coliseum",
+    "Oakland-Alameda County Coliseum",
+    "RingCentral Coliseum",
+    "The Black Hole",
+    "McAfee Coliseum",
+    "Network Associates Coliseum"
+   ]
+  },
+  {
+   "name": "Qualcomm Stadium",
+   "niche": 17,
+   "aliases": [
+    "Jack Murphy Stadium",
+    "San Diego Stadium",
+    "SDCCU Stadium",
+    "The Murph"
+   ]
+  },
+  {
+   "name": "Veterans Stadium",
+   "niche": 18,
+   "aliases": [
+    "The Vet"
+   ]
+  },
+  {
+   "name": "Georgia Dome",
+   "niche": 19,
+   "aliases": []
+  },
+  {
+   "name": "Three Rivers Stadium",
+   "niche": 19,
+   "aliases": []
+  },
+  {
+   "name": "RCA Dome",
+   "niche": 20,
+   "aliases": [
+    "Hoosier Dome"
+   ]
+  },
+  {
+   "name": "Astrodome",
+   "niche": 20,
+   "aliases": [
+    "Houston Astrodome",
+    "Reliant Astrodome"
+   ]
+  },
+  {
+   "name": "Hubert H. Humphrey Metrodome",
+   "niche": 21,
+   "aliases": [
+    "Metrodome",
+    "Mall of America Field"
+   ]
+  },
+  {
+   "name": "Kingdome",
+   "niche": 22,
+   "aliases": [
+    "King County Stadium"
+   ]
+  },
+  {
+   "name": "RFK Stadium",
+   "niche": 25,
+   "aliases": [
+    "Robert F. Kennedy Memorial Stadium",
+    "D.C. Stadium"
+   ]
+  },
+  {
+   "name": "Los Angeles Memorial Coliseum",
+   "niche": 26,
+   "aliases": [
+    "LA Coliseum",
+    "L.A. Memorial Coliseum"
+   ]
+  },
+  {
+   "name": "Pontiac Silverdome",
+   "niche": 27,
+   "aliases": [
+    "Silverdome"
+   ]
+  },
+  {
+   "name": "Mile High Stadium",
+   "niche": 27,
+   "aliases": [
+    "Bears Stadium"
+   ]
+  },
+  {
+   "name": "Edward Jones Dome",
+   "niche": 28,
+   "aliases": [
+    "TWA Dome",
+    "Trans World Dome",
+    "The Dome at America's Center"
+   ]
+  },
+  {
+   "name": "Riverfront Stadium",
+   "niche": 33,
+   "aliases": [
+    "Cinergy Field"
+   ]
+  },
+  {
+   "name": "Foxboro Stadium",
+   "niche": 34,
+   "aliases": [
+    "Sullivan Stadium",
+    "Schaefer Stadium",
+    "Foxborough Stadium"
+   ]
+  },
+  {
+   "name": "Cleveland Municipal Stadium",
+   "niche": 35,
+   "aliases": [
+    "Municipal Stadium Cleveland",
+    "Cleveland Stadium",
+    "Mistake by the Lake"
+   ]
+  },
+  {
+   "name": "Wrigley Field",
+   "niche": 40,
+   "aliases": [
+    "Cubs Park"
+   ]
+  },
+  {
+   "name": "Tampa Stadium",
+   "niche": 41,
+   "aliases": [
+    "Houlihan's Stadium",
+    "The Big Sombrero"
+   ]
+  },
+  {
+   "name": "Orange Bowl",
+   "niche": 41,
+   "aliases": [
+    "Miami Orange Bowl",
+    "Burdine Stadium"
+   ]
+  },
+  {
+   "name": "Shea Stadium",
+   "niche": 43,
+   "aliases": []
+  },
+  {
+   "name": "Memorial Stadium (Baltimore)",
+   "niche": 44,
+   "aliases": [
+    "Baltimore Memorial Stadium"
+   ]
+  },
+  {
+   "name": "Dignity Health Sports Park",
+   "niche": 46,
+   "aliases": [
+    "StubHub Center",
+    "Home Depot Center",
+    "ROKiT Field"
+   ]
+  },
+  {
+   "name": "Yankee Stadium",
+   "niche": 46,
+   "aliases": []
+  },
+  {
+   "name": "Anaheim Stadium",
+   "niche": 47,
+   "aliases": [
+    "Angel Stadium",
+    "The Big A"
+   ]
+  },
+  {
+   "name": "Polo Grounds",
+   "niche": 47,
+   "aliases": []
+  },
+  {
+   "name": "Sun Devil Stadium",
+   "niche": 49,
+   "aliases": [
+    "Frank Kush Field"
+   ]
+  },
+  {
+   "name": "TCF Bank Stadium",
+   "niche": 49,
+   "aliases": [
+    "Huntington Bank Stadium"
+   ]
+  },
+  {
+   "name": "Tiger Stadium (Detroit)",
+   "niche": 50,
+   "aliases": [
+    "Briggs Stadium",
+    "Navin Field",
+    "Tiger Stadium"
+   ]
+  },
+  {
+   "name": "Cotton Bowl",
+   "niche": 50,
+   "aliases": [
+    "Cotton Bowl Stadium"
+   ]
+  },
+  {
+   "name": "Joe Robbie Stadium",
+   "niche": 52,
+   "aliases": [
+    "Pro Player Stadium",
+    "Dolphin Stadium",
+    "Sun Life Stadium"
+   ]
+  },
+  {
+   "name": "Franklin Field",
+   "niche": 52,
+   "aliases": []
+  },
+  {
+   "name": "Metropolitan Stadium",
+   "niche": 52,
+   "aliases": [
+    "The Met",
+    "Met Stadium"
+   ]
+  },
+  {
+   "name": "Comiskey Park",
+   "niche": 54,
+   "aliases": []
+  },
+  {
+   "name": "Fenway Park",
+   "niche": 56,
+   "aliases": []
+  },
+  {
+   "name": "Busch Memorial Stadium",
+   "niche": 56,
+   "aliases": [
+    "Busch Stadium II",
+    "Civic Center Stadium"
+   ]
+  },
+  {
+   "name": "Kezar Stadium",
+   "niche": 57,
+   "aliases": []
+  },
+  {
+   "name": "War Memorial Stadium (Buffalo)",
+   "niche": 58,
+   "aliases": [
+    "The Rockpile",
+    "Civic Stadium"
+   ]
+  },
+  {
+   "name": "Soldier Field",
+   "niche": 60,
+   "aliases": []
+  },
+  {
+   "name": "Tulane Stadium",
+   "niche": 60,
+   "aliases": [
+    "Sugar Bowl Stadium"
+   ]
+  },
+  {
+   "name": "Municipal Stadium (Kansas City)",
+   "niche": 60,
+   "aliases": [
+    "Kansas City Municipal Stadium"
+   ]
+  },
+  {
+   "name": "Milwaukee County Stadium",
+   "niche": 60,
+   "aliases": [
+    "County Stadium"
+   ]
+  },
+  {
+   "name": "Griffith Stadium",
+   "niche": 60,
+   "aliases": []
+  },
+  {
+   "name": "Forbes Field",
+   "niche": 61,
+   "aliases": []
+  },
+  {
+   "name": "Ebbets Field",
+   "niche": 62,
+   "aliases": []
+  },
+  {
+   "name": "Pitt Stadium",
+   "niche": 63,
+   "aliases": []
+  },
+  {
+   "name": "Yale Bowl",
+   "niche": 63,
+   "aliases": []
+  },
+  {
+   "name": "Husky Stadium",
+   "niche": 66,
+   "aliases": []
+  },
+  {
+   "name": "Liberty Bowl Memorial Stadium",
+   "niche": 67,
+   "aliases": [
+    "Liberty Bowl",
+    "Simmons Bank Liberty Stadium"
+   ]
+  },
+  {
+   "name": "Nippert Stadium",
+   "niche": 67,
+   "aliases": []
+  },
+  {
+   "name": "Alamodome",
+   "niche": 68,
+   "aliases": []
+  },
+  {
+   "name": "Memorial Stadium (Champaign)",
+   "niche": 68,
+   "aliases": [
+    "Illinois Memorial Stadium"
+   ]
+  },
+  {
+   "name": "Shibe Park",
+   "niche": 68,
+   "aliases": [
+    "Connie Mack Stadium"
+   ]
+  },
+  {
+   "name": "Vanderbilt Stadium",
+   "niche": 70,
+   "aliases": [
+    "Dudley Field",
+    "FirstBank Stadium"
+   ]
+  },
+  {
+   "name": "Sportsman's Park",
+   "niche": 72,
+   "aliases": [
+    "Busch Stadium I"
+   ]
+  },
+  {
+   "name": "Rice Stadium",
+   "niche": 72,
+   "aliases": []
+  },
+  {
+   "name": "Balboa Stadium",
+   "niche": 72,
+   "aliases": []
+  },
+  {
+   "name": "Philadelphia Municipal Stadium",
+   "niche": 72,
+   "aliases": [
+    "JFK Stadium",
+    "John F. Kennedy Stadium"
+   ]
+  },
+  {
+   "name": "City Stadium (Green Bay)",
+   "niche": 73,
+   "aliases": [
+    "Old City Stadium"
+   ]
+  },
+  {
+   "name": "Harvard Stadium",
+   "niche": 74,
+   "aliases": []
+  },
+  {
+   "name": "Louisiana Superdome",
+   "niche": 75,
+   "aliases": [
+    "Tiger Stadium New Orleans Superdome"
+   ]
+  },
+  {
+   "name": "Rich Stadium",
+   "niche": 75,
+   "aliases": [
+    "Ralph Wilson Stadium"
+   ]
+  },
+  {
+   "name": "Braves Field",
+   "niche": 76,
+   "aliases": []
+  },
+  {
+   "name": "Baker Bowl",
+   "niche": 77,
+   "aliases": [
+    "National League Park"
+   ]
+  },
+  {
+   "name": "Legion Field",
+   "niche": 78,
+   "aliases": []
+  },
+  {
+   "name": "League Park",
+   "niche": 78,
+   "aliases": [
+    "Dunn Field"
+   ]
+  },
+  {
+   "name": "Frank Youell Field",
+   "niche": 79,
+   "aliases": []
+  },
+  {
+   "name": "Alumni Stadium",
+   "niche": 80,
+   "aliases": []
+  },
+  {
+   "name": "Cubs Park (Cincinnati Crosley Field)",
+   "niche": 80,
+   "aliases": [
+    "Crosley Field",
+    "Redland Field"
+   ]
+  },
+  {
+   "name": "Jeppesen Stadium",
+   "niche": 82,
+   "aliases": [
+    "Public School Stadium"
+   ]
+  },
+  {
+   "name": "Clemson Memorial Stadium",
+   "niche": 82,
+   "aliases": [
+    "Death Valley Clemson"
+   ]
+  },
+  {
+   "name": "State Fair Park",
+   "niche": 82,
+   "aliases": [
+    "Wisconsin State Fair Park",
+    "Dairy Bowl"
+   ]
+  },
+  {
+   "name": "Nickerson Field",
+   "niche": 83,
+   "aliases": []
+  },
+  {
+   "name": "Rubber Bowl",
+   "niche": 84,
+   "aliases": []
+  },
+  {
+   "name": "Downing Stadium",
+   "niche": 86,
+   "aliases": [
+    "Randall's Island Stadium"
+   ]
+  },
+  {
+   "name": "Triangle Park",
+   "niche": 87,
+   "aliases": []
+  },
+  {
+   "name": "Nicollet Park",
+   "niche": 88,
+   "aliases": []
+  },
+  {
+   "name": "Normal Park",
+   "niche": 89,
+   "aliases": []
+  },
+  {
+   "name": "Staley Field",
+   "niche": 89,
+   "aliases": []
+  },
+  {
+   "name": "Muehlebach Field",
+   "niche": 89,
+   "aliases": []
+  },
+  {
+   "name": "Gilmore Stadium",
+   "niche": 89,
+   "aliases": []
+  },
+  {
+   "name": "Archbold Stadium",
+   "niche": 89,
+   "aliases": []
+  },
+  {
+   "name": "Borchert Field",
+   "niche": 90,
+   "aliases": []
+  },
+  {
+   "name": "Frankford Stadium",
+   "niche": 90,
+   "aliases": [
+    "Yellow Jacket Field"
+   ]
+  },
+  {
+   "name": "Cycledrome",
+   "niche": 90,
+   "aliases": [
+    "Providence Cycledrome"
+   ]
+  },
+  {
+   "name": "Douglas Park (Rock Island)",
+   "niche": 91,
+   "aliases": [
+    "Douglas Park"
+   ]
+  },
+  {
+   "name": "Swayne Field",
+   "niche": 92,
+   "aliases": []
+  },
+  {
+   "name": "Bellevue Park",
+   "niche": 93,
+   "aliases": []
+  },
+  {
+   "name": "Universal Stadium",
+   "niche": 93,
+   "aliases": [
+    "Portsmouth Spartan Municipal Stadium",
+    "Spartan Stadium Portsmouth"
+   ]
+  },
+  {
+   "name": "Minersville Park",
+   "niche": 93,
+   "aliases": []
+  },
+  {
+   "name": "Newark Schools Stadium",
+   "niche": 96,
+   "aliases": []
+  },
+  {
+   "name": "Nash Motors Field",
+   "niche": 96,
+   "aliases": []
+  },
+  {
+   "name": "Thompson Stadium",
+   "niche": 96,
+   "aliases": []
+  },
+  {
+   "name": "Luna Park (Cleveland)",
+   "niche": 96,
+   "aliases": []
+  },
+  {
+   "name": "Nickel Plate Field",
+   "niche": 97,
+   "aliases": []
+  },
+  {
+   "name": "Dunn Field (Hammond)",
+   "niche": 97,
+   "aliases": []
+  },
+  {
+   "name": "Commercial Field",
+   "niche": 98,
+   "aliases": []
+  }
+ ]
+}

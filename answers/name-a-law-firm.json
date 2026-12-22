@@ -1,0 +1,681 @@
+{
+ "prompt": "Name a law firm",
+ "model": "sonnet",
+ "complete_set": false,
+ "answers": [
+  {
+   "name": "Morgan & Morgan",
+   "niche": 4,
+   "aliases": [
+    "ForThePeople"
+   ]
+  },
+  {
+   "name": "Kirkland & Ellis",
+   "niche": 12,
+   "aliases": [
+    "Kirkland",
+    "K&E"
+   ]
+  },
+  {
+   "name": "Skadden, Arps, Slate, Meagher & Flom",
+   "niche": 14,
+   "aliases": [
+    "Skadden",
+    "Skadden Arps"
+   ]
+  },
+  {
+   "name": "Baker McKenzie",
+   "niche": 17,
+   "aliases": [
+    "Baker & McKenzie"
+   ]
+  },
+  {
+   "name": "Latham & Watkins",
+   "niche": 19,
+   "aliases": [
+    "Latham",
+    "LW"
+   ]
+  },
+  {
+   "name": "Cellino & Barnes",
+   "niche": 21,
+   "aliases": []
+  },
+  {
+   "name": "DLA Piper",
+   "niche": 22,
+   "aliases": [
+    "DLA"
+   ]
+  },
+  {
+   "name": "Jones Day",
+   "niche": 25,
+   "aliases": []
+  },
+  {
+   "name": "Cravath, Swaine & Moore",
+   "niche": 27,
+   "aliases": [
+    "Cravath"
+   ]
+  },
+  {
+   "name": "Sullivan & Cromwell",
+   "niche": 28,
+   "aliases": [
+    "SullCrom",
+    "S&C"
+   ]
+  },
+  {
+   "name": "Clifford Chance",
+   "niche": 31,
+   "aliases": []
+  },
+  {
+   "name": "Wachtell, Lipton, Rosen & Katz",
+   "niche": 32,
+   "aliases": [
+    "Wachtell",
+    "WLRK",
+    "Wachtell Lipton"
+   ]
+  },
+  {
+   "name": "White & Case",
+   "niche": 33,
+   "aliases": []
+  },
+  {
+   "name": "Sidley Austin",
+   "niche": 34,
+   "aliases": [
+    "Sidley"
+   ]
+  },
+  {
+   "name": "Gibson, Dunn & Crutcher",
+   "niche": 34,
+   "aliases": [
+    "Gibson Dunn",
+    "GDC"
+   ]
+  },
+  {
+   "name": "Paul, Weiss, Rifkind, Wharton & Garrison",
+   "niche": 35,
+   "aliases": [
+    "Paul Weiss"
+   ]
+  },
+  {
+   "name": "Davis Polk & Wardwell",
+   "niche": 36,
+   "aliases": [
+    "Davis Polk",
+    "DPW"
+   ]
+  },
+  {
+   "name": "Linklaters",
+   "niche": 37,
+   "aliases": []
+  },
+  {
+   "name": "Dentons",
+   "niche": 37,
+   "aliases": []
+  },
+  {
+   "name": "A&O Shearman",
+   "niche": 38,
+   "aliases": [
+    "Allen & Overy",
+    "Shearman & Sterling",
+    "AO Shearman"
+   ]
+  },
+  {
+   "name": "Freshfields",
+   "niche": 39,
+   "aliases": [
+    "Freshfields Bruckhaus Deringer"
+   ]
+  },
+  {
+   "name": "Quinn Emanuel Urquhart & Sullivan",
+   "niche": 39,
+   "aliases": [
+    "Quinn Emanuel",
+    "Quinn"
+   ]
+  },
+  {
+   "name": "Simpson Thacher & Bartlett",
+   "niche": 40,
+   "aliases": [
+    "Simpson Thacher",
+    "STB"
+   ]
+  },
+  {
+   "name": "Hogan Lovells",
+   "niche": 42,
+   "aliases": [
+    "Hogan & Hartson",
+    "Lovells"
+   ]
+  },
+  {
+   "name": "Greenberg Traurig",
+   "niche": 43,
+   "aliases": [
+    "GT",
+    "GTLaw"
+   ]
+  },
+  {
+   "name": "Norton Rose Fulbright",
+   "niche": 44,
+   "aliases": [
+    "Norton Rose",
+    "Fulbright & Jaworski"
+   ]
+  },
+  {
+   "name": "Mossack Fonseca",
+   "niche": 45,
+   "aliases": [
+    "Mossfon"
+   ]
+  },
+  {
+   "name": "Covington & Burling",
+   "niche": 45,
+   "aliases": [
+    "Covington"
+   ]
+  },
+  {
+   "name": "Ropes & Gray",
+   "niche": 47,
+   "aliases": [
+    "Ropes"
+   ]
+  },
+  {
+   "name": "Weil, Gotshal & Manges",
+   "niche": 47,
+   "aliases": [
+    "Weil",
+    "Weil Gotshal"
+   ]
+  },
+  {
+   "name": "Boies Schiller Flexner",
+   "niche": 48,
+   "aliases": [
+    "Boies Schiller",
+    "BSF"
+   ]
+  },
+  {
+   "name": "Perkins Coie",
+   "niche": 49,
+   "aliases": [
+    "Perkins"
+   ]
+  },
+  {
+   "name": "King & Spalding",
+   "niche": 49,
+   "aliases": []
+  },
+  {
+   "name": "Morgan, Lewis & Bockius",
+   "niche": 50,
+   "aliases": [
+    "Morgan Lewis"
+   ]
+  },
+  {
+   "name": "Mayer Brown",
+   "niche": 50,
+   "aliases": []
+  },
+  {
+   "name": "WilmerHale",
+   "niche": 50,
+   "aliases": [
+    "Wilmer Cutler Pickering Hale and Dorr",
+    "Wilmer"
+   ]
+  },
+  {
+   "name": "Cooley",
+   "niche": 52,
+   "aliases": [
+    "Cooley LLP",
+    "Cooley Godward"
+   ]
+  },
+  {
+   "name": "O'Melveny & Myers",
+   "niche": 52,
+   "aliases": [
+    "O'Melveny",
+    "OMM"
+   ]
+  },
+  {
+   "name": "Debevoise & Plimpton",
+   "niche": 53,
+   "aliases": [
+    "Debevoise"
+   ]
+  },
+  {
+   "name": "Cleary Gottlieb Steen & Hamilton",
+   "niche": 53,
+   "aliases": [
+    "Cleary",
+    "Cleary Gottlieb"
+   ]
+  },
+  {
+   "name": "Slaughter and May",
+   "niche": 53,
+   "aliases": []
+  },
+  {
+   "name": "Morrison Foerster",
+   "niche": 53,
+   "aliases": [
+    "MoFo",
+    "Morrison & Foerster"
+   ]
+  },
+  {
+   "name": "Holland & Knight",
+   "niche": 54,
+   "aliases": []
+  },
+  {
+   "name": "Akin",
+   "niche": 57,
+   "aliases": [
+    "Akin Gump",
+    "Akin Gump Strauss Hauer & Feld"
+   ]
+  },
+  {
+   "name": "McDermott Will & Schulte",
+   "niche": 57,
+   "aliases": [
+    "McDermott Will & Emery",
+    "McDermott",
+    "Schulte Roth & Zabel"
+   ]
+  },
+  {
+   "name": "Slater and Gordon",
+   "niche": 57,
+   "aliases": []
+  },
+  {
+   "name": "Vinson & Elkins",
+   "niche": 58,
+   "aliases": [
+    "V&E"
+   ]
+  },
+  {
+   "name": "Arnold & Porter",
+   "niche": 58,
+   "aliases": [
+    "APKS"
+   ]
+  },
+  {
+   "name": "Paul Hastings",
+   "niche": 58,
+   "aliases": []
+  },
+  {
+   "name": "Squire Patton Boggs",
+   "niche": 59,
+   "aliases": [
+    "Squire Sanders",
+    "Patton Boggs"
+   ]
+  },
+  {
+   "name": "Williams & Connolly",
+   "niche": 59,
+   "aliases": []
+  },
+  {
+   "name": "Winston & Strawn",
+   "niche": 59,
+   "aliases": [
+    "Winston"
+   ]
+  },
+  {
+   "name": "Jenner & Block",
+   "niche": 59,
+   "aliases": [
+    "Jenner"
+   ]
+  },
+  {
+   "name": "Baker Botts",
+   "niche": 60,
+   "aliases": []
+  },
+  {
+   "name": "Foley & Lardner",
+   "niche": 60,
+   "aliases": [
+    "Foley"
+   ]
+  },
+  {
+   "name": "Herbert Smith Freehills Kramer",
+   "niche": 60,
+   "aliases": [
+    "Herbert Smith Freehills",
+    "HSF",
+    "Kramer Levin"
+   ]
+  },
+  {
+   "name": "Fried, Frank, Harris, Shriver & Jacobson",
+   "niche": 61,
+   "aliases": [
+    "Fried Frank"
+   ]
+  },
+  {
+   "name": "Dechert",
+   "niche": 62,
+   "aliases": []
+  },
+  {
+   "name": "Eversheds Sutherland",
+   "niche": 62,
+   "aliases": [
+    "Eversheds"
+   ]
+  },
+  {
+   "name": "Fenwick & West",
+   "niche": 63,
+   "aliases": [
+    "Fenwick"
+   ]
+  },
+  {
+   "name": "Cadwalader, Wickersham & Taft",
+   "niche": 63,
+   "aliases": [
+    "Cadwalader"
+   ]
+  },
+  {
+   "name": "Littler Mendelson",
+   "niche": 64,
+   "aliases": [
+    "Littler"
+   ]
+  },
+  {
+   "name": "Ashurst",
+   "niche": 64,
+   "aliases": []
+  },
+  {
+   "name": "Pinsent Masons",
+   "niche": 65,
+   "aliases": []
+  },
+  {
+   "name": "Irwin Mitchell",
+   "niche": 65,
+   "aliases": []
+  },
+  {
+   "name": "Alston & Bird",
+   "niche": 65,
+   "aliases": []
+  },
+  {
+   "name": "Bird & Bird",
+   "niche": 66,
+   "aliases": []
+  },
+  {
+   "name": "Venable",
+   "niche": 66,
+   "aliases": []
+  },
+  {
+   "name": "CMS",
+   "niche": 67,
+   "aliases": [
+    "CMS Cameron McKenna",
+    "CMS Cameron McKenna Nabarro Olswang"
+   ]
+  },
+  {
+   "name": "Seyfarth Shaw",
+   "niche": 67,
+   "aliases": [
+    "Seyfarth"
+   ]
+  },
+  {
+   "name": "Susman Godfrey",
+   "niche": 68,
+   "aliases": [
+    "Susman"
+   ]
+  },
+  {
+   "name": "Munger, Tolles & Olson",
+   "niche": 68,
+   "aliases": [
+    "Munger Tolles",
+    "MTO"
+   ]
+  },
+  {
+   "name": "King & Wood Mallesons",
+   "niche": 68,
+   "aliases": [
+    "KWM",
+    "Mallesons"
+   ]
+  },
+  {
+   "name": "MinterEllison",
+   "niche": 69,
+   "aliases": []
+  },
+  {
+   "name": "Cahill Gordon & Reindel",
+   "niche": 70,
+   "aliases": [
+    "Cahill"
+   ]
+  },
+  {
+   "name": "Fish & Richardson",
+   "niche": 70,
+   "aliases": []
+  },
+  {
+   "name": "Hunton Andrews Kurth",
+   "niche": 70,
+   "aliases": [
+    "Hunton",
+    "Hunton & Williams"
+   ]
+  },
+  {
+   "name": "Blank Rome",
+   "niche": 70,
+   "aliases": []
+  },
+  {
+   "name": "Finnegan",
+   "niche": 72,
+   "aliases": [
+    "Finnegan Henderson Farabow Garrett & Dunner"
+   ]
+  },
+  {
+   "name": "Appleby",
+   "niche": 72,
+   "aliases": []
+  },
+  {
+   "name": "Blake, Cassels & Graydon",
+   "niche": 73,
+   "aliases": [
+    "Blakes"
+   ]
+  },
+  {
+   "name": "McCarthy Tétrault",
+   "niche": 73,
+   "aliases": []
+  },
+  {
+   "name": "Osler, Hoskin & Harcourt",
+   "niche": 73,
+   "aliases": [
+    "Osler"
+   ]
+  },
+  {
+   "name": "Lieff Cabraser Heimann & Bernstein",
+   "niche": 76,
+   "aliases": [
+    "Lieff Cabraser"
+   ]
+  },
+  {
+   "name": "Hagens Berman",
+   "niche": 76,
+   "aliases": [
+    "Hagens Berman Sobol Shapiro"
+   ]
+  },
+  {
+   "name": "Allens",
+   "niche": 76,
+   "aliases": [
+    "Allens Arthur Robinson"
+   ]
+  },
+  {
+   "name": "Clayton Utz",
+   "niche": 76,
+   "aliases": []
+  },
+  {
+   "name": "Kim & Chang",
+   "niche": 80,
+   "aliases": []
+  },
+  {
+   "name": "Garrigues",
+   "niche": 83,
+   "aliases": [
+    "J&A Garrigues"
+   ]
+  },
+  {
+   "name": "Cyril Amarchand Mangaldas",
+   "niche": 83,
+   "aliases": [
+    "CAM",
+    "Amarchand Mangaldas"
+   ]
+  },
+  {
+   "name": "Maples Group",
+   "niche": 83,
+   "aliases": [
+    "Maples and Calder",
+    "Maples"
+   ]
+  },
+  {
+   "name": "Gide Loyrette Nouel",
+   "niche": 85,
+   "aliases": [
+    "Gide"
+   ]
+  },
+  {
+   "name": "Uría Menéndez",
+   "niche": 86,
+   "aliases": [
+    "Uria"
+   ]
+  },
+  {
+   "name": "Hengeler Mueller",
+   "niche": 86,
+   "aliases": [
+    "Hengeler"
+   ]
+  },
+  {
+   "name": "AZB & Partners",
+   "niche": 87,
+   "aliases": [
+    "AZB"
+   ]
+  },
+  {
+   "name": "Nishimura & Asahi",
+   "niche": 87,
+   "aliases": [
+    "Nishimura"
+   ]
+  },
+  {
+   "name": "De Brauw Blackstone Westbroek",
+   "niche": 89,
+   "aliases": [
+    "De Brauw"
+   ]
+  },
+  {
+   "name": "Walkers",
+   "niche": 89,
+   "aliases": []
+  },
+  {
+   "name": "Mannheimer Swartling",
+   "niche": 91,
+   "aliases": []
+  },
+  {
+   "name": "Bowmans",
+   "niche": 92,
+   "aliases": [
+    "Bowman Gilfillan"
+   ]
+  }
+ ]
+}

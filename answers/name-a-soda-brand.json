@@ -1,0 +1,621 @@
+{
+ "prompt": "Name a soda brand",
+ "model": "sonnet",
+ "complete_set": false,
+ "answers": [
+  {
+   "name": "Coca-Cola",
+   "niche": 1,
+   "aliases": [
+    "Coke",
+    "Diet Coke",
+    "Coke Zero"
+   ]
+  },
+  {
+   "name": "Pepsi",
+   "niche": 8,
+   "aliases": [
+    "Pepsi-Cola",
+    "Pepsi Max",
+    "Diet Pepsi"
+   ]
+  },
+  {
+   "name": "Sprite",
+   "niche": 13,
+   "aliases": []
+  },
+  {
+   "name": "Dr Pepper",
+   "niche": 15,
+   "aliases": [
+    "Doctor Pepper"
+   ]
+  },
+  {
+   "name": "Fanta",
+   "niche": 17,
+   "aliases": []
+  },
+  {
+   "name": "Mountain Dew",
+   "niche": 18,
+   "aliases": [
+    "Mtn Dew",
+    "Mt Dew"
+   ]
+  },
+  {
+   "name": "7 Up",
+   "niche": 22,
+   "aliases": [
+    "Seven Up"
+   ]
+  },
+  {
+   "name": "A&W",
+   "niche": 31,
+   "aliases": [
+    "A&W Root Beer"
+   ]
+  },
+  {
+   "name": "Canada Dry",
+   "niche": 33,
+   "aliases": [
+    "Canada Dry Ginger Ale"
+   ]
+  },
+  {
+   "name": "Sunkist",
+   "niche": 33,
+   "aliases": [
+    "Sunkist Soda"
+   ]
+  },
+  {
+   "name": "Schweppes",
+   "niche": 34,
+   "aliases": []
+  },
+  {
+   "name": "Crush",
+   "niche": 34,
+   "aliases": [
+    "Orange Crush",
+    "Crush Soda"
+   ]
+  },
+  {
+   "name": "Sierra Mist",
+   "niche": 38,
+   "aliases": []
+  },
+  {
+   "name": "Mug Root Beer",
+   "niche": 40,
+   "aliases": [
+    "Mug"
+   ]
+  },
+  {
+   "name": "Barq's",
+   "niche": 40,
+   "aliases": [
+    "Barq's Root Beer"
+   ]
+  },
+  {
+   "name": "RC Cola",
+   "niche": 41,
+   "aliases": [
+    "Royal Crown Cola",
+    "RC",
+    "Royal Crown"
+   ]
+  },
+  {
+   "name": "Mr. Pibb",
+   "niche": 45,
+   "aliases": [
+    "Pibb Xtra",
+    "Pibb"
+   ]
+  },
+  {
+   "name": "Fresca",
+   "niche": 46,
+   "aliases": []
+  },
+  {
+   "name": "Jarritos",
+   "niche": 46,
+   "aliases": []
+  },
+  {
+   "name": "Starry",
+   "niche": 46,
+   "aliases": []
+  },
+  {
+   "name": "Mello Yello",
+   "niche": 48,
+   "aliases": [
+    "Mellow Yellow"
+   ]
+  },
+  {
+   "name": "Shasta",
+   "niche": 49,
+   "aliases": []
+  },
+  {
+   "name": "Squirt",
+   "niche": 50,
+   "aliases": []
+  },
+  {
+   "name": "Faygo",
+   "niche": 50,
+   "aliases": []
+  },
+  {
+   "name": "Poppi",
+   "niche": 50,
+   "aliases": []
+  },
+  {
+   "name": "IBC Root Beer",
+   "niche": 52,
+   "aliases": [
+    "IBC"
+   ]
+  },
+  {
+   "name": "Olipop",
+   "niche": 52,
+   "aliases": []
+  },
+  {
+   "name": "Tab",
+   "niche": 53,
+   "aliases": [
+    "Tab Cola"
+   ]
+  },
+  {
+   "name": "Jones Soda",
+   "niche": 54,
+   "aliases": [
+    "Jones"
+   ]
+  },
+  {
+   "name": "Irn-Bru",
+   "niche": 54,
+   "aliases": [
+    "Iron Brew"
+   ]
+  },
+  {
+   "name": "Orangina",
+   "niche": 54,
+   "aliases": []
+  },
+  {
+   "name": "Big Red",
+   "niche": 55,
+   "aliases": []
+  },
+  {
+   "name": "Stewart's",
+   "niche": 55,
+   "aliases": [
+    "Stewart's Fountain Classics"
+   ]
+  },
+  {
+   "name": "Surge",
+   "niche": 55,
+   "aliases": []
+  },
+  {
+   "name": "San Pellegrino",
+   "niche": 55,
+   "aliases": [
+    "S.Pellegrino"
+   ]
+  },
+  {
+   "name": "Crystal Pepsi",
+   "niche": 56,
+   "aliases": []
+  },
+  {
+   "name": "Vernors",
+   "niche": 57,
+   "aliases": [
+    "Vernors Ginger Ale"
+   ]
+  },
+  {
+   "name": "Tango",
+   "niche": 57,
+   "aliases": []
+  },
+  {
+   "name": "Mirinda",
+   "niche": 57,
+   "aliases": []
+  },
+  {
+   "name": "Cheerwine",
+   "niche": 58,
+   "aliases": []
+  },
+  {
+   "name": "Slice",
+   "niche": 59,
+   "aliases": []
+  },
+  {
+   "name": "Fever-Tree",
+   "niche": 60,
+   "aliases": []
+  },
+  {
+   "name": "Inca Kola",
+   "niche": 60,
+   "aliases": [
+    "Inka Cola",
+    "Inca Cola"
+   ]
+  },
+  {
+   "name": "Ramune",
+   "niche": 61,
+   "aliases": []
+  },
+  {
+   "name": "Zevia",
+   "niche": 62,
+   "aliases": []
+  },
+  {
+   "name": "Thums Up",
+   "niche": 62,
+   "aliases": [
+    "Thumbs Up"
+   ]
+  },
+  {
+   "name": "Vimto",
+   "niche": 62,
+   "aliases": []
+  },
+  {
+   "name": "Nehi",
+   "niche": 65,
+   "aliases": [
+    "Nehi Soda"
+   ]
+  },
+  {
+   "name": "Moxie",
+   "niche": 65,
+   "aliases": []
+  },
+  {
+   "name": "Dad's Root Beer",
+   "niche": 65,
+   "aliases": [
+    "Dad's"
+   ]
+  },
+  {
+   "name": "Jolt Cola",
+   "niche": 65,
+   "aliases": [
+    "Jolt"
+   ]
+  },
+  {
+   "name": "Lilt",
+   "niche": 65,
+   "aliases": []
+  },
+  {
+   "name": "Sun Drop",
+   "niche": 66,
+   "aliases": []
+  },
+  {
+   "name": "Bundaberg",
+   "niche": 67,
+   "aliases": [
+    "Bundaberg Ginger Beer"
+   ]
+  },
+  {
+   "name": "Limca",
+   "niche": 68,
+   "aliases": []
+  },
+  {
+   "name": "Polar",
+   "niche": 68,
+   "aliases": [
+    "Polar Beverages"
+   ]
+  },
+  {
+   "name": "Guaraná Antarctica",
+   "niche": 68,
+   "aliases": [
+    "Antarctica"
+   ]
+  },
+  {
+   "name": "Reed's",
+   "niche": 70,
+   "aliases": [
+    "Reed's Ginger Beer"
+   ]
+  },
+  {
+   "name": "Hansen's",
+   "niche": 70,
+   "aliases": []
+  },
+  {
+   "name": "Boylan",
+   "niche": 72,
+   "aliases": [
+    "Boylan's",
+    "Boylan Bottling"
+   ]
+  },
+  {
+   "name": "Hires",
+   "niche": 72,
+   "aliases": [
+    "Hires Root Beer"
+   ]
+  },
+  {
+   "name": "Dr. Brown's",
+   "niche": 72,
+   "aliases": [
+    "Doctor Brown's"
+   ]
+  },
+  {
+   "name": "Cactus Cooler",
+   "niche": 72,
+   "aliases": []
+  },
+  {
+   "name": "R. White's",
+   "niche": 72,
+   "aliases": [
+    "R. White's Lemonade"
+   ]
+  },
+  {
+   "name": "Fentimans",
+   "niche": 73,
+   "aliases": []
+  },
+  {
+   "name": "Virgil's",
+   "niche": 73,
+   "aliases": [
+    "Virgil's Root Beer"
+   ]
+  },
+  {
+   "name": "Sioux City Sarsaparilla",
+   "niche": 74,
+   "aliases": [
+    "Sioux City"
+   ]
+  },
+  {
+   "name": "Ale-8-One",
+   "niche": 74,
+   "aliases": [
+    "Ale 8",
+    "Ale-81",
+    "Ale Eight"
+   ]
+  },
+  {
+   "name": "Almdudler",
+   "niche": 76,
+   "aliases": []
+  },
+  {
+   "name": "Solo",
+   "niche": 76,
+   "aliases": []
+  },
+  {
+   "name": "L&P",
+   "niche": 77,
+   "aliases": [
+    "Lemon & Paeroa"
+   ]
+  },
+  {
+   "name": "Big Cola",
+   "niche": 77,
+   "aliases": []
+  },
+  {
+   "name": "Bubble Up",
+   "niche": 78,
+   "aliases": []
+  },
+  {
+   "name": "OK Soda",
+   "niche": 78,
+   "aliases": []
+  },
+  {
+   "name": "Double Cola",
+   "niche": 79,
+   "aliases": []
+  },
+  {
+   "name": "Sprecher",
+   "niche": 79,
+   "aliases": [
+    "Sprecher Root Beer"
+   ]
+  },
+  {
+   "name": "Barr",
+   "niche": 79,
+   "aliases": [
+    "Barr's",
+    "AG Barr"
+   ]
+  },
+  {
+   "name": "Sidral Mundet",
+   "niche": 79,
+   "aliases": [
+    "Mundet"
+   ]
+  },
+  {
+   "name": "Green River",
+   "niche": 80,
+   "aliases": []
+  },
+  {
+   "name": "Ski",
+   "niche": 80,
+   "aliases": [
+    "Ski Soda"
+   ]
+  },
+  {
+   "name": "Postobón",
+   "niche": 80,
+   "aliases": []
+  },
+  {
+   "name": "Buffalo Rock",
+   "niche": 82,
+   "aliases": []
+  },
+  {
+   "name": "Kirks",
+   "niche": 82,
+   "aliases": []
+  },
+  {
+   "name": "Kickapoo Joy Juice",
+   "niche": 83,
+   "aliases": [
+    "Kickapoo"
+   ]
+  },
+  {
+   "name": "Afri-Cola",
+   "niche": 83,
+   "aliases": []
+  },
+  {
+   "name": "Vita Cola",
+   "niche": 85,
+   "aliases": []
+  },
+  {
+   "name": "Cockta",
+   "niche": 85,
+   "aliases": []
+  },
+  {
+   "name": "Materva",
+   "niche": 85,
+   "aliases": []
+  },
+  {
+   "name": "Zamzam Cola",
+   "niche": 85,
+   "aliases": [
+    "Zamzam"
+   ]
+  },
+  {
+   "name": "Red Rock Cola",
+   "niche": 86,
+   "aliases": [
+    "Red Rock"
+   ]
+  },
+  {
+   "name": "Towne Club",
+   "niche": 86,
+   "aliases": []
+  },
+  {
+   "name": "Mecca-Cola",
+   "niche": 86,
+   "aliases": []
+  },
+  {
+   "name": "Manhattan Special",
+   "niche": 87,
+   "aliases": []
+  },
+  {
+   "name": "Frostop",
+   "niche": 87,
+   "aliases": []
+  },
+  {
+   "name": "Blenheim",
+   "niche": 89,
+   "aliases": [
+    "Blenheim Ginger Ale"
+   ]
+  },
+  {
+   "name": "Ironbeer",
+   "niche": 89,
+   "aliases": []
+  },
+  {
+   "name": "Northern Neck",
+   "niche": 90,
+   "aliases": [
+    "Northern Neck Ginger Ale"
+   ]
+  },
+  {
+   "name": "Chinotto Neri",
+   "niche": 91,
+   "aliases": [
+    "Neri"
+   ]
+  },
+  {
+   "name": "Kola Champagne Kola Román",
+   "niche": 93,
+   "aliases": [
+    "Kola Román"
+   ]
+  },
+  {
+   "name": "Bludwine",
+   "niche": 95,
+   "aliases": [
+    "Budwine"
+   ]
+  }
+ ]
+}

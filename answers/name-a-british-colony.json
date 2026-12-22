@@ -1,0 +1,667 @@
+{
+ "prompt": "Name a British colony",
+ "model": "sonnet",
+ "complete_set": false,
+ "answers": [
+  {
+   "name": "India",
+   "niche": 3,
+   "aliases": [
+    "British India"
+   ]
+  },
+  {
+   "name": "Hong Kong",
+   "niche": 9,
+   "aliases": [
+    "British Hong Kong"
+   ]
+  },
+  {
+   "name": "Australia",
+   "niche": 11,
+   "aliases": []
+  },
+  {
+   "name": "Canada",
+   "niche": 16,
+   "aliases": []
+  },
+  {
+   "name": "Jamaica",
+   "niche": 22,
+   "aliases": [
+    "Colony of Jamaica"
+   ]
+  },
+  {
+   "name": "Kenya",
+   "niche": 22,
+   "aliases": [
+    "Kenya Colony",
+    "British Kenya"
+   ]
+  },
+  {
+   "name": "New Zealand",
+   "niche": 23,
+   "aliases": [
+    "Colony of New Zealand"
+   ]
+  },
+  {
+   "name": "Virginia",
+   "niche": 27,
+   "aliases": [
+    "Colony of Virginia",
+    "Virginia Colony"
+   ]
+  },
+  {
+   "name": "Nigeria",
+   "niche": 29,
+   "aliases": [
+    "Colonial Nigeria"
+   ]
+  },
+  {
+   "name": "Massachusetts",
+   "niche": 31,
+   "aliases": [
+    "Massachusetts Bay Colony",
+    "Province of Massachusetts Bay",
+    "Massachusetts Bay"
+   ]
+  },
+  {
+   "name": "Singapore",
+   "niche": 32,
+   "aliases": [
+    "Colony of Singapore"
+   ]
+  },
+  {
+   "name": "New York",
+   "niche": 35,
+   "aliases": [
+    "Province of New York"
+   ]
+  },
+  {
+   "name": "Gibraltar",
+   "niche": 36,
+   "aliases": []
+  },
+  {
+   "name": "Barbados",
+   "niche": 37,
+   "aliases": []
+  },
+  {
+   "name": "Pennsylvania",
+   "niche": 38,
+   "aliases": [
+    "Province of Pennsylvania"
+   ]
+  },
+  {
+   "name": "Bermuda",
+   "niche": 39,
+   "aliases": [
+    "Somers Isles"
+   ]
+  },
+  {
+   "name": "Georgia",
+   "niche": 39,
+   "aliases": [
+    "Province of Georgia"
+   ]
+  },
+  {
+   "name": "Ceylon",
+   "niche": 40,
+   "aliases": [
+    "Sri Lanka",
+    "British Ceylon"
+   ]
+  },
+  {
+   "name": "New South Wales",
+   "niche": 41,
+   "aliases": [
+    "NSW"
+   ]
+  },
+  {
+   "name": "Bahamas",
+   "niche": 41,
+   "aliases": [
+    "Bahama Islands"
+   ]
+  },
+  {
+   "name": "Maryland",
+   "niche": 42,
+   "aliases": [
+    "Province of Maryland"
+   ]
+  },
+  {
+   "name": "Gold Coast",
+   "niche": 43,
+   "aliases": [
+    "Ghana"
+   ]
+  },
+  {
+   "name": "Trinidad and Tobago",
+   "niche": 45,
+   "aliases": []
+  },
+  {
+   "name": "Cape Colony",
+   "niche": 46,
+   "aliases": [
+    "Cape of Good Hope"
+   ]
+  },
+  {
+   "name": "Southern Rhodesia",
+   "niche": 46,
+   "aliases": [
+    "Rhodesia",
+    "Zimbabwe"
+   ]
+  },
+  {
+   "name": "Burma",
+   "niche": 46,
+   "aliases": [
+    "Myanmar",
+    "British Burma"
+   ]
+  },
+  {
+   "name": "Rhode Island",
+   "niche": 46,
+   "aliases": [
+    "Colony of Rhode Island and Providence Plantations"
+   ]
+  },
+  {
+   "name": "New Jersey",
+   "niche": 46,
+   "aliases": [
+    "Province of New Jersey"
+   ]
+  },
+  {
+   "name": "Malta",
+   "niche": 47,
+   "aliases": [
+    "Crown Colony of Malta"
+   ]
+  },
+  {
+   "name": "Cyprus",
+   "niche": 48,
+   "aliases": [
+    "British Cyprus"
+   ]
+  },
+  {
+   "name": "South Carolina",
+   "niche": 48,
+   "aliases": [
+    "Province of South Carolina"
+   ]
+  },
+  {
+   "name": "North Carolina",
+   "niche": 48,
+   "aliases": [
+    "Province of North Carolina"
+   ]
+  },
+  {
+   "name": "New Hampshire",
+   "niche": 49,
+   "aliases": [
+    "Province of New Hampshire"
+   ]
+  },
+  {
+   "name": "Falkland Islands",
+   "niche": 49,
+   "aliases": [
+    "Falklands"
+   ]
+  },
+  {
+   "name": "Delaware",
+   "niche": 50,
+   "aliases": [
+    "Delaware Colony",
+    "Lower Counties on Delaware"
+   ]
+  },
+  {
+   "name": "Sierra Leone",
+   "niche": 50,
+   "aliases": []
+  },
+  {
+   "name": "Guyana",
+   "niche": 51,
+   "aliases": [
+    "British Guiana"
+   ]
+  },
+  {
+   "name": "Belize",
+   "niche": 52,
+   "aliases": [
+    "British Honduras"
+   ]
+  },
+  {
+   "name": "Tasmania",
+   "niche": 52,
+   "aliases": [
+    "Van Diemen's Land"
+   ]
+  },
+  {
+   "name": "Fiji",
+   "niche": 52,
+   "aliases": [
+    "Colony of Fiji"
+   ]
+  },
+  {
+   "name": "Plymouth Colony",
+   "niche": 52,
+   "aliases": [
+    "Plymouth",
+    "New Plymouth"
+   ]
+  },
+  {
+   "name": "Victoria",
+   "niche": 53,
+   "aliases": [
+    "Colony of Victoria"
+   ]
+  },
+  {
+   "name": "The Gambia",
+   "niche": 54,
+   "aliases": []
+  },
+  {
+   "name": "Antigua",
+   "niche": 57,
+   "aliases": []
+  },
+  {
+   "name": "Saint Helena",
+   "niche": 57,
+   "aliases": [
+    "St Helena"
+   ]
+  },
+  {
+   "name": "Western Australia",
+   "niche": 58,
+   "aliases": [
+    "Swan River Colony"
+   ]
+  },
+  {
+   "name": "South Australia",
+   "niche": 58,
+   "aliases": [
+    "Province of South Australia"
+   ]
+  },
+  {
+   "name": "Mauritius",
+   "niche": 58,
+   "aliases": [
+    "British Mauritius"
+   ]
+  },
+  {
+   "name": "Nova Scotia",
+   "niche": 58,
+   "aliases": []
+  },
+  {
+   "name": "Roanoke",
+   "niche": 58,
+   "aliases": [
+    "Roanoke Colony",
+    "Lost Colony"
+   ]
+  },
+  {
+   "name": "Grenada",
+   "niche": 59,
+   "aliases": []
+  },
+  {
+   "name": "Quebec",
+   "niche": 59,
+   "aliases": [
+    "Province of Quebec"
+   ]
+  },
+  {
+   "name": "Aden",
+   "niche": 60,
+   "aliases": [
+    "Colony of Aden"
+   ]
+  },
+  {
+   "name": "British Virgin Islands",
+   "niche": 60,
+   "aliases": [
+    "BVI"
+   ]
+  },
+  {
+   "name": "Saint Lucia",
+   "niche": 61,
+   "aliases": [
+    "St Lucia"
+   ]
+  },
+  {
+   "name": "Natal",
+   "niche": 61,
+   "aliases": [
+    "Colony of Natal"
+   ]
+  },
+  {
+   "name": "Seychelles",
+   "niche": 62,
+   "aliases": []
+  },
+  {
+   "name": "British Columbia",
+   "niche": 62,
+   "aliases": [
+    "Colony of British Columbia"
+   ]
+  },
+  {
+   "name": "Saint Kitts",
+   "niche": 64,
+   "aliases": [
+    "St Kitts",
+    "Saint Christopher"
+   ]
+  },
+  {
+   "name": "Dominica",
+   "niche": 65,
+   "aliases": []
+  },
+  {
+   "name": "Turks and Caicos Islands",
+   "niche": 65,
+   "aliases": [
+    "Turks and Caicos"
+   ]
+  },
+  {
+   "name": "Anguilla",
+   "niche": 66,
+   "aliases": []
+  },
+  {
+   "name": "Prince Edward Island",
+   "niche": 66,
+   "aliases": [
+    "PEI",
+    "St. John's Island"
+   ]
+  },
+  {
+   "name": "Upper Canada",
+   "niche": 66,
+   "aliases": []
+  },
+  {
+   "name": "Straits Settlements",
+   "niche": 66,
+   "aliases": []
+  },
+  {
+   "name": "Pitcairn Islands",
+   "niche": 66,
+   "aliases": [
+    "Pitcairn",
+    "Pitcairn Island"
+   ]
+  },
+  {
+   "name": "New Brunswick",
+   "niche": 67,
+   "aliases": []
+  },
+  {
+   "name": "Sarawak",
+   "niche": 67,
+   "aliases": []
+  },
+  {
+   "name": "Montserrat",
+   "niche": 68,
+   "aliases": []
+  },
+  {
+   "name": "Lower Canada",
+   "niche": 68,
+   "aliases": []
+  },
+  {
+   "name": "Nevis",
+   "niche": 70,
+   "aliases": []
+  },
+  {
+   "name": "Penang",
+   "niche": 70,
+   "aliases": [
+    "Prince of Wales Island"
+   ]
+  },
+  {
+   "name": "Transvaal",
+   "niche": 70,
+   "aliases": [
+    "Transvaal Colony"
+   ]
+  },
+  {
+   "name": "Basutoland",
+   "niche": 70,
+   "aliases": [
+    "Lesotho"
+   ]
+  },
+  {
+   "name": "Lagos Colony",
+   "niche": 71,
+   "aliases": [
+    "Lagos"
+   ]
+  },
+  {
+   "name": "Ascension Island",
+   "niche": 71,
+   "aliases": [
+    "Ascension"
+   ]
+  },
+  {
+   "name": "Vancouver Island",
+   "niche": 72,
+   "aliases": [
+    "Colony of Vancouver Island"
+   ]
+  },
+  {
+   "name": "Tobago",
+   "niche": 72,
+   "aliases": []
+  },
+  {
+   "name": "North Borneo",
+   "niche": 72,
+   "aliases": [
+    "Sabah",
+    "British North Borneo"
+   ]
+  },
+  {
+   "name": "British New Guinea",
+   "niche": 75,
+   "aliases": []
+  },
+  {
+   "name": "Province of Maine",
+   "niche": 76,
+   "aliases": [
+    "Maine"
+   ]
+  },
+  {
+   "name": "East Florida",
+   "niche": 76,
+   "aliases": []
+  },
+  {
+   "name": "West Florida",
+   "niche": 76,
+   "aliases": []
+  },
+  {
+   "name": "Cape Breton Island",
+   "niche": 77,
+   "aliases": [
+    "Cape Breton"
+   ]
+  },
+  {
+   "name": "New Haven Colony",
+   "niche": 77,
+   "aliases": [
+    "New Haven"
+   ]
+  },
+  {
+   "name": "Minorca",
+   "niche": 78,
+   "aliases": [
+    "Menorca"
+   ]
+  },
+  {
+   "name": "Orange River Colony",
+   "niche": 79,
+   "aliases": [
+    "Orange Free State"
+   ]
+  },
+  {
+   "name": "Gilbert and Ellice Islands",
+   "niche": 79,
+   "aliases": [
+    "Gilbert Islands"
+   ]
+  },
+  {
+   "name": "East Jersey",
+   "niche": 80,
+   "aliases": []
+  },
+  {
+   "name": "Heligoland",
+   "niche": 80,
+   "aliases": [
+    "Helgoland"
+   ]
+  },
+  {
+   "name": "West Jersey",
+   "niche": 81,
+   "aliases": []
+  },
+  {
+   "name": "Labuan",
+   "niche": 83,
+   "aliases": []
+  },
+  {
+   "name": "Weihaiwei",
+   "niche": 85,
+   "aliases": [
+    "Weihai",
+    "Port Edward"
+   ]
+  },
+  {
+   "name": "Griqualand West",
+   "niche": 86,
+   "aliases": []
+  },
+  {
+   "name": "Providence Island",
+   "niche": 87,
+   "aliases": [
+    "Providencia"
+   ]
+  },
+  {
+   "name": "British Kaffraria",
+   "niche": 87,
+   "aliases": [
+    "Kaffraria"
+   ]
+  },
+  {
+   "name": "Popham Colony",
+   "niche": 88,
+   "aliases": [
+    "Sagadahoc Colony"
+   ]
+  },
+  {
+   "name": "Saybrook Colony",
+   "niche": 89,
+   "aliases": [
+    "Saybrook"
+   ]
+  },
+  {
+   "name": "Bencoolen",
+   "niche": 92,
+   "aliases": [
+    "Bengkulu",
+    "Fort Marlborough"
+   ]
+  },
+  {
+   "name": "Jubaland",
+   "niche": 93,
+   "aliases": [
+    "Trans-Juba"
+   ]
+  }
+ ]
+}

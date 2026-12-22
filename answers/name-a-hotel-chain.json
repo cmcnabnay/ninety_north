@@ -1,0 +1,670 @@
+{
+ "prompt": "Name a hotel chain",
+ "model": "sonnet",
+ "complete_set": false,
+ "answers": [
+  {
+   "name": "Hilton",
+   "niche": 3,
+   "aliases": [
+    "Hilton Hotels",
+    "Hilton Hotels & Resorts"
+   ]
+  },
+  {
+   "name": "Marriott",
+   "niche": 7,
+   "aliases": [
+    "Marriott Hotels",
+    "Marriott Hotels & Resorts"
+   ]
+  },
+  {
+   "name": "Holiday Inn",
+   "niche": 11,
+   "aliases": [
+    "Holiday Inn Hotels"
+   ]
+  },
+  {
+   "name": "Hyatt",
+   "niche": 15,
+   "aliases": [
+    "Hyatt Hotels"
+   ]
+  },
+  {
+   "name": "Premier Inn",
+   "niche": 18,
+   "aliases": [
+    "Premier Travel Inn"
+   ]
+  },
+  {
+   "name": "Travelodge",
+   "niche": 20,
+   "aliases": [
+    "Travel Lodge"
+   ]
+  },
+  {
+   "name": "Best Western",
+   "niche": 20,
+   "aliases": [
+    "BW",
+    "Best Western Hotels"
+   ]
+  },
+  {
+   "name": "Sheraton",
+   "niche": 22,
+   "aliases": [
+    "Sheraton Hotels and Resorts"
+   ]
+  },
+  {
+   "name": "Ritz-Carlton",
+   "niche": 25,
+   "aliases": []
+  },
+  {
+   "name": "Motel 6",
+   "niche": 27,
+   "aliases": [
+    "Motel Six"
+   ]
+  },
+  {
+   "name": "Four Seasons",
+   "niche": 27,
+   "aliases": [
+    "Four Seasons Hotels and Resorts"
+   ]
+  },
+  {
+   "name": "Hampton by Hilton",
+   "niche": 28,
+   "aliases": [
+    "Hampton Inn",
+    "Hampton",
+    "Hampton Inn & Suites"
+   ]
+  },
+  {
+   "name": "Radisson",
+   "niche": 30,
+   "aliases": [
+    "Radisson Hotels"
+   ]
+  },
+  {
+   "name": "Ibis",
+   "niche": 30,
+   "aliases": [
+    "Ibis Hotels",
+    "Hotel Ibis"
+   ]
+  },
+  {
+   "name": "Comfort Inn",
+   "niche": 34,
+   "aliases": [
+    "Comfort Suites"
+   ]
+  },
+  {
+   "name": "Super 8",
+   "niche": 35,
+   "aliases": [
+    "Super Eight",
+    "Super 8 by Wyndham"
+   ]
+  },
+  {
+   "name": "Wyndham",
+   "niche": 36,
+   "aliases": [
+    "Wyndham Hotels"
+   ]
+  },
+  {
+   "name": "Days Inn",
+   "niche": 37,
+   "aliases": [
+    "Days Inn by Wyndham"
+   ]
+  },
+  {
+   "name": "Ramada",
+   "niche": 37,
+   "aliases": [
+    "Ramada Inn"
+   ]
+  },
+  {
+   "name": "Courtyard by Marriott",
+   "niche": 38,
+   "aliases": [
+    "Courtyard"
+   ]
+  },
+  {
+   "name": "Holiday Inn Express",
+   "niche": 38,
+   "aliases": []
+  },
+  {
+   "name": "Novotel",
+   "niche": 39,
+   "aliases": []
+  },
+  {
+   "name": "DoubleTree",
+   "niche": 39,
+   "aliases": [
+    "DoubleTree by Hilton"
+   ]
+  },
+  {
+   "name": "InterContinental",
+   "niche": 40,
+   "aliases": [
+    "Intercontinental Hotels"
+   ]
+  },
+  {
+   "name": "Westin",
+   "niche": 42,
+   "aliases": []
+  },
+  {
+   "name": "Crowne Plaza",
+   "niche": 42,
+   "aliases": [
+    "Crown Plaza"
+   ]
+  },
+  {
+   "name": "Waldorf Astoria",
+   "niche": 44,
+   "aliases": [
+    "Waldorf"
+   ]
+  },
+  {
+   "name": "La Quinta",
+   "niche": 45,
+   "aliases": [
+    "La Quinta Inn"
+   ]
+  },
+  {
+   "name": "Sandals",
+   "niche": 45,
+   "aliases": [
+    "Sandals Resorts"
+   ]
+  },
+  {
+   "name": "Embassy Suites",
+   "niche": 46,
+   "aliases": [
+    "Embassy Suites by Hilton"
+   ]
+  },
+  {
+   "name": "Accor",
+   "niche": 46,
+   "aliases": [
+    "AccorHotels"
+   ]
+  },
+  {
+   "name": "Fairmont",
+   "niche": 47,
+   "aliases": [
+    "Fairmont Hotels"
+   ]
+  },
+  {
+   "name": "W Hotels",
+   "niche": 48,
+   "aliases": [
+    "W Hotel",
+    "W"
+   ]
+  },
+  {
+   "name": "Red Roof Inn",
+   "niche": 49,
+   "aliases": [
+    "Red Roof"
+   ]
+  },
+  {
+   "name": "Mercure",
+   "niche": 49,
+   "aliases": [
+    "Mercure Hotels"
+   ]
+  },
+  {
+   "name": "Residence Inn",
+   "niche": 50,
+   "aliases": [
+    "Residence Inn by Marriott"
+   ]
+  },
+  {
+   "name": "Quality Inn",
+   "niche": 50,
+   "aliases": []
+  },
+  {
+   "name": "Hilton Garden Inn",
+   "niche": 50,
+   "aliases": []
+  },
+  {
+   "name": "Fairfield Inn",
+   "niche": 51,
+   "aliases": [
+    "Fairfield by Marriott"
+   ]
+  },
+  {
+   "name": "St. Regis",
+   "niche": 52,
+   "aliases": [
+    "Saint Regis"
+   ]
+  },
+  {
+   "name": "Shangri-La",
+   "niche": 53,
+   "aliases": [
+    "Shangri La Hotels"
+   ]
+  },
+  {
+   "name": "Sofitel",
+   "niche": 53,
+   "aliases": []
+  },
+  {
+   "name": "easyHotel",
+   "niche": 54,
+   "aliases": []
+  },
+  {
+   "name": "Mandarin Oriental",
+   "niche": 55,
+   "aliases": [
+    "Mandarin"
+   ]
+  },
+  {
+   "name": "Renaissance Hotels",
+   "niche": 55,
+   "aliases": [
+    "Renaissance"
+   ]
+  },
+  {
+   "name": "Econo Lodge",
+   "niche": 56,
+   "aliases": []
+  },
+  {
+   "name": "Howard Johnson",
+   "niche": 56,
+   "aliases": [
+    "HoJo",
+    "Howard Johnson's"
+   ]
+  },
+  {
+   "name": "Jurys Inn",
+   "niche": 57,
+   "aliases": []
+  },
+  {
+   "name": "Moxy",
+   "niche": 57,
+   "aliases": [
+    "Moxy Hotels"
+   ]
+  },
+  {
+   "name": "Aloft",
+   "niche": 59,
+   "aliases": [
+    "Aloft Hotels"
+   ]
+  },
+  {
+   "name": "Homewood Suites",
+   "niche": 60,
+   "aliases": [
+    "Homewood Suites by Hilton"
+   ]
+  },
+  {
+   "name": "Riu",
+   "niche": 60,
+   "aliases": [
+    "RIU Hotels"
+   ]
+  },
+  {
+   "name": "Taj Hotels",
+   "niche": 60,
+   "aliases": [
+    "Taj"
+   ]
+  },
+  {
+   "name": "Britannia Hotels",
+   "niche": 60,
+   "aliases": [
+    "Britannia"
+   ]
+  },
+  {
+   "name": "Le Méridien",
+   "niche": 61,
+   "aliases": [
+    "Meridien"
+   ]
+  },
+  {
+   "name": "Extended Stay America",
+   "niche": 61,
+   "aliases": [
+    "Extended Stay"
+   ]
+  },
+  {
+   "name": "Kimpton",
+   "niche": 62,
+   "aliases": [
+    "Kimpton Hotels"
+   ]
+  },
+  {
+   "name": "Staybridge Suites",
+   "niche": 62,
+   "aliases": [
+    "Staybridge"
+   ]
+  },
+  {
+   "name": "Meliá",
+   "niche": 62,
+   "aliases": [
+    "Melia Hotels",
+    "Sol Melia"
+   ]
+  },
+  {
+   "name": "Iberostar",
+   "niche": 62,
+   "aliases": []
+  },
+  {
+   "name": "SpringHill Suites",
+   "niche": 63,
+   "aliases": [
+    "Springhill Suites by Marriott"
+   ]
+  },
+  {
+   "name": "Kempinski",
+   "niche": 63,
+   "aliases": []
+  },
+  {
+   "name": "Louvre Hotels' Campanile",
+   "niche": 67,
+   "aliases": [
+    "Campanile"
+   ]
+  },
+  {
+   "name": "Barceló",
+   "niche": 68,
+   "aliases": [
+    "Barcelo Hotels"
+   ]
+  },
+  {
+   "name": "Aman",
+   "niche": 68,
+   "aliases": [
+    "Aman Resorts"
+   ]
+  },
+  {
+   "name": "Banyan Tree",
+   "niche": 68,
+   "aliases": []
+  },
+  {
+   "name": "Village Hotels",
+   "niche": 68,
+   "aliases": [
+    "Village Hotel Club"
+   ]
+  },
+  {
+   "name": "Microtel",
+   "niche": 68,
+   "aliases": [
+    "Microtel Inn & Suites"
+   ]
+  },
+  {
+   "name": "Loews Hotels",
+   "niche": 68,
+   "aliases": [
+    "Loews"
+   ]
+  },
+  {
+   "name": "Mövenpick",
+   "niche": 68,
+   "aliases": [
+    "Movenpick Hotels"
+   ]
+  },
+  {
+   "name": "Motel One",
+   "niche": 69,
+   "aliases": []
+  },
+  {
+   "name": "Hotel du Vin",
+   "niche": 69,
+   "aliases": []
+  },
+  {
+   "name": "Pullman",
+   "niche": 69,
+   "aliases": [
+    "Pullman Hotels"
+   ]
+  },
+  {
+   "name": "citizenM",
+   "niche": 70,
+   "aliases": []
+  },
+  {
+   "name": "Scandic",
+   "niche": 70,
+   "aliases": [
+    "Scandic Hotels"
+   ]
+  },
+  {
+   "name": "Swissôtel",
+   "niche": 70,
+   "aliases": [
+    "Swiss Hotel"
+   ]
+  },
+  {
+   "name": "Six Senses",
+   "niche": 72,
+   "aliases": []
+  },
+  {
+   "name": "Oberoi",
+   "niche": 72,
+   "aliases": [
+    "The Oberoi Group",
+    "Oberoi Hotels"
+   ]
+  },
+  {
+   "name": "Maldron",
+   "niche": 72,
+   "aliases": [
+    "Maldron Hotels"
+   ]
+  },
+  {
+   "name": "Macdonald Hotels",
+   "niche": 72,
+   "aliases": []
+  },
+  {
+   "name": "Belmond",
+   "niche": 73,
+   "aliases": [
+    "Orient-Express Hotels"
+   ]
+  },
+  {
+   "name": "Knights Inn",
+   "niche": 73,
+   "aliases": []
+  },
+  {
+   "name": "Red Lion",
+   "niche": 73,
+   "aliases": [
+    "Red Lion Hotels"
+   ]
+  },
+  {
+   "name": "Baymont",
+   "niche": 75,
+   "aliases": [
+    "Baymont Inn"
+   ]
+  },
+  {
+   "name": "Sonesta",
+   "niche": 75,
+   "aliases": []
+  },
+  {
+   "name": "Drury Hotels",
+   "niche": 76,
+   "aliases": [
+    "Drury Inn"
+   ]
+  },
+  {
+   "name": "AmericInn",
+   "niche": 76,
+   "aliases": []
+  },
+  {
+   "name": "Anantara",
+   "niche": 76,
+   "aliases": []
+  },
+  {
+   "name": "Leonardo Hotels",
+   "niche": 76,
+   "aliases": [
+    "Leonardo"
+   ]
+  },
+  {
+   "name": "Adagio",
+   "niche": 77,
+   "aliases": [
+    "Aparthotel Adagio"
+   ]
+  },
+  {
+   "name": "APA Hotel",
+   "niche": 78,
+   "aliases": [
+    "APA"
+   ]
+  },
+  {
+   "name": "Pestana",
+   "niche": 79,
+   "aliases": [
+    "Pestana Hotel Group"
+   ]
+  },
+  {
+   "name": "Rotana",
+   "niche": 80,
+   "aliases": [
+    "Rotana Hotels"
+   ]
+  },
+  {
+   "name": "Dusit Thani",
+   "niche": 80,
+   "aliases": [
+    "Dusit"
+   ]
+  },
+  {
+   "name": "Steigenberger",
+   "niche": 81,
+   "aliases": [
+    "Steigenberger Hotels"
+   ]
+  },
+  {
+   "name": "Okura",
+   "niche": 82,
+   "aliases": [
+    "Hotel Okura"
+   ]
+  },
+  {
+   "name": "Toyoko Inn",
+   "niche": 82,
+   "aliases": [
+    "Toyoko"
+   ]
+  },
+  {
+   "name": "Jinjiang Inn",
+   "niche": 86,
+   "aliases": []
+  },
+  {
+   "name": "Hanting",
+   "niche": 90,
+   "aliases": [
+    "Hanting Hotel"
+   ]
+  },
+  {
+   "name": "Vienna House",
+   "niche": 91,
+   "aliases": []
+  }
+ ]
+}

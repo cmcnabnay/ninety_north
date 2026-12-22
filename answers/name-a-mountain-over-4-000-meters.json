@@ -1,0 +1,681 @@
+{
+ "prompt": "Name a mountain over 4,000 meters",
+ "model": "sonnet",
+ "complete_set": false,
+ "answers": [
+  {
+   "name": "Mount Everest",
+   "niche": 1,
+   "aliases": [
+    "Everest",
+    "Sagarmatha",
+    "Chomolungma",
+    "Qomolangma"
+   ]
+  },
+  {
+   "name": "K2",
+   "niche": 8,
+   "aliases": [
+    "Mount Godwin-Austen",
+    "Chhogori"
+   ]
+  },
+  {
+   "name": "Kilimanjaro",
+   "niche": 9,
+   "aliases": [
+    "Mount Kilimanjaro",
+    "Kibo",
+    "Uhuru Peak"
+   ]
+  },
+  {
+   "name": "Mont Blanc",
+   "niche": 14,
+   "aliases": [
+    "Monte Bianco"
+   ]
+  },
+  {
+   "name": "Denali",
+   "niche": 17,
+   "aliases": [
+    "Mount McKinley",
+    "McKinley"
+   ]
+  },
+  {
+   "name": "Matterhorn",
+   "niche": 18,
+   "aliases": [
+    "Cervino",
+    "Mont Cervin"
+   ]
+  },
+  {
+   "name": "Aconcagua",
+   "niche": 23,
+   "aliases": [
+    "Cerro Aconcagua"
+   ]
+  },
+  {
+   "name": "Kangchenjunga",
+   "niche": 30,
+   "aliases": [
+    "Kanchenjunga"
+   ]
+  },
+  {
+   "name": "Mount Elbrus",
+   "niche": 30,
+   "aliases": [
+    "Elbrus"
+   ]
+  },
+  {
+   "name": "Annapurna",
+   "niche": 31,
+   "aliases": [
+    "Annapurna I"
+   ]
+  },
+  {
+   "name": "Mount Kenya",
+   "niche": 35,
+   "aliases": [
+    "Batian"
+   ]
+  },
+  {
+   "name": "Mount Rainier",
+   "niche": 37,
+   "aliases": [
+    "Rainier",
+    "Tahoma"
+   ]
+  },
+  {
+   "name": "Lhotse",
+   "niche": 38,
+   "aliases": []
+  },
+  {
+   "name": "Eiger",
+   "niche": 39,
+   "aliases": []
+  },
+  {
+   "name": "Mount Ararat",
+   "niche": 40,
+   "aliases": [
+    "Ararat",
+    "Ağrı Dağı",
+    "Masis"
+   ]
+  },
+  {
+   "name": "Mount Whitney",
+   "niche": 40,
+   "aliases": [
+    "Whitney"
+   ]
+  },
+  {
+   "name": "Mauna Kea",
+   "niche": 42,
+   "aliases": []
+  },
+  {
+   "name": "Nanga Parbat",
+   "niche": 43,
+   "aliases": [
+    "Diamer"
+   ]
+  },
+  {
+   "name": "Makalu",
+   "niche": 45,
+   "aliases": []
+  },
+  {
+   "name": "Cotopaxi",
+   "niche": 45,
+   "aliases": []
+  },
+  {
+   "name": "Pikes Peak",
+   "niche": 45,
+   "aliases": []
+  },
+  {
+   "name": "Monte Rosa",
+   "niche": 46,
+   "aliases": [
+    "Dufourspitze"
+   ]
+  },
+  {
+   "name": "Mauna Loa",
+   "niche": 46,
+   "aliases": []
+  },
+  {
+   "name": "Jungfrau",
+   "niche": 47,
+   "aliases": []
+  },
+  {
+   "name": "Chimborazo",
+   "niche": 48,
+   "aliases": [
+    "Volcán Chimborazo"
+   ]
+  },
+  {
+   "name": "Popocatépetl",
+   "niche": 49,
+   "aliases": [
+    "Popo"
+   ]
+  },
+  {
+   "name": "Mount Shasta",
+   "niche": 50,
+   "aliases": [
+    "Shasta"
+   ]
+  },
+  {
+   "name": "Cho Oyu",
+   "niche": 52,
+   "aliases": []
+  },
+  {
+   "name": "Manaslu",
+   "niche": 52,
+   "aliases": [
+    "Kutang"
+   ]
+  },
+  {
+   "name": "Dhaulagiri",
+   "niche": 52,
+   "aliases": [
+    "Dhaulagiri I"
+   ]
+  },
+  {
+   "name": "Mount Kailash",
+   "niche": 53,
+   "aliases": [
+    "Kailas",
+    "Gang Rinpoche",
+    "Kailasa"
+   ]
+  },
+  {
+   "name": "Mount Logan",
+   "niche": 55,
+   "aliases": [
+    "Logan"
+   ]
+  },
+  {
+   "name": "Vinson Massif",
+   "niche": 55,
+   "aliases": [
+    "Mount Vinson",
+    "Vinson"
+   ]
+  },
+  {
+   "name": "Puncak Jaya",
+   "niche": 55,
+   "aliases": [
+    "Carstensz Pyramid"
+   ]
+  },
+  {
+   "name": "Mount Kinabalu",
+   "niche": 56,
+   "aliases": [
+    "Kinabalu"
+   ]
+  },
+  {
+   "name": "Mount Damavand",
+   "niche": 57,
+   "aliases": [
+    "Damavand",
+    "Demavend"
+   ]
+  },
+  {
+   "name": "Pico de Orizaba",
+   "niche": 57,
+   "aliases": [
+    "Citlaltépetl",
+    "Orizaba"
+   ]
+  },
+  {
+   "name": "Nanda Devi",
+   "niche": 60,
+   "aliases": []
+  },
+  {
+   "name": "Ama Dablam",
+   "niche": 61,
+   "aliases": []
+  },
+  {
+   "name": "Mount Meru",
+   "niche": 61,
+   "aliases": [
+    "Meru"
+   ]
+  },
+  {
+   "name": "Mount Elbert",
+   "niche": 61,
+   "aliases": [
+    "Elbert"
+   ]
+  },
+  {
+   "name": "Machapuchare",
+   "niche": 62,
+   "aliases": [
+    "Machhapuchhre",
+    "Fishtail"
+   ]
+  },
+  {
+   "name": "Toubkal",
+   "niche": 62,
+   "aliases": [
+    "Jbel Toubkal",
+    "Mount Toubkal"
+   ]
+  },
+  {
+   "name": "Mount Kazbek",
+   "niche": 63,
+   "aliases": [
+    "Kazbek",
+    "Kazbegi",
+    "Mkinvartsveri"
+   ]
+  },
+  {
+   "name": "Broad Peak",
+   "niche": 64,
+   "aliases": [
+    "K3"
+   ]
+  },
+  {
+   "name": "Ojos del Salado",
+   "niche": 65,
+   "aliases": [
+    "Nevado Ojos del Salado"
+   ]
+  },
+  {
+   "name": "Huascarán",
+   "niche": 65,
+   "aliases": [
+    "Nevado Huascarán"
+   ]
+  },
+  {
+   "name": "Shishapangma",
+   "niche": 66,
+   "aliases": [
+    "Xixabangma",
+    "Gosainthan"
+   ]
+  },
+  {
+   "name": "Gasherbrum I",
+   "niche": 67,
+   "aliases": [
+    "Hidden Peak",
+    "K5"
+   ]
+  },
+  {
+   "name": "Jade Dragon Snow Mountain",
+   "niche": 67,
+   "aliases": [
+    "Yulong Xueshan",
+    "Yulong Snow Mountain"
+   ]
+  },
+  {
+   "name": "Iztaccíhuatl",
+   "niche": 68,
+   "aliases": [
+    "Ixtaccihuatl",
+    "Izta"
+   ]
+  },
+  {
+   "name": "Nuptse",
+   "niche": 68,
+   "aliases": []
+  },
+  {
+   "name": "Lenin Peak",
+   "niche": 68,
+   "aliases": [
+    "Pik Lenin",
+    "Ibn Sina Peak"
+   ]
+  },
+  {
+   "name": "Margherita Peak",
+   "niche": 68,
+   "aliases": [
+    "Mount Stanley",
+    "Mount Ngaliema"
+   ]
+  },
+  {
+   "name": "Island Peak",
+   "niche": 69,
+   "aliases": [
+    "Imja Tse"
+   ]
+  },
+  {
+   "name": "Ismoil Somoni Peak",
+   "niche": 70,
+   "aliases": [
+    "Communism Peak",
+    "Pik Kommunizma",
+    "Stalin Peak"
+   ]
+  },
+  {
+   "name": "Mount Aragats",
+   "niche": 70,
+   "aliases": [
+    "Aragats"
+   ]
+  },
+  {
+   "name": "Gasherbrum II",
+   "niche": 71,
+   "aliases": [
+    "K4"
+   ]
+  },
+  {
+   "name": "Gran Paradiso",
+   "niche": 72,
+   "aliases": [
+    "Grand Paradis"
+   ]
+  },
+  {
+   "name": "Trango Towers",
+   "niche": 73,
+   "aliases": [
+    "Great Trango Tower"
+   ]
+  },
+  {
+   "name": "Mera Peak",
+   "niche": 73,
+   "aliases": []
+  },
+  {
+   "name": "Khan Tengri",
+   "niche": 73,
+   "aliases": [
+    "Han Tengri"
+   ]
+  },
+  {
+   "name": "Siula Grande",
+   "niche": 73,
+   "aliases": []
+  },
+  {
+   "name": "Rakaposhi",
+   "niche": 74,
+   "aliases": []
+  },
+  {
+   "name": "Ras Dashen",
+   "niche": 74,
+   "aliases": [
+    "Ras Dejen"
+   ]
+  },
+  {
+   "name": "Illimani",
+   "niche": 74,
+   "aliases": [
+    "Nevado Illimani"
+   ]
+  },
+  {
+   "name": "Cayambe",
+   "niche": 76,
+   "aliases": [
+    "Volcán Cayambe"
+   ]
+  },
+  {
+   "name": "Minya Konka",
+   "niche": 77,
+   "aliases": [
+    "Mount Gongga",
+    "Gongga Shan"
+   ]
+  },
+  {
+   "name": "Huayna Potosí",
+   "niche": 77,
+   "aliases": []
+  },
+  {
+   "name": "Kamet",
+   "niche": 78,
+   "aliases": []
+  },
+  {
+   "name": "Namcha Barwa",
+   "niche": 78,
+   "aliases": [
+    "Namjagbarwa"
+   ]
+  },
+  {
+   "name": "Shivling",
+   "niche": 78,
+   "aliases": []
+  },
+  {
+   "name": "Jomolhari",
+   "niche": 79,
+   "aliases": [
+    "Chomolhari"
+   ]
+  },
+  {
+   "name": "Stok Kangri",
+   "niche": 79,
+   "aliases": []
+  },
+  {
+   "name": "Jengish Chokusu",
+   "niche": 79,
+   "aliases": [
+    "Pik Pobedy",
+    "Victory Peak",
+    "Tomur"
+   ]
+  },
+  {
+   "name": "Mount Wilhelm",
+   "niche": 79,
+   "aliases": []
+  },
+  {
+   "name": "Piz Bernina",
+   "niche": 79,
+   "aliases": [
+    "Bernina"
+   ]
+  },
+  {
+   "name": "Masherbrum",
+   "niche": 80,
+   "aliases": [
+    "K1"
+   ]
+  },
+  {
+   "name": "Gasherbrum IV",
+   "niche": 80,
+   "aliases": []
+  },
+  {
+   "name": "Lobuche East",
+   "niche": 80,
+   "aliases": [
+    "Lobuche Peak"
+   ]
+  },
+  {
+   "name": "Weisshorn",
+   "niche": 80,
+   "aliases": []
+  },
+  {
+   "name": "Sabalan",
+   "niche": 81,
+   "aliases": [
+    "Sabalan Kuh",
+    "Savalan"
+   ]
+  },
+  {
+   "name": "Gyachung Kang",
+   "niche": 82,
+   "aliases": []
+  },
+  {
+   "name": "Trisul",
+   "niche": 82,
+   "aliases": [
+    "Trishul"
+   ]
+  },
+  {
+   "name": "Kongur Tagh",
+   "niche": 82,
+   "aliases": [
+    "Kongur"
+   ]
+  },
+  {
+   "name": "Noshaq",
+   "niche": 82,
+   "aliases": [
+    "Noshak"
+   ]
+  },
+  {
+   "name": "Mount Ushba",
+   "niche": 82,
+   "aliases": [
+    "Ushba"
+   ]
+  },
+  {
+   "name": "Volcán Tajumulco",
+   "niche": 82,
+   "aliases": [
+    "Tajumulco"
+   ]
+  },
+  {
+   "name": "Muztagh Tower",
+   "niche": 84,
+   "aliases": []
+  },
+  {
+   "name": "Kawagarbo",
+   "niche": 84,
+   "aliases": [
+    "Kawagebo",
+    "Khawa Karpo"
+   ]
+  },
+  {
+   "name": "Belukha Mountain",
+   "niche": 84,
+   "aliases": [
+    "Belukha"
+   ]
+  },
+  {
+   "name": "Himalchuli",
+   "niche": 85,
+   "aliases": []
+  },
+  {
+   "name": "Mount Siguniang",
+   "niche": 85,
+   "aliases": [
+    "Siguniang",
+    "Four Girls Mountain"
+   ]
+  },
+  {
+   "name": "Grand Combin",
+   "niche": 85,
+   "aliases": []
+  },
+  {
+   "name": "Dykh-Tau",
+   "niche": 86,
+   "aliases": []
+  },
+  {
+   "name": "Cholatse",
+   "niche": 87,
+   "aliases": []
+  },
+  {
+   "name": "Alam-Kuh",
+   "niche": 88,
+   "aliases": [
+    "Alam Kooh"
+   ]
+  },
+  {
+   "name": "Kula Kangri",
+   "niche": 89,
+   "aliases": []
+  },
+  {
+   "name": "Changabang",
+   "niche": 89,
+   "aliases": []
+  },
+  {
+   "name": "Puncak Trikora",
+   "niche": 91,
+   "aliases": [
+    "Wilhelmina Peak"
+   ]
+  }
+ ]
+}

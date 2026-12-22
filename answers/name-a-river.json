@@ -1,0 +1,697 @@
+{
+ "prompt": "Name a river",
+ "model": "sonnet",
+ "complete_set": false,
+ "answers": [
+  {
+   "name": "Nile",
+   "niche": 4,
+   "aliases": [
+    "River Nile",
+    "Nile River"
+   ]
+  },
+  {
+   "name": "Amazon",
+   "niche": 7,
+   "aliases": [
+    "Amazon River",
+    "Amazonas"
+   ]
+  },
+  {
+   "name": "Mississippi",
+   "niche": 11,
+   "aliases": [
+    "Mississippi River"
+   ]
+  },
+  {
+   "name": "Thames",
+   "niche": 14,
+   "aliases": [
+    "River Thames"
+   ]
+  },
+  {
+   "name": "Yangtze",
+   "niche": 22,
+   "aliases": [
+    "Chang Jiang",
+    "Yangzi"
+   ]
+  },
+  {
+   "name": "Seine",
+   "niche": 22,
+   "aliases": [
+    "River Seine"
+   ]
+  },
+  {
+   "name": "Danube",
+   "niche": 23,
+   "aliases": [
+    "Donau",
+    "Dunav",
+    "Duna"
+   ]
+  },
+  {
+   "name": "Ganges",
+   "niche": 24,
+   "aliases": [
+    "Ganga"
+   ]
+  },
+  {
+   "name": "Rhine",
+   "niche": 25,
+   "aliases": [
+    "Rhein",
+    "Rhin",
+    "Rijn"
+   ]
+  },
+  {
+   "name": "Missouri",
+   "niche": 27,
+   "aliases": [
+    "Missouri River"
+   ]
+  },
+  {
+   "name": "Colorado",
+   "niche": 29,
+   "aliases": [
+    "Colorado River"
+   ]
+  },
+  {
+   "name": "Congo",
+   "niche": 29,
+   "aliases": [
+    "Zaire River",
+    "Congo River"
+   ]
+  },
+  {
+   "name": "Yellow River",
+   "niche": 33,
+   "aliases": [
+    "Huang He"
+   ]
+  },
+  {
+   "name": "Hudson",
+   "niche": 34,
+   "aliases": [
+    "Hudson River"
+   ]
+  },
+  {
+   "name": "Rio Grande",
+   "niche": 34,
+   "aliases": [
+    "Río Bravo"
+   ]
+  },
+  {
+   "name": "Volga",
+   "niche": 35,
+   "aliases": [
+    "Volga River"
+   ]
+  },
+  {
+   "name": "Ohio",
+   "niche": 37,
+   "aliases": [
+    "Ohio River"
+   ]
+  },
+  {
+   "name": "Indus",
+   "niche": 38,
+   "aliases": [
+    "Indus River"
+   ]
+  },
+  {
+   "name": "Severn",
+   "niche": 38,
+   "aliases": [
+    "River Severn"
+   ]
+  },
+  {
+   "name": "Tiber",
+   "niche": 39,
+   "aliases": [
+    "Tevere"
+   ]
+  },
+  {
+   "name": "Mekong",
+   "niche": 39,
+   "aliases": [
+    "Mekong River"
+   ]
+  },
+  {
+   "name": "Euphrates",
+   "niche": 39,
+   "aliases": [
+    "Firat"
+   ]
+  },
+  {
+   "name": "Tigris",
+   "niche": 41,
+   "aliases": [
+    "Dicle"
+   ]
+  },
+  {
+   "name": "Jordan",
+   "niche": 42,
+   "aliases": [
+    "Jordan River"
+   ]
+  },
+  {
+   "name": "Zambezi",
+   "niche": 42,
+   "aliases": [
+    "Zambesi"
+   ]
+  },
+  {
+   "name": "Niger",
+   "niche": 43,
+   "aliases": [
+    "Niger River"
+   ]
+  },
+  {
+   "name": "Loire",
+   "niche": 43,
+   "aliases": [
+    "Loire River"
+   ]
+  },
+  {
+   "name": "Columbia",
+   "niche": 44,
+   "aliases": [
+    "Columbia River"
+   ]
+  },
+  {
+   "name": "Mersey",
+   "niche": 44,
+   "aliases": [
+    "River Mersey"
+   ]
+  },
+  {
+   "name": "Rhône",
+   "niche": 45,
+   "aliases": [
+    "Rotten"
+   ]
+  },
+  {
+   "name": "Potomac",
+   "niche": 46,
+   "aliases": [
+    "Potomac River"
+   ]
+  },
+  {
+   "name": "Avon",
+   "niche": 46,
+   "aliases": [
+    "River Avon"
+   ]
+  },
+  {
+   "name": "Yukon",
+   "niche": 47,
+   "aliases": [
+    "Yukon River"
+   ]
+  },
+  {
+   "name": "Murray",
+   "niche": 47,
+   "aliases": [
+    "Murray River"
+   ]
+  },
+  {
+   "name": "St. Lawrence",
+   "niche": 48,
+   "aliases": [
+    "Saint Lawrence River",
+    "Saint-Laurent"
+   ]
+  },
+  {
+   "name": "Snake",
+   "niche": 50,
+   "aliases": [
+    "Snake River"
+   ]
+  },
+  {
+   "name": "Shannon",
+   "niche": 50,
+   "aliases": [
+    "River Shannon"
+   ]
+  },
+  {
+   "name": "Po",
+   "niche": 51,
+   "aliases": [
+    "River Po"
+   ]
+  },
+  {
+   "name": "Elbe",
+   "niche": 51,
+   "aliases": [
+    "Labe"
+   ]
+  },
+  {
+   "name": "Trent",
+   "niche": 52,
+   "aliases": [
+    "River Trent"
+   ]
+  },
+  {
+   "name": "Tennessee",
+   "niche": 52,
+   "aliases": [
+    "Tennessee River"
+   ]
+  },
+  {
+   "name": "Blue Nile",
+   "niche": 52,
+   "aliases": [
+    "Abay"
+   ]
+  },
+  {
+   "name": "Clyde",
+   "niche": 53,
+   "aliases": [
+    "River Clyde"
+   ]
+  },
+  {
+   "name": "Brahmaputra",
+   "niche": 54,
+   "aliases": [
+    "Yarlung Tsangpo",
+    "Jamuna"
+   ]
+  },
+  {
+   "name": "Arkansas",
+   "niche": 55,
+   "aliases": [
+    "Arkansas River"
+   ]
+  },
+  {
+   "name": "Limpopo",
+   "niche": 57,
+   "aliases": [
+    "Limpopo River"
+   ]
+  },
+  {
+   "name": "Dnieper",
+   "niche": 57,
+   "aliases": [
+    "Dnipro",
+    "Dnepr"
+   ]
+  },
+  {
+   "name": "Tyne",
+   "niche": 57,
+   "aliases": [
+    "River Tyne"
+   ]
+  },
+  {
+   "name": "Liffey",
+   "niche": 57,
+   "aliases": [
+    "River Liffey"
+   ]
+  },
+  {
+   "name": "Red River",
+   "niche": 57,
+   "aliases": []
+  },
+  {
+   "name": "Mackenzie",
+   "niche": 58,
+   "aliases": [
+    "Mackenzie River",
+    "Deh Cho"
+   ]
+  },
+  {
+   "name": "Lena",
+   "niche": 59,
+   "aliases": [
+    "Lena River"
+   ]
+  },
+  {
+   "name": "Vistula",
+   "niche": 59,
+   "aliases": [
+    "Wisła"
+   ]
+  },
+  {
+   "name": "Paraná",
+   "niche": 60,
+   "aliases": [
+    "Parana River"
+   ]
+  },
+  {
+   "name": "Tagus",
+   "niche": 60,
+   "aliases": [
+    "Tajo",
+    "Tejo"
+   ]
+  },
+  {
+   "name": "Orange River",
+   "niche": 60,
+   "aliases": [
+    "Gariep"
+   ]
+  },
+  {
+   "name": "Amur",
+   "niche": 61,
+   "aliases": [
+    "Heilong Jiang"
+   ]
+  },
+  {
+   "name": "Irrawaddy",
+   "niche": 61,
+   "aliases": [
+    "Ayeyarwady"
+   ]
+  },
+  {
+   "name": "Darling",
+   "niche": 61,
+   "aliases": [
+    "Darling River",
+    "Baaka"
+   ]
+  },
+  {
+   "name": "Ob",
+   "niche": 62,
+   "aliases": [
+    "Obi"
+   ]
+  },
+  {
+   "name": "Wye",
+   "niche": 62,
+   "aliases": [
+    "River Wye"
+   ]
+  },
+  {
+   "name": "Don",
+   "niche": 62,
+   "aliases": [
+    "River Don"
+   ]
+  },
+  {
+   "name": "Yenisei",
+   "niche": 63,
+   "aliases": [
+    "Yenisey"
+   ]
+  },
+  {
+   "name": "Oder",
+   "niche": 66,
+   "aliases": [
+    "Odra"
+   ]
+  },
+  {
+   "name": "Pearl River",
+   "niche": 66,
+   "aliases": [
+    "Zhu Jiang"
+   ]
+  },
+  {
+   "name": "Volta",
+   "niche": 67,
+   "aliases": [
+    "Volta River"
+   ]
+  },
+  {
+   "name": "Platte",
+   "niche": 67,
+   "aliases": [
+    "Platte River"
+   ]
+  },
+  {
+   "name": "Yamuna",
+   "niche": 67,
+   "aliases": [
+    "Jumna"
+   ]
+  },
+  {
+   "name": "Ural",
+   "niche": 68,
+   "aliases": [
+    "Ural River"
+   ]
+  },
+  {
+   "name": "Senegal",
+   "niche": 68,
+   "aliases": [
+    "Senegal River"
+   ]
+  },
+  {
+   "name": "Rio Negro",
+   "niche": 68,
+   "aliases": [
+    "Negro River"
+   ]
+  },
+  {
+   "name": "Okavango",
+   "niche": 68,
+   "aliases": [
+    "Kavango",
+    "Cubango"
+   ]
+  },
+  {
+   "name": "Salween",
+   "niche": 72,
+   "aliases": [
+    "Nu River",
+    "Thanlwin"
+   ]
+  },
+  {
+   "name": "Magdalena",
+   "niche": 72,
+   "aliases": [
+    "Magdalena River"
+   ]
+  },
+  {
+   "name": "Madeira",
+   "niche": 73,
+   "aliases": [
+    "Madeira River"
+   ]
+  },
+  {
+   "name": "Uruguay",
+   "niche": 73,
+   "aliases": [
+    "Uruguay River"
+   ]
+  },
+  {
+   "name": "Amu Darya",
+   "niche": 73,
+   "aliases": [
+    "Oxus"
+   ]
+  },
+  {
+   "name": "Godavari",
+   "niche": 74,
+   "aliases": []
+  },
+  {
+   "name": "Krishna",
+   "niche": 74,
+   "aliases": [
+    "Krishna River"
+   ]
+  },
+  {
+   "name": "Narmada",
+   "niche": 75,
+   "aliases": [
+    "Nerbudda"
+   ]
+  },
+  {
+   "name": "Syr Darya",
+   "niche": 76,
+   "aliases": [
+    "Jaxartes"
+   ]
+  },
+  {
+   "name": "Xingu",
+   "niche": 78,
+   "aliases": [
+    "Xingu River"
+   ]
+  },
+  {
+   "name": "Irtysh",
+   "niche": 79,
+   "aliases": []
+  },
+  {
+   "name": "Tocantins",
+   "niche": 80,
+   "aliases": []
+  },
+  {
+   "name": "Kolyma",
+   "niche": 81,
+   "aliases": []
+  },
+  {
+   "name": "Helmand",
+   "niche": 82,
+   "aliases": []
+  },
+  {
+   "name": "Ubangi",
+   "niche": 83,
+   "aliases": [
+    "Oubangui"
+   ]
+  },
+  {
+   "name": "Kasai",
+   "niche": 83,
+   "aliases": [
+    "Kasai River"
+   ]
+  },
+  {
+   "name": "Angara",
+   "niche": 83,
+   "aliases": []
+  },
+  {
+   "name": "Ucayali",
+   "niche": 84,
+   "aliases": []
+  },
+  {
+   "name": "Essequibo",
+   "niche": 85,
+   "aliases": []
+  },
+  {
+   "name": "Pechora",
+   "niche": 86,
+   "aliases": []
+  },
+  {
+   "name": "Sepik",
+   "niche": 87,
+   "aliases": []
+  },
+  {
+   "name": "Rufiji",
+   "niche": 88,
+   "aliases": []
+  },
+  {
+   "name": "Fly",
+   "niche": 89,
+   "aliases": [
+    "Fly River"
+   ]
+  },
+  {
+   "name": "Purus",
+   "niche": 89,
+   "aliases": []
+  },
+  {
+   "name": "Ogooué",
+   "niche": 90,
+   "aliases": [
+    "Ogowe"
+   ]
+  },
+  {
+   "name": "Vjosa",
+   "niche": 91,
+   "aliases": [
+    "Aoös",
+    "Vjosë"
+   ]
+  },
+  {
+   "name": "Indigirka",
+   "niche": 92,
+   "aliases": []
+  },
+  {
+   "name": "Kizil River",
+   "niche": 93,
+   "aliases": [
+    "Kızılırmak",
+    "Halys"
+   ]
+  }
+ ]
+}

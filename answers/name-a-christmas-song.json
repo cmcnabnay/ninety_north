@@ -1,0 +1,584 @@
+{
+ "prompt": "Name a Christmas song",
+ "model": "deepseek-v4.1-flash-free",
+ "complete_set": false,
+ "answers": [
+  {
+   "name": "All I Want for Christmas Is You",
+   "niche": 1,
+   "aliases": []
+  },
+  {
+   "name": "Last Christmas",
+   "niche": 2,
+   "aliases": []
+  },
+  {
+   "name": "Jingle Bells",
+   "niche": 3,
+   "aliases": [
+    "The One Horse Open Sleigh"
+   ]
+  },
+  {
+   "name": "White Christmas",
+   "niche": 4,
+   "aliases": []
+  },
+  {
+   "name": "Silent Night",
+   "niche": 5,
+   "aliases": [
+    "Stille Nacht"
+   ]
+  },
+  {
+   "name": "Rudolph the Red-Nosed Reindeer",
+   "niche": 6,
+   "aliases": []
+  },
+  {
+   "name": "Rockin' Around the Christmas Tree",
+   "niche": 7,
+   "aliases": [
+    "Rocking Around the Christmas Tree"
+   ]
+  },
+  {
+   "name": "Santa Claus Is Comin' to Town",
+   "niche": 8,
+   "aliases": [
+    "Santa Claus Is Coming to Town"
+   ]
+  },
+  {
+   "name": "The Christmas Song (Chestnuts Roasting on an Open Fire)",
+   "niche": 9,
+   "aliases": [
+    "The Christmas Song",
+    "Chestnuts Roasting on an Open Fire"
+   ]
+  },
+  {
+   "name": "Feliz Navidad",
+   "niche": 10,
+   "aliases": []
+  },
+  {
+   "name": "Winter Wonderland",
+   "niche": 11,
+   "aliases": []
+  },
+  {
+   "name": "Let It Snow! Let It Snow! Let It Snow!",
+   "niche": 12,
+   "aliases": [
+    "Let It Snow"
+   ]
+  },
+  {
+   "name": "It's Beginning to Look a Lot Like Christmas",
+   "niche": 13,
+   "aliases": []
+  },
+  {
+   "name": "Jingle Bell Rock",
+   "niche": 14,
+   "aliases": []
+  },
+  {
+   "name": "O Holy Night",
+   "niche": 15,
+   "aliases": [
+    "Oh Holy Night",
+    "Cantique de Noel"
+   ]
+  },
+  {
+   "name": "Joy to the World",
+   "niche": 16,
+   "aliases": []
+  },
+  {
+   "name": "Frosty the Snowman",
+   "niche": 17,
+   "aliases": []
+  },
+  {
+   "name": "Have Yourself a Merry Little Christmas",
+   "niche": 18,
+   "aliases": []
+  },
+  {
+   "name": "I'll Be Home for Christmas",
+   "niche": 19,
+   "aliases": []
+  },
+  {
+   "name": "It's the Most Wonderful Time of the Year",
+   "niche": 20,
+   "aliases": [
+    "The Most Wonderful Time of the Year"
+   ]
+  },
+  {
+   "name": "Sleigh Ride",
+   "niche": 21,
+   "aliases": []
+  },
+  {
+   "name": "Deck the Halls",
+   "niche": 22,
+   "aliases": [
+    "Deck the Hall"
+   ]
+  },
+  {
+   "name": "We Wish You a Merry Christmas",
+   "niche": 23,
+   "aliases": []
+  },
+  {
+   "name": "Blue Christmas",
+   "niche": 24,
+   "aliases": []
+  },
+  {
+   "name": "The Little Drummer Boy",
+   "niche": 25,
+   "aliases": [
+    "Carol of the Drum"
+   ]
+  },
+  {
+   "name": "Santa Baby",
+   "niche": 26,
+   "aliases": []
+  },
+  {
+   "name": "Here Comes Santa Claus (Right Down Santa Claus Lane)",
+   "niche": 27,
+   "aliases": [
+    "Here Comes Santa Claus"
+   ]
+  },
+  {
+   "name": "Carol of the Bells",
+   "niche": 28,
+   "aliases": [
+    "Ukrainian Bell Carol",
+    "Ring Christmas Bells"
+   ]
+  },
+  {
+   "name": "Do They Know It's Christmas?",
+   "niche": 29,
+   "aliases": [
+    "Feed the World"
+   ]
+  },
+  {
+   "name": "Wonderful Christmastime",
+   "niche": 30,
+   "aliases": []
+  },
+  {
+   "name": "Happy Xmas (War Is Over)",
+   "niche": 31,
+   "aliases": [
+    "Happy Christmas (War Is Over)",
+    "War Is Over"
+   ]
+  },
+  {
+   "name": "Christmas (Baby Please Come Home)",
+   "niche": 32,
+   "aliases": []
+  },
+  {
+   "name": "Please Come Home for Christmas",
+   "niche": 33,
+   "aliases": []
+  },
+  {
+   "name": "Mary, Did You Know?",
+   "niche": 34,
+   "aliases": []
+  },
+  {
+   "name": "O Come, All Ye Faithful",
+   "niche": 35,
+   "aliases": [
+    "Adeste Fideles",
+    "Oh Come All Ye Faithful"
+   ]
+  },
+  {
+   "name": "Angels We Have Heard on High",
+   "niche": 36,
+   "aliases": [
+    "Les Anges dans nos Campagnes"
+   ]
+  },
+  {
+   "name": "Hark! The Herald Angels Sing",
+   "niche": 37,
+   "aliases": []
+  },
+  {
+   "name": "Silver Bells",
+   "niche": 38,
+   "aliases": []
+  },
+  {
+   "name": "Away in a Manger",
+   "niche": 39,
+   "aliases": []
+  },
+  {
+   "name": "O Little Town of Bethlehem",
+   "niche": 40,
+   "aliases": []
+  },
+  {
+   "name": "The First Noel",
+   "niche": 41,
+   "aliases": []
+  },
+  {
+   "name": "God Rest Ye Merry, Gentlemen",
+   "niche": 42,
+   "aliases": []
+  },
+  {
+   "name": "The Twelve Days of Christmas",
+   "niche": 43,
+   "aliases": []
+  },
+  {
+   "name": "O Christmas Tree",
+   "niche": 44,
+   "aliases": [
+    "O Tannenbaum",
+    "Oh Christmas Tree"
+   ]
+  },
+  {
+   "name": "We Three Kings of Orient Are",
+   "niche": 45,
+   "aliases": [
+    "We Three Kings"
+   ]
+  },
+  {
+   "name": "A Holly Jolly Christmas",
+   "niche": 46,
+   "aliases": []
+  },
+  {
+   "name": "It Came Upon the Midnight Clear",
+   "niche": 47,
+   "aliases": [
+    "It Came Upon a Midnight Clear"
+   ]
+  },
+  {
+   "name": "O Come, O Come, Emmanuel",
+   "niche": 48,
+   "aliases": [
+    "Veni Emmanuel"
+   ]
+  },
+  {
+   "name": "Go Tell It on the Mountain",
+   "niche": 49,
+   "aliases": []
+  },
+  {
+   "name": "Baby, It's Cold Outside",
+   "niche": 50,
+   "aliases": []
+  },
+  {
+   "name": "I Saw Mommy Kissing Santa Claus",
+   "niche": 51,
+   "aliases": []
+  },
+  {
+   "name": "Grandma Got Run Over by a Reindeer",
+   "niche": 52,
+   "aliases": []
+  },
+  {
+   "name": "Run Rudolph Run",
+   "niche": 53,
+   "aliases": []
+  },
+  {
+   "name": "Little Saint Nick",
+   "niche": 54,
+   "aliases": []
+  },
+  {
+   "name": "Merry Christmas Darling",
+   "niche": 55,
+   "aliases": []
+  },
+  {
+   "name": "This Christmas",
+   "niche": 56,
+   "aliases": []
+  },
+  {
+   "name": "Grown-Up Christmas List",
+   "niche": 57,
+   "aliases": [
+    "My Grown Up Christmas List"
+   ]
+  },
+  {
+   "name": "What Child Is This?",
+   "niche": 58,
+   "aliases": []
+  },
+  {
+   "name": "We Need a Little Christmas",
+   "niche": 59,
+   "aliases": []
+  },
+  {
+   "name": "Mary's Boy Child",
+   "niche": 60,
+   "aliases": []
+  },
+  {
+   "name": "The Christmas Waltz",
+   "niche": 61,
+   "aliases": []
+  },
+  {
+   "name": "Marshmallow World",
+   "niche": 62,
+   "aliases": []
+  },
+  {
+   "name": "All I Want for Christmas Is My Two Front Teeth",
+   "niche": 63,
+   "aliases": []
+  },
+  {
+   "name": "The Chipmunk Song (Christmas Don't Be Late)",
+   "niche": 64,
+   "aliases": [
+    "The Chipmunk Song",
+    "Christmas Don't Be Late"
+   ]
+  },
+  {
+   "name": "Do You Hear What I Hear?",
+   "niche": 65,
+   "aliases": []
+  },
+  {
+   "name": "I Want a Hippopotamus for Christmas",
+   "niche": 66,
+   "aliases": []
+  },
+  {
+   "name": "Dominick the Donkey",
+   "niche": 67,
+   "aliases": [
+    "Dominick the Donkey (The Italian Christmas Donkey)"
+   ]
+  },
+  {
+   "name": "Nuttin' for Christmas",
+   "niche": 68,
+   "aliases": [
+    "Nothing for Christmas"
+   ]
+  },
+  {
+   "name": "(There's No Place Like) Home for the Holidays",
+   "niche": 69,
+   "aliases": [
+    "Home for the Holidays"
+   ]
+  },
+  {
+   "name": "Fairytale of New York",
+   "niche": 70,
+   "aliases": []
+  },
+  {
+   "name": "Driving Home for Christmas",
+   "niche": 71,
+   "aliases": []
+  },
+  {
+   "name": "Merry Xmas Everybody",
+   "niche": 72,
+   "aliases": [
+    "Merry Christmas Everybody"
+   ]
+  },
+  {
+   "name": "I Wish It Could Be Christmas Everyday",
+   "niche": 73,
+   "aliases": []
+  },
+  {
+   "name": "Step into Christmas",
+   "niche": 74,
+   "aliases": []
+  },
+  {
+   "name": "Christmas Wrapping",
+   "niche": 75,
+   "aliases": []
+  },
+  {
+   "name": "Christmas Time Is Here",
+   "niche": 76,
+   "aliases": []
+  },
+  {
+   "name": "In the Bleak Midwinter",
+   "niche": 77,
+   "aliases": []
+  },
+  {
+   "name": "The Holly and the Ivy",
+   "niche": 78,
+   "aliases": []
+  },
+  {
+   "name": "I Saw Three Ships",
+   "niche": 79,
+   "aliases": []
+  },
+  {
+   "name": "Ding Dong Merrily on High",
+   "niche": 80,
+   "aliases": []
+  },
+  {
+   "name": "The Coventry Carol",
+   "niche": 81,
+   "aliases": []
+  },
+  {
+   "name": "Here We Come A-Wassailing",
+   "niche": 82,
+   "aliases": [
+    "Here We Come A-Caroling"
+   ]
+  },
+  {
+   "name": "I Wonder as I Wander",
+   "niche": 83,
+   "aliases": []
+  },
+  {
+   "name": "Lo, How a Rose E'er Blooming",
+   "niche": 84,
+   "aliases": [
+    "Es Ist ein Ros Entsprungen"
+   ]
+  },
+  {
+   "name": "Gabriel's Message",
+   "niche": 85,
+   "aliases": [
+    "The Angel Gabriel from Heaven Came"
+   ]
+  },
+  {
+   "name": "Bring a Torch, Jeanette, Isabella",
+   "niche": 86,
+   "aliases": [
+    "Un Flambeau, Jeannette, Isabelle"
+   ]
+  },
+  {
+   "name": "Huron Carol",
+   "niche": 87,
+   "aliases": [
+    "'Twas in the Moon of Wintertime"
+   ]
+  },
+  {
+   "name": "Il Est Né, Le Divin Enfant",
+   "niche": 88,
+   "aliases": [
+    "He Is Born, the Holy Child"
+   ]
+  },
+  {
+   "name": "Ríu Ríu Chíu",
+   "niche": 89,
+   "aliases": []
+  },
+  {
+   "name": "See Amid the Winter's Snow",
+   "niche": 90,
+   "aliases": [
+    "See Amid the Winter Snow"
+   ]
+  },
+  {
+   "name": "The Friendly Beasts",
+   "niche": 91,
+   "aliases": []
+  },
+  {
+   "name": "The Sussex Carol",
+   "niche": 92,
+   "aliases": [
+    "On Christmas Night All Christians Sing"
+   ]
+  },
+  {
+   "name": "The Boar's Head Carol",
+   "niche": 93,
+   "aliases": []
+  },
+  {
+   "name": "Past Three O'Clock",
+   "niche": 94,
+   "aliases": []
+  },
+  {
+   "name": "The Cherry-Tree Carol",
+   "niche": 95,
+   "aliases": []
+  },
+  {
+   "name": "Down in Yon Forest",
+   "niche": 96,
+   "aliases": []
+  },
+  {
+   "name": "The Sans Day Carol",
+   "niche": 97,
+   "aliases": [
+    "Now the Holly Bears a Berry"
+   ]
+  },
+  {
+   "name": "Nova! Nova!",
+   "niche": 98,
+   "aliases": []
+  },
+  {
+   "name": "The Seven Joys of Mary",
+   "niche": 99,
+   "aliases": []
+  },
+  {
+   "name": "The Carnal and the Crane",
+   "niche": 100,
+   "aliases": []
+  }
+ ]
+}

@@ -1,0 +1,391 @@
+{
+ "prompt": "Name a country in Africa",
+ "model": "sonnet",
+ "complete_set": true,
+ "answers": [
+  {
+   "name": "Egypt",
+   "niche": 3,
+   "aliases": [
+    "Arab Republic of Egypt",
+    "Misr"
+   ]
+  },
+  {
+   "name": "South Africa",
+   "niche": 6,
+   "aliases": [
+    "RSA",
+    "Republic of South Africa",
+    "SA"
+   ]
+  },
+  {
+   "name": "Nigeria",
+   "niche": 10,
+   "aliases": [
+    "Federal Republic of Nigeria"
+   ]
+  },
+  {
+   "name": "Kenya",
+   "niche": 14,
+   "aliases": [
+    "Republic of Kenya"
+   ]
+  },
+  {
+   "name": "Morocco",
+   "niche": 18,
+   "aliases": [
+    "Kingdom of Morocco",
+    "Maroc"
+   ]
+  },
+  {
+   "name": "Ethiopia",
+   "niche": 22,
+   "aliases": [
+    "Abyssinia"
+   ]
+  },
+  {
+   "name": "Ghana",
+   "niche": 24,
+   "aliases": [
+    "Republic of Ghana"
+   ]
+  },
+  {
+   "name": "Madagascar",
+   "niche": 27,
+   "aliases": [
+    "Malagasy Republic"
+   ]
+  },
+  {
+   "name": "Algeria",
+   "niche": 27,
+   "aliases": [
+    "Algerie"
+   ]
+  },
+  {
+   "name": "Libya",
+   "niche": 31,
+   "aliases": [
+    "State of Libya"
+   ]
+  },
+  {
+   "name": "Sudan",
+   "niche": 32,
+   "aliases": [
+    "Republic of the Sudan"
+   ]
+  },
+  {
+   "name": "Somalia",
+   "niche": 32,
+   "aliases": [
+    "Federal Republic of Somalia"
+   ]
+  },
+  {
+   "name": "Tanzania",
+   "niche": 34,
+   "aliases": [
+    "United Republic of Tanzania"
+   ]
+  },
+  {
+   "name": "Uganda",
+   "niche": 35,
+   "aliases": [
+    "Republic of Uganda"
+   ]
+  },
+  {
+   "name": "Democratic Republic of the Congo",
+   "niche": 35,
+   "aliases": [
+    "DRC",
+    "DR Congo",
+    "Congo-Kinshasa",
+    "Zaire",
+    "DROC"
+   ]
+  },
+  {
+   "name": "Tunisia",
+   "niche": 37,
+   "aliases": [
+    "Tunisie"
+   ]
+  },
+  {
+   "name": "Zimbabwe",
+   "niche": 37,
+   "aliases": [
+    "Rhodesia"
+   ]
+  },
+  {
+   "name": "Chad",
+   "niche": 38,
+   "aliases": [
+    "Tchad"
+   ]
+  },
+  {
+   "name": "Cameroon",
+   "niche": 41,
+   "aliases": [
+    "Cameroun"
+   ]
+  },
+  {
+   "name": "Rwanda",
+   "niche": 41,
+   "aliases": [
+    "Republic of Rwanda"
+   ]
+  },
+  {
+   "name": "Senegal",
+   "niche": 42,
+   "aliases": []
+  },
+  {
+   "name": "Angola",
+   "niche": 43,
+   "aliases": [
+    "Republic of Angola"
+   ]
+  },
+  {
+   "name": "Mali",
+   "niche": 43,
+   "aliases": [
+    "Republic of Mali"
+   ]
+  },
+  {
+   "name": "Niger",
+   "niche": 46,
+   "aliases": [
+    "Republic of the Niger"
+   ]
+  },
+  {
+   "name": "Namibia",
+   "niche": 46,
+   "aliases": [
+    "South West Africa"
+   ]
+  },
+  {
+   "name": "Ivory Coast",
+   "niche": 46,
+   "aliases": [
+    "Côte d'Ivoire"
+   ]
+  },
+  {
+   "name": "Zambia",
+   "niche": 47,
+   "aliases": [
+    "Northern Rhodesia"
+   ]
+  },
+  {
+   "name": "Botswana",
+   "niche": 48,
+   "aliases": [
+    "Bechuanaland"
+   ]
+  },
+  {
+   "name": "Mozambique",
+   "niche": 49,
+   "aliases": [
+    "Moçambique"
+   ]
+  },
+  {
+   "name": "Republic of the Congo",
+   "niche": 50,
+   "aliases": [
+    "Congo-Brazzaville",
+    "Congo Republic"
+   ]
+  },
+  {
+   "name": "Liberia",
+   "niche": 52,
+   "aliases": [
+    "Republic of Liberia"
+   ]
+  },
+  {
+   "name": "Sierra Leone",
+   "niche": 55,
+   "aliases": [
+    "Salone"
+   ]
+  },
+  {
+   "name": "South Sudan",
+   "niche": 55,
+   "aliases": [
+    "Republic of South Sudan"
+   ]
+  },
+  {
+   "name": "Malawi",
+   "niche": 59,
+   "aliases": [
+    "Nyasaland"
+   ]
+  },
+  {
+   "name": "Burkina Faso",
+   "niche": 59,
+   "aliases": [
+    "Burkina",
+    "Upper Volta"
+   ]
+  },
+  {
+   "name": "Gabon",
+   "niche": 61,
+   "aliases": [
+    "Gabonese Republic"
+   ]
+  },
+  {
+   "name": "Guinea",
+   "niche": 61,
+   "aliases": [
+    "Guinea-Conakry"
+   ]
+  },
+  {
+   "name": "Mauritania",
+   "niche": 63,
+   "aliases": [
+    "Mauritanie"
+   ]
+  },
+  {
+   "name": "Eritrea",
+   "niche": 65,
+   "aliases": [
+    "State of Eritrea"
+   ]
+  },
+  {
+   "name": "Togo",
+   "niche": 65,
+   "aliases": [
+    "Togolese Republic"
+   ]
+  },
+  {
+   "name": "Benin",
+   "niche": 66,
+   "aliases": [
+    "Dahomey"
+   ]
+  },
+  {
+   "name": "Mauritius",
+   "niche": 67,
+   "aliases": [
+    "Maurice"
+   ]
+  },
+  {
+   "name": "Gambia",
+   "niche": 67,
+   "aliases": []
+  },
+  {
+   "name": "Seychelles",
+   "niche": 68,
+   "aliases": []
+  },
+  {
+   "name": "Central African Republic",
+   "niche": 68,
+   "aliases": [
+    "CAR"
+   ]
+  },
+  {
+   "name": "Burundi",
+   "niche": 69,
+   "aliases": [
+    "Republic of Burundi"
+   ]
+  },
+  {
+   "name": "Djibouti",
+   "niche": 72,
+   "aliases": [
+    "Republic of Djibouti"
+   ]
+  },
+  {
+   "name": "Lesotho",
+   "niche": 72,
+   "aliases": [
+    "Basutoland"
+   ]
+  },
+  {
+   "name": "Eswatini",
+   "niche": 72,
+   "aliases": [
+    "Swaziland",
+    "Kingdom of Eswatini"
+   ]
+  },
+  {
+   "name": "Equatorial Guinea",
+   "niche": 74,
+   "aliases": [
+    "Guinea Ecuatorial"
+   ]
+  },
+  {
+   "name": "Cape Verde",
+   "niche": 76,
+   "aliases": [
+    "Cabo Verde"
+   ]
+  },
+  {
+   "name": "Guinea-Bissau",
+   "niche": 76,
+   "aliases": [
+    "Portuguese Guinea"
+   ]
+  },
+  {
+   "name": "Comoros",
+   "niche": 84,
+   "aliases": [
+    "Comoro Islands"
+   ]
+  },
+  {
+   "name": "São Tomé and Príncipe",
+   "niche": 86,
+   "aliases": [
+    "Sao Tome",
+    "STP"
+   ]
+  }
+ ]
+}

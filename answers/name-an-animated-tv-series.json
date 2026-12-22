@@ -1,0 +1,584 @@
+{
+ "prompt": "Name an animated TV series",
+ "model": "sonnet",
+ "complete_set": false,
+ "answers": [
+  {
+   "name": "The Simpsons",
+   "niche": 2,
+   "aliases": []
+  },
+  {
+   "name": "SpongeBob SquarePants",
+   "niche": 8,
+   "aliases": [
+    "SpongeBob"
+   ]
+  },
+  {
+   "name": "Family Guy",
+   "niche": 11,
+   "aliases": []
+  },
+  {
+   "name": "South Park",
+   "niche": 13,
+   "aliases": []
+  },
+  {
+   "name": "Rick and Morty",
+   "niche": 17,
+   "aliases": []
+  },
+  {
+   "name": "Avatar: The Last Airbender",
+   "niche": 19,
+   "aliases": [
+    "Avatar",
+    "ATLA",
+    "The Legend of Aang"
+   ]
+  },
+  {
+   "name": "Tom and Jerry",
+   "niche": 20,
+   "aliases": [
+    "The Tom and Jerry Show"
+   ]
+  },
+  {
+   "name": "Scooby-Doo, Where Are You!",
+   "niche": 22,
+   "aliases": [
+    "Scooby-Doo"
+   ]
+  },
+  {
+   "name": "Futurama",
+   "niche": 23,
+   "aliases": []
+  },
+  {
+   "name": "Adventure Time",
+   "niche": 23,
+   "aliases": [
+    "Adventure Time with Finn and Jake"
+   ]
+  },
+  {
+   "name": "Pokémon",
+   "niche": 24,
+   "aliases": [
+    "Pocket Monsters"
+   ]
+  },
+  {
+   "name": "Naruto",
+   "niche": 24,
+   "aliases": []
+  },
+  {
+   "name": "Looney Tunes",
+   "niche": 26,
+   "aliases": [
+    "The Looney Tunes Show"
+   ]
+  },
+  {
+   "name": "Bob's Burgers",
+   "niche": 27,
+   "aliases": []
+  },
+  {
+   "name": "Gravity Falls",
+   "niche": 28,
+   "aliases": []
+  },
+  {
+   "name": "Dragon Ball Z",
+   "niche": 28,
+   "aliases": [
+    "DBZ"
+   ]
+  },
+  {
+   "name": "American Dad!",
+   "niche": 29,
+   "aliases": []
+  },
+  {
+   "name": "BoJack Horseman",
+   "niche": 30,
+   "aliases": [
+    "Bojack"
+   ]
+  },
+  {
+   "name": "The Flintstones",
+   "niche": 30,
+   "aliases": []
+  },
+  {
+   "name": "Phineas and Ferb",
+   "niche": 30,
+   "aliases": []
+  },
+  {
+   "name": "King of the Hill",
+   "niche": 33,
+   "aliases": [
+    "KOTH"
+   ]
+  },
+  {
+   "name": "Rugrats",
+   "niche": 33,
+   "aliases": []
+  },
+  {
+   "name": "The Fairly OddParents",
+   "niche": 34,
+   "aliases": []
+  },
+  {
+   "name": "Peppa Pig",
+   "niche": 34,
+   "aliases": []
+  },
+  {
+   "name": "Bluey",
+   "niche": 35,
+   "aliases": []
+  },
+  {
+   "name": "Teen Titans",
+   "niche": 36,
+   "aliases": []
+  },
+  {
+   "name": "Attack on Titan",
+   "niche": 36,
+   "aliases": [
+    "Shingeki no Kyojin",
+    "AOT"
+   ]
+  },
+  {
+   "name": "The Powerpuff Girls",
+   "niche": 36,
+   "aliases": [
+    "PPG"
+   ]
+  },
+  {
+   "name": "Arcane",
+   "niche": 37,
+   "aliases": [
+    "Arcane: League of Legends"
+   ]
+  },
+  {
+   "name": "Steven Universe",
+   "niche": 37,
+   "aliases": []
+  },
+  {
+   "name": "Arthur",
+   "niche": 40,
+   "aliases": []
+  },
+  {
+   "name": "Dexter's Laboratory",
+   "niche": 40,
+   "aliases": [
+    "Dexter's Lab"
+   ]
+  },
+  {
+   "name": "Invincible",
+   "niche": 42,
+   "aliases": []
+  },
+  {
+   "name": "Regular Show",
+   "niche": 42,
+   "aliases": []
+  },
+  {
+   "name": "The Amazing World of Gumball",
+   "niche": 42,
+   "aliases": [
+    "Gumball"
+   ]
+  },
+  {
+   "name": "Archer",
+   "niche": 43,
+   "aliases": []
+  },
+  {
+   "name": "Death Note",
+   "niche": 43,
+   "aliases": []
+  },
+  {
+   "name": "Hey Arnold!",
+   "niche": 46,
+   "aliases": []
+  },
+  {
+   "name": "DuckTales",
+   "niche": 46,
+   "aliases": []
+  },
+  {
+   "name": "Courage the Cowardly Dog",
+   "niche": 47,
+   "aliases": []
+  },
+  {
+   "name": "Ed, Edd n Eddy",
+   "niche": 47,
+   "aliases": [
+    "Ed Edd and Eddy"
+   ]
+  },
+  {
+   "name": "Kim Possible",
+   "niche": 48,
+   "aliases": []
+  },
+  {
+   "name": "Animaniacs",
+   "niche": 49,
+   "aliases": []
+  },
+  {
+   "name": "Danny Phantom",
+   "niche": 50,
+   "aliases": []
+  },
+  {
+   "name": "Beavis and Butt-Head",
+   "niche": 50,
+   "aliases": []
+  },
+  {
+   "name": "Hazbin Hotel",
+   "niche": 50,
+   "aliases": []
+  },
+  {
+   "name": "Samurai Jack",
+   "niche": 51,
+   "aliases": []
+  },
+  {
+   "name": "Johnny Bravo",
+   "niche": 52,
+   "aliases": []
+  },
+  {
+   "name": "Fullmetal Alchemist: Brotherhood",
+   "niche": 52,
+   "aliases": [
+    "FMAB",
+    "Fullmetal Alchemist"
+   ]
+  },
+  {
+   "name": "The Ren & Stimpy Show",
+   "niche": 54,
+   "aliases": [
+    "Ren and Stimpy"
+   ]
+  },
+  {
+   "name": "Daria",
+   "niche": 55,
+   "aliases": []
+  },
+  {
+   "name": "The Owl House",
+   "niche": 55,
+   "aliases": []
+  },
+  {
+   "name": "X-Men: The Animated Series",
+   "niche": 55,
+   "aliases": [
+    "X-Men"
+   ]
+  },
+  {
+   "name": "Rocko's Modern Life",
+   "niche": 57,
+   "aliases": []
+  },
+  {
+   "name": "CatDog",
+   "niche": 57,
+   "aliases": []
+  },
+  {
+   "name": "Totally Spies!",
+   "niche": 58,
+   "aliases": []
+  },
+  {
+   "name": "Recess",
+   "niche": 58,
+   "aliases": []
+  },
+  {
+   "name": "Over the Garden Wall",
+   "niche": 60,
+   "aliases": [
+    "OTGW"
+   ]
+  },
+  {
+   "name": "Neon Genesis Evangelion",
+   "niche": 60,
+   "aliases": [
+    "Evangelion",
+    "NGE"
+   ]
+  },
+  {
+   "name": "Aqua Teen Hunger Force",
+   "niche": 63,
+   "aliases": [
+    "ATHF"
+   ]
+  },
+  {
+   "name": "The Venture Bros.",
+   "niche": 64,
+   "aliases": [
+    "Venture Brothers"
+   ]
+  },
+  {
+   "name": "Gargoyles",
+   "niche": 65,
+   "aliases": []
+  },
+  {
+   "name": "Code Lyoko",
+   "niche": 65,
+   "aliases": []
+  },
+  {
+   "name": "Clone High",
+   "niche": 65,
+   "aliases": []
+  },
+  {
+   "name": "Danger Mouse",
+   "niche": 65,
+   "aliases": []
+  },
+  {
+   "name": "Aaahh!!! Real Monsters",
+   "niche": 66,
+   "aliases": [
+    "Real Monsters"
+   ]
+  },
+  {
+   "name": "Beast Wars: Transformers",
+   "niche": 68,
+   "aliases": [
+    "Beast Wars",
+    "Beasties"
+   ]
+  },
+  {
+   "name": "The Critic",
+   "niche": 70,
+   "aliases": []
+  },
+  {
+   "name": "Metalocalypse",
+   "niche": 70,
+   "aliases": []
+  },
+  {
+   "name": "Space Ghost Coast to Coast",
+   "niche": 72,
+   "aliases": [
+    "SGC2C"
+   ]
+  },
+  {
+   "name": "ReBoot",
+   "niche": 72,
+   "aliases": []
+  },
+  {
+   "name": "Infinity Train",
+   "niche": 72,
+   "aliases": []
+  },
+  {
+   "name": "Harvey Birdman, Attorney at Law",
+   "niche": 73,
+   "aliases": [
+    "Harvey Birdman"
+   ]
+  },
+  {
+   "name": "Count Duckula",
+   "niche": 73,
+   "aliases": []
+  },
+  {
+   "name": "Æon Flux",
+   "niche": 76,
+   "aliases": [
+    "Aeon Flux"
+   ]
+  },
+  {
+   "name": "Moral Orel",
+   "niche": 77,
+   "aliases": []
+  },
+  {
+   "name": "The Oblongs",
+   "niche": 77,
+   "aliases": []
+  },
+  {
+   "name": "Home Movies",
+   "niche": 78,
+   "aliases": []
+  },
+  {
+   "name": "Superjail!",
+   "niche": 79,
+   "aliases": []
+  },
+  {
+   "name": "The Mysterious Cities of Gold",
+   "niche": 79,
+   "aliases": []
+  },
+  {
+   "name": "Bananaman",
+   "niche": 79,
+   "aliases": []
+  },
+  {
+   "name": "Mission Hill",
+   "niche": 80,
+   "aliases": []
+  },
+  {
+   "name": "Dogtanian and the Three Muskehounds",
+   "niche": 80,
+   "aliases": [
+    "Dogtanian"
+   ]
+  },
+  {
+   "name": "Serial Experiments Lain",
+   "niche": 80,
+   "aliases": [
+    "Lain"
+   ]
+  },
+  {
+   "name": "Scavengers Reign",
+   "niche": 81,
+   "aliases": []
+  },
+  {
+   "name": "Dr. Katz, Professional Therapist",
+   "niche": 82,
+   "aliases": [
+    "Dr. Katz"
+   ]
+  },
+  {
+   "name": "SWAT Kats: The Radical Squadron",
+   "niche": 82,
+   "aliases": [
+    "SWAT Kats"
+   ]
+  },
+  {
+   "name": "Pantheon",
+   "niche": 82,
+   "aliases": []
+  },
+  {
+   "name": "The Maxx",
+   "niche": 84,
+   "aliases": []
+  },
+  {
+   "name": "Ulysses 31",
+   "niche": 84,
+   "aliases": []
+  },
+  {
+   "name": "Undergrads",
+   "niche": 85,
+   "aliases": []
+  },
+  {
+   "name": "The Pirates of Dark Water",
+   "niche": 85,
+   "aliases": []
+  },
+  {
+   "name": "Legend of the Galactic Heroes",
+   "niche": 86,
+   "aliases": [
+    "LOGH",
+    "Ginga Eiyuu Densetsu"
+   ]
+  },
+  {
+   "name": "Mononoke",
+   "niche": 87,
+   "aliases": []
+  },
+  {
+   "name": "Belle and Sebastian",
+   "niche": 87,
+   "aliases": [
+    "Belle et Sébastien"
+   ]
+  },
+  {
+   "name": "Kaiba",
+   "niche": 93,
+   "aliases": []
+  },
+  {
+   "name": "Fish Police",
+   "niche": 93,
+   "aliases": []
+  },
+  {
+   "name": "Potsworth & Company",
+   "niche": 95,
+   "aliases": [
+    "Midnight Patrol"
+   ]
+  },
+  {
+   "name": "Capitol Critters",
+   "niche": 95,
+   "aliases": []
+  },
+  {
+   "name": "Calvin and the Colonel",
+   "niche": 98,
+   "aliases": []
+  }
+ ]
+}

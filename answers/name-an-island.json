@@ -1,0 +1,614 @@
+{
+ "prompt": "Name an island",
+ "model": "sonnet",
+ "complete_set": false,
+ "answers": [
+  {
+   "name": "Hawaii",
+   "niche": 8,
+   "aliases": [
+    "Big Island",
+    "Island of Hawaii"
+   ]
+  },
+  {
+   "name": "Madagascar",
+   "niche": 12,
+   "aliases": []
+  },
+  {
+   "name": "Greenland",
+   "niche": 13,
+   "aliases": [
+    "Kalaallit Nunaat"
+   ]
+  },
+  {
+   "name": "Jamaica",
+   "niche": 15,
+   "aliases": []
+  },
+  {
+   "name": "Great Britain",
+   "niche": 17,
+   "aliases": [
+    "Britain"
+   ]
+  },
+  {
+   "name": "Bali",
+   "niche": 17,
+   "aliases": []
+  },
+  {
+   "name": "Cuba",
+   "niche": 18,
+   "aliases": []
+  },
+  {
+   "name": "Iceland",
+   "niche": 18,
+   "aliases": []
+  },
+  {
+   "name": "Ireland",
+   "niche": 20,
+   "aliases": [
+    "Éire"
+   ]
+  },
+  {
+   "name": "Sicily",
+   "niche": 22,
+   "aliases": [
+    "Sicilia"
+   ]
+  },
+  {
+   "name": "Maui",
+   "niche": 23,
+   "aliases": []
+  },
+  {
+   "name": "Puerto Rico",
+   "niche": 26,
+   "aliases": []
+  },
+  {
+   "name": "Tasmania",
+   "niche": 30,
+   "aliases": [
+    "Tassie"
+   ]
+  },
+  {
+   "name": "Borneo",
+   "niche": 30,
+   "aliases": [
+    "Kalimantan"
+   ]
+  },
+  {
+   "name": "Crete",
+   "niche": 30,
+   "aliases": [
+    "Kriti"
+   ]
+  },
+  {
+   "name": "Ibiza",
+   "niche": 30,
+   "aliases": [
+    "Eivissa"
+   ]
+  },
+  {
+   "name": "Sri Lanka",
+   "niche": 32,
+   "aliases": [
+    "Ceylon"
+   ]
+  },
+  {
+   "name": "Oahu",
+   "niche": 32,
+   "aliases": []
+  },
+  {
+   "name": "Santorini",
+   "niche": 32,
+   "aliases": [
+    "Thira",
+    "Thera"
+   ]
+  },
+  {
+   "name": "New Guinea",
+   "niche": 33,
+   "aliases": [
+    "Papua"
+   ]
+  },
+  {
+   "name": "Manhattan",
+   "niche": 35,
+   "aliases": [
+    "Manhattan Island"
+   ]
+  },
+  {
+   "name": "Cyprus",
+   "niche": 35,
+   "aliases": []
+  },
+  {
+   "name": "Sardinia",
+   "niche": 36,
+   "aliases": [
+    "Sardegna"
+   ]
+  },
+  {
+   "name": "Easter Island",
+   "niche": 36,
+   "aliases": [
+    "Rapa Nui",
+    "Isla de Pascua"
+   ]
+  },
+  {
+   "name": "Corsica",
+   "niche": 38,
+   "aliases": [
+    "Corse"
+   ]
+  },
+  {
+   "name": "Sumatra",
+   "niche": 39,
+   "aliases": [
+    "Sumatera"
+   ]
+  },
+  {
+   "name": "Mallorca",
+   "niche": 39,
+   "aliases": [
+    "Majorca"
+   ]
+  },
+  {
+   "name": "Aruba",
+   "niche": 39,
+   "aliases": []
+  },
+  {
+   "name": "Hispaniola",
+   "niche": 40,
+   "aliases": []
+  },
+  {
+   "name": "Java",
+   "niche": 40,
+   "aliases": [
+    "Jawa"
+   ]
+  },
+  {
+   "name": "Taiwan",
+   "niche": 40,
+   "aliases": [
+    "Formosa"
+   ]
+  },
+  {
+   "name": "Kauai",
+   "niche": 40,
+   "aliases": []
+  },
+  {
+   "name": "Long Island",
+   "niche": 40,
+   "aliases": []
+  },
+  {
+   "name": "Bora Bora",
+   "niche": 40,
+   "aliases": []
+  },
+  {
+   "name": "Malta",
+   "niche": 40,
+   "aliases": []
+  },
+  {
+   "name": "Tahiti",
+   "niche": 41,
+   "aliases": []
+  },
+  {
+   "name": "Tenerife",
+   "niche": 46,
+   "aliases": []
+  },
+  {
+   "name": "Trinidad",
+   "niche": 47,
+   "aliases": []
+  },
+  {
+   "name": "Mauritius",
+   "niche": 47,
+   "aliases": []
+  },
+  {
+   "name": "Phuket",
+   "niche": 47,
+   "aliases": [
+    "Ko Phuket"
+   ]
+  },
+  {
+   "name": "Guam",
+   "niche": 47,
+   "aliases": [
+    "Guåhan"
+   ]
+  },
+  {
+   "name": "Rhodes",
+   "niche": 48,
+   "aliases": [
+    "Rodos"
+   ]
+  },
+  {
+   "name": "Staten Island",
+   "niche": 48,
+   "aliases": []
+  },
+  {
+   "name": "Isle of Man",
+   "niche": 49,
+   "aliases": [
+    "Mann"
+   ]
+  },
+  {
+   "name": "Honshu",
+   "niche": 50,
+   "aliases": []
+  },
+  {
+   "name": "Isle of Wight",
+   "niche": 50,
+   "aliases": []
+  },
+  {
+   "name": "Alcatraz",
+   "niche": 50,
+   "aliases": [
+    "Alcatraz Island"
+   ]
+  },
+  {
+   "name": "Newfoundland",
+   "niche": 50,
+   "aliases": []
+  },
+  {
+   "name": "Corfu",
+   "niche": 50,
+   "aliases": [
+    "Kerkyra"
+   ]
+  },
+  {
+   "name": "Vancouver Island",
+   "niche": 51,
+   "aliases": []
+  },
+  {
+   "name": "Luzon",
+   "niche": 52,
+   "aliases": []
+  },
+  {
+   "name": "Zanzibar",
+   "niche": 52,
+   "aliases": [
+    "Unguja"
+   ]
+  },
+  {
+   "name": "Okinawa",
+   "niche": 52,
+   "aliases": [
+    "Okinawa Island"
+   ]
+  },
+  {
+   "name": "Hokkaido",
+   "niche": 54,
+   "aliases": []
+  },
+  {
+   "name": "Molokai",
+   "niche": 57,
+   "aliases": []
+  },
+  {
+   "name": "Santa Catalina Island",
+   "niche": 57,
+   "aliases": [
+    "Catalina",
+    "Catalina Island"
+   ]
+  },
+  {
+   "name": "Lesbos",
+   "niche": 57,
+   "aliases": [
+    "Lesvos"
+   ]
+  },
+  {
+   "name": "Komodo",
+   "niche": 57,
+   "aliases": [
+    "Komodo Island"
+   ]
+  },
+  {
+   "name": "Lanai",
+   "niche": 58,
+   "aliases": []
+  },
+  {
+   "name": "Elba",
+   "niche": 58,
+   "aliases": []
+  },
+  {
+   "name": "Iwo Jima",
+   "niche": 58,
+   "aliases": [
+    "Iōtō"
+   ]
+  },
+  {
+   "name": "Mindanao",
+   "niche": 60,
+   "aliases": []
+  },
+  {
+   "name": "St Helena",
+   "niche": 60,
+   "aliases": [
+    "Saint Helena"
+   ]
+  },
+  {
+   "name": "Timor",
+   "niche": 60,
+   "aliases": []
+  },
+  {
+   "name": "Sulawesi",
+   "niche": 61,
+   "aliases": [
+    "Celebes"
+   ]
+  },
+  {
+   "name": "Lombok",
+   "niche": 61,
+   "aliases": []
+  },
+  {
+   "name": "Kyushu",
+   "niche": 62,
+   "aliases": []
+  },
+  {
+   "name": "Kodiak Island",
+   "niche": 62,
+   "aliases": [
+    "Kodiak"
+   ]
+  },
+  {
+   "name": "Guadalcanal",
+   "niche": 62,
+   "aliases": []
+  },
+  {
+   "name": "Anglesey",
+   "niche": 62,
+   "aliases": [
+    "Ynys Môn"
+   ]
+  },
+  {
+   "name": "Réunion",
+   "niche": 65,
+   "aliases": [
+    "Reunion Island",
+    "La Réunion"
+   ]
+  },
+  {
+   "name": "North Sentinel Island",
+   "niche": 65,
+   "aliases": [
+    "North Sentinel"
+   ]
+  },
+  {
+   "name": "Ellesmere Island",
+   "niche": 66,
+   "aliases": [
+    "Ellesmere"
+   ]
+  },
+  {
+   "name": "Islay",
+   "niche": 66,
+   "aliases": []
+  },
+  {
+   "name": "Lindisfarne",
+   "niche": 67,
+   "aliases": [
+    "Holy Island"
+   ]
+  },
+  {
+   "name": "Svalbard Spitsbergen",
+   "niche": 67,
+   "aliases": [
+    "Spitsbergen"
+   ]
+  },
+  {
+   "name": "Sakhalin",
+   "niche": 68,
+   "aliases": []
+  },
+  {
+   "name": "Pitcairn Island",
+   "niche": 68,
+   "aliases": [
+    "Pitcairn"
+   ]
+  },
+  {
+   "name": "South Georgia",
+   "niche": 70,
+   "aliases": [
+    "South Georgia Island"
+   ]
+  },
+  {
+   "name": "Iona",
+   "niche": 70,
+   "aliases": []
+  },
+  {
+   "name": "Rarotonga",
+   "niche": 71,
+   "aliases": []
+  },
+  {
+   "name": "Galápagos Isabela",
+   "niche": 72,
+   "aliases": [
+    "Isabela Island",
+    "Isla Isabela"
+   ]
+  },
+  {
+   "name": "Ascension Island",
+   "niche": 72,
+   "aliases": [
+    "Ascension"
+   ]
+  },
+  {
+   "name": "Socotra",
+   "niche": 73,
+   "aliases": [
+    "Soqotra"
+   ]
+  },
+  {
+   "name": "Tristan da Cunha",
+   "niche": 73,
+   "aliases": []
+  },
+  {
+   "name": "Niue",
+   "niche": 73,
+   "aliases": []
+  },
+  {
+   "name": "Bougainville",
+   "niche": 73,
+   "aliases": []
+  },
+  {
+   "name": "Gotland",
+   "niche": 73,
+   "aliases": []
+  },
+  {
+   "name": "Viti Levu",
+   "niche": 74,
+   "aliases": []
+  },
+  {
+   "name": "New Britain",
+   "niche": 75,
+   "aliases": []
+  },
+  {
+   "name": "Bornholm",
+   "niche": 75,
+   "aliases": []
+  },
+  {
+   "name": "Surtsey",
+   "niche": 79,
+   "aliases": []
+  },
+  {
+   "name": "Bouvet Island",
+   "niche": 80,
+   "aliases": [
+    "Bouvetøya"
+   ]
+  },
+  {
+   "name": "Rockall",
+   "niche": 81,
+   "aliases": []
+  },
+  {
+   "name": "Devon Island",
+   "niche": 82,
+   "aliases": []
+  },
+  {
+   "name": "Saaremaa",
+   "niche": 83,
+   "aliases": [
+    "Ösel"
+   ]
+  },
+  {
+   "name": "Kerguelen (Grande Terre)",
+   "niche": 85,
+   "aliases": [
+    "Kerguelen",
+    "Desolation Island"
+   ]
+  },
+  {
+   "name": "Novaya Zemlya Severny Island",
+   "niche": 86,
+   "aliases": [
+    "Severny Island"
+   ]
+  },
+  {
+   "name": "Vanua Levu",
+   "niche": 86,
+   "aliases": []
+  },
+  {
+   "name": "Inaccessible Island",
+   "niche": 93,
+   "aliases": []
+  }
+ ]
+}

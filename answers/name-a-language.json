@@ -1,0 +1,659 @@
+{
+ "prompt": "Name a language",
+ "model": "sonnet",
+ "complete_set": false,
+ "answers": [
+  {
+   "name": "English",
+   "niche": 1,
+   "aliases": []
+  },
+  {
+   "name": "Spanish",
+   "niche": 5,
+   "aliases": [
+    "Español",
+    "Castilian"
+   ]
+  },
+  {
+   "name": "French",
+   "niche": 8,
+   "aliases": [
+    "Français"
+   ]
+  },
+  {
+   "name": "German",
+   "niche": 12,
+   "aliases": [
+    "Deutsch"
+   ]
+  },
+  {
+   "name": "Mandarin Chinese",
+   "niche": 13,
+   "aliases": [
+    "Mandarin",
+    "Chinese",
+    "Putonghua"
+   ]
+  },
+  {
+   "name": "Italian",
+   "niche": 17,
+   "aliases": [
+    "Italiano"
+   ]
+  },
+  {
+   "name": "Japanese",
+   "niche": 18,
+   "aliases": [
+    "Nihongo"
+   ]
+  },
+  {
+   "name": "Portuguese",
+   "niche": 21,
+   "aliases": [
+    "Português"
+   ]
+  },
+  {
+   "name": "Russian",
+   "niche": 21,
+   "aliases": [
+    "Russkiy"
+   ]
+  },
+  {
+   "name": "Arabic",
+   "niche": 23,
+   "aliases": [
+    "Al-Arabiyya"
+   ]
+  },
+  {
+   "name": "Hindi",
+   "niche": 26,
+   "aliases": []
+  },
+  {
+   "name": "Korean",
+   "niche": 28,
+   "aliases": [
+    "Hangugeo"
+   ]
+  },
+  {
+   "name": "Dutch",
+   "niche": 33,
+   "aliases": [
+    "Nederlands"
+   ]
+  },
+  {
+   "name": "Greek",
+   "niche": 33,
+   "aliases": [
+    "Modern Greek",
+    "Ellinika"
+   ]
+  },
+  {
+   "name": "Latin",
+   "niche": 34,
+   "aliases": [
+    "Lingua Latina"
+   ]
+  },
+  {
+   "name": "Swedish",
+   "niche": 35,
+   "aliases": [
+    "Svenska"
+   ]
+  },
+  {
+   "name": "Cantonese",
+   "niche": 37,
+   "aliases": [
+    "Yue"
+   ]
+  },
+  {
+   "name": "Polish",
+   "niche": 37,
+   "aliases": [
+    "Polski"
+   ]
+  },
+  {
+   "name": "Turkish",
+   "niche": 38,
+   "aliases": [
+    "Türkçe"
+   ]
+  },
+  {
+   "name": "Hebrew",
+   "niche": 38,
+   "aliases": [
+    "Ivrit"
+   ]
+  },
+  {
+   "name": "Swahili",
+   "niche": 40,
+   "aliases": [
+    "Kiswahili"
+   ]
+  },
+  {
+   "name": "Norwegian",
+   "niche": 40,
+   "aliases": [
+    "Norsk"
+   ]
+  },
+  {
+   "name": "Bengali",
+   "niche": 41,
+   "aliases": [
+    "Bangla"
+   ]
+  },
+  {
+   "name": "Vietnamese",
+   "niche": 41,
+   "aliases": []
+  },
+  {
+   "name": "Irish",
+   "niche": 43,
+   "aliases": [
+    "Irish Gaelic",
+    "Gaeilge"
+   ]
+  },
+  {
+   "name": "Danish",
+   "niche": 43,
+   "aliases": [
+    "Dansk"
+   ]
+  },
+  {
+   "name": "Thai",
+   "niche": 43,
+   "aliases": [
+    "Siamese"
+   ]
+  },
+  {
+   "name": "Urdu",
+   "niche": 43,
+   "aliases": []
+  },
+  {
+   "name": "Punjabi",
+   "niche": 45,
+   "aliases": [
+    "Panjabi"
+   ]
+  },
+  {
+   "name": "Finnish",
+   "niche": 45,
+   "aliases": [
+    "Suomi"
+   ]
+  },
+  {
+   "name": "Persian",
+   "niche": 46,
+   "aliases": [
+    "Farsi"
+   ]
+  },
+  {
+   "name": "Tagalog",
+   "niche": 46,
+   "aliases": [
+    "Filipino",
+    "Pilipino"
+   ]
+  },
+  {
+   "name": "Ukrainian",
+   "niche": 47,
+   "aliases": []
+  },
+  {
+   "name": "Welsh",
+   "niche": 48,
+   "aliases": [
+    "Cymraeg"
+   ]
+  },
+  {
+   "name": "American Sign Language",
+   "niche": 49,
+   "aliases": [
+    "ASL",
+    "Ameslan"
+   ]
+  },
+  {
+   "name": "Czech",
+   "niche": 49,
+   "aliases": [
+    "Čeština"
+   ]
+  },
+  {
+   "name": "Tamil",
+   "niche": 50,
+   "aliases": []
+  },
+  {
+   "name": "Hungarian",
+   "niche": 50,
+   "aliases": [
+    "Magyar"
+   ]
+  },
+  {
+   "name": "Romanian",
+   "niche": 50,
+   "aliases": [
+    "Rumanian"
+   ]
+  },
+  {
+   "name": "Indonesian",
+   "niche": 51,
+   "aliases": [
+    "Bahasa Indonesia"
+   ]
+  },
+  {
+   "name": "Afrikaans",
+   "niche": 52,
+   "aliases": []
+  },
+  {
+   "name": "Icelandic",
+   "niche": 52,
+   "aliases": [
+    "Íslenska"
+   ]
+  },
+  {
+   "name": "Zulu",
+   "niche": 52,
+   "aliases": [
+    "isiZulu"
+   ]
+  },
+  {
+   "name": "Esperanto",
+   "niche": 54,
+   "aliases": []
+  },
+  {
+   "name": "Croatian",
+   "niche": 55,
+   "aliases": [
+    "Hrvatski"
+   ]
+  },
+  {
+   "name": "Scottish Gaelic",
+   "niche": 56,
+   "aliases": [
+    "Gàidhlig",
+    "Scots Gaelic"
+   ]
+  },
+  {
+   "name": "Malay",
+   "niche": 56,
+   "aliases": [
+    "Bahasa Melayu"
+   ]
+  },
+  {
+   "name": "Serbian",
+   "niche": 56,
+   "aliases": []
+  },
+  {
+   "name": "Catalan",
+   "niche": 57,
+   "aliases": [
+    "Català",
+    "Valencian"
+   ]
+  },
+  {
+   "name": "Telugu",
+   "niche": 57,
+   "aliases": []
+  },
+  {
+   "name": "Hawaiian",
+   "niche": 57,
+   "aliases": [
+    "ʻŌlelo Hawaiʻi"
+   ]
+  },
+  {
+   "name": "Bulgarian",
+   "niche": 57,
+   "aliases": []
+  },
+  {
+   "name": "Yiddish",
+   "niche": 57,
+   "aliases": []
+  },
+  {
+   "name": "Klingon",
+   "niche": 58,
+   "aliases": [
+    "tlhIngan Hol"
+   ]
+  },
+  {
+   "name": "Sanskrit",
+   "niche": 58,
+   "aliases": []
+  },
+  {
+   "name": "Albanian",
+   "niche": 59,
+   "aliases": [
+    "Shqip"
+   ]
+  },
+  {
+   "name": "Maori",
+   "niche": 59,
+   "aliases": [
+    "Te Reo Māori",
+    "Te Reo"
+   ]
+  },
+  {
+   "name": "Somali",
+   "niche": 60,
+   "aliases": []
+  },
+  {
+   "name": "Marathi",
+   "niche": 61,
+   "aliases": []
+  },
+  {
+   "name": "Gujarati",
+   "niche": 61,
+   "aliases": []
+  },
+  {
+   "name": "Nepali",
+   "niche": 61,
+   "aliases": [
+    "Gorkhali"
+   ]
+  },
+  {
+   "name": "Navajo",
+   "niche": 61,
+   "aliases": [
+    "Diné bizaad",
+    "Navaho"
+   ]
+  },
+  {
+   "name": "Haitian Creole",
+   "niche": 61,
+   "aliases": [
+    "Kreyòl"
+   ]
+  },
+  {
+   "name": "Basque",
+   "niche": 62,
+   "aliases": [
+    "Euskara"
+   ]
+  },
+  {
+   "name": "Mongolian",
+   "niche": 62,
+   "aliases": []
+  },
+  {
+   "name": "Armenian",
+   "niche": 62,
+   "aliases": [
+    "Hayeren"
+   ]
+  },
+  {
+   "name": "Amharic",
+   "niche": 63,
+   "aliases": []
+  },
+  {
+   "name": "Yoruba",
+   "niche": 63,
+   "aliases": []
+  },
+  {
+   "name": "Hausa",
+   "niche": 67,
+   "aliases": []
+  },
+  {
+   "name": "Uzbek",
+   "niche": 67,
+   "aliases": []
+  },
+  {
+   "name": "Samoan",
+   "niche": 67,
+   "aliases": [
+    "Gagana Samoa"
+   ]
+  },
+  {
+   "name": "Tibetan",
+   "niche": 67,
+   "aliases": []
+  },
+  {
+   "name": "Malayalam",
+   "niche": 68,
+   "aliases": []
+  },
+  {
+   "name": "Luxembourgish",
+   "niche": 68,
+   "aliases": [
+    "Letzeburgesch"
+   ]
+  },
+  {
+   "name": "Cherokee",
+   "niche": 68,
+   "aliases": [
+    "Tsalagi"
+   ]
+  },
+  {
+   "name": "Kannada",
+   "niche": 69,
+   "aliases": [
+    "Canarese"
+   ]
+  },
+  {
+   "name": "Quechua",
+   "niche": 69,
+   "aliases": [
+    "Runasimi"
+   ]
+  },
+  {
+   "name": "Maltese",
+   "niche": 69,
+   "aliases": [
+    "Malti"
+   ]
+  },
+  {
+   "name": "Breton",
+   "niche": 72,
+   "aliases": [
+    "Brezhoneg"
+   ]
+  },
+  {
+   "name": "Inuktitut",
+   "niche": 72,
+   "aliases": []
+  },
+  {
+   "name": "Sinhala",
+   "niche": 72,
+   "aliases": [
+    "Sinhalese"
+   ]
+  },
+  {
+   "name": "Guarani",
+   "niche": 73,
+   "aliases": [
+    "Avañe'ẽ"
+   ]
+  },
+  {
+   "name": "Nahuatl",
+   "niche": 73,
+   "aliases": [
+    "Aztec"
+   ]
+  },
+  {
+   "name": "Cornish",
+   "niche": 75,
+   "aliases": [
+    "Kernewek"
+   ]
+  },
+  {
+   "name": "Faroese",
+   "niche": 76,
+   "aliases": [
+    "Føroyskt"
+   ]
+  },
+  {
+   "name": "Frisian",
+   "niche": 76,
+   "aliases": [
+    "West Frisian",
+    "Frysk"
+   ]
+  },
+  {
+   "name": "Manx",
+   "niche": 77,
+   "aliases": [
+    "Manx Gaelic",
+    "Gaelg"
+   ]
+  },
+  {
+   "name": "Occitan",
+   "niche": 77,
+   "aliases": [
+    "Lenga d'òc"
+   ]
+  },
+  {
+   "name": "Wolof",
+   "niche": 79,
+   "aliases": []
+  },
+  {
+   "name": "Romansh",
+   "niche": 79,
+   "aliases": [
+    "Rumantsch"
+   ]
+  },
+  {
+   "name": "Tigrinya",
+   "niche": 79,
+   "aliases": [
+    "Tigrigna"
+   ]
+  },
+  {
+   "name": "Tok Pisin",
+   "niche": 81,
+   "aliases": [
+    "New Guinea Pidgin"
+   ]
+  },
+  {
+   "name": "Aymara",
+   "niche": 82,
+   "aliases": []
+  },
+  {
+   "name": "Ainu",
+   "niche": 83,
+   "aliases": []
+  },
+  {
+   "name": "Ladino",
+   "niche": 83,
+   "aliases": [
+    "Judeo-Spanish",
+    "Judezmo"
+   ]
+  },
+  {
+   "name": "Sorbian",
+   "niche": 89,
+   "aliases": [
+    "Wendish"
+   ]
+  },
+  {
+   "name": "Chuvash",
+   "niche": 89,
+   "aliases": []
+  },
+  {
+   "name": "Pirahã",
+   "niche": 90,
+   "aliases": []
+  },
+  {
+   "name": "Burushaski",
+   "niche": 95,
+   "aliases": []
+  },
+  {
+   "name": "Ubykh",
+   "niche": 96,
+   "aliases": []
+  }
+ ]
+}

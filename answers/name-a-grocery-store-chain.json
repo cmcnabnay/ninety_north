@@ -1,0 +1,624 @@
+{
+ "prompt": "Name a grocery store chain",
+ "model": "sonnet",
+ "complete_set": false,
+ "answers": [
+  {
+   "name": "Walmart",
+   "niche": 6,
+   "aliases": [
+    "Walmart Supercenter",
+    "Walmart Neighborhood Market"
+   ]
+  },
+  {
+   "name": "Kroger",
+   "niche": 9,
+   "aliases": [
+    "Kroger's"
+   ]
+  },
+  {
+   "name": "Aldi",
+   "niche": 12,
+   "aliases": [
+    "ALDI Süd",
+    "ALDI Nord",
+    "Aldi's"
+   ]
+  },
+  {
+   "name": "Whole Foods Market",
+   "niche": 15,
+   "aliases": [
+    "Whole Foods",
+    "WFM"
+   ]
+  },
+  {
+   "name": "Trader Joe's",
+   "niche": 15,
+   "aliases": [
+    "TJ's"
+   ]
+  },
+  {
+   "name": "Safeway",
+   "niche": 16,
+   "aliases": []
+  },
+  {
+   "name": "Publix",
+   "niche": 19,
+   "aliases": [
+    "Publix Super Markets"
+   ]
+  },
+  {
+   "name": "Tesco",
+   "niche": 20,
+   "aliases": [
+    "Tesco's"
+   ]
+  },
+  {
+   "name": "Costco",
+   "niche": 22,
+   "aliases": [
+    "Costco Wholesale"
+   ]
+  },
+  {
+   "name": "Lidl",
+   "niche": 22,
+   "aliases": []
+  },
+  {
+   "name": "Albertsons",
+   "niche": 28,
+   "aliases": []
+  },
+  {
+   "name": "H-E-B",
+   "niche": 30,
+   "aliases": [
+    "H.E. Butt"
+   ]
+  },
+  {
+   "name": "Sainsbury's",
+   "niche": 30,
+   "aliases": [
+    "J Sainsbury"
+   ]
+  },
+  {
+   "name": "Target",
+   "niche": 32,
+   "aliases": [
+    "SuperTarget"
+   ]
+  },
+  {
+   "name": "Asda",
+   "niche": 33,
+   "aliases": []
+  },
+  {
+   "name": "Food Lion",
+   "niche": 35,
+   "aliases": []
+  },
+  {
+   "name": "Wegmans",
+   "niche": 35,
+   "aliases": []
+  },
+  {
+   "name": "Meijer",
+   "niche": 36,
+   "aliases": [
+    "Meijer's"
+   ]
+  },
+  {
+   "name": "Carrefour",
+   "niche": 38,
+   "aliases": []
+  },
+  {
+   "name": "Sprouts Farmers Market",
+   "niche": 40,
+   "aliases": [
+    "Sprouts"
+   ]
+  },
+  {
+   "name": "Piggly Wiggly",
+   "niche": 40,
+   "aliases": [
+    "The Pig"
+   ]
+  },
+  {
+   "name": "Morrisons",
+   "niche": 41,
+   "aliases": [
+    "Wm Morrison"
+   ]
+  },
+  {
+   "name": "Winn-Dixie",
+   "niche": 42,
+   "aliases": []
+  },
+  {
+   "name": "ShopRite",
+   "niche": 43,
+   "aliases": []
+  },
+  {
+   "name": "Waitrose",
+   "niche": 43,
+   "aliases": [
+    "Waitrose & Partners"
+   ]
+  },
+  {
+   "name": "Giant Eagle",
+   "niche": 44,
+   "aliases": []
+  },
+  {
+   "name": "Stop & Shop",
+   "niche": 44,
+   "aliases": []
+  },
+  {
+   "name": "Woolworths",
+   "niche": 44,
+   "aliases": [
+    "Woolies"
+   ]
+  },
+  {
+   "name": "Ralphs",
+   "niche": 45,
+   "aliases": []
+  },
+  {
+   "name": "Vons",
+   "niche": 46,
+   "aliases": []
+  },
+  {
+   "name": "Hy-Vee",
+   "niche": 46,
+   "aliases": []
+  },
+  {
+   "name": "Giant Food",
+   "niche": 47,
+   "aliases": [
+    "Giant"
+   ]
+  },
+  {
+   "name": "Co-op Food",
+   "niche": 48,
+   "aliases": [
+    "Co-op",
+    "The Co-operative Food"
+   ]
+  },
+  {
+   "name": "Harris Teeter",
+   "niche": 49,
+   "aliases": []
+  },
+  {
+   "name": "Loblaws",
+   "niche": 49,
+   "aliases": [
+    "Loblaw"
+   ]
+  },
+  {
+   "name": "Coles",
+   "niche": 49,
+   "aliases": [
+    "Coles Supermarkets"
+   ]
+  },
+  {
+   "name": "Jewel-Osco",
+   "niche": 50,
+   "aliases": [
+    "Jewel"
+   ]
+  },
+  {
+   "name": "Save-A-Lot",
+   "niche": 50,
+   "aliases": []
+  },
+  {
+   "name": "Marks & Spencer",
+   "niche": 50,
+   "aliases": [
+    "M&S",
+    "M&S Food"
+   ]
+  },
+  {
+   "name": "Iceland",
+   "niche": 50,
+   "aliases": [
+    "Iceland Foods"
+   ]
+  },
+  {
+   "name": "Food 4 Less",
+   "niche": 51,
+   "aliases": [
+    "Food for Less"
+   ]
+  },
+  {
+   "name": "Fred Meyer",
+   "niche": 52,
+   "aliases": [
+    "Freddy's"
+   ]
+  },
+  {
+   "name": "WinCo Foods",
+   "niche": 52,
+   "aliases": [
+    "WinCo"
+   ]
+  },
+  {
+   "name": "IGA",
+   "niche": 52,
+   "aliases": [
+    "Independent Grocers Alliance"
+   ]
+  },
+  {
+   "name": "Spar",
+   "niche": 53,
+   "aliases": [
+    "Eurospar"
+   ]
+  },
+  {
+   "name": "Sobeys",
+   "niche": 55,
+   "aliases": []
+  },
+  {
+   "name": "King Soopers",
+   "niche": 56,
+   "aliases": []
+  },
+  {
+   "name": "Metro",
+   "niche": 57,
+   "aliases": [
+    "Metro Inc."
+   ]
+  },
+  {
+   "name": "Price Chopper",
+   "niche": 57,
+   "aliases": [
+    "Market 32"
+   ]
+  },
+  {
+   "name": "Market Basket",
+   "niche": 57,
+   "aliases": [
+    "DeMoulas"
+   ]
+  },
+  {
+   "name": "Acme Markets",
+   "niche": 58,
+   "aliases": [
+    "Acme"
+   ]
+  },
+  {
+   "name": "H Mart",
+   "niche": 58,
+   "aliases": [
+    "Han Ah Reum"
+   ]
+  },
+  {
+   "name": "Shaw's",
+   "niche": 59,
+   "aliases": []
+  },
+  {
+   "name": "Auchan",
+   "niche": 60,
+   "aliases": [
+    "Alcampo"
+   ]
+  },
+  {
+   "name": "Albert Heijn",
+   "niche": 60,
+   "aliases": [
+    "AH"
+   ]
+  },
+  {
+   "name": "Smith's Food and Drug",
+   "niche": 60,
+   "aliases": [
+    "Smith's"
+   ]
+  },
+  {
+   "name": "Hannaford",
+   "niche": 60,
+   "aliases": [
+    "Hannaford Brothers"
+   ]
+  },
+  {
+   "name": "Edeka",
+   "niche": 61,
+   "aliases": []
+  },
+  {
+   "name": "Grocery Outlet",
+   "niche": 61,
+   "aliases": [
+    "Grocery Outlet Bargain Market"
+   ]
+  },
+  {
+   "name": "Rewe",
+   "niche": 62,
+   "aliases": []
+  },
+  {
+   "name": "Mercadona",
+   "niche": 62,
+   "aliases": []
+  },
+  {
+   "name": "Ingles",
+   "niche": 62,
+   "aliases": [
+    "Ingles Markets"
+   ]
+  },
+  {
+   "name": "Stater Bros.",
+   "niche": 62,
+   "aliases": [
+    "Stater Brothers"
+   ]
+  },
+  {
+   "name": "Intermarché",
+   "niche": 66,
+   "aliases": []
+  },
+  {
+   "name": "Weis Markets",
+   "niche": 66,
+   "aliases": [
+    "Weis"
+   ]
+  },
+  {
+   "name": "QFC",
+   "niche": 67,
+   "aliases": [
+    "Quality Food Centers"
+   ]
+  },
+  {
+   "name": "Lowes Foods",
+   "niche": 68,
+   "aliases": []
+  },
+  {
+   "name": "Tops Friendly Markets",
+   "niche": 68,
+   "aliases": [
+    "Tops"
+   ]
+  },
+  {
+   "name": "Dillons",
+   "niche": 68,
+   "aliases": []
+  },
+  {
+   "name": "Central Market",
+   "niche": 68,
+   "aliases": []
+  },
+  {
+   "name": "SuperValu Ireland",
+   "niche": 68,
+   "aliases": [
+    "SuperValu"
+   ]
+  },
+  {
+   "name": "Migros",
+   "niche": 68,
+   "aliases": []
+  },
+  {
+   "name": "Big Y",
+   "niche": 70,
+   "aliases": [
+    "Big Y World Class Market"
+   ]
+  },
+  {
+   "name": "Save-On-Foods",
+   "niche": 70,
+   "aliases": []
+  },
+  {
+   "name": "Dunnes Stores",
+   "niche": 70,
+   "aliases": [
+    "Dunnes"
+   ]
+  },
+  {
+   "name": "Biedronka",
+   "niche": 72,
+   "aliases": []
+  },
+  {
+   "name": "Pick n Pay",
+   "niche": 72,
+   "aliases": [
+    "PnP"
+   ]
+  },
+  {
+   "name": "Bashas'",
+   "niche": 73,
+   "aliases": []
+  },
+  {
+   "name": "Gelson's",
+   "niche": 74,
+   "aliases": []
+  },
+  {
+   "name": "Fiesta Mart",
+   "niche": 74,
+   "aliases": [
+    "Fiesta"
+   ]
+  },
+  {
+   "name": "Rouses Markets",
+   "niche": 75,
+   "aliases": [
+    "Rouses"
+   ]
+  },
+  {
+   "name": "Foodland",
+   "niche": 75,
+   "aliases": []
+  },
+  {
+   "name": "Delhaize",
+   "niche": 75,
+   "aliases": []
+  },
+  {
+   "name": "Brookshire Brothers",
+   "niche": 76,
+   "aliases": []
+  },
+  {
+   "name": "Fareway",
+   "niche": 76,
+   "aliases": []
+  },
+  {
+   "name": "ICA",
+   "niche": 76,
+   "aliases": []
+  },
+  {
+   "name": "Countdown",
+   "niche": 76,
+   "aliases": []
+  },
+  {
+   "name": "Dierbergs",
+   "niche": 77,
+   "aliases": []
+  },
+  {
+   "name": "Festival Foods",
+   "niche": 77,
+   "aliases": []
+  },
+  {
+   "name": "Woodman's Markets",
+   "niche": 78,
+   "aliases": [
+    "Woodman's"
+   ]
+  },
+  {
+   "name": "Farm Boy",
+   "niche": 79,
+   "aliases": []
+  },
+  {
+   "name": "Lunds & Byerlys",
+   "niche": 80,
+   "aliases": [
+    "Byerly's",
+    "Lunds"
+   ]
+  },
+  {
+   "name": "Booths",
+   "niche": 80,
+   "aliases": [
+    "E.H. Booth"
+   ]
+  },
+  {
+   "name": "Esselunga",
+   "niche": 80,
+   "aliases": []
+  },
+  {
+   "name": "Conad",
+   "niche": 80,
+   "aliases": []
+  },
+  {
+   "name": "Pak'nSave",
+   "niche": 81,
+   "aliases": []
+  },
+  {
+   "name": "Zehrs",
+   "niche": 82,
+   "aliases": [
+    "Zehrs Markets"
+   ]
+  },
+  {
+   "name": "Pingo Doce",
+   "niche": 82,
+   "aliases": []
+  },
+  {
+   "name": "Colruyt",
+   "niche": 82,
+   "aliases": []
+  },
+  {
+   "name": "Shoprite Checkers",
+   "niche": 83,
+   "aliases": [
+    "Checkers"
+   ]
+  }
+ ]
+}

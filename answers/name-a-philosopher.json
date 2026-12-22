@@ -1,0 +1,691 @@
+{
+ "prompt": "Name a philosopher",
+ "model": "sonnet",
+ "complete_set": false,
+ "answers": [
+  {
+   "name": "Socrates",
+   "niche": 2,
+   "aliases": []
+  },
+  {
+   "name": "Plato",
+   "niche": 6,
+   "aliases": [
+    "Platon"
+   ]
+  },
+  {
+   "name": "Aristotle",
+   "niche": 9,
+   "aliases": [
+    "Aristoteles",
+    "The Stagirite"
+   ]
+  },
+  {
+   "name": "Friedrich Nietzsche",
+   "niche": 14,
+   "aliases": [
+    "Nietzsche"
+   ]
+  },
+  {
+   "name": "Immanuel Kant",
+   "niche": 16,
+   "aliases": [
+    "Kant"
+   ]
+  },
+  {
+   "name": "René Descartes",
+   "niche": 18,
+   "aliases": [
+    "Descartes",
+    "Cartesius"
+   ]
+  },
+  {
+   "name": "Confucius",
+   "niche": 22,
+   "aliases": [
+    "Kongzi",
+    "Kong Fuzi",
+    "Kong Qiu"
+   ]
+  },
+  {
+   "name": "John Locke",
+   "niche": 25,
+   "aliases": [
+    "Locke"
+   ]
+  },
+  {
+   "name": "David Hume",
+   "niche": 26,
+   "aliases": [
+    "Hume"
+   ]
+  },
+  {
+   "name": "Karl Marx",
+   "niche": 26,
+   "aliases": [
+    "Marx"
+   ]
+  },
+  {
+   "name": "Jean-Jacques Rousseau",
+   "niche": 29,
+   "aliases": [
+    "Rousseau"
+   ]
+  },
+  {
+   "name": "Jean-Paul Sartre",
+   "niche": 30,
+   "aliases": [
+    "Sartre"
+   ]
+  },
+  {
+   "name": "Voltaire",
+   "niche": 31,
+   "aliases": [
+    "François-Marie Arouet"
+   ]
+  },
+  {
+   "name": "Thomas Hobbes",
+   "niche": 32,
+   "aliases": [
+    "Hobbes"
+   ]
+  },
+  {
+   "name": "John Stuart Mill",
+   "niche": 32,
+   "aliases": [
+    "J.S. Mill",
+    "Mill"
+   ]
+  },
+  {
+   "name": "Georg Wilhelm Friedrich Hegel",
+   "niche": 32,
+   "aliases": [
+    "Hegel",
+    "G.W.F. Hegel"
+   ]
+  },
+  {
+   "name": "Søren Kierkegaard",
+   "niche": 36,
+   "aliases": [
+    "Kierkegaard",
+    "Soren Kierkegaard"
+   ]
+  },
+  {
+   "name": "Laozi",
+   "niche": 37,
+   "aliases": [
+    "Lao Tzu",
+    "Lao Tse"
+   ]
+  },
+  {
+   "name": "Niccolò Machiavelli",
+   "niche": 38,
+   "aliases": [
+    "Machiavelli"
+   ]
+  },
+  {
+   "name": "Thomas Aquinas",
+   "niche": 38,
+   "aliases": [
+    "Aquinas",
+    "St. Thomas Aquinas"
+   ]
+  },
+  {
+   "name": "Albert Camus",
+   "niche": 38,
+   "aliases": [
+    "Camus"
+   ]
+  },
+  {
+   "name": "Arthur Schopenhauer",
+   "niche": 39,
+   "aliases": [
+    "Schopenhauer"
+   ]
+  },
+  {
+   "name": "Marcus Aurelius",
+   "niche": 40,
+   "aliases": []
+  },
+  {
+   "name": "Epicurus",
+   "niche": 41,
+   "aliases": []
+  },
+  {
+   "name": "Bertrand Russell",
+   "niche": 41,
+   "aliases": [
+    "Russell"
+   ]
+  },
+  {
+   "name": "Simone de Beauvoir",
+   "niche": 42,
+   "aliases": [
+    "de Beauvoir",
+    "Beauvoir"
+   ]
+  },
+  {
+   "name": "Pythagoras",
+   "niche": 43,
+   "aliases": []
+  },
+  {
+   "name": "Ludwig Wittgenstein",
+   "niche": 43,
+   "aliases": [
+    "Wittgenstein"
+   ]
+  },
+  {
+   "name": "Baruch Spinoza",
+   "niche": 43,
+   "aliases": [
+    "Spinoza",
+    "Benedict de Spinoza"
+   ]
+  },
+  {
+   "name": "Francis Bacon",
+   "niche": 44,
+   "aliases": [
+    "Bacon"
+   ]
+  },
+  {
+   "name": "Diogenes",
+   "niche": 46,
+   "aliases": [
+    "Diogenes of Sinope",
+    "Diogenes the Cynic"
+   ]
+  },
+  {
+   "name": "Augustine of Hippo",
+   "niche": 47,
+   "aliases": [
+    "Saint Augustine",
+    "Augustine",
+    "St. Augustine"
+   ]
+  },
+  {
+   "name": "Martin Heidegger",
+   "niche": 47,
+   "aliases": [
+    "Heidegger"
+   ]
+  },
+  {
+   "name": "Seneca",
+   "niche": 49,
+   "aliases": [
+    "Seneca the Younger"
+   ]
+  },
+  {
+   "name": "Michel Foucault",
+   "niche": 50,
+   "aliases": [
+    "Foucault"
+   ]
+  },
+  {
+   "name": "Gottfried Wilhelm Leibniz",
+   "niche": 50,
+   "aliases": [
+    "Leibniz",
+    "Leibnitz"
+   ]
+  },
+  {
+   "name": "Jeremy Bentham",
+   "niche": 50,
+   "aliases": [
+    "Bentham"
+   ]
+  },
+  {
+   "name": "Adam Smith",
+   "niche": 52,
+   "aliases": []
+  },
+  {
+   "name": "Heraclitus",
+   "niche": 54,
+   "aliases": [
+    "Heraclitus of Ephesus"
+   ]
+  },
+  {
+   "name": "Ayn Rand",
+   "niche": 54,
+   "aliases": [
+    "Rand"
+   ]
+  },
+  {
+   "name": "Democritus",
+   "niche": 55,
+   "aliases": []
+  },
+  {
+   "name": "Noam Chomsky",
+   "niche": 55,
+   "aliases": [
+    "Chomsky"
+   ]
+  },
+  {
+   "name": "Sun Tzu",
+   "niche": 56,
+   "aliases": [
+    "Sunzi"
+   ]
+  },
+  {
+   "name": "Blaise Pascal",
+   "niche": 56,
+   "aliases": [
+    "Pascal"
+   ]
+  },
+  {
+   "name": "George Berkeley",
+   "niche": 57,
+   "aliases": [
+    "Berkeley",
+    "Bishop Berkeley"
+   ]
+  },
+  {
+   "name": "Montesquieu",
+   "niche": 57,
+   "aliases": [
+    "Charles de Montesquieu"
+   ]
+  },
+  {
+   "name": "John Rawls",
+   "niche": 58,
+   "aliases": [
+    "Rawls"
+   ]
+  },
+  {
+   "name": "Epictetus",
+   "niche": 59,
+   "aliases": []
+  },
+  {
+   "name": "Thales",
+   "niche": 59,
+   "aliases": [
+    "Thales of Miletus"
+   ]
+  },
+  {
+   "name": "Zeno of Elea",
+   "niche": 60,
+   "aliases": []
+  },
+  {
+   "name": "Jacques Derrida",
+   "niche": 60,
+   "aliases": [
+    "Derrida"
+   ]
+  },
+  {
+   "name": "Ralph Waldo Emerson",
+   "niche": 60,
+   "aliases": [
+    "Emerson"
+   ]
+  },
+  {
+   "name": "Henry David Thoreau",
+   "niche": 60,
+   "aliases": [
+    "Thoreau"
+   ]
+  },
+  {
+   "name": "Edmund Burke",
+   "niche": 61,
+   "aliases": [
+    "Burke"
+   ]
+  },
+  {
+   "name": "Mary Wollstonecraft",
+   "niche": 61,
+   "aliases": [
+    "Wollstonecraft"
+   ]
+  },
+  {
+   "name": "Slavoj Žižek",
+   "niche": 61,
+   "aliases": [
+    "Zizek"
+   ]
+  },
+  {
+   "name": "William of Ockham",
+   "niche": 64,
+   "aliases": [
+    "Ockham",
+    "Occam"
+   ]
+  },
+  {
+   "name": "John Dewey",
+   "niche": 66,
+   "aliases": [
+    "Dewey"
+   ]
+  },
+  {
+   "name": "Peter Singer",
+   "niche": 67,
+   "aliases": []
+  },
+  {
+   "name": "Zhuangzi",
+   "niche": 68,
+   "aliases": [
+    "Chuang Tzu"
+   ]
+  },
+  {
+   "name": "Parmenides",
+   "niche": 68,
+   "aliases": []
+  },
+  {
+   "name": "Edmund Husserl",
+   "niche": 68,
+   "aliases": [
+    "Husserl"
+   ]
+  },
+  {
+   "name": "Maimonides",
+   "niche": 68,
+   "aliases": [
+    "Rambam",
+    "Moses ben Maimon"
+   ]
+  },
+  {
+   "name": "Averroes",
+   "niche": 69,
+   "aliases": [
+    "Ibn Rushd"
+   ]
+  },
+  {
+   "name": "Gilles Deleuze",
+   "niche": 72,
+   "aliases": [
+    "Deleuze"
+   ]
+  },
+  {
+   "name": "Jürgen Habermas",
+   "niche": 72,
+   "aliases": [
+    "Habermas"
+   ]
+  },
+  {
+   "name": "Protagoras",
+   "niche": 72,
+   "aliases": []
+  },
+  {
+   "name": "Empedocles",
+   "niche": 73,
+   "aliases": []
+  },
+  {
+   "name": "Gottlob Frege",
+   "niche": 74,
+   "aliases": [
+    "Frege"
+   ]
+  },
+  {
+   "name": "Anaximander",
+   "niche": 74,
+   "aliases": []
+  },
+  {
+   "name": "Anselm of Canterbury",
+   "niche": 74,
+   "aliases": [
+    "Anselm",
+    "St. Anselm"
+   ]
+  },
+  {
+   "name": "Charles Sanders Peirce",
+   "niche": 75,
+   "aliases": [
+    "Peirce",
+    "C.S. Peirce"
+   ]
+  },
+  {
+   "name": "Al-Ghazali",
+   "niche": 76,
+   "aliases": [
+    "Ghazali",
+    "Algazel"
+   ]
+  },
+  {
+   "name": "Ibn Khaldun",
+   "niche": 76,
+   "aliases": []
+  },
+  {
+   "name": "Duns Scotus",
+   "niche": 78,
+   "aliases": [
+    "John Duns Scotus",
+    "Scotus"
+   ]
+  },
+  {
+   "name": "W.V.O. Quine",
+   "niche": 78,
+   "aliases": [
+    "Quine",
+    "Willard Van Orman Quine"
+   ]
+  },
+  {
+   "name": "Maurice Merleau-Ponty",
+   "niche": 79,
+   "aliases": [
+    "Merleau-Ponty"
+   ]
+  },
+  {
+   "name": "G.E. Moore",
+   "niche": 79,
+   "aliases": [
+    "George Edward Moore"
+   ]
+  },
+  {
+   "name": "Alfred North Whitehead",
+   "niche": 79,
+   "aliases": [
+    "Whitehead"
+   ]
+  },
+  {
+   "name": "Anaxagoras",
+   "niche": 79,
+   "aliases": []
+  },
+  {
+   "name": "Nagarjuna",
+   "niche": 80,
+   "aliases": []
+  },
+  {
+   "name": "Mozi",
+   "niche": 80,
+   "aliases": [
+    "Mo Tzu",
+    "Mo Di"
+   ]
+  },
+  {
+   "name": "Saul Kripke",
+   "niche": 80,
+   "aliases": [
+    "Kripke"
+   ]
+  },
+  {
+   "name": "Adi Shankara",
+   "niche": 80,
+   "aliases": [
+    "Shankara",
+    "Shankaracharya"
+   ]
+  },
+  {
+   "name": "Xunzi",
+   "niche": 81,
+   "aliases": [
+    "Hsün Tzu"
+   ]
+  },
+  {
+   "name": "Emmanuel Levinas",
+   "niche": 81,
+   "aliases": [
+    "Levinas"
+   ]
+  },
+  {
+   "name": "Philippa Foot",
+   "niche": 81,
+   "aliases": [
+    "Foot"
+   ]
+  },
+  {
+   "name": "Pyrrho",
+   "niche": 82,
+   "aliases": [
+    "Pyrrho of Elis"
+   ]
+  },
+  {
+   "name": "Gorgias",
+   "niche": 82,
+   "aliases": []
+  },
+  {
+   "name": "Elizabeth Anscombe",
+   "niche": 83,
+   "aliases": [
+    "G.E.M. Anscombe",
+    "Anscombe"
+   ]
+  },
+  {
+   "name": "Chrysippus",
+   "niche": 84,
+   "aliases": []
+  },
+  {
+   "name": "Giambattista Vico",
+   "niche": 85,
+   "aliases": [
+    "Vico"
+   ]
+  },
+  {
+   "name": "Nicolas Malebranche",
+   "niche": 87,
+   "aliases": [
+    "Malebranche"
+   ]
+  },
+  {
+   "name": "Wang Yangming",
+   "niche": 87,
+   "aliases": [
+    "Wang Shouren"
+   ]
+  },
+  {
+   "name": "Nicholas of Cusa",
+   "niche": 89,
+   "aliases": [
+    "Cusanus"
+   ]
+  },
+  {
+   "name": "Iamblichus",
+   "niche": 92,
+   "aliases": []
+  },
+  {
+   "name": "Dharmakirti",
+   "niche": 93,
+   "aliases": []
+  },
+  {
+   "name": "Anne Conway",
+   "niche": 94,
+   "aliases": []
+  },
+  {
+   "name": "Anton Wilhelm Amo",
+   "niche": 95,
+   "aliases": [
+    "Amo"
+   ]
+  },
+  {
+   "name": "Zera Yacob",
+   "niche": 95,
+   "aliases": [
+    "Zara Yaqob"
+   ]
+  }
+ ]
+}

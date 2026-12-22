@@ -1,0 +1,284 @@
+{
+ "prompt": "Name an Ottoman sultan",
+ "model": "sonnet",
+ "complete_set": true,
+ "answers": [
+  {
+   "name": "Suleiman the Magnificent",
+   "niche": 2,
+   "aliases": [
+    "Suleiman I",
+    "Süleyman I",
+    "Suleyman the Lawgiver",
+    "Kanuni Sultan Süleyman",
+    "Suleiman",
+    "Süleyman the Magnificent"
+   ]
+  },
+  {
+   "name": "Mehmed II",
+   "niche": 11,
+   "aliases": [
+    "Mehmed the Conqueror",
+    "Fatih Sultan Mehmet",
+    "Mehmet II",
+    "Muhammad II",
+    "Mohammed II"
+   ]
+  },
+  {
+   "name": "Osman I",
+   "niche": 14,
+   "aliases": [
+    "Osman Gazi",
+    "Osman",
+    "Othman I",
+    "Osman Ghazi"
+   ]
+  },
+  {
+   "name": "Abdul Hamid II",
+   "niche": 26,
+   "aliases": [
+    "Abdul Hamid the Second",
+    "Red Sultan"
+   ]
+  },
+  {
+   "name": "Selim I",
+   "niche": 27,
+   "aliases": [
+    "Selim the Grim",
+    "Selim the Resolute",
+    "Yavuz Sultan Selim"
+   ]
+  },
+  {
+   "name": "Bayezid I",
+   "niche": 33,
+   "aliases": [
+    "Bayezid the Thunderbolt",
+    "Yildirim Bayezid",
+    "Bajazet",
+    "Beyazit I"
+   ]
+  },
+  {
+   "name": "Murad I",
+   "niche": 39,
+   "aliases": [
+    "Murat I",
+    "Murad Hüdavendigar"
+   ]
+  },
+  {
+   "name": "Mehmed VI",
+   "niche": 39,
+   "aliases": [
+    "Mehmed Vahideddin",
+    "Vahdettin",
+    "Mehmet VI",
+    "Mohammed VI"
+   ]
+  },
+  {
+   "name": "Orhan",
+   "niche": 40,
+   "aliases": [
+    "Orhan Gazi",
+    "Orhan I",
+    "Orkhan"
+   ]
+  },
+  {
+   "name": "Selim II",
+   "niche": 43,
+   "aliases": [
+    "Selim the Sot",
+    "Selim the Drunkard",
+    "Sarı Selim",
+    "Selim the Blond"
+   ]
+  },
+  {
+   "name": "Murad IV",
+   "niche": 45,
+   "aliases": [
+    "Murat IV"
+   ]
+  },
+  {
+   "name": "Bayezid II",
+   "niche": 48,
+   "aliases": [
+    "Beyazit II",
+    "Bayezid the Just"
+   ]
+  },
+  {
+   "name": "Mahmud II",
+   "niche": 50,
+   "aliases": [
+    "Mahmut II"
+   ]
+  },
+  {
+   "name": "Murad II",
+   "niche": 50,
+   "aliases": [
+    "Murat II"
+   ]
+  },
+  {
+   "name": "Ibrahim",
+   "niche": 51,
+   "aliases": [
+    "Ibrahim I",
+    "Ibrahim the Mad",
+    "Deli Ibrahim"
+   ]
+  },
+  {
+   "name": "Selim III",
+   "niche": 53,
+   "aliases": []
+  },
+  {
+   "name": "Mehmed I",
+   "niche": 54,
+   "aliases": [
+    "Mehmed Çelebi",
+    "Mehmet I"
+   ]
+  },
+  {
+   "name": "Ahmed I",
+   "niche": 55,
+   "aliases": [
+    "Ahmet I"
+   ]
+  },
+  {
+   "name": "Abdulmejid I",
+   "niche": 55,
+   "aliases": [
+    "Abdülmecid I",
+    "Abdul Mejid",
+    "Abdulmecit"
+   ]
+  },
+  {
+   "name": "Murad III",
+   "niche": 58,
+   "aliases": [
+    "Murat III"
+   ]
+  },
+  {
+   "name": "Mehmed V",
+   "niche": 61,
+   "aliases": [
+    "Mehmed Reshad",
+    "Mehmed V Reşad",
+    "Mehmet V"
+   ]
+  },
+  {
+   "name": "Abdulaziz",
+   "niche": 61,
+   "aliases": []
+  },
+  {
+   "name": "Mehmed IV",
+   "niche": 62,
+   "aliases": [
+    "Mehmed the Hunter",
+    "Avcı Mehmed",
+    "Mehmet IV"
+   ]
+  },
+  {
+   "name": "Osman II",
+   "niche": 63,
+   "aliases": [
+    "Young Osman",
+    "Genç Osman"
+   ]
+  },
+  {
+   "name": "Ahmed III",
+   "niche": 64,
+   "aliases": [
+    "Ahmet III",
+    "Tulip Era Sultan"
+   ]
+  },
+  {
+   "name": "Mehmed III",
+   "niche": 65,
+   "aliases": [
+    "Mehmet III"
+   ]
+  },
+  {
+   "name": "Mustafa I",
+   "niche": 70,
+   "aliases": [
+    "Mustafa the Mad"
+   ]
+  },
+  {
+   "name": "Abdul Hamid I",
+   "niche": 72,
+   "aliases": []
+  },
+  {
+   "name": "Mahmud I",
+   "niche": 75,
+   "aliases": [
+    "Mahmut I"
+   ]
+  },
+  {
+   "name": "Mustafa III",
+   "niche": 76,
+   "aliases": []
+  },
+  {
+   "name": "Murad V",
+   "niche": 77,
+   "aliases": [
+    "Murat V"
+   ]
+  },
+  {
+   "name": "Mustafa II",
+   "niche": 78,
+   "aliases": []
+  },
+  {
+   "name": "Suleiman II",
+   "niche": 80,
+   "aliases": [
+    "Süleyman II"
+   ]
+  },
+  {
+   "name": "Mustafa IV",
+   "niche": 80,
+   "aliases": []
+  },
+  {
+   "name": "Osman III",
+   "niche": 83,
+   "aliases": []
+  },
+  {
+   "name": "Ahmed II",
+   "niche": 85,
+   "aliases": [
+    "Ahmet II"
+   ]
+  }
+ ]
+}

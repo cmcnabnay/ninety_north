@@ -1,0 +1,558 @@
+{
+ "prompt": "Name a city in Australia",
+ "model": "sonnet",
+ "complete_set": false,
+ "answers": [
+  {
+   "name": "Sydney",
+   "niche": 1,
+   "aliases": []
+  },
+  {
+   "name": "Melbourne",
+   "niche": 6,
+   "aliases": []
+  },
+  {
+   "name": "Brisbane",
+   "niche": 12,
+   "aliases": [
+    "Brissie",
+    "Brisvegas"
+   ]
+  },
+  {
+   "name": "Perth",
+   "niche": 14,
+   "aliases": []
+  },
+  {
+   "name": "Adelaide",
+   "niche": 17,
+   "aliases": []
+  },
+  {
+   "name": "Canberra",
+   "niche": 18,
+   "aliases": []
+  },
+  {
+   "name": "Darwin",
+   "niche": 24,
+   "aliases": []
+  },
+  {
+   "name": "Gold Coast",
+   "niche": 27,
+   "aliases": [
+    "Surfers Paradise"
+   ]
+  },
+  {
+   "name": "Hobart",
+   "niche": 28,
+   "aliases": []
+  },
+  {
+   "name": "Cairns",
+   "niche": 34,
+   "aliases": []
+  },
+  {
+   "name": "Newcastle",
+   "niche": 37,
+   "aliases": [
+    "Newy"
+   ]
+  },
+  {
+   "name": "Alice Springs",
+   "niche": 39,
+   "aliases": [
+    "The Alice"
+   ]
+  },
+  {
+   "name": "Wollongong",
+   "niche": 42,
+   "aliases": [
+    "The Gong"
+   ]
+  },
+  {
+   "name": "Geelong",
+   "niche": 43,
+   "aliases": []
+  },
+  {
+   "name": "Townsville",
+   "niche": 45,
+   "aliases": []
+  },
+  {
+   "name": "Sunshine Coast",
+   "niche": 47,
+   "aliases": []
+  },
+  {
+   "name": "Toowoomba",
+   "niche": 52,
+   "aliases": []
+  },
+  {
+   "name": "Ballarat",
+   "niche": 52,
+   "aliases": [
+    "Ballaarat"
+   ]
+  },
+  {
+   "name": "Launceston",
+   "niche": 52,
+   "aliases": [
+    "Launie"
+   ]
+  },
+  {
+   "name": "Bendigo",
+   "niche": 54,
+   "aliases": []
+  },
+  {
+   "name": "Fremantle",
+   "niche": 54,
+   "aliases": [
+    "Freo"
+   ]
+  },
+  {
+   "name": "Rockhampton",
+   "niche": 57,
+   "aliases": [
+    "Rocky"
+   ]
+  },
+  {
+   "name": "Parramatta",
+   "niche": 57,
+   "aliases": [
+    "Parra"
+   ]
+  },
+  {
+   "name": "Mackay",
+   "niche": 58,
+   "aliases": []
+  },
+  {
+   "name": "Wagga Wagga",
+   "niche": 59,
+   "aliases": [
+    "Wagga"
+   ]
+  },
+  {
+   "name": "Broken Hill",
+   "niche": 60,
+   "aliases": []
+  },
+  {
+   "name": "Bundaberg",
+   "niche": 60,
+   "aliases": [
+    "Bundy"
+   ]
+  },
+  {
+   "name": "Kalgoorlie",
+   "niche": 61,
+   "aliases": [
+    "Kalgoorlie-Boulder"
+   ]
+  },
+  {
+   "name": "Coffs Harbour",
+   "niche": 61,
+   "aliases": [
+    "Coffs"
+   ]
+  },
+  {
+   "name": "Albury",
+   "niche": 62,
+   "aliases": []
+  },
+  {
+   "name": "Bathurst",
+   "niche": 63,
+   "aliases": []
+  },
+  {
+   "name": "Port Macquarie",
+   "niche": 64,
+   "aliases": [
+    "Port Mac"
+   ]
+  },
+  {
+   "name": "Tamworth",
+   "niche": 64,
+   "aliases": []
+  },
+  {
+   "name": "Dubbo",
+   "niche": 64,
+   "aliases": []
+  },
+  {
+   "name": "Mildura",
+   "niche": 65,
+   "aliases": []
+  },
+  {
+   "name": "Hervey Bay",
+   "niche": 66,
+   "aliases": []
+  },
+  {
+   "name": "Bunbury",
+   "niche": 66,
+   "aliases": []
+  },
+  {
+   "name": "Penrith",
+   "niche": 66,
+   "aliases": []
+  },
+  {
+   "name": "Ipswich",
+   "niche": 67,
+   "aliases": []
+  },
+  {
+   "name": "Orange",
+   "niche": 68,
+   "aliases": []
+  },
+  {
+   "name": "Shepparton",
+   "niche": 68,
+   "aliases": [
+    "Shepp"
+   ]
+  },
+  {
+   "name": "Mount Isa",
+   "niche": 68,
+   "aliases": [
+    "Mt Isa"
+   ]
+  },
+  {
+   "name": "Gladstone",
+   "niche": 69,
+   "aliases": []
+  },
+  {
+   "name": "Gosford",
+   "niche": 70,
+   "aliases": []
+  },
+  {
+   "name": "Geraldton",
+   "niche": 71,
+   "aliases": []
+  },
+  {
+   "name": "Mount Gambier",
+   "niche": 72,
+   "aliases": [
+    "Mt Gambier"
+   ]
+  },
+  {
+   "name": "Lismore",
+   "niche": 72,
+   "aliases": []
+  },
+  {
+   "name": "Liverpool",
+   "niche": 72,
+   "aliases": []
+  },
+  {
+   "name": "Devonport",
+   "niche": 72,
+   "aliases": []
+  },
+  {
+   "name": "Albany",
+   "niche": 72,
+   "aliases": []
+  },
+  {
+   "name": "Mandurah",
+   "niche": 72,
+   "aliases": []
+  },
+  {
+   "name": "Goulburn",
+   "niche": 72,
+   "aliases": []
+  },
+  {
+   "name": "Warrnambool",
+   "niche": 73,
+   "aliases": [
+    "The Bool"
+   ]
+  },
+  {
+   "name": "Frankston",
+   "niche": 73,
+   "aliases": [
+    "Franga"
+   ]
+  },
+  {
+   "name": "Logan",
+   "niche": 73,
+   "aliases": [
+    "Logan City"
+   ]
+  },
+  {
+   "name": "Port Augusta",
+   "niche": 74,
+   "aliases": []
+  },
+  {
+   "name": "Nowra",
+   "niche": 76,
+   "aliases": [
+    "Nowra-Bomaderry"
+   ]
+  },
+  {
+   "name": "Burnie",
+   "niche": 76,
+   "aliases": []
+  },
+  {
+   "name": "Queanbeyan",
+   "niche": 76,
+   "aliases": []
+  },
+  {
+   "name": "Wodonga",
+   "niche": 76,
+   "aliases": []
+  },
+  {
+   "name": "Karratha",
+   "niche": 78,
+   "aliases": []
+  },
+  {
+   "name": "Campbelltown",
+   "niche": 78,
+   "aliases": []
+  },
+  {
+   "name": "Port Lincoln",
+   "niche": 79,
+   "aliases": []
+  },
+  {
+   "name": "Joondalup",
+   "niche": 79,
+   "aliases": []
+  },
+  {
+   "name": "Rockingham",
+   "niche": 79,
+   "aliases": []
+  },
+  {
+   "name": "Grafton",
+   "niche": 79,
+   "aliases": []
+  },
+  {
+   "name": "Griffith",
+   "niche": 79,
+   "aliases": []
+  },
+  {
+   "name": "Bankstown",
+   "niche": 79,
+   "aliases": []
+  },
+  {
+   "name": "Maroochydore",
+   "niche": 79,
+   "aliases": []
+  },
+  {
+   "name": "Port Pirie",
+   "niche": 80,
+   "aliases": []
+  },
+  {
+   "name": "Busselton",
+   "niche": 80,
+   "aliases": []
+  },
+  {
+   "name": "Caloundra",
+   "niche": 80,
+   "aliases": []
+  },
+  {
+   "name": "Lithgow",
+   "niche": 81,
+   "aliases": []
+  },
+  {
+   "name": "Wangaratta",
+   "niche": 81,
+   "aliases": [
+    "Wang"
+   ]
+  },
+  {
+   "name": "Redcliffe",
+   "niche": 81,
+   "aliases": []
+  },
+  {
+   "name": "Palmerston",
+   "niche": 82,
+   "aliases": []
+  },
+  {
+   "name": "Taree",
+   "niche": 82,
+   "aliases": []
+  },
+  {
+   "name": "Traralgon",
+   "niche": 82,
+   "aliases": []
+  },
+  {
+   "name": "Gympie",
+   "niche": 82,
+   "aliases": []
+  },
+  {
+   "name": "Murray Bridge",
+   "niche": 83,
+   "aliases": []
+  },
+  {
+   "name": "Armadale",
+   "niche": 83,
+   "aliases": []
+  },
+  {
+   "name": "Cessnock",
+   "niche": 83,
+   "aliases": []
+  },
+  {
+   "name": "Swan Hill",
+   "niche": 85,
+   "aliases": []
+  },
+  {
+   "name": "Warwick",
+   "niche": 85,
+   "aliases": []
+  },
+  {
+   "name": "Sale",
+   "niche": 86,
+   "aliases": []
+  },
+  {
+   "name": "Box Hill",
+   "niche": 86,
+   "aliases": []
+  },
+  {
+   "name": "Hurstville",
+   "niche": 87,
+   "aliases": []
+  },
+  {
+   "name": "Ryde",
+   "niche": 87,
+   "aliases": []
+  },
+  {
+   "name": "Glenorchy",
+   "niche": 88,
+   "aliases": []
+  },
+  {
+   "name": "Wanneroo",
+   "niche": 88,
+   "aliases": []
+  },
+  {
+   "name": "Ararat",
+   "niche": 89,
+   "aliases": []
+  },
+  {
+   "name": "Hamilton",
+   "niche": 89,
+   "aliases": []
+  },
+  {
+   "name": "Colac",
+   "niche": 89,
+   "aliases": []
+  },
+  {
+   "name": "Elizabeth",
+   "niche": 89,
+   "aliases": []
+  },
+  {
+   "name": "Salisbury",
+   "niche": 89,
+   "aliases": []
+  },
+  {
+   "name": "Benalla",
+   "niche": 90,
+   "aliases": []
+  },
+  {
+   "name": "Subiaco",
+   "niche": 90,
+   "aliases": [
+    "Subi"
+   ]
+  },
+  {
+   "name": "Willoughby",
+   "niche": 92,
+   "aliases": []
+  },
+  {
+   "name": "Clarence",
+   "niche": 92,
+   "aliases": [
+    "City of Clarence"
+   ]
+  },
+  {
+   "name": "Unley",
+   "niche": 94,
+   "aliases": []
+  }
+ ]
+}

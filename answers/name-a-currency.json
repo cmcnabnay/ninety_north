@@ -1,0 +1,827 @@
+{
+ "prompt": "Name a currency",
+ "model": "sonnet",
+ "complete_set": false,
+ "answers": [
+  {
+   "name": "Dollar",
+   "niche": 2,
+   "aliases": [
+    "US dollar",
+    "USD",
+    "American dollar",
+    "buck"
+   ]
+  },
+  {
+   "name": "Euro",
+   "niche": 8,
+   "aliases": [
+    "EUR",
+    "euros"
+   ]
+  },
+  {
+   "name": "Pound sterling",
+   "niche": 11,
+   "aliases": [
+    "pound",
+    "GBP",
+    "British pound",
+    "sterling",
+    "quid"
+   ]
+  },
+  {
+   "name": "Yen",
+   "niche": 14,
+   "aliases": [
+    "Japanese yen",
+    "JPY"
+   ]
+  },
+  {
+   "name": "Peso",
+   "niche": 19,
+   "aliases": [
+    "Mexican peso",
+    "MXN"
+   ]
+  },
+  {
+   "name": "Rupee",
+   "niche": 23,
+   "aliases": [
+    "Indian rupee",
+    "INR"
+   ]
+  },
+  {
+   "name": "Franc",
+   "niche": 27,
+   "aliases": [
+    "Swiss franc",
+    "CHF",
+    "French franc"
+   ]
+  },
+  {
+   "name": "Yuan",
+   "niche": 27,
+   "aliases": [
+    "Chinese yuan",
+    "renminbi",
+    "RMB",
+    "CNY"
+   ]
+  },
+  {
+   "name": "Bitcoin",
+   "niche": 33,
+   "aliases": [
+    "BTC"
+   ]
+  },
+  {
+   "name": "Ruble",
+   "niche": 34,
+   "aliases": [
+    "rouble",
+    "Russian ruble",
+    "RUB"
+   ]
+  },
+  {
+   "name": "Lira",
+   "niche": 36,
+   "aliases": [
+    "Turkish lira",
+    "Italian lira",
+    "TRY"
+   ]
+  },
+  {
+   "name": "Won",
+   "niche": 39,
+   "aliases": [
+    "South Korean won",
+    "KRW",
+    "Korean won"
+   ]
+  },
+  {
+   "name": "Dinar",
+   "niche": 41,
+   "aliases": [
+    "Kuwaiti dinar",
+    "KWD"
+   ]
+  },
+  {
+   "name": "Krona",
+   "niche": 45,
+   "aliases": [
+    "Swedish krona",
+    "SEK",
+    "kronor"
+   ]
+  },
+  {
+   "name": "Rand",
+   "niche": 46,
+   "aliases": [
+    "South African rand",
+    "ZAR"
+   ]
+  },
+  {
+   "name": "Real",
+   "niche": 47,
+   "aliases": [
+    "Brazilian real",
+    "BRL",
+    "reais"
+   ]
+  },
+  {
+   "name": "Deutsche Mark",
+   "niche": 48,
+   "aliases": [
+    "German mark",
+    "Deutschmark",
+    "DM"
+   ]
+  },
+  {
+   "name": "Krone",
+   "niche": 49,
+   "aliases": [
+    "Norwegian krone",
+    "Danish krone",
+    "NOK",
+    "DKK",
+    "kroner"
+   ]
+  },
+  {
+   "name": "Baht",
+   "niche": 52,
+   "aliases": [
+    "Thai baht",
+    "THB"
+   ]
+  },
+  {
+   "name": "Shekel",
+   "niche": 52,
+   "aliases": [
+    "new shekel",
+    "Israeli shekel",
+    "ILS",
+    "sheqel"
+   ]
+  },
+  {
+   "name": "Ethereum",
+   "niche": 52,
+   "aliases": [
+    "ether",
+    "ETH"
+   ]
+  },
+  {
+   "name": "Dirham",
+   "niche": 53,
+   "aliases": [
+    "UAE dirham",
+    "Moroccan dirham",
+    "AED"
+   ]
+  },
+  {
+   "name": "Dogecoin",
+   "niche": 54,
+   "aliases": [
+    "DOGE"
+   ]
+  },
+  {
+   "name": "Drachma",
+   "niche": 55,
+   "aliases": [
+    "Greek drachma"
+   ]
+  },
+  {
+   "name": "Shilling",
+   "niche": 55,
+   "aliases": [
+    "Kenyan shilling",
+    "KES"
+   ]
+  },
+  {
+   "name": "Riyal",
+   "niche": 56,
+   "aliases": [
+    "Saudi riyal",
+    "SAR"
+   ]
+  },
+  {
+   "name": "Peseta",
+   "niche": 58,
+   "aliases": [
+    "Spanish peseta"
+   ]
+  },
+  {
+   "name": "Dong",
+   "niche": 58,
+   "aliases": [
+    "Vietnamese dong",
+    "VND",
+    "đồng"
+   ]
+  },
+  {
+   "name": "Zloty",
+   "niche": 60,
+   "aliases": [
+    "złoty",
+    "Polish zloty",
+    "PLN"
+   ]
+  },
+  {
+   "name": "Rupiah",
+   "niche": 60,
+   "aliases": [
+    "Indonesian rupiah",
+    "IDR"
+   ]
+  },
+  {
+   "name": "Rial",
+   "niche": 61,
+   "aliases": [
+    "Iranian rial",
+    "IRR",
+    "Omani rial"
+   ]
+  },
+  {
+   "name": "Guilder",
+   "niche": 62,
+   "aliases": [
+    "Dutch guilder",
+    "gulden"
+   ]
+  },
+  {
+   "name": "Doubloon",
+   "niche": 62,
+   "aliases": [
+    "doblón"
+   ]
+  },
+  {
+   "name": "Forint",
+   "niche": 63,
+   "aliases": [
+    "Hungarian forint",
+    "HUF"
+   ]
+  },
+  {
+   "name": "Ringgit",
+   "niche": 63,
+   "aliases": [
+    "Malaysian ringgit",
+    "MYR"
+   ]
+  },
+  {
+   "name": "Naira",
+   "niche": 64,
+   "aliases": [
+    "Nigerian naira",
+    "NGN"
+   ]
+  },
+  {
+   "name": "Bolívar",
+   "niche": 65,
+   "aliases": [
+    "Venezuelan bolivar",
+    "VES"
+   ]
+  },
+  {
+   "name": "Koruna",
+   "niche": 66,
+   "aliases": [
+    "Czech koruna",
+    "CZK",
+    "Czech crown"
+   ]
+  },
+  {
+   "name": "Escudo",
+   "niche": 66,
+   "aliases": [
+    "Portuguese escudo",
+    "Cape Verdean escudo"
+   ]
+  },
+  {
+   "name": "Sol",
+   "niche": 67,
+   "aliases": [
+    "Peruvian sol",
+    "nuevo sol",
+    "PEN"
+   ]
+  },
+  {
+   "name": "Denarius",
+   "niche": 67,
+   "aliases": [
+    "denarii",
+    "Roman denarius"
+   ]
+  },
+  {
+   "name": "Hryvnia",
+   "niche": 68,
+   "aliases": [
+    "Ukrainian hryvnia",
+    "UAH",
+    "hryvna"
+   ]
+  },
+  {
+   "name": "Schilling",
+   "niche": 68,
+   "aliases": [
+    "Austrian schilling"
+   ]
+  },
+  {
+   "name": "Litecoin",
+   "niche": 68,
+   "aliases": [
+    "LTC"
+   ]
+  },
+  {
+   "name": "Króna (Icelandic)",
+   "niche": 68,
+   "aliases": [
+    "Icelandic krona",
+    "ISK"
+   ]
+  },
+  {
+   "name": "Leu",
+   "niche": 70,
+   "aliases": [
+    "Romanian leu",
+    "Moldovan leu",
+    "lei",
+    "RON"
+   ]
+  },
+  {
+   "name": "Kuna",
+   "niche": 70,
+   "aliases": [
+    "Croatian kuna",
+    "HRK"
+   ]
+  },
+  {
+   "name": "Florin",
+   "niche": 70,
+   "aliases": [
+    "Aruban florin",
+    "fiorino"
+   ]
+  },
+  {
+   "name": "Boliviano",
+   "niche": 71,
+   "aliases": [
+    "Bolivian boliviano",
+    "BOB"
+   ]
+  },
+  {
+   "name": "Afghani",
+   "niche": 71,
+   "aliases": [
+    "Afghan afghani",
+    "AFN"
+   ]
+  },
+  {
+   "name": "Lev",
+   "niche": 72,
+   "aliases": [
+    "Bulgarian lev",
+    "BGN",
+    "leva"
+   ]
+  },
+  {
+   "name": "Taka",
+   "niche": 72,
+   "aliases": [
+    "Bangladeshi taka",
+    "BDT"
+   ]
+  },
+  {
+   "name": "Quetzal",
+   "niche": 72,
+   "aliases": [
+    "Guatemalan quetzal",
+    "GTQ"
+   ]
+  },
+  {
+   "name": "Colón",
+   "niche": 73,
+   "aliases": [
+    "Costa Rican colon",
+    "CRC",
+    "colones"
+   ]
+  },
+  {
+   "name": "Ducat",
+   "niche": 73,
+   "aliases": [
+    "ducats"
+   ]
+  },
+  {
+   "name": "Cedi",
+   "niche": 75,
+   "aliases": [
+    "Ghanaian cedi",
+    "GHS"
+   ]
+  },
+  {
+   "name": "Birr",
+   "niche": 75,
+   "aliases": [
+    "Ethiopian birr",
+    "ETB"
+   ]
+  },
+  {
+   "name": "Tenge",
+   "niche": 75,
+   "aliases": [
+    "Kazakhstani tenge",
+    "KZT"
+   ]
+  },
+  {
+   "name": "Lempira",
+   "niche": 78,
+   "aliases": [
+    "Honduran lempira",
+    "HNL"
+   ]
+  },
+  {
+   "name": "Balboa",
+   "niche": 78,
+   "aliases": [
+    "Panamanian balboa",
+    "PAB"
+   ]
+  },
+  {
+   "name": "Córdoba",
+   "niche": 78,
+   "aliases": [
+    "Nicaraguan cordoba",
+    "NIO",
+    "córdoba oro"
+   ]
+  },
+  {
+   "name": "Gourde",
+   "niche": 78,
+   "aliases": [
+    "Haitian gourde",
+    "HTG"
+   ]
+  },
+  {
+   "name": "Manat",
+   "niche": 78,
+   "aliases": [
+    "Azerbaijani manat",
+    "Turkmen manat",
+    "AZN"
+   ]
+  },
+  {
+   "name": "Pula",
+   "niche": 78,
+   "aliases": [
+    "Botswana pula",
+    "BWP"
+   ]
+  },
+  {
+   "name": "Tugrik",
+   "niche": 79,
+   "aliases": [
+    "tögrög",
+    "Mongolian tugrik",
+    "MNT"
+   ]
+  },
+  {
+   "name": "Lari",
+   "niche": 79,
+   "aliases": [
+    "Georgian lari",
+    "GEL"
+   ]
+  },
+  {
+   "name": "Dram",
+   "niche": 79,
+   "aliases": [
+    "Armenian dram",
+    "AMD"
+   ]
+  },
+  {
+   "name": "Lek",
+   "niche": 79,
+   "aliases": [
+    "Albanian lek",
+    "ALL"
+   ]
+  },
+  {
+   "name": "Kwanza",
+   "niche": 79,
+   "aliases": [
+    "Angolan kwanza",
+    "AOA"
+   ]
+  },
+  {
+   "name": "Markka",
+   "niche": 79,
+   "aliases": [
+    "Finnish markka",
+    "Finnish mark"
+   ]
+  },
+  {
+   "name": "Som",
+   "niche": 80,
+   "aliases": [
+    "Kyrgyz som",
+    "Uzbek som"
+   ]
+  },
+  {
+   "name": "Kina",
+   "niche": 80,
+   "aliases": [
+    "Papua New Guinean kina",
+    "PGK"
+   ]
+  },
+  {
+   "name": "Sucre",
+   "niche": 80,
+   "aliases": [
+    "Ecuadorian sucre"
+   ]
+  },
+  {
+   "name": "Thaler",
+   "niche": 80,
+   "aliases": [
+    "taler",
+    "Maria Theresa thaler"
+   ]
+  },
+  {
+   "name": "Metical",
+   "niche": 81,
+   "aliases": [
+    "Mozambican metical",
+    "MZN"
+   ]
+  },
+  {
+   "name": "Cruzeiro",
+   "niche": 81,
+   "aliases": [
+    "Brazilian cruzeiro"
+   ]
+  },
+  {
+   "name": "Denar",
+   "niche": 82,
+   "aliases": [
+    "Macedonian denar",
+    "MKD"
+   ]
+  },
+  {
+   "name": "Convertible mark",
+   "niche": 82,
+   "aliases": [
+    "Bosnian mark",
+    "BAM",
+    "konvertibilna marka"
+   ]
+  },
+  {
+   "name": "Leone",
+   "niche": 82,
+   "aliases": [
+    "Sierra Leonean leone",
+    "SLE"
+   ]
+  },
+  {
+   "name": "Somoni",
+   "niche": 83,
+   "aliases": [
+    "Tajik somoni",
+    "TJS"
+   ]
+  },
+  {
+   "name": "Rufiyaa",
+   "niche": 83,
+   "aliases": [
+    "Maldivian rufiyaa",
+    "MVR"
+   ]
+  },
+  {
+   "name": "Pataca",
+   "niche": 83,
+   "aliases": [
+    "Macanese pataca",
+    "MOP"
+   ]
+  },
+  {
+   "name": "Litas",
+   "niche": 83,
+   "aliases": [
+    "Lithuanian litas"
+   ]
+  },
+  {
+   "name": "Ariary",
+   "niche": 85,
+   "aliases": [
+    "Malagasy ariary",
+    "MGA"
+   ]
+  },
+  {
+   "name": "Ngultrum",
+   "niche": 85,
+   "aliases": [
+    "Bhutanese ngultrum",
+    "BTN"
+   ]
+  },
+  {
+   "name": "Tala",
+   "niche": 85,
+   "aliases": [
+    "Samoan tala",
+    "WST"
+   ]
+  },
+  {
+   "name": "Lats",
+   "niche": 85,
+   "aliases": [
+    "Latvian lats"
+   ]
+  },
+  {
+   "name": "Nakfa",
+   "niche": 86,
+   "aliases": [
+    "Eritrean nakfa",
+    "ERN"
+   ]
+  },
+  {
+   "name": "Lilangeni",
+   "niche": 86,
+   "aliases": [
+    "Swazi lilangeni",
+    "emalangeni",
+    "SZL"
+   ]
+  },
+  {
+   "name": "Loti",
+   "niche": 86,
+   "aliases": [
+    "Lesotho loti",
+    "maloti",
+    "LSL"
+   ]
+  },
+  {
+   "name": "Vatu",
+   "niche": 86,
+   "aliases": [
+    "Vanuatu vatu",
+    "VUV"
+   ]
+  },
+  {
+   "name": "Ouguiya",
+   "niche": 87,
+   "aliases": [
+    "Mauritanian ouguiya",
+    "MRU"
+   ]
+  },
+  {
+   "name": "Dobra",
+   "niche": 87,
+   "aliases": [
+    "São Tomé dobra",
+    "STN"
+   ]
+  },
+  {
+   "name": "Paʻanga",
+   "niche": 87,
+   "aliases": [
+    "Tongan paanga",
+    "TOP"
+   ]
+  },
+  {
+   "name": "Tolar",
+   "niche": 88,
+   "aliases": [
+    "Slovenian tolar"
+   ]
+  },
+  {
+   "name": "Zaire",
+   "niche": 89,
+   "aliases": [
+    "Zairean zaire"
+   ]
+  },
+  {
+   "name": "Austral",
+   "niche": 90,
+   "aliases": [
+    "Argentine austral"
+   ]
+  },
+  {
+   "name": "Karbovanets",
+   "niche": 93,
+   "aliases": [
+    "Ukrainian karbovanets",
+    "karbovanet"
+   ]
+  },
+  {
+   "name": "Syli",
+   "niche": 97,
+   "aliases": [
+    "Guinean syli"
+   ]
+  },
+  {
+   "name": "Ekwele",
+   "niche": 98,
+   "aliases": [
+    "ekuele",
+    "Equatorial Guinean ekwele"
+   ]
+  }
+ ]
+}

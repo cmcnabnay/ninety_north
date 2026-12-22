@@ -1,0 +1,709 @@
+{
+ "prompt": "Name a historical treaty",
+ "model": "sonnet",
+ "complete_set": false,
+ "answers": [
+  {
+   "name": "Treaty of Versailles",
+   "niche": 2,
+   "aliases": [
+    "Versailles Treaty",
+    "Peace of Versailles"
+   ]
+  },
+  {
+   "name": "Treaty of Paris (1783)",
+   "niche": 14,
+   "aliases": [
+    "Treaty of Paris",
+    "Peace of Paris 1783"
+   ]
+  },
+  {
+   "name": "Treaty of Westphalia",
+   "niche": 18,
+   "aliases": [
+    "Peace of Westphalia",
+    "Westphalian Treaties"
+   ]
+  },
+  {
+   "name": "Treaty of Waitangi",
+   "niche": 22,
+   "aliases": [
+    "Te Tiriti o Waitangi",
+    "Waitangi"
+   ]
+  },
+  {
+   "name": "Treaty of Tordesillas",
+   "niche": 23,
+   "aliases": [
+    "Tordesillas",
+    "Treaty of Tordesilhas"
+   ]
+  },
+  {
+   "name": "Maastricht Treaty",
+   "niche": 28,
+   "aliases": [
+    "Treaty on European Union",
+    "Treaty of Maastricht"
+   ]
+  },
+  {
+   "name": "Treaty of Rome",
+   "niche": 33,
+   "aliases": [
+    "Treaty of Rome 1957",
+    "EEC Treaty"
+   ]
+  },
+  {
+   "name": "Treaty of Guadalupe Hidalgo",
+   "niche": 35,
+   "aliases": [
+    "Guadalupe Hidalgo"
+   ]
+  },
+  {
+   "name": "Treaty of Ghent",
+   "niche": 36,
+   "aliases": [
+    "Peace of Ghent"
+   ]
+  },
+  {
+   "name": "Treaty of Utrecht",
+   "niche": 36,
+   "aliases": [
+    "Peace of Utrecht"
+   ]
+  },
+  {
+   "name": "North Atlantic Treaty",
+   "niche": 37,
+   "aliases": [
+    "Washington Treaty",
+    "NATO Treaty"
+   ]
+  },
+  {
+   "name": "Treaty of Brest-Litovsk",
+   "niche": 37,
+   "aliases": [
+    "Brest-Litovsk",
+    "Peace of Brest"
+   ]
+  },
+  {
+   "name": "Molotov–Ribbentrop Pact",
+   "niche": 40,
+   "aliases": [
+    "Nazi-Soviet Pact",
+    "German-Soviet Non-Aggression Pact",
+    "Hitler-Stalin Pact"
+   ]
+  },
+  {
+   "name": "Treaty on the Non-Proliferation of Nuclear Weapons",
+   "niche": 44,
+   "aliases": [
+    "Non-Proliferation Treaty",
+    "NPT",
+    "Nuclear Non-Proliferation Treaty"
+   ]
+  },
+  {
+   "name": "Treaty of Lisbon",
+   "niche": 45,
+   "aliases": [
+    "Lisbon Treaty"
+   ]
+  },
+  {
+   "name": "Warsaw Pact",
+   "niche": 45,
+   "aliases": [
+    "Warsaw Treaty",
+    "Treaty of Friendship, Cooperation and Mutual Assistance"
+   ]
+  },
+  {
+   "name": "Antarctic Treaty",
+   "niche": 46,
+   "aliases": [
+    "Antarctic Treaty System"
+   ]
+  },
+  {
+   "name": "Outer Space Treaty",
+   "niche": 47,
+   "aliases": [
+    "Treaty on Outer Space"
+   ]
+  },
+  {
+   "name": "Treaty of Verdun",
+   "niche": 48,
+   "aliases": [
+    "Verdun Treaty"
+   ]
+  },
+  {
+   "name": "Treaty of Nanking",
+   "niche": 48,
+   "aliases": [
+    "Treaty of Nanjing"
+   ]
+  },
+  {
+   "name": "Anglo-Irish Treaty",
+   "niche": 48,
+   "aliases": [
+    "Anglo-Irish Treaty of 1921"
+   ]
+  },
+  {
+   "name": "Jay Treaty",
+   "niche": 49,
+   "aliases": [
+    "Jay's Treaty",
+    "Treaty of London 1794"
+   ]
+  },
+  {
+   "name": "Treaty of Amiens",
+   "niche": 51,
+   "aliases": [
+    "Peace of Amiens"
+   ]
+  },
+  {
+   "name": "Treaty of Trianon",
+   "niche": 52,
+   "aliases": [
+    "Trianon"
+   ]
+  },
+  {
+   "name": "Treaty of Lausanne",
+   "niche": 52,
+   "aliases": [
+    "Lausanne Treaty"
+   ]
+  },
+  {
+   "name": "Intermediate-Range Nuclear Forces Treaty",
+   "niche": 52,
+   "aliases": [
+    "INF Treaty"
+   ]
+  },
+  {
+   "name": "Kellogg–Briand Pact",
+   "niche": 52,
+   "aliases": [
+    "Pact of Paris"
+   ]
+  },
+  {
+   "name": "Treaty of Portsmouth",
+   "niche": 53,
+   "aliases": [
+    "Portsmouth Peace Treaty"
+   ]
+  },
+  {
+   "name": "Treaty of Kanagawa",
+   "niche": 54,
+   "aliases": [
+    "Convention of Kanagawa",
+    "Perry Convention"
+   ]
+  },
+  {
+   "name": "Treaty of Sèvres",
+   "niche": 55,
+   "aliases": [
+    "Sevres Treaty"
+   ]
+  },
+  {
+   "name": "Treaty of Tilsit",
+   "niche": 55,
+   "aliases": [
+    "Peace of Tilsit"
+   ]
+  },
+  {
+   "name": "Partial Nuclear Test Ban Treaty",
+   "niche": 55,
+   "aliases": [
+    "Limited Test Ban Treaty",
+    "PTBT"
+   ]
+  },
+  {
+   "name": "Treaty of San Francisco",
+   "niche": 55,
+   "aliases": [
+    "San Francisco Peace Treaty"
+   ]
+  },
+  {
+   "name": "Anti-Ballistic Missile Treaty",
+   "niche": 56,
+   "aliases": [
+    "ABM Treaty"
+   ]
+  },
+  {
+   "name": "START I",
+   "niche": 57,
+   "aliases": [
+    "Strategic Arms Reduction Treaty",
+    "START"
+   ]
+  },
+  {
+   "name": "Lateran Treaty",
+   "niche": 57,
+   "aliases": [
+    "Lateran Pacts",
+    "Lateran Accords"
+   ]
+  },
+  {
+   "name": "Adams–Onís Treaty",
+   "niche": 58,
+   "aliases": [
+    "Transcontinental Treaty",
+    "Florida Purchase Treaty"
+   ]
+  },
+  {
+   "name": "New START",
+   "niche": 58,
+   "aliases": [
+    "Prague Treaty"
+   ]
+  },
+  {
+   "name": "Locarno Treaties",
+   "niche": 58,
+   "aliases": [
+    "Treaty of Locarno",
+    "Locarno Pact"
+   ]
+  },
+  {
+   "name": "Washington Naval Treaty",
+   "niche": 58,
+   "aliases": [
+    "Five-Power Treaty"
+   ]
+  },
+  {
+   "name": "Treaty of Union",
+   "niche": 58,
+   "aliases": [
+    "Treaty of Union 1707"
+   ]
+  },
+  {
+   "name": "Treaty of Fort Laramie",
+   "niche": 58,
+   "aliases": [
+    "Fort Laramie Treaty",
+    "Sioux Treaty of 1868"
+   ]
+  },
+  {
+   "name": "Oregon Treaty",
+   "niche": 59,
+   "aliases": [
+    "Treaty of Oregon",
+    "Buchanan-Pakenham Treaty"
+   ]
+  },
+  {
+   "name": "Comprehensive Nuclear-Test-Ban Treaty",
+   "niche": 60,
+   "aliases": [
+    "CTBT"
+   ]
+  },
+  {
+   "name": "Treaty of Shimonoseki",
+   "niche": 61,
+   "aliases": [
+    "Treaty of Maguan"
+   ]
+  },
+  {
+   "name": "Treaty of Amsterdam",
+   "niche": 62,
+   "aliases": [
+    "Amsterdam Treaty"
+   ]
+  },
+  {
+   "name": "Treaty of Saint-Germain-en-Laye (1919)",
+   "niche": 65,
+   "aliases": [
+    "Treaty of Saint-Germain",
+    "Treaty of St. Germain"
+   ]
+  },
+  {
+   "name": "Webster–Ashburton Treaty",
+   "niche": 65,
+   "aliases": [
+    "Ashburton Treaty"
+   ]
+  },
+  {
+   "name": "Treaty of Limerick",
+   "niche": 65,
+   "aliases": []
+  },
+  {
+   "name": "Treaty of Nice",
+   "niche": 66,
+   "aliases": [
+    "Nice Treaty"
+   ]
+  },
+  {
+   "name": "Treaty of Rapallo (1922)",
+   "niche": 66,
+   "aliases": [
+    "Treaty of Rapallo",
+    "Rapallo Treaty"
+   ]
+  },
+  {
+   "name": "Treaty of Troyes",
+   "niche": 66,
+   "aliases": []
+  },
+  {
+   "name": "Treaty of Frankfurt",
+   "niche": 66,
+   "aliases": [
+    "Peace of Frankfurt"
+   ]
+  },
+  {
+   "name": "London Naval Treaty",
+   "niche": 67,
+   "aliases": []
+  },
+  {
+   "name": "Treaty of the Pyrenees",
+   "niche": 67,
+   "aliases": [
+    "Peace of the Pyrenees"
+   ]
+  },
+  {
+   "name": "Treaty of Tientsin",
+   "niche": 67,
+   "aliases": [
+    "Treaty of Tianjin"
+   ]
+  },
+  {
+   "name": "Treaty of Breda",
+   "niche": 68,
+   "aliases": [
+    "Peace of Breda"
+   ]
+  },
+  {
+   "name": "Treaty of Berlin (1878)",
+   "niche": 68,
+   "aliases": [
+    "Treaty of Berlin"
+   ]
+  },
+  {
+   "name": "Treaty of Greenville",
+   "niche": 68,
+   "aliases": [
+    "Treaty of Greeneville"
+   ]
+  },
+  {
+   "name": "Treaty of Neuilly-sur-Seine",
+   "niche": 70,
+   "aliases": [
+    "Treaty of Neuilly"
+   ]
+  },
+  {
+   "name": "Treaty of Wedmore",
+   "niche": 70,
+   "aliases": [
+    "Peace of Wedmore"
+   ]
+  },
+  {
+   "name": "Treaty of Dover",
+   "niche": 70,
+   "aliases": [
+    "Secret Treaty of Dover"
+   ]
+  },
+  {
+   "name": "Treaty of San Stefano",
+   "niche": 70,
+   "aliases": []
+  },
+  {
+   "name": "Pinckney's Treaty",
+   "niche": 70,
+   "aliases": [
+    "Treaty of San Lorenzo",
+    "Treaty of Madrid 1795"
+   ]
+  },
+  {
+   "name": "Treaty of Windsor (1386)",
+   "niche": 71,
+   "aliases": [
+    "Treaty of Windsor",
+    "Anglo-Portuguese Treaty of 1386"
+   ]
+  },
+  {
+   "name": "Treaty of Nerchinsk",
+   "niche": 71,
+   "aliases": [
+    "Peace of Nerchinsk"
+   ]
+  },
+  {
+   "name": "Treaty of Campo Formio",
+   "niche": 71,
+   "aliases": [
+    "Peace of Campo Formio"
+   ]
+  },
+  {
+   "name": "Treaty of New Echota",
+   "niche": 71,
+   "aliases": []
+  },
+  {
+   "name": "Treaty of Brétigny",
+   "niche": 72,
+   "aliases": []
+  },
+  {
+   "name": "Treaty of Cateau-Cambrésis",
+   "niche": 72,
+   "aliases": [
+    "Peace of Cateau-Cambresis"
+   ]
+  },
+  {
+   "name": "Treaty of Madrid (1526)",
+   "niche": 76,
+   "aliases": [
+    "Treaty of Madrid"
+   ]
+  },
+  {
+   "name": "Treaty of Küçük Kaynarca",
+   "niche": 76,
+   "aliases": [
+    "Treaty of Kuchuk Kainarji"
+   ]
+  },
+  {
+   "name": "Treaty of Fort Stanwix",
+   "niche": 76,
+   "aliases": []
+  },
+  {
+   "name": "Treaty of Aigun",
+   "niche": 77,
+   "aliases": []
+  },
+  {
+   "name": "Treaty of Perth",
+   "niche": 78,
+   "aliases": []
+  },
+  {
+   "name": "Treaty of Cambrai",
+   "niche": 78,
+   "aliases": [
+    "Ladies' Peace",
+    "Paix des Dames"
+   ]
+  },
+  {
+   "name": "Treaty of Adrianople (1829)",
+   "niche": 78,
+   "aliases": [
+    "Treaty of Adrianople",
+    "Treaty of Edirne"
+   ]
+  },
+  {
+   "name": "Treaty of Arras (1435)",
+   "niche": 79,
+   "aliases": [
+    "Treaty of Arras",
+    "Congress of Arras"
+   ]
+  },
+  {
+   "name": "Peace of Lodi",
+   "niche": 79,
+   "aliases": [
+    "Treaty of Lodi"
+   ]
+  },
+  {
+   "name": "Treaty of Oliva",
+   "niche": 79,
+   "aliases": [
+    "Peace of Oliwa"
+   ]
+  },
+  {
+   "name": "Treaty of Turkmenchay",
+   "niche": 79,
+   "aliases": [
+    "Treaty of Turkmanchay"
+   ]
+  },
+  {
+   "name": "Treaty of Kalmar",
+   "niche": 80,
+   "aliases": [
+    "Union of Kalmar Treaty"
+   ]
+  },
+  {
+   "name": "Treaty of Medicine Lodge",
+   "niche": 80,
+   "aliases": [
+    "Medicine Lodge Treaty"
+   ]
+  },
+  {
+   "name": "Treaty of Picquigny",
+   "niche": 81,
+   "aliases": [
+    "Peace of Picquigny"
+   ]
+  },
+  {
+   "name": "Treaty of Shimoda",
+   "niche": 81,
+   "aliases": []
+  },
+  {
+   "name": "Treaty of Gulistan",
+   "niche": 81,
+   "aliases": []
+  },
+  {
+   "name": "Treaty of Passarowitz",
+   "niche": 82,
+   "aliases": [
+    "Treaty of Požarevac"
+   ]
+  },
+  {
+   "name": "Second Peace of Thorn",
+   "niche": 83,
+   "aliases": [
+    "Peace of Toruń (1466)",
+    "Second Treaty of Thorn"
+   ]
+  },
+  {
+   "name": "Truce of Andrusovo",
+   "niche": 83,
+   "aliases": [
+    "Treaty of Andrusovo"
+   ]
+  },
+  {
+   "name": "Treaty of the Bogue",
+   "niche": 83,
+   "aliases": []
+  },
+  {
+   "name": "Bowring Treaty",
+   "niche": 83,
+   "aliases": []
+  },
+  {
+   "name": "Treaty of Stralsund",
+   "niche": 84,
+   "aliases": [
+    "Peace of Stralsund"
+   ]
+  },
+  {
+   "name": "Treaty of Kyakhta",
+   "niche": 84,
+   "aliases": [
+    "Treaty of Kiakhta"
+   ]
+  },
+  {
+   "name": "Treaty of Hopewell",
+   "niche": 85,
+   "aliases": []
+  },
+  {
+   "name": "Treaty of Alcáçovas",
+   "niche": 86,
+   "aliases": []
+  },
+  {
+   "name": "Treaty of Stolbovo",
+   "niche": 86,
+   "aliases": [
+    "Peace of Stolbovo"
+   ]
+  },
+  {
+   "name": "Treaty of Wanghia",
+   "niche": 86,
+   "aliases": [
+    "Treaty of Wangxia"
+   ]
+  },
+  {
+   "name": "Treaty of Zuhab",
+   "niche": 88,
+   "aliases": [
+    "Treaty of Qasr-e Shirin"
+   ]
+  },
+  {
+   "name": "Treaty of Nöteborg",
+   "niche": 90,
+   "aliases": [
+    "Treaty of Orekhov",
+    "Peace of Noteborg"
+   ]
+  },
+  {
+   "name": "Treaty of Melno",
+   "niche": 92,
+   "aliases": [
+    "Peace of Melno"
+   ]
+  }
+ ]
+}

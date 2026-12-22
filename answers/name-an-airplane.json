@@ -1,0 +1,797 @@
+{
+ "prompt": "Name an airplane",
+ "model": "deepseek-v4.1-flash-free",
+ "complete_set": false,
+ "answers": [
+  {
+   "name": "Boeing 747",
+   "niche": 1,
+   "aliases": [
+    "747",
+    "Jumbo Jet",
+    "Queen of the Skies"
+   ]
+  },
+  {
+   "name": "Airbus A380",
+   "niche": 2,
+   "aliases": [
+    "A380",
+    "Superjumbo"
+   ]
+  },
+  {
+   "name": "Boeing 737",
+   "niche": 3,
+   "aliases": [
+    "737"
+   ]
+  },
+  {
+   "name": "Cessna 172",
+   "niche": 4,
+   "aliases": [
+    "C172",
+    "Skyhawk",
+    "Cessna Skyhawk"
+   ]
+  },
+  {
+   "name": "Concorde",
+   "niche": 5,
+   "aliases": [
+    "BAC Concorde",
+    "Aerospatiale-BAC Concorde"
+   ]
+  },
+  {
+   "name": "Boeing 777",
+   "niche": 6,
+   "aliases": [
+    "777",
+    "Triple Seven"
+   ]
+  },
+  {
+   "name": "Boeing 787 Dreamliner",
+   "niche": 7,
+   "aliases": [
+    "787",
+    "Dreamliner",
+    "Boeing 787"
+   ]
+  },
+  {
+   "name": "Airbus A320",
+   "niche": 8,
+   "aliases": [
+    "A320"
+   ]
+  },
+  {
+   "name": "Boeing 707",
+   "niche": 9,
+   "aliases": [
+    "707"
+   ]
+  },
+  {
+   "name": "Boeing 727",
+   "niche": 10,
+   "aliases": [
+    "727"
+   ]
+  },
+  {
+   "name": "Airbus A350",
+   "niche": 11,
+   "aliases": [
+    "A350"
+   ]
+  },
+  {
+   "name": "Boeing 757",
+   "niche": 12,
+   "aliases": [
+    "757"
+   ]
+  },
+  {
+   "name": "Airbus A330",
+   "niche": 13,
+   "aliases": [
+    "A330"
+   ]
+  },
+  {
+   "name": "General Dynamics F-16 Fighting Falcon",
+   "niche": 14,
+   "aliases": [
+    "F-16",
+    "Fighting Falcon",
+    "Viper"
+   ]
+  },
+  {
+   "name": "Boeing B-52 Stratofortress",
+   "niche": 15,
+   "aliases": [
+    "B-52",
+    "Stratofortress"
+   ]
+  },
+  {
+   "name": "Lockheed SR-71 Blackbird",
+   "niche": 16,
+   "aliases": [
+    "SR-71",
+    "Blackbird"
+   ]
+  },
+  {
+   "name": "Supermarine Spitfire",
+   "niche": 17,
+   "aliases": [
+    "Spitfire"
+   ]
+  },
+  {
+   "name": "North American P-51 Mustang",
+   "niche": 18,
+   "aliases": [
+    "P-51",
+    "Mustang"
+   ]
+  },
+  {
+   "name": "Wright Flyer",
+   "niche": 19,
+   "aliases": [
+    "Wright Flyer I",
+    "Wright Brothers Flyer",
+    "1903 Wright Flyer"
+   ]
+  },
+  {
+   "name": "Boeing B-17 Flying Fortress",
+   "niche": 20,
+   "aliases": [
+    "B-17",
+    "Flying Fortress"
+   ]
+  },
+  {
+   "name": "Lockheed C-130 Hercules",
+   "niche": 21,
+   "aliases": [
+    "C-130",
+    "Herc"
+   ]
+  },
+  {
+   "name": "Lockheed Martin F-22 Raptor",
+   "niche": 22,
+   "aliases": [
+    "F-22",
+    "Raptor"
+   ]
+  },
+  {
+   "name": "Piper J-3 Cub",
+   "niche": 23,
+   "aliases": [
+    "J-3 Cub",
+    "Piper Cub"
+   ]
+  },
+  {
+   "name": "Lockheed Martin F-35 Lightning II",
+   "niche": 24,
+   "aliases": [
+    "F-35",
+    "Lightning II",
+    "Joint Strike Fighter",
+    "JSF"
+   ]
+  },
+  {
+   "name": "Boeing B-29 Superfortress",
+   "niche": 25,
+   "aliases": [
+    "B-29",
+    "Superfortress"
+   ]
+  },
+  {
+   "name": "Messerschmitt Bf 109",
+   "niche": 26,
+   "aliases": [
+    "Bf-109",
+    "Me 109"
+   ]
+  },
+  {
+   "name": "Mitsubishi A6M Zero",
+   "niche": 27,
+   "aliases": [
+    "A6M Zero",
+    "Zero",
+    "Mitsubishi Zero",
+    "A6M"
+   ]
+  },
+  {
+   "name": "Douglas DC-3",
+   "niche": 28,
+   "aliases": [
+    "DC-3",
+    "Dakota"
+   ]
+  },
+  {
+   "name": "Grumman F-14 Tomcat",
+   "niche": 29,
+   "aliases": [
+    "F-14",
+    "Tomcat"
+   ]
+  },
+  {
+   "name": "McDonnell Douglas F-15 Eagle",
+   "niche": 30,
+   "aliases": [
+    "F-15",
+    "Eagle"
+   ]
+  },
+  {
+   "name": "McDonnell Douglas F/A-18 Hornet",
+   "niche": 31,
+   "aliases": [
+    "F/A-18",
+    "F-18",
+    "Hornet"
+   ]
+  },
+  {
+   "name": "Fairchild Republic A-10 Thunderbolt II",
+   "niche": 32,
+   "aliases": [
+    "A-10",
+    "Thunderbolt II",
+    "Warthog"
+   ]
+  },
+  {
+   "name": "Lockheed F-117 Nighthawk",
+   "niche": 33,
+   "aliases": [
+    "F-117",
+    "Nighthawk"
+   ]
+  },
+  {
+   "name": "Northrop B-2 Spirit",
+   "niche": 34,
+   "aliases": [
+    "B-2",
+    "Spirit",
+    "Stealth Bomber"
+   ]
+  },
+  {
+   "name": "McDonnell Douglas F-4 Phantom II",
+   "niche": 35,
+   "aliases": [
+    "F-4",
+    "Phantom",
+    "Phantom II"
+   ]
+  },
+  {
+   "name": "Boeing 767",
+   "niche": 36,
+   "aliases": [
+    "767"
+   ]
+  },
+  {
+   "name": "McDonnell Douglas DC-10",
+   "niche": 37,
+   "aliases": [
+    "DC-10"
+   ]
+  },
+  {
+   "name": "Lockheed L-1011 TriStar",
+   "niche": 38,
+   "aliases": [
+    "L-1011",
+    "TriStar"
+   ]
+  },
+  {
+   "name": "McDonnell Douglas DC-9",
+   "niche": 39,
+   "aliases": [
+    "DC-9"
+   ]
+  },
+  {
+   "name": "Airbus A340",
+   "niche": 40,
+   "aliases": [
+    "A340"
+   ]
+  },
+  {
+   "name": "Rockwell B-1 Lancer",
+   "niche": 41,
+   "aliases": [
+    "B-1",
+    "Lancer"
+   ]
+  },
+  {
+   "name": "Lockheed U-2",
+   "niche": 42,
+   "aliases": [
+    "U-2",
+    "Dragon Lady"
+   ]
+  },
+  {
+   "name": "Cessna 152",
+   "niche": 43,
+   "aliases": [
+    "C152"
+   ]
+  },
+  {
+   "name": "Hawker Hurricane",
+   "niche": 44,
+   "aliases": [
+    "Hurricane"
+   ]
+  },
+  {
+   "name": "Beechcraft Bonanza",
+   "niche": 45,
+   "aliases": [
+    "Bonanza"
+   ]
+  },
+  {
+   "name": "Howard Hughes H-4 Hercules",
+   "niche": 46,
+   "aliases": [
+    "H-4",
+    "H-4 Hercules",
+    "Spruce Goose",
+    "Hughes H-4"
+   ]
+  },
+  {
+   "name": "Airbus A220",
+   "niche": 47,
+   "aliases": [
+    "A220",
+    "Bombardier CSeries",
+    "CSeries"
+   ]
+  },
+  {
+   "name": "Antonov An-225 Mriya",
+   "niche": 48,
+   "aliases": [
+    "An-225",
+    "Mriya"
+   ]
+  },
+  {
+   "name": "Embraer E175",
+   "niche": 49,
+   "aliases": [
+    "E175",
+    "ERJ 175"
+   ]
+  },
+  {
+   "name": "ATR 72",
+   "niche": 50,
+   "aliases": []
+  },
+  {
+   "name": "De Havilland Canada Dash 8",
+   "niche": 51,
+   "aliases": [
+    "Dash 8",
+    "DHC-8",
+    "Bombardier Dash 8"
+   ]
+  },
+  {
+   "name": "McDonnell Douglas MD-11",
+   "niche": 52,
+   "aliases": [
+    "MD-11"
+   ]
+  },
+  {
+   "name": "Bombardier CRJ700",
+   "niche": 53,
+   "aliases": [
+    "CRJ700",
+    "CRJ"
+   ]
+  },
+  {
+   "name": "Learjet 35",
+   "niche": 54,
+   "aliases": [
+    "Learjet",
+    "LJ35"
+   ]
+  },
+  {
+   "name": "Gulfstream G550",
+   "niche": 55,
+   "aliases": [
+    "G550",
+    "Gulfstream 550"
+   ]
+  },
+  {
+   "name": "de Havilland Mosquito",
+   "niche": 56,
+   "aliases": [
+    "Mosquito",
+    "DH.98 Mosquito"
+   ]
+  },
+  {
+   "name": "Junkers Ju 87 Stuka",
+   "niche": 57,
+   "aliases": [
+    "Ju 87",
+    "Stuka"
+   ]
+  },
+  {
+   "name": "Lockheed P-38 Lightning",
+   "niche": 58,
+   "aliases": [
+    "P-38"
+   ]
+  },
+  {
+   "name": "Vought F4U Corsair",
+   "niche": 59,
+   "aliases": [
+    "F4U",
+    "Corsair"
+   ]
+  },
+  {
+   "name": "Focke-Wulf Fw 190",
+   "niche": 60,
+   "aliases": [
+    "Fw 190",
+    "Focke-Wulf 190"
+   ]
+  },
+  {
+   "name": "North American F-86 Sabre",
+   "niche": 61,
+   "aliases": [
+    "F-86",
+    "Sabre"
+   ]
+  },
+  {
+   "name": "Mikoyan-Gurevich MiG-15",
+   "niche": 62,
+   "aliases": [
+    "MiG-15"
+   ]
+  },
+  {
+   "name": "Grumman F6F Hellcat",
+   "niche": 63,
+   "aliases": [
+    "F6F",
+    "Hellcat"
+   ]
+  },
+  {
+   "name": "Antonov An-124 Ruslan",
+   "niche": 64,
+   "aliases": [
+    "An-124",
+    "Ruslan"
+   ]
+  },
+  {
+   "name": "Eurofighter Typhoon",
+   "niche": 65,
+   "aliases": [
+    "Eurofighter",
+    "Typhoon",
+    "EF-2000"
+   ]
+  },
+  {
+   "name": "Panavia Tornado",
+   "niche": 66,
+   "aliases": [
+    "Tornado"
+   ]
+  },
+  {
+   "name": "Saab JAS 39 Gripen",
+   "niche": 67,
+   "aliases": [
+    "JAS 39",
+    "Gripen"
+   ]
+  },
+  {
+   "name": "Dassault Rafale",
+   "niche": 68,
+   "aliases": [
+    "Rafale"
+   ]
+  },
+  {
+   "name": "Dassault Mirage 2000",
+   "niche": 69,
+   "aliases": [
+    "Mirage 2000",
+    "Mirage"
+   ]
+  },
+  {
+   "name": "Lockheed F-104 Starfighter",
+   "niche": 70,
+   "aliases": [
+    "F-104",
+    "Starfighter"
+   ]
+  },
+  {
+   "name": "Mikoyan-Gurevich MiG-21",
+   "niche": 71,
+   "aliases": [
+    "MiG-21"
+   ]
+  },
+  {
+   "name": "Mikoyan-Gurevich MiG-29",
+   "niche": 72,
+   "aliases": [
+    "MiG-29"
+   ]
+  },
+  {
+   "name": "Sukhoi Su-27",
+   "niche": 73,
+   "aliases": [
+    "Su-27",
+    "Flanker"
+   ]
+  },
+  {
+   "name": "de Havilland Comet",
+   "niche": 74,
+   "aliases": [
+    "Comet",
+    "DH.106 Comet"
+   ]
+  },
+  {
+   "name": "Lockheed Constellation",
+   "niche": 75,
+   "aliases": [
+    "Constellation",
+    "Connie"
+   ]
+  },
+  {
+   "name": "Airbus Beluga",
+   "niche": 76,
+   "aliases": [
+    "Beluga",
+    "A300-600ST",
+    "Beluga ST"
+   ]
+  },
+  {
+   "name": "Tupolev Tu-144",
+   "niche": 77,
+   "aliases": [
+    "Tu-144"
+   ]
+  },
+  {
+   "name": "Ilyushin Il-76",
+   "niche": 78,
+   "aliases": [
+    "Il-76",
+    "Candid"
+   ]
+  },
+  {
+   "name": "Comac C919",
+   "niche": 79,
+   "aliases": [
+    "C919"
+   ]
+  },
+  {
+   "name": "Vickers VC10",
+   "niche": 80,
+   "aliases": [
+    "VC10"
+   ]
+  },
+  {
+   "name": "Hawker Siddeley Trident",
+   "niche": 81,
+   "aliases": [
+    "Trident",
+    "HS Trident",
+    "DH.121 Trident"
+   ]
+  },
+  {
+   "name": "Tupolev Tu-104",
+   "niche": 82,
+   "aliases": [
+    "Tu-104"
+   ]
+  },
+  {
+   "name": "Fokker F28 Fellowship",
+   "niche": 83,
+   "aliases": [
+    "F28",
+    "Fellowship",
+    "Fokker F28"
+   ]
+  },
+  {
+   "name": "Avro Canada CF-105 Arrow",
+   "niche": 84,
+   "aliases": [
+    "CF-105",
+    "Avro Arrow",
+    "CF-105 Arrow"
+   ]
+  },
+  {
+   "name": "Dassault Mercure",
+   "niche": 85,
+   "aliases": [
+    "Mercure"
+   ]
+  },
+  {
+   "name": "Beriev A-50",
+   "niche": 86,
+   "aliases": [
+    "A-50",
+    "Mainstay"
+   ]
+  },
+  {
+   "name": "Beriev Be-200",
+   "niche": 87,
+   "aliases": [
+    "Be-200"
+   ]
+  },
+  {
+   "name": "Avro Canada CF-100 Canuck",
+   "niche": 88,
+   "aliases": [
+    "CF-100",
+    "Canuck",
+    "CF-100 Canuck"
+   ]
+  },
+  {
+   "name": "Saab 32 Lansen",
+   "niche": 89,
+   "aliases": [
+    "Lansen",
+    "Saab Lansen"
+   ]
+  },
+  {
+   "name": "Myasishchev M-4",
+   "niche": 90,
+   "aliases": [
+    "M-4",
+    "Bison"
+   ]
+  },
+  {
+   "name": "Ilyushin Il-86",
+   "niche": 91,
+   "aliases": [
+    "Il-86"
+   ]
+  },
+  {
+   "name": "Yakovlev Yak-42",
+   "niche": 92,
+   "aliases": [
+    "Yak-42"
+   ]
+  },
+  {
+   "name": "Convair XC-99",
+   "niche": 93,
+   "aliases": [
+    "XC-99"
+   ]
+  },
+  {
+   "name": "Martin P6M SeaMaster",
+   "niche": 94,
+   "aliases": [
+    "P6M",
+    "SeaMaster",
+    "P6M SeaMaster"
+   ]
+  },
+  {
+   "name": "Bristol Brabazon",
+   "niche": 95,
+   "aliases": [
+    "Brabazon",
+    "Bristol Type 167"
+   ]
+  },
+  {
+   "name": "Blohm & Voss BV 238",
+   "niche": 96,
+   "aliases": [
+    "BV 238"
+   ]
+  },
+  {
+   "name": "Saunders-Roe Princess",
+   "niche": 97,
+   "aliases": [
+    "Saro Princess",
+    "SR.45 Princess",
+    "Saunders-Roe SR.45"
+   ]
+  },
+  {
+   "name": "Convair R3Y Tradewind",
+   "niche": 98,
+   "aliases": [
+    "R3Y",
+    "Tradewind"
+   ]
+  },
+  {
+   "name": "Caproni Ca.60",
+   "niche": 99,
+   "aliases": [
+    "Ca.60",
+    "Caproni Ca.60 Transaereo",
+    "Transaereo"
+   ]
+  },
+  {
+   "name": "Bartini Beriev VVA-14",
+   "niche": 100,
+   "aliases": [
+    "VVA-14"
+   ]
+  }
+ ]
+}

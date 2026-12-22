@@ -1,0 +1,284 @@
+{
+ "prompt": "Name an Olympic host city",
+ "model": "sonnet",
+ "complete_set": true,
+ "answers": [
+  {
+   "name": "London",
+   "niche": 3,
+   "aliases": [
+    "Londres"
+   ]
+  },
+  {
+   "name": "Paris",
+   "niche": 8,
+   "aliases": []
+  },
+  {
+   "name": "Beijing",
+   "niche": 11,
+   "aliases": [
+    "Peking"
+   ]
+  },
+  {
+   "name": "Tokyo",
+   "niche": 12,
+   "aliases": [
+    "Tokio"
+   ]
+  },
+  {
+   "name": "Athens",
+   "niche": 13,
+   "aliases": [
+    "Athina"
+   ]
+  },
+  {
+   "name": "Los Angeles",
+   "niche": 17,
+   "aliases": [
+    "LA"
+   ]
+  },
+  {
+   "name": "Rio de Janeiro",
+   "niche": 18,
+   "aliases": [
+    "Rio"
+   ]
+  },
+  {
+   "name": "Sydney",
+   "niche": 19,
+   "aliases": []
+  },
+  {
+   "name": "Barcelona",
+   "niche": 24,
+   "aliases": []
+  },
+  {
+   "name": "Atlanta",
+   "niche": 28,
+   "aliases": []
+  },
+  {
+   "name": "Berlin",
+   "niche": 29,
+   "aliases": []
+  },
+  {
+   "name": "Vancouver",
+   "niche": 32,
+   "aliases": []
+  },
+  {
+   "name": "Seoul",
+   "niche": 35,
+   "aliases": []
+  },
+  {
+   "name": "Moscow",
+   "niche": 36,
+   "aliases": [
+    "Moskva"
+   ]
+  },
+  {
+   "name": "Rome",
+   "niche": 37,
+   "aliases": [
+    "Roma"
+   ]
+  },
+  {
+   "name": "Milan",
+   "niche": 38,
+   "aliases": [
+    "Milano"
+   ]
+  },
+  {
+   "name": "Montreal",
+   "niche": 39,
+   "aliases": []
+  },
+  {
+   "name": "Salt Lake City",
+   "niche": 40,
+   "aliases": [
+    "SLC",
+    "Salt Lake"
+   ]
+  },
+  {
+   "name": "Sochi",
+   "niche": 44,
+   "aliases": [
+    "Sotchi"
+   ]
+  },
+  {
+   "name": "Munich",
+   "niche": 45,
+   "aliases": [
+    "München",
+    "Muenchen"
+   ]
+  },
+  {
+   "name": "Mexico City",
+   "niche": 46,
+   "aliases": [
+    "Ciudad de México",
+    "CDMX"
+   ]
+  },
+  {
+   "name": "Turin",
+   "niche": 48,
+   "aliases": [
+    "Torino"
+   ]
+  },
+  {
+   "name": "Melbourne",
+   "niche": 49,
+   "aliases": []
+  },
+  {
+   "name": "PyeongChang",
+   "niche": 50,
+   "aliases": [
+    "Pyongchang"
+   ]
+  },
+  {
+   "name": "Calgary",
+   "niche": 51,
+   "aliases": []
+  },
+  {
+   "name": "Brisbane",
+   "niche": 52,
+   "aliases": []
+  },
+  {
+   "name": "Cortina d'Ampezzo",
+   "niche": 57,
+   "aliases": [
+    "Cortina"
+   ]
+  },
+  {
+   "name": "Helsinki",
+   "niche": 58,
+   "aliases": [
+    "Helsingfors"
+   ]
+  },
+  {
+   "name": "Nagano",
+   "niche": 59,
+   "aliases": []
+  },
+  {
+   "name": "Amsterdam",
+   "niche": 60,
+   "aliases": []
+  },
+  {
+   "name": "Stockholm",
+   "niche": 61,
+   "aliases": []
+  },
+  {
+   "name": "Lillehammer",
+   "niche": 62,
+   "aliases": []
+  },
+  {
+   "name": "Oslo",
+   "niche": 63,
+   "aliases": []
+  },
+  {
+   "name": "Innsbruck",
+   "niche": 64,
+   "aliases": []
+  },
+  {
+   "name": "St. Louis",
+   "niche": 65,
+   "aliases": [
+    "Saint Louis"
+   ]
+  },
+  {
+   "name": "Sarajevo",
+   "niche": 66,
+   "aliases": []
+  },
+  {
+   "name": "Lake Placid",
+   "niche": 67,
+   "aliases": []
+  },
+  {
+   "name": "Sapporo",
+   "niche": 68,
+   "aliases": []
+  },
+  {
+   "name": "Chamonix",
+   "niche": 71,
+   "aliases": [
+    "Chamonix-Mont-Blanc"
+   ]
+  },
+  {
+   "name": "Antwerp",
+   "niche": 72,
+   "aliases": [
+    "Antwerpen",
+    "Anvers"
+   ]
+  },
+  {
+   "name": "Albertville",
+   "niche": 73,
+   "aliases": []
+  },
+  {
+   "name": "St. Moritz",
+   "niche": 74,
+   "aliases": [
+    "Saint Moritz",
+    "Sankt Moritz"
+   ]
+  },
+  {
+   "name": "Grenoble",
+   "niche": 76,
+   "aliases": []
+  },
+  {
+   "name": "Squaw Valley",
+   "niche": 79,
+   "aliases": [
+    "Palisades Tahoe",
+    "Olympic Valley"
+   ]
+  },
+  {
+   "name": "Garmisch-Partenkirchen",
+   "niche": 81,
+   "aliases": [
+    "Garmisch"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,663 @@
+{
+ "prompt": "Name a famous painting",
+ "model": "sonnet",
+ "complete_set": false,
+ "answers": [
+  {
+   "name": "Mona Lisa",
+   "niche": 1,
+   "aliases": [
+    "La Gioconda",
+    "La Joconde",
+    "Monna Lisa"
+   ]
+  },
+  {
+   "name": "The Starry Night",
+   "niche": 8,
+   "aliases": [
+    "De sterrennacht"
+   ]
+  },
+  {
+   "name": "The Last Supper",
+   "niche": 12,
+   "aliases": [
+    "Il Cenacolo",
+    "L'Ultima Cena"
+   ]
+  },
+  {
+   "name": "The Scream",
+   "niche": 14,
+   "aliases": [
+    "Skrik",
+    "The Cry"
+   ]
+  },
+  {
+   "name": "Girl with a Pearl Earring",
+   "niche": 19,
+   "aliases": [
+    "Girl with the Pearl Earring",
+    "Meisje met de parel"
+   ]
+  },
+  {
+   "name": "Guernica",
+   "niche": 22,
+   "aliases": []
+  },
+  {
+   "name": "The Persistence of Memory",
+   "niche": 22,
+   "aliases": [
+    "Melting Clocks",
+    "La persistencia de la memoria"
+   ]
+  },
+  {
+   "name": "The Creation of Adam",
+   "niche": 23,
+   "aliases": [
+    "Creazione di Adamo"
+   ]
+  },
+  {
+   "name": "The Birth of Venus",
+   "niche": 26,
+   "aliases": [
+    "Nascita di Venere"
+   ]
+  },
+  {
+   "name": "American Gothic",
+   "niche": 28,
+   "aliases": []
+  },
+  {
+   "name": "Sunflowers",
+   "niche": 29,
+   "aliases": [
+    "Van Gogh's Sunflowers",
+    "Vase with Sunflowers"
+   ]
+  },
+  {
+   "name": "Water Lilies",
+   "niche": 31,
+   "aliases": [
+    "Nymphéas"
+   ]
+  },
+  {
+   "name": "The Night Watch",
+   "niche": 32,
+   "aliases": [
+    "De Nachtwacht"
+   ]
+  },
+  {
+   "name": "The Kiss",
+   "niche": 33,
+   "aliases": [
+    "Der Kuss",
+    "Klimt's Kiss",
+    "The Lovers"
+   ]
+  },
+  {
+   "name": "The Great Wave off Kanagawa",
+   "niche": 36,
+   "aliases": [
+    "The Great Wave",
+    "Under the Wave off Kanagawa"
+   ]
+  },
+  {
+   "name": "Whistler's Mother",
+   "niche": 39,
+   "aliases": [
+    "Arrangement in Grey and Black No. 1"
+   ]
+  },
+  {
+   "name": "A Sunday Afternoon on the Island of La Grande Jatte",
+   "niche": 40,
+   "aliases": [
+    "La Grande Jatte",
+    "Sunday in the Park",
+    "A Sunday on La Grande Jatte"
+   ]
+  },
+  {
+   "name": "Nighthawks",
+   "niche": 40,
+   "aliases": []
+  },
+  {
+   "name": "Liberty Leading the People",
+   "niche": 42,
+   "aliases": [
+    "La Liberté guidant le peuple"
+   ]
+  },
+  {
+   "name": "The Son of Man",
+   "niche": 42,
+   "aliases": [
+    "Le fils de l'homme",
+    "Man with an Apple"
+   ]
+  },
+  {
+   "name": "Las Meninas",
+   "niche": 43,
+   "aliases": [
+    "The Maids of Honour",
+    "The Ladies-in-Waiting"
+   ]
+  },
+  {
+   "name": "The School of Athens",
+   "niche": 45,
+   "aliases": [
+    "Scuola di Atene"
+   ]
+  },
+  {
+   "name": "Impression, Sunrise",
+   "niche": 46,
+   "aliases": [
+    "Impression, soleil levant"
+   ]
+  },
+  {
+   "name": "Washington Crossing the Delaware",
+   "niche": 46,
+   "aliases": []
+  },
+  {
+   "name": "Campbell's Soup Cans",
+   "niche": 48,
+   "aliases": [
+    "32 Campbell's Soup Cans",
+    "Soup Cans"
+   ]
+  },
+  {
+   "name": "Café Terrace at Night",
+   "niche": 50,
+   "aliases": [
+    "The Café Terrace on the Place du Forum"
+   ]
+  },
+  {
+   "name": "Vitruvian Man",
+   "niche": 50,
+   "aliases": []
+  },
+  {
+   "name": "The Garden of Earthly Delights",
+   "niche": 52,
+   "aliases": [
+    "Garden of Delights"
+   ]
+  },
+  {
+   "name": "The Treachery of Images",
+   "niche": 52,
+   "aliases": [
+    "Ceci n'est pas une pipe",
+    "This Is Not a Pipe"
+   ]
+  },
+  {
+   "name": "Dogs Playing Poker",
+   "niche": 52,
+   "aliases": [
+    "A Friend in Need"
+   ]
+  },
+  {
+   "name": "Wanderer above the Sea of Fog",
+   "niche": 53,
+   "aliases": [
+    "Wanderer above the Mists",
+    "Der Wanderer über dem Nebelmeer"
+   ]
+  },
+  {
+   "name": "Saturn Devouring His Son",
+   "niche": 53,
+   "aliases": [
+    "Saturn",
+    "Saturn Devouring One of His Children"
+   ]
+  },
+  {
+   "name": "The Arnolfini Portrait",
+   "niche": 54,
+   "aliases": [
+    "The Arnolfini Wedding",
+    "Arnolfini Marriage"
+   ]
+  },
+  {
+   "name": "Christina's World",
+   "niche": 54,
+   "aliases": []
+  },
+  {
+   "name": "The Raft of the Medusa",
+   "niche": 54,
+   "aliases": [
+    "Le Radeau de la Méduse"
+   ]
+  },
+  {
+   "name": "The Third of May 1808",
+   "niche": 54,
+   "aliases": [
+    "The 3rd of May",
+    "El tres de mayo"
+   ]
+  },
+  {
+   "name": "Napoleon Crossing the Alps",
+   "niche": 54,
+   "aliases": [
+    "Bonaparte Crossing the Grand Saint-Bernard Pass"
+   ]
+  },
+  {
+   "name": "Les Demoiselles d'Avignon",
+   "niche": 55,
+   "aliases": [
+    "The Young Ladies of Avignon"
+   ]
+  },
+  {
+   "name": "Salvator Mundi",
+   "niche": 55,
+   "aliases": []
+  },
+  {
+   "name": "Bedroom in Arles",
+   "niche": 56,
+   "aliases": [
+    "The Bedroom",
+    "Van Gogh's Bedroom"
+   ]
+  },
+  {
+   "name": "Primavera",
+   "niche": 56,
+   "aliases": [
+    "La Primavera",
+    "Allegory of Spring"
+   ]
+  },
+  {
+   "name": "Le Déjeuner sur l'herbe",
+   "niche": 57,
+   "aliases": [
+    "The Luncheon on the Grass"
+   ]
+  },
+  {
+   "name": "The Milkmaid",
+   "niche": 57,
+   "aliases": [
+    "Het melkmeisje"
+   ]
+  },
+  {
+   "name": "Luncheon of the Boating Party",
+   "niche": 58,
+   "aliases": [
+    "Le Déjeuner des canotiers"
+   ]
+  },
+  {
+   "name": "Composition with Red, Blue and Yellow",
+   "niche": 58,
+   "aliases": [
+    "Composition II in Red, Blue and Yellow"
+   ]
+  },
+  {
+   "name": "The Death of Marat",
+   "niche": 59,
+   "aliases": [
+    "La Mort de Marat",
+    "Marat Assassinated"
+   ]
+  },
+  {
+   "name": "The Hay Wain",
+   "niche": 59,
+   "aliases": []
+  },
+  {
+   "name": "Olympia",
+   "niche": 60,
+   "aliases": []
+  },
+  {
+   "name": "Bal du moulin de la Galette",
+   "niche": 60,
+   "aliases": [
+    "Dance at Le Moulin de la Galette"
+   ]
+  },
+  {
+   "name": "Lady with an Ermine",
+   "niche": 61,
+   "aliases": [
+    "Portrait of Cecilia Gallerani"
+   ]
+  },
+  {
+   "name": "The Fighting Temeraire",
+   "niche": 61,
+   "aliases": []
+  },
+  {
+   "name": "Ophelia",
+   "niche": 61,
+   "aliases": []
+  },
+  {
+   "name": "The Blue Boy",
+   "niche": 61,
+   "aliases": []
+  },
+  {
+   "name": "The Old Guitarist",
+   "niche": 62,
+   "aliases": []
+  },
+  {
+   "name": "Portrait of Adele Bloch-Bauer I",
+   "niche": 62,
+   "aliases": [
+    "The Woman in Gold",
+    "The Lady in Gold"
+   ]
+  },
+  {
+   "name": "The Laughing Cavalier",
+   "niche": 62,
+   "aliases": []
+  },
+  {
+   "name": "The Swing",
+   "niche": 63,
+   "aliases": [
+    "The Happy Accidents of the Swing"
+   ]
+  },
+  {
+   "name": "The Tower of Babel",
+   "niche": 64,
+   "aliases": []
+  },
+  {
+   "name": "The Nightmare",
+   "niche": 67,
+   "aliases": []
+  },
+  {
+   "name": "Ghent Altarpiece",
+   "niche": 67,
+   "aliases": [
+    "Adoration of the Mystic Lamb"
+   ]
+  },
+  {
+   "name": "Venus of Urbino",
+   "niche": 68,
+   "aliases": []
+  },
+  {
+   "name": "The Sleeping Gypsy",
+   "niche": 68,
+   "aliases": [
+    "La Bohémienne endormie"
+   ]
+  },
+  {
+   "name": "The Oath of the Horatii",
+   "niche": 68,
+   "aliases": []
+  },
+  {
+   "name": "Dance",
+   "niche": 68,
+   "aliases": [
+    "La Danse"
+   ]
+  },
+  {
+   "name": "The Lady of Shalott",
+   "niche": 68,
+   "aliases": []
+  },
+  {
+   "name": "Black Square",
+   "niche": 68,
+   "aliases": []
+  },
+  {
+   "name": "Paris Street; Rainy Day",
+   "niche": 69,
+   "aliases": [
+    "Rainy Day in Paris"
+   ]
+  },
+  {
+   "name": "Grande Odalisque",
+   "niche": 69,
+   "aliases": [
+    "La Grande Odalisque"
+   ]
+  },
+  {
+   "name": "Nude Descending a Staircase, No. 2",
+   "niche": 69,
+   "aliases": [
+    "Nude Descending a Staircase"
+   ]
+  },
+  {
+   "name": "Broadway Boogie Woogie",
+   "niche": 70,
+   "aliases": []
+  },
+  {
+   "name": "The Angelus",
+   "niche": 70,
+   "aliases": [
+    "L'Angélus"
+   ]
+  },
+  {
+   "name": "Where Do We Come From? What Are We? Where Are We Going?",
+   "niche": 72,
+   "aliases": [
+    "D'où venons-nous"
+   ]
+  },
+  {
+   "name": "Rain, Steam and Speed",
+   "niche": 73,
+   "aliases": [
+    "Rain, Steam, and Speed – The Great Western Railway"
+   ]
+  },
+  {
+   "name": "The Burial of the Count of Orgaz",
+   "niche": 73,
+   "aliases": [
+    "El entierro del conde de Orgaz"
+   ]
+  },
+  {
+   "name": "The Return of the Prodigal Son",
+   "niche": 73,
+   "aliases": []
+  },
+  {
+   "name": "View of Delft",
+   "niche": 75,
+   "aliases": [
+    "Gezicht op Delft"
+   ]
+  },
+  {
+   "name": "Assumption of the Virgin",
+   "niche": 75,
+   "aliases": [
+    "Assunta"
+   ]
+  },
+  {
+   "name": "Flaming June",
+   "niche": 75,
+   "aliases": []
+  },
+  {
+   "name": "The Tempest",
+   "niche": 76,
+   "aliases": [
+    "La Tempesta"
+   ]
+  },
+  {
+   "name": "View of Toledo",
+   "niche": 76,
+   "aliases": []
+  },
+  {
+   "name": "Sleeping Venus",
+   "niche": 77,
+   "aliases": [
+    "Dresden Venus"
+   ]
+  },
+  {
+   "name": "Bacchus and Ariadne",
+   "niche": 77,
+   "aliases": []
+  },
+  {
+   "name": "Barge Haulers on the Volga",
+   "niche": 77,
+   "aliases": [
+    "Volga Boatmen"
+   ]
+  },
+  {
+   "name": "Composition VIII",
+   "niche": 78,
+   "aliases": [
+    "Composition 8"
+   ]
+  },
+  {
+   "name": "Isle of the Dead",
+   "niche": 78,
+   "aliases": [
+    "Die Toteninsel"
+   ]
+  },
+  {
+   "name": "The Art of Painting",
+   "niche": 79,
+   "aliases": [
+    "The Allegory of Painting"
+   ]
+  },
+  {
+   "name": "I and the Village",
+   "niche": 79,
+   "aliases": []
+  },
+  {
+   "name": "A Burial at Ornans",
+   "niche": 79,
+   "aliases": []
+  },
+  {
+   "name": "Ivan the Terrible and His Son Ivan",
+   "niche": 80,
+   "aliases": []
+  },
+  {
+   "name": "The Ancient of Days",
+   "niche": 80,
+   "aliases": []
+  },
+  {
+   "name": "The Isenheim Altarpiece",
+   "niche": 81,
+   "aliases": [
+    "Isenheim Altar"
+   ]
+  },
+  {
+   "name": "The Stone Breakers",
+   "niche": 82,
+   "aliases": [
+    "Les Casseurs de pierres"
+   ]
+  },
+  {
+   "name": "The Ninth Wave",
+   "niche": 82,
+   "aliases": []
+  },
+  {
+   "name": "The Gross Clinic",
+   "niche": 82,
+   "aliases": []
+  },
+  {
+   "name": "The Gulf Stream",
+   "niche": 83,
+   "aliases": []
+  },
+  {
+   "name": "Carnation, Lily, Lily, Rose",
+   "niche": 84,
+   "aliases": []
+  },
+  {
+   "name": "The Peaceable Kingdom",
+   "niche": 85,
+   "aliases": []
+  },
+  {
+   "name": "The Flagellation of Christ",
+   "niche": 86,
+   "aliases": [
+    "Flagellation"
+   ]
+  },
+  {
+   "name": "Et in Arcadia ego",
+   "niche": 86,
+   "aliases": [
+    "The Arcadian Shepherds"
+   ]
+  },
+  {
+   "name": "Pilgrimage to Cythera",
+   "niche": 87,
+   "aliases": [
+    "The Embarkation for Cythera"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,664 @@
+{
+ "prompt": "Name an Olympic sport",
+ "model": "sonnet",
+ "complete_set": false,
+ "answers": [
+  {
+   "name": "Swimming",
+   "niche": 4,
+   "aliases": [
+    "Pool swimming"
+   ]
+  },
+  {
+   "name": "Athletics",
+   "niche": 8,
+   "aliases": [
+    "Track and field",
+    "Track"
+   ]
+  },
+  {
+   "name": "Gymnastics",
+   "niche": 10,
+   "aliases": [
+    "Artistic gymnastics"
+   ]
+  },
+  {
+   "name": "Basketball",
+   "niche": 14,
+   "aliases": [
+    "Hoops"
+   ]
+  },
+  {
+   "name": "Football",
+   "niche": 18,
+   "aliases": [
+    "Soccer",
+    "Association football"
+   ]
+  },
+  {
+   "name": "Volleyball",
+   "niche": 23,
+   "aliases": [
+    "Indoor volleyball"
+   ]
+  },
+  {
+   "name": "Diving",
+   "niche": 24,
+   "aliases": [
+    "Springboard diving",
+    "Platform diving",
+    "High diving"
+   ]
+  },
+  {
+   "name": "Tennis",
+   "niche": 25,
+   "aliases": [
+    "Lawn tennis"
+   ]
+  },
+  {
+   "name": "Boxing",
+   "niche": 26,
+   "aliases": [
+    "Amateur boxing"
+   ]
+  },
+  {
+   "name": "Figure skating",
+   "niche": 26,
+   "aliases": [
+    "Ice skating"
+   ]
+  },
+  {
+   "name": "Cycling",
+   "niche": 27,
+   "aliases": [
+    "Biking"
+   ]
+  },
+  {
+   "name": "Alpine skiing",
+   "niche": 28,
+   "aliases": [
+    "Skiing",
+    "Downhill skiing"
+   ]
+  },
+  {
+   "name": "Fencing",
+   "niche": 30,
+   "aliases": [
+    "Épée",
+    "Foil",
+    "Sabre"
+   ]
+  },
+  {
+   "name": "Archery",
+   "niche": 30,
+   "aliases": [
+    "Target archery"
+   ]
+  },
+  {
+   "name": "Ice hockey",
+   "niche": 31,
+   "aliases": [
+    "Hockey on ice"
+   ]
+  },
+  {
+   "name": "Snowboarding",
+   "niche": 32,
+   "aliases": [
+    "Snowboard"
+   ]
+  },
+  {
+   "name": "Wrestling",
+   "niche": 34,
+   "aliases": []
+  },
+  {
+   "name": "Rowing",
+   "niche": 34,
+   "aliases": [
+    "Crew",
+    "Sculling"
+   ]
+  },
+  {
+   "name": "Weightlifting",
+   "niche": 34,
+   "aliases": [
+    "Olympic lifting"
+   ]
+  },
+  {
+   "name": "Curling",
+   "niche": 35,
+   "aliases": []
+  },
+  {
+   "name": "Judo",
+   "niche": 37,
+   "aliases": []
+  },
+  {
+   "name": "Table tennis",
+   "niche": 37,
+   "aliases": [
+    "Ping pong"
+   ]
+  },
+  {
+   "name": "Badminton",
+   "niche": 37,
+   "aliases": []
+  },
+  {
+   "name": "Water polo",
+   "niche": 39,
+   "aliases": []
+  },
+  {
+   "name": "Bobsleigh",
+   "niche": 39,
+   "aliases": [
+    "Bobsled",
+    "Bobsledding"
+   ]
+  },
+  {
+   "name": "Golf",
+   "niche": 40,
+   "aliases": []
+  },
+  {
+   "name": "Speed skating",
+   "niche": 40,
+   "aliases": [
+    "Long track speed skating"
+   ]
+  },
+  {
+   "name": "Shooting",
+   "niche": 41,
+   "aliases": [
+    "Shooting sports",
+    "Target shooting"
+   ]
+  },
+  {
+   "name": "Ski jumping",
+   "niche": 41,
+   "aliases": []
+  },
+  {
+   "name": "Skateboarding",
+   "niche": 42,
+   "aliases": [
+    "Skateboard"
+   ]
+  },
+  {
+   "name": "Baseball",
+   "niche": 42,
+   "aliases": []
+  },
+  {
+   "name": "Taekwondo",
+   "niche": 43,
+   "aliases": []
+  },
+  {
+   "name": "Luge",
+   "niche": 43,
+   "aliases": []
+  },
+  {
+   "name": "Marathon",
+   "niche": 43,
+   "aliases": []
+  },
+  {
+   "name": "Surfing",
+   "niche": 44,
+   "aliases": []
+  },
+  {
+   "name": "Beach volleyball",
+   "niche": 44,
+   "aliases": [
+    "Beach volley"
+   ]
+  },
+  {
+   "name": "Field hockey",
+   "niche": 45,
+   "aliases": [
+    "Hockey"
+   ]
+  },
+  {
+   "name": "Handball",
+   "niche": 46,
+   "aliases": [
+    "Team handball"
+   ]
+  },
+  {
+   "name": "Triathlon",
+   "niche": 46,
+   "aliases": []
+  },
+  {
+   "name": "Sailing",
+   "niche": 47,
+   "aliases": [
+    "Yachting"
+   ]
+  },
+  {
+   "name": "Rugby sevens",
+   "niche": 47,
+   "aliases": [
+    "Rugby 7s",
+    "Sevens"
+   ]
+  },
+  {
+   "name": "Artistic swimming",
+   "niche": 48,
+   "aliases": [
+    "Synchronized swimming",
+    "Synchronised swimming"
+   ]
+  },
+  {
+   "name": "Karate",
+   "niche": 49,
+   "aliases": []
+  },
+  {
+   "name": "Cross-country skiing",
+   "niche": 49,
+   "aliases": [
+    "XC skiing",
+    "Nordic skiing"
+   ]
+  },
+  {
+   "name": "Breaking",
+   "niche": 50,
+   "aliases": [
+    "Breakdancing"
+   ]
+  },
+  {
+   "name": "Javelin throw",
+   "niche": 50,
+   "aliases": [
+    "Javelin"
+   ]
+  },
+  {
+   "name": "Freestyle skiing",
+   "niche": 51,
+   "aliases": []
+  },
+  {
+   "name": "Softball",
+   "niche": 52,
+   "aliases": []
+  },
+  {
+   "name": "Canoeing",
+   "niche": 52,
+   "aliases": [
+    "Canoe",
+    "Kayaking"
+   ]
+  },
+  {
+   "name": "Biathlon",
+   "niche": 52,
+   "aliases": []
+  },
+  {
+   "name": "High jump",
+   "niche": 52,
+   "aliases": []
+  },
+  {
+   "name": "Sport climbing",
+   "niche": 53,
+   "aliases": [
+    "Climbing",
+    "Rock climbing"
+   ]
+  },
+  {
+   "name": "Long jump",
+   "niche": 53,
+   "aliases": [
+    "Broad jump"
+   ]
+  },
+  {
+   "name": "Shot put",
+   "niche": 53,
+   "aliases": []
+  },
+  {
+   "name": "Mountain biking",
+   "niche": 55,
+   "aliases": [
+    "MTB",
+    "Cross-country mountain biking"
+   ]
+  },
+  {
+   "name": "Track cycling",
+   "niche": 55,
+   "aliases": []
+  },
+  {
+   "name": "Hurdles",
+   "niche": 55,
+   "aliases": [
+    "Hurdling"
+   ]
+  },
+  {
+   "name": "Short track speed skating",
+   "niche": 56,
+   "aliases": [
+    "Short track"
+   ]
+  },
+  {
+   "name": "BMX racing",
+   "niche": 56,
+   "aliases": [
+    "BMX"
+   ]
+  },
+  {
+   "name": "Trampoline",
+   "niche": 57,
+   "aliases": [
+    "Trampolining",
+    "Trampoline gymnastics"
+   ]
+  },
+  {
+   "name": "Decathlon",
+   "niche": 57,
+   "aliases": []
+  },
+  {
+   "name": "Cricket",
+   "niche": 59,
+   "aliases": []
+  },
+  {
+   "name": "Show jumping",
+   "niche": 59,
+   "aliases": [
+    "Equestrian jumping"
+   ]
+  },
+  {
+   "name": "Dressage",
+   "niche": 60,
+   "aliases": [
+    "Horse dancing"
+   ]
+  },
+  {
+   "name": "BMX freestyle",
+   "niche": 61,
+   "aliases": [
+    "Freestyle BMX"
+   ]
+  },
+  {
+   "name": "3x3 basketball",
+   "niche": 61,
+   "aliases": [
+    "3x3",
+    "Three-on-three basketball"
+   ]
+  },
+  {
+   "name": "Triple jump",
+   "niche": 61,
+   "aliases": [
+    "Hop, step and jump"
+   ]
+  },
+  {
+   "name": "Lacrosse",
+   "niche": 62,
+   "aliases": []
+  },
+  {
+   "name": "Modern pentathlon",
+   "niche": 63,
+   "aliases": [
+    "Pentathlon"
+   ]
+  },
+  {
+   "name": "Squash",
+   "niche": 63,
+   "aliases": [
+    "Squash rackets"
+   ]
+  },
+  {
+   "name": "Hammer throw",
+   "niche": 63,
+   "aliases": [
+    "Hammer"
+   ]
+  },
+  {
+   "name": "Ice dancing",
+   "niche": 63,
+   "aliases": [
+    "Ice dance"
+   ]
+  },
+  {
+   "name": "Heptathlon",
+   "niche": 64,
+   "aliases": []
+  },
+  {
+   "name": "Canoe slalom",
+   "niche": 66,
+   "aliases": [
+    "Whitewater slalom",
+    "Kayak slalom"
+   ]
+  },
+  {
+   "name": "Greco-Roman wrestling",
+   "niche": 66,
+   "aliases": [
+    "Greco-Roman"
+   ]
+  },
+  {
+   "name": "Rugby union",
+   "niche": 66,
+   "aliases": [
+    "Rugby",
+    "15-a-side rugby"
+   ]
+  },
+  {
+   "name": "Race walking",
+   "niche": 67,
+   "aliases": [
+    "Speed walking"
+   ]
+  },
+  {
+   "name": "Freestyle wrestling",
+   "niche": 67,
+   "aliases": []
+  },
+  {
+   "name": "Nordic combined",
+   "niche": 68,
+   "aliases": []
+  },
+  {
+   "name": "Canoe sprint",
+   "niche": 68,
+   "aliases": [
+    "Flatwater canoeing"
+   ]
+  },
+  {
+   "name": "Polo",
+   "niche": 68,
+   "aliases": []
+  },
+  {
+   "name": "Aerial skiing",
+   "niche": 69,
+   "aliases": [
+    "Aerials",
+    "Freestyle aerials"
+   ]
+  },
+  {
+   "name": "Steeplechase",
+   "niche": 70,
+   "aliases": [
+    "3000m steeplechase"
+   ]
+  },
+  {
+   "name": "Tug of war",
+   "niche": 70,
+   "aliases": []
+  },
+  {
+   "name": "Ski cross",
+   "niche": 72,
+   "aliases": []
+  },
+  {
+   "name": "Snowboard cross",
+   "niche": 72,
+   "aliases": [
+    "Boardercross",
+    "Snowboarder cross"
+   ]
+  },
+  {
+   "name": "Eventing",
+   "niche": 73,
+   "aliases": [
+    "Three-day event"
+   ]
+  },
+  {
+   "name": "Ski mountaineering",
+   "niche": 76,
+   "aliases": [
+    "Skimo"
+   ]
+  },
+  {
+   "name": "Croquet",
+   "niche": 80,
+   "aliases": []
+  },
+  {
+   "name": "Rope climbing",
+   "niche": 86,
+   "aliases": [
+    "Rope climb"
+   ]
+  },
+  {
+   "name": "Standing high jump",
+   "niche": 87,
+   "aliases": []
+  },
+  {
+   "name": "Basque pelota",
+   "niche": 90,
+   "aliases": [
+    "Pelota",
+    "Pelota vasca"
+   ]
+  },
+  {
+   "name": "Field handball",
+   "niche": 91,
+   "aliases": [
+    "Outdoor handball"
+   ]
+  },
+  {
+   "name": "Equestrian vaulting",
+   "niche": 91,
+   "aliases": [
+    "Vaulting on horseback"
+   ]
+  },
+  {
+   "name": "Jeu de paume",
+   "niche": 93,
+   "aliases": [
+    "Real tennis",
+    "Court tennis"
+   ]
+  },
+  {
+   "name": "Rackets",
+   "niche": 93,
+   "aliases": [
+    "Racquets"
+   ]
+  },
+  {
+   "name": "Water motorsports",
+   "niche": 95,
+   "aliases": [
+    "Motorboating",
+    "Powerboating"
+   ]
+  },
+  {
+   "name": "Military patrol",
+   "niche": 95,
+   "aliases": []
+  },
+  {
+   "name": "Roque",
+   "niche": 97,
+   "aliases": []
+  },
+  {
+   "name": "Water skiing",
+   "niche": 98,
+   "aliases": []
+  }
+ ]
+}

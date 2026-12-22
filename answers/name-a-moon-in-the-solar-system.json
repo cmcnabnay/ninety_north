@@ -1,0 +1,711 @@
+{
+ "prompt": "Name a moon in the solar system",
+ "model": "sonnet",
+ "complete_set": false,
+ "answers": [
+  {
+   "name": "Moon",
+   "niche": 1,
+   "aliases": [
+    "Luna",
+    "Earth's Moon"
+   ]
+  },
+  {
+   "name": "Titan",
+   "niche": 8,
+   "aliases": [
+    "Saturn VI"
+   ]
+  },
+  {
+   "name": "Europa",
+   "niche": 10,
+   "aliases": [
+    "Jupiter II"
+   ]
+  },
+  {
+   "name": "Ganymede",
+   "niche": 14,
+   "aliases": [
+    "Jupiter III"
+   ]
+  },
+  {
+   "name": "Io",
+   "niche": 15,
+   "aliases": [
+    "Jupiter I"
+   ]
+  },
+  {
+   "name": "Phobos",
+   "niche": 18,
+   "aliases": [
+    "Mars I"
+   ]
+  },
+  {
+   "name": "Callisto",
+   "niche": 22,
+   "aliases": [
+    "Jupiter IV"
+   ]
+  },
+  {
+   "name": "Deimos",
+   "niche": 24,
+   "aliases": [
+    "Mars II"
+   ]
+  },
+  {
+   "name": "Enceladus",
+   "niche": 28,
+   "aliases": [
+    "Saturn II"
+   ]
+  },
+  {
+   "name": "Triton",
+   "niche": 32,
+   "aliases": [
+    "Neptune I"
+   ]
+  },
+  {
+   "name": "Charon",
+   "niche": 33,
+   "aliases": [
+    "Pluto I"
+   ]
+  },
+  {
+   "name": "Mimas",
+   "niche": 42,
+   "aliases": [
+    "Saturn I",
+    "Death Star moon"
+   ]
+  },
+  {
+   "name": "Rhea",
+   "niche": 43,
+   "aliases": [
+    "Saturn V"
+   ]
+  },
+  {
+   "name": "Titania",
+   "niche": 44,
+   "aliases": [
+    "Uranus III"
+   ]
+  },
+  {
+   "name": "Oberon",
+   "niche": 45,
+   "aliases": [
+    "Uranus IV"
+   ]
+  },
+  {
+   "name": "Iapetus",
+   "niche": 46,
+   "aliases": [
+    "Japetus",
+    "Saturn VIII"
+   ]
+  },
+  {
+   "name": "Miranda",
+   "niche": 47,
+   "aliases": [
+    "Uranus V"
+   ]
+  },
+  {
+   "name": "Dione",
+   "niche": 52,
+   "aliases": [
+    "Saturn IV"
+   ]
+  },
+  {
+   "name": "Tethys",
+   "niche": 53,
+   "aliases": [
+    "Saturn III"
+   ]
+  },
+  {
+   "name": "Ariel",
+   "niche": 53,
+   "aliases": [
+    "Uranus I"
+   ]
+  },
+  {
+   "name": "Umbriel",
+   "niche": 57,
+   "aliases": [
+    "Uranus II"
+   ]
+  },
+  {
+   "name": "Hyperion",
+   "niche": 60,
+   "aliases": [
+    "Saturn VII"
+   ]
+  },
+  {
+   "name": "Phoebe",
+   "niche": 61,
+   "aliases": [
+    "Saturn IX"
+   ]
+  },
+  {
+   "name": "Nereid",
+   "niche": 62,
+   "aliases": [
+    "Neptune II"
+   ]
+  },
+  {
+   "name": "Nix",
+   "niche": 63,
+   "aliases": [
+    "Pluto II"
+   ]
+  },
+  {
+   "name": "Amalthea",
+   "niche": 64,
+   "aliases": [
+    "Jupiter V"
+   ]
+  },
+  {
+   "name": "Hydra",
+   "niche": 64,
+   "aliases": [
+    "Pluto III"
+   ]
+  },
+  {
+   "name": "Puck",
+   "niche": 65,
+   "aliases": [
+    "Uranus XV"
+   ]
+  },
+  {
+   "name": "Pandora",
+   "niche": 66,
+   "aliases": [
+    "Saturn XVII"
+   ]
+  },
+  {
+   "name": "Janus",
+   "niche": 67,
+   "aliases": [
+    "Saturn X"
+   ]
+  },
+  {
+   "name": "Prometheus",
+   "niche": 68,
+   "aliases": [
+    "Saturn XVI"
+   ]
+  },
+  {
+   "name": "Pan",
+   "niche": 68,
+   "aliases": [
+    "Saturn XVIII"
+   ]
+  },
+  {
+   "name": "Atlas",
+   "niche": 69,
+   "aliases": [
+    "Saturn XV"
+   ]
+  },
+  {
+   "name": "Proteus",
+   "niche": 70,
+   "aliases": [
+    "Neptune VIII"
+   ]
+  },
+  {
+   "name": "Kerberos",
+   "niche": 72,
+   "aliases": [
+    "Pluto IV"
+   ]
+  },
+  {
+   "name": "Styx",
+   "niche": 72,
+   "aliases": [
+    "Pluto V"
+   ]
+  },
+  {
+   "name": "Epimetheus",
+   "niche": 72,
+   "aliases": [
+    "Saturn XI"
+   ]
+  },
+  {
+   "name": "Thebe",
+   "niche": 73,
+   "aliases": [
+    "Jupiter XIV"
+   ]
+  },
+  {
+   "name": "Metis",
+   "niche": 74,
+   "aliases": [
+    "Jupiter XVI"
+   ]
+  },
+  {
+   "name": "Himalia",
+   "niche": 74,
+   "aliases": [
+    "Jupiter VI"
+   ]
+  },
+  {
+   "name": "Calypso",
+   "niche": 74,
+   "aliases": [
+    "Saturn XIV"
+   ]
+  },
+  {
+   "name": "Cordelia",
+   "niche": 75,
+   "aliases": [
+    "Uranus VI"
+   ]
+  },
+  {
+   "name": "Ophelia",
+   "niche": 75,
+   "aliases": [
+    "Uranus VII"
+   ]
+  },
+  {
+   "name": "Adrastea",
+   "niche": 76,
+   "aliases": [
+    "Jupiter XV"
+   ]
+  },
+  {
+   "name": "Juliet",
+   "niche": 76,
+   "aliases": [
+    "Uranus XI"
+   ]
+  },
+  {
+   "name": "Larissa",
+   "niche": 77,
+   "aliases": [
+    "Neptune VII"
+   ]
+  },
+  {
+   "name": "Daphnis",
+   "niche": 77,
+   "aliases": [
+    "Saturn XXXV"
+   ]
+  },
+  {
+   "name": "Dysnomia",
+   "niche": 78,
+   "aliases": [
+    "Eris I"
+   ]
+  },
+  {
+   "name": "Dimorphos",
+   "niche": 78,
+   "aliases": [
+    "Didymos B",
+    "Didymoon"
+   ]
+  },
+  {
+   "name": "Elara",
+   "niche": 79,
+   "aliases": [
+    "Jupiter VII"
+   ]
+  },
+  {
+   "name": "Helene",
+   "niche": 79,
+   "aliases": [
+    "Saturn XII"
+   ]
+  },
+  {
+   "name": "Bianca",
+   "niche": 79,
+   "aliases": [
+    "Uranus VIII"
+   ]
+  },
+  {
+   "name": "Cressida",
+   "niche": 79,
+   "aliases": [
+    "Uranus IX"
+   ]
+  },
+  {
+   "name": "Desdemona",
+   "niche": 79,
+   "aliases": [
+    "Uranus X"
+   ]
+  },
+  {
+   "name": "Telesto",
+   "niche": 80,
+   "aliases": [
+    "Saturn XIII"
+   ]
+  },
+  {
+   "name": "Portia",
+   "niche": 80,
+   "aliases": [
+    "Uranus XII"
+   ]
+  },
+  {
+   "name": "Rosalind",
+   "niche": 80,
+   "aliases": [
+    "Uranus XIII"
+   ]
+  },
+  {
+   "name": "Galatea",
+   "niche": 80,
+   "aliases": [
+    "Neptune VI"
+   ]
+  },
+  {
+   "name": "Belinda",
+   "niche": 81,
+   "aliases": [
+    "Uranus XIV"
+   ]
+  },
+  {
+   "name": "Naiad",
+   "niche": 81,
+   "aliases": [
+    "Neptune III"
+   ]
+  },
+  {
+   "name": "Leda",
+   "niche": 81,
+   "aliases": [
+    "Jupiter XIII"
+   ]
+  },
+  {
+   "name": "Sycorax",
+   "niche": 81,
+   "aliases": [
+    "Uranus XVII"
+   ]
+  },
+  {
+   "name": "Caliban",
+   "niche": 81,
+   "aliases": [
+    "Uranus XVI"
+   ]
+  },
+  {
+   "name": "Despina",
+   "niche": 82,
+   "aliases": [
+    "Neptune V"
+   ]
+  },
+  {
+   "name": "Thalassa",
+   "niche": 82,
+   "aliases": [
+    "Neptune IV"
+   ]
+  },
+  {
+   "name": "Pasiphae",
+   "niche": 82,
+   "aliases": [
+    "Jupiter VIII"
+   ]
+  },
+  {
+   "name": "Lysithea",
+   "niche": 84,
+   "aliases": [
+    "Jupiter X"
+   ]
+  },
+  {
+   "name": "Prospero",
+   "niche": 85,
+   "aliases": [
+    "Uranus XVIII"
+   ]
+  },
+  {
+   "name": "Cupid",
+   "niche": 85,
+   "aliases": [
+    "Uranus XXVII"
+   ]
+  },
+  {
+   "name": "Methone",
+   "niche": 86,
+   "aliases": [
+    "Saturn XXXII"
+   ]
+  },
+  {
+   "name": "Setebos",
+   "niche": 87,
+   "aliases": [
+    "Uranus XIX"
+   ]
+  },
+  {
+   "name": "Perdita",
+   "niche": 87,
+   "aliases": [
+    "Uranus XXV"
+   ]
+  },
+  {
+   "name": "Pallene",
+   "niche": 87,
+   "aliases": [
+    "Saturn XXXIII"
+   ]
+  },
+  {
+   "name": "Polydeuces",
+   "niche": 88,
+   "aliases": [
+    "Saturn XXXIV"
+   ]
+  },
+  {
+   "name": "Ymir",
+   "niche": 88,
+   "aliases": [
+    "Saturn XIX"
+   ]
+  },
+  {
+   "name": "Valetudo",
+   "niche": 88,
+   "aliases": [
+    "Jupiter LXII"
+   ]
+  },
+  {
+   "name": "Hiʻiaka",
+   "niche": 89,
+   "aliases": [
+    "Haumea I"
+   ]
+  },
+  {
+   "name": "Anthe",
+   "niche": 90,
+   "aliases": [
+    "Saturn XLIX"
+   ]
+  },
+  {
+   "name": "Themisto",
+   "niche": 90,
+   "aliases": [
+    "Jupiter XVIII"
+   ]
+  },
+  {
+   "name": "Callirrhoe",
+   "niche": 90,
+   "aliases": [
+    "Jupiter XVII"
+   ]
+  },
+  {
+   "name": "Namaka",
+   "niche": 90,
+   "aliases": [
+    "Haumea II"
+   ]
+  },
+  {
+   "name": "Aegaeon",
+   "niche": 91,
+   "aliases": [
+    "Saturn LIII"
+   ]
+  },
+  {
+   "name": "Paaliaq",
+   "niche": 91,
+   "aliases": [
+    "Saturn XX"
+   ]
+  },
+  {
+   "name": "Siarnaq",
+   "niche": 91,
+   "aliases": [
+    "Saturn XXIX"
+   ]
+  },
+  {
+   "name": "Kiviuq",
+   "niche": 91,
+   "aliases": [
+    "Saturn XXIV"
+   ]
+  },
+  {
+   "name": "Albiorix",
+   "niche": 91,
+   "aliases": [
+    "Saturn XXVI"
+   ]
+  },
+  {
+   "name": "Psamathe",
+   "niche": 91,
+   "aliases": [
+    "Neptune X"
+   ]
+  },
+  {
+   "name": "Tarvos",
+   "niche": 92,
+   "aliases": [
+    "Saturn XXI"
+   ]
+  },
+  {
+   "name": "Ijiraq",
+   "niche": 92,
+   "aliases": [
+    "Saturn XXII"
+   ]
+  },
+  {
+   "name": "Thyone",
+   "niche": 95,
+   "aliases": [
+    "Jupiter XXIX"
+   ]
+  },
+  {
+   "name": "Weywot",
+   "niche": 95,
+   "aliases": [
+    "Quaoar I"
+   ]
+  },
+  {
+   "name": "Chaldene",
+   "niche": 96,
+   "aliases": [
+    "Jupiter XXI"
+   ]
+  },
+  {
+   "name": "Harpalyke",
+   "niche": 96,
+   "aliases": [
+    "Jupiter XXII"
+   ]
+  },
+  {
+   "name": "Kalyke",
+   "niche": 96,
+   "aliases": [
+    "Jupiter XXIII"
+   ]
+  },
+  {
+   "name": "Autonoe",
+   "niche": 96,
+   "aliases": [
+    "Jupiter XXVIII"
+   ]
+  },
+  {
+   "name": "Hermippe",
+   "niche": 96,
+   "aliases": [
+    "Jupiter XXX"
+   ]
+  },
+  {
+   "name": "Erinome",
+   "niche": 97,
+   "aliases": [
+    "Jupiter XXV"
+   ]
+  },
+  {
+   "name": "Isonoe",
+   "niche": 97,
+   "aliases": [
+    "Jupiter XXVI"
+   ]
+  },
+  {
+   "name": "Linus",
+   "niche": 97,
+   "aliases": [
+    "Kalliope I"
+   ]
+  },
+  {
+   "name": "Petit-Prince",
+   "niche": 98,
+   "aliases": [
+    "Eugenia I"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,652 @@
+{
+ "prompt": "Name a political ideology",
+ "model": "sonnet",
+ "complete_set": false,
+ "answers": [
+  {
+   "name": "Communism",
+   "niche": 2,
+   "aliases": [
+    "Communist"
+   ]
+  },
+  {
+   "name": "Socialism",
+   "niche": 4,
+   "aliases": [
+    "Socialist"
+   ]
+  },
+  {
+   "name": "Conservatism",
+   "niche": 7,
+   "aliases": [
+    "Conservative"
+   ]
+  },
+  {
+   "name": "Liberalism",
+   "niche": 8,
+   "aliases": [
+    "Liberal"
+   ]
+  },
+  {
+   "name": "Fascism",
+   "niche": 11,
+   "aliases": [
+    "Fascist"
+   ]
+  },
+  {
+   "name": "Capitalism",
+   "niche": 14,
+   "aliases": [
+    "Capitalist"
+   ]
+  },
+  {
+   "name": "Libertarianism",
+   "niche": 18,
+   "aliases": [
+    "Libertarian"
+   ]
+  },
+  {
+   "name": "Anarchism",
+   "niche": 21,
+   "aliases": [
+    "Anarchy",
+    "Anarchist"
+   ]
+  },
+  {
+   "name": "Marxism",
+   "niche": 23,
+   "aliases": [
+    "Marxist"
+   ]
+  },
+  {
+   "name": "Nazism",
+   "niche": 24,
+   "aliases": [
+    "National Socialism",
+    "Naziism",
+    "Nazi"
+   ]
+  },
+  {
+   "name": "Nationalism",
+   "niche": 26,
+   "aliases": [
+    "Nationalist"
+   ]
+  },
+  {
+   "name": "Social democracy",
+   "niche": 29,
+   "aliases": [
+    "Social democrat"
+   ]
+  },
+  {
+   "name": "Progressivism",
+   "niche": 32,
+   "aliases": [
+    "Progressive"
+   ]
+  },
+  {
+   "name": "Democratic socialism",
+   "niche": 33,
+   "aliases": [
+    "Democratic socialist"
+   ]
+  },
+  {
+   "name": "Centrism",
+   "niche": 36,
+   "aliases": [
+    "Centrist",
+    "Moderate"
+   ]
+  },
+  {
+   "name": "Authoritarianism",
+   "niche": 37,
+   "aliases": [
+    "Authoritarian"
+   ]
+  },
+  {
+   "name": "Populism",
+   "niche": 38,
+   "aliases": [
+    "Populist"
+   ]
+  },
+  {
+   "name": "Green politics",
+   "niche": 39,
+   "aliases": [
+    "Green ideology",
+    "Ecopolitics"
+   ]
+  },
+  {
+   "name": "Republicanism",
+   "niche": 40,
+   "aliases": []
+  },
+  {
+   "name": "Totalitarianism",
+   "niche": 41,
+   "aliases": []
+  },
+  {
+   "name": "Monarchism",
+   "niche": 42,
+   "aliases": [
+    "Monarchist",
+    "Royalism"
+   ]
+  },
+  {
+   "name": "Feminism",
+   "niche": 43,
+   "aliases": [
+    "Feminist"
+   ]
+  },
+  {
+   "name": "Neoliberalism",
+   "niche": 43,
+   "aliases": [
+    "Neoliberal"
+   ]
+  },
+  {
+   "name": "Environmentalism",
+   "niche": 44,
+   "aliases": []
+  },
+  {
+   "name": "Stalinism",
+   "niche": 44,
+   "aliases": [
+    "Stalinist"
+   ]
+  },
+  {
+   "name": "Maoism",
+   "niche": 45,
+   "aliases": [
+    "Mao Zedong Thought",
+    "Maoist"
+   ]
+  },
+  {
+   "name": "Imperialism",
+   "niche": 45,
+   "aliases": []
+  },
+  {
+   "name": "Leninism",
+   "niche": 46,
+   "aliases": [
+    "Leninist"
+   ]
+  },
+  {
+   "name": "Theocracy",
+   "niche": 46,
+   "aliases": [
+    "Theocratic"
+   ]
+  },
+  {
+   "name": "Neoconservatism",
+   "niche": 47,
+   "aliases": [
+    "Neocon"
+   ]
+  },
+  {
+   "name": "Classical liberalism",
+   "niche": 50,
+   "aliases": []
+  },
+  {
+   "name": "Zionism",
+   "niche": 50,
+   "aliases": [
+    "Zionist"
+   ]
+  },
+  {
+   "name": "Social conservatism",
+   "niche": 50,
+   "aliases": []
+  },
+  {
+   "name": "Federalism",
+   "niche": 51,
+   "aliases": [
+    "Federalist"
+   ]
+  },
+  {
+   "name": "Trumpism",
+   "niche": 51,
+   "aliases": [
+    "MAGA"
+   ]
+  },
+  {
+   "name": "Marxism–Leninism",
+   "niche": 52,
+   "aliases": [
+    "ML"
+   ]
+  },
+  {
+   "name": "Fiscal conservatism",
+   "niche": 52,
+   "aliases": []
+  },
+  {
+   "name": "Social liberalism",
+   "niche": 53,
+   "aliases": [
+    "Modern liberalism"
+   ]
+  },
+  {
+   "name": "Islamism",
+   "niche": 53,
+   "aliases": [
+    "Political Islam"
+   ]
+  },
+  {
+   "name": "Anarcho-capitalism",
+   "niche": 54,
+   "aliases": [
+    "Ancap"
+   ]
+  },
+  {
+   "name": "Globalism",
+   "niche": 54,
+   "aliases": []
+  },
+  {
+   "name": "Trotskyism",
+   "niche": 55,
+   "aliases": [
+    "Trotskyist",
+    "Trotskyite"
+   ]
+  },
+  {
+   "name": "Pacifism",
+   "niche": 55,
+   "aliases": []
+  },
+  {
+   "name": "Thatcherism",
+   "niche": 55,
+   "aliases": []
+  },
+  {
+   "name": "Isolationism",
+   "niche": 56,
+   "aliases": []
+  },
+  {
+   "name": "Anarcho-communism",
+   "niche": 57,
+   "aliases": [
+    "Ancom",
+    "Anarchist communism"
+   ]
+  },
+  {
+   "name": "Christian democracy",
+   "niche": 57,
+   "aliases": [
+    "Christian democrat"
+   ]
+  },
+  {
+   "name": "Utilitarianism",
+   "niche": 60,
+   "aliases": []
+  },
+  {
+   "name": "Objectivism",
+   "niche": 62,
+   "aliases": [
+    "Randianism"
+   ]
+  },
+  {
+   "name": "Liberal conservatism",
+   "niche": 62,
+   "aliases": []
+  },
+  {
+   "name": "Reaganism",
+   "niche": 62,
+   "aliases": [
+    "Reaganomics"
+   ]
+  },
+  {
+   "name": "Syndicalism",
+   "niche": 63,
+   "aliases": []
+  },
+  {
+   "name": "National conservatism",
+   "niche": 63,
+   "aliases": [
+    "NatCon"
+   ]
+  },
+  {
+   "name": "Pan-Africanism",
+   "niche": 64,
+   "aliases": []
+  },
+  {
+   "name": "Anarcho-syndicalism",
+   "niche": 65,
+   "aliases": []
+  },
+  {
+   "name": "Reactionism",
+   "niche": 65,
+   "aliases": [
+    "Reactionary politics"
+   ]
+  },
+  {
+   "name": "Minarchism",
+   "niche": 66,
+   "aliases": [
+    "Night-watchman state"
+   ]
+  },
+  {
+   "name": "Christian socialism",
+   "niche": 66,
+   "aliases": []
+  },
+  {
+   "name": "Traditionalist conservatism",
+   "niche": 67,
+   "aliases": [
+    "Traditionalism"
+   ]
+  },
+  {
+   "name": "Technocracy",
+   "niche": 67,
+   "aliases": [
+    "Technocratic"
+   ]
+  },
+  {
+   "name": "Paleoconservatism",
+   "niche": 68,
+   "aliases": [
+    "Paleocon"
+   ]
+  },
+  {
+   "name": "Gaullism",
+   "niche": 68,
+   "aliases": []
+  },
+  {
+   "name": "Market socialism",
+   "niche": 68,
+   "aliases": []
+  },
+  {
+   "name": "Corporatism",
+   "niche": 68,
+   "aliases": []
+  },
+  {
+   "name": "Juche",
+   "niche": 69,
+   "aliases": [
+    "Kimilsungism"
+   ]
+  },
+  {
+   "name": "One-nation conservatism",
+   "niche": 70,
+   "aliases": [
+    "One-nation Toryism"
+   ]
+  },
+  {
+   "name": "Castroism",
+   "niche": 70,
+   "aliases": [
+    "Fidelism"
+   ]
+  },
+  {
+   "name": "Utopian socialism",
+   "niche": 70,
+   "aliases": []
+  },
+  {
+   "name": "Francoism",
+   "niche": 70,
+   "aliases": []
+  },
+  {
+   "name": "Hindutva",
+   "niche": 70,
+   "aliases": [
+    "Hindu nationalism"
+   ]
+  },
+  {
+   "name": "Kemalism",
+   "niche": 72,
+   "aliases": [
+    "Atatürkism"
+   ]
+  },
+  {
+   "name": "Titoism",
+   "niche": 72,
+   "aliases": []
+  },
+  {
+   "name": "Anarcho-primitivism",
+   "niche": 72,
+   "aliases": [
+    "Primitivism",
+    "Anprim"
+   ]
+  },
+  {
+   "name": "Transhumanism",
+   "niche": 72,
+   "aliases": []
+  },
+  {
+   "name": "Guevarism",
+   "niche": 75,
+   "aliases": [
+    "Cheism"
+   ]
+  },
+  {
+   "name": "Fabianism",
+   "niche": 75,
+   "aliases": [
+    "Fabian socialism"
+   ]
+  },
+  {
+   "name": "Mutualism",
+   "niche": 75,
+   "aliases": []
+  },
+  {
+   "name": "Eurocommunism",
+   "niche": 76,
+   "aliases": []
+  },
+  {
+   "name": "Georgism",
+   "niche": 77,
+   "aliases": [
+    "Geoism",
+    "Single tax"
+   ]
+  },
+  {
+   "name": "Bolivarianism",
+   "niche": 77,
+   "aliases": [
+    "Chavismo"
+   ]
+  },
+  {
+   "name": "Left communism",
+   "niche": 79,
+   "aliases": []
+  },
+  {
+   "name": "Falangism",
+   "niche": 79,
+   "aliases": [
+    "Falangist"
+   ]
+  },
+  {
+   "name": "Nasserism",
+   "niche": 79,
+   "aliases": []
+  },
+  {
+   "name": "Distributism",
+   "niche": 80,
+   "aliases": [
+    "Distributivism"
+   ]
+  },
+  {
+   "name": "National Bolshevism",
+   "niche": 80,
+   "aliases": [
+    "Nazbol"
+   ]
+  },
+  {
+   "name": "Zapatismo",
+   "niche": 80,
+   "aliases": [
+    "Neozapatismo"
+   ]
+  },
+  {
+   "name": "Hoxhaism",
+   "niche": 81,
+   "aliases": []
+  },
+  {
+   "name": "Luxemburgism",
+   "niche": 82,
+   "aliases": [
+    "Luxemburgianism"
+   ]
+  },
+  {
+   "name": "Integralism",
+   "niche": 82,
+   "aliases": []
+  },
+  {
+   "name": "Council communism",
+   "niche": 83,
+   "aliases": [
+    "Councilism"
+   ]
+  },
+  {
+   "name": "Egoist anarchism",
+   "niche": 83,
+   "aliases": [
+    "Egoism",
+    "Stirnerism"
+   ]
+  },
+  {
+   "name": "Strasserism",
+   "niche": 83,
+   "aliases": []
+  },
+  {
+   "name": "Guild socialism",
+   "niche": 84,
+   "aliases": []
+  },
+  {
+   "name": "Neo-reactionism",
+   "niche": 84,
+   "aliases": [
+    "NRx",
+    "Dark Enlightenment"
+   ]
+  },
+  {
+   "name": "Communalism",
+   "niche": 84,
+   "aliases": [
+    "Libertarian municipalism"
+   ]
+  },
+  {
+   "name": "Agorism",
+   "niche": 85,
+   "aliases": []
+  },
+  {
+   "name": "Third Positionism",
+   "niche": 85,
+   "aliases": [
+    "Third Position"
+   ]
+  },
+  {
+   "name": "Ordoliberalism",
+   "niche": 86,
+   "aliases": []
+  },
+  {
+   "name": "Democratic confederalism",
+   "niche": 87,
+   "aliases": [
+    "Apoism"
+   ]
+  },
+  {
+   "name": "Posadism",
+   "niche": 95,
+   "aliases": [
+    "Posadist"
+   ]
+  }
+ ]
+}

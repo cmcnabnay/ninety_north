@@ -1,0 +1,539 @@
+{
+ "prompt": "Name a Beatles song",
+ "model": "sonnet",
+ "complete_set": false,
+ "answers": [
+  {
+   "name": "Hey Jude",
+   "niche": 3,
+   "aliases": []
+  },
+  {
+   "name": "Let It Be",
+   "niche": 8,
+   "aliases": []
+  },
+  {
+   "name": "Yesterday",
+   "niche": 10,
+   "aliases": []
+  },
+  {
+   "name": "Yellow Submarine",
+   "niche": 13,
+   "aliases": []
+  },
+  {
+   "name": "Here Comes the Sun",
+   "niche": 14,
+   "aliases": []
+  },
+  {
+   "name": "Help!",
+   "niche": 17,
+   "aliases": []
+  },
+  {
+   "name": "All You Need Is Love",
+   "niche": 18,
+   "aliases": []
+  },
+  {
+   "name": "Come Together",
+   "niche": 20,
+   "aliases": []
+  },
+  {
+   "name": "I Want to Hold Your Hand",
+   "niche": 21,
+   "aliases": [
+    "I Wanna Hold Your Hand"
+   ]
+  },
+  {
+   "name": "Twist and Shout",
+   "niche": 22,
+   "aliases": []
+  },
+  {
+   "name": "She Loves You",
+   "niche": 25,
+   "aliases": []
+  },
+  {
+   "name": "Love Me Do",
+   "niche": 25,
+   "aliases": []
+  },
+  {
+   "name": "A Hard Day's Night",
+   "niche": 27,
+   "aliases": []
+  },
+  {
+   "name": "Lucy in the Sky with Diamonds",
+   "niche": 27,
+   "aliases": [
+    "LSD",
+    "Lucy in the Sky"
+   ]
+  },
+  {
+   "name": "Strawberry Fields Forever",
+   "niche": 28,
+   "aliases": [
+    "Strawberry Fields"
+   ]
+  },
+  {
+   "name": "Penny Lane",
+   "niche": 28,
+   "aliases": []
+  },
+  {
+   "name": "Eleanor Rigby",
+   "niche": 28,
+   "aliases": []
+  },
+  {
+   "name": "Something",
+   "niche": 30,
+   "aliases": []
+  },
+  {
+   "name": "Blackbird",
+   "niche": 30,
+   "aliases": []
+  },
+  {
+   "name": "Ob-La-Di, Ob-La-Da",
+   "niche": 31,
+   "aliases": []
+  },
+  {
+   "name": "Can't Buy Me Love",
+   "niche": 32,
+   "aliases": []
+  },
+  {
+   "name": "While My Guitar Gently Weeps",
+   "niche": 33,
+   "aliases": []
+  },
+  {
+   "name": "With a Little Help from My Friends",
+   "niche": 34,
+   "aliases": [
+    "Little Help From My Friends"
+   ]
+  },
+  {
+   "name": "Ticket to Ride",
+   "niche": 36,
+   "aliases": []
+  },
+  {
+   "name": "Get Back",
+   "niche": 37,
+   "aliases": []
+  },
+  {
+   "name": "I Am the Walrus",
+   "niche": 37,
+   "aliases": []
+  },
+  {
+   "name": "Octopus's Garden",
+   "niche": 38,
+   "aliases": [
+    "Octopuses Garden"
+   ]
+  },
+  {
+   "name": "I Saw Her Standing There",
+   "niche": 38,
+   "aliases": []
+  },
+  {
+   "name": "Sgt. Pepper's Lonely Hearts Club Band",
+   "niche": 38,
+   "aliases": [
+    "Sgt Pepper",
+    "Sergeant Pepper"
+   ]
+  },
+  {
+   "name": "A Day in the Life",
+   "niche": 39,
+   "aliases": []
+  },
+  {
+   "name": "Back in the U.S.S.R.",
+   "niche": 40,
+   "aliases": []
+  },
+  {
+   "name": "In My Life",
+   "niche": 41,
+   "aliases": []
+  },
+  {
+   "name": "Eight Days a Week",
+   "niche": 41,
+   "aliases": [
+    "8 Days a Week"
+   ]
+  },
+  {
+   "name": "When I'm Sixty-Four",
+   "niche": 41,
+   "aliases": [
+    "When I'm 64"
+   ]
+  },
+  {
+   "name": "Day Tripper",
+   "niche": 42,
+   "aliases": []
+  },
+  {
+   "name": "We Can Work It Out",
+   "niche": 42,
+   "aliases": []
+  },
+  {
+   "name": "Across the Universe",
+   "niche": 43,
+   "aliases": []
+  },
+  {
+   "name": "Norwegian Wood (This Bird Has Flown)",
+   "niche": 43,
+   "aliases": [
+    "Norwegian Wood"
+   ]
+  },
+  {
+   "name": "Michelle",
+   "niche": 44,
+   "aliases": []
+  },
+  {
+   "name": "Hello, Goodbye",
+   "niche": 44,
+   "aliases": []
+  },
+  {
+   "name": "The Long and Winding Road",
+   "niche": 45,
+   "aliases": []
+  },
+  {
+   "name": "Magical Mystery Tour",
+   "niche": 46,
+   "aliases": []
+  },
+  {
+   "name": "Drive My Car",
+   "niche": 47,
+   "aliases": []
+  },
+  {
+   "name": "Nowhere Man",
+   "niche": 49,
+   "aliases": []
+  },
+  {
+   "name": "All My Loving",
+   "niche": 49,
+   "aliases": []
+  },
+  {
+   "name": "Please Please Me",
+   "niche": 49,
+   "aliases": []
+  },
+  {
+   "name": "Don't Let Me Down",
+   "niche": 50,
+   "aliases": []
+  },
+  {
+   "name": "Lady Madonna",
+   "niche": 51,
+   "aliases": []
+  },
+  {
+   "name": "I Feel Fine",
+   "niche": 52,
+   "aliases": []
+  },
+  {
+   "name": "And I Love Her",
+   "niche": 52,
+   "aliases": []
+  },
+  {
+   "name": "Taxman",
+   "niche": 53,
+   "aliases": []
+  },
+  {
+   "name": "Maxwell's Silver Hammer",
+   "niche": 54,
+   "aliases": []
+  },
+  {
+   "name": "Dear Prudence",
+   "niche": 55,
+   "aliases": []
+  },
+  {
+   "name": "Rocky Raccoon",
+   "niche": 55,
+   "aliases": [
+    "Rocky Racoon"
+   ]
+  },
+  {
+   "name": "Golden Slumbers",
+   "niche": 55,
+   "aliases": []
+  },
+  {
+   "name": "Here, There and Everywhere",
+   "niche": 57,
+   "aliases": []
+  },
+  {
+   "name": "Birthday",
+   "niche": 57,
+   "aliases": []
+  },
+  {
+   "name": "Oh! Darling",
+   "niche": 57,
+   "aliases": []
+  },
+  {
+   "name": "Got to Get You into My Life",
+   "niche": 58,
+   "aliases": []
+  },
+  {
+   "name": "Lovely Rita",
+   "niche": 58,
+   "aliases": []
+  },
+  {
+   "name": "Good Day Sunshine",
+   "niche": 59,
+   "aliases": []
+  },
+  {
+   "name": "Tomorrow Never Knows",
+   "niche": 59,
+   "aliases": []
+  },
+  {
+   "name": "She's Leaving Home",
+   "niche": 59,
+   "aliases": []
+  },
+  {
+   "name": "Happiness Is a Warm Gun",
+   "niche": 61,
+   "aliases": []
+  },
+  {
+   "name": "Being for the Benefit of Mr. Kite!",
+   "niche": 62,
+   "aliases": [
+    "Mr Kite"
+   ]
+  },
+  {
+   "name": "The End",
+   "niche": 62,
+   "aliases": []
+  },
+  {
+   "name": "Getting Better",
+   "niche": 63,
+   "aliases": []
+  },
+  {
+   "name": "I Want You (She's So Heavy)",
+   "niche": 63,
+   "aliases": [
+    "I Want You"
+   ]
+  },
+  {
+   "name": "Carry That Weight",
+   "niche": 63,
+   "aliases": []
+  },
+  {
+   "name": "I'm Only Sleeping",
+   "niche": 65,
+   "aliases": []
+  },
+  {
+   "name": "Julia",
+   "niche": 65,
+   "aliases": []
+  },
+  {
+   "name": "The Continuing Story of Bungalow Bill",
+   "niche": 65,
+   "aliases": [
+    "Bungalow Bill"
+   ]
+  },
+  {
+   "name": "Fixing a Hole",
+   "niche": 68,
+   "aliases": []
+  },
+  {
+   "name": "I'm So Tired",
+   "niche": 68,
+   "aliases": []
+  },
+  {
+   "name": "Piggies",
+   "niche": 68,
+   "aliases": []
+  },
+  {
+   "name": "I Will",
+   "niche": 68,
+   "aliases": []
+  },
+  {
+   "name": "I've Got a Feeling",
+   "niche": 68,
+   "aliases": []
+  },
+  {
+   "name": "Rain",
+   "niche": 68,
+   "aliases": []
+  },
+  {
+   "name": "Within You Without You",
+   "niche": 69,
+   "aliases": []
+  },
+  {
+   "name": "Sexy Sadie",
+   "niche": 69,
+   "aliases": []
+  },
+  {
+   "name": "Good Morning Good Morning",
+   "niche": 70,
+   "aliases": []
+  },
+  {
+   "name": "Martha My Dear",
+   "niche": 70,
+   "aliases": []
+  },
+  {
+   "name": "Why Don't We Do It in the Road?",
+   "niche": 70,
+   "aliases": []
+  },
+  {
+   "name": "Mean Mr. Mustard",
+   "niche": 71,
+   "aliases": [
+    "Mean Mister Mustard"
+   ]
+  },
+  {
+   "name": "Honey Pie",
+   "niche": 72,
+   "aliases": []
+  },
+  {
+   "name": "Hey Bulldog",
+   "niche": 72,
+   "aliases": []
+  },
+  {
+   "name": "I'll Follow the Sun",
+   "niche": 73,
+   "aliases": []
+  },
+  {
+   "name": "Polythene Pam",
+   "niche": 75,
+   "aliases": []
+  },
+  {
+   "name": "Sun King",
+   "niche": 76,
+   "aliases": []
+  },
+  {
+   "name": "Savoy Truffle",
+   "niche": 77,
+   "aliases": []
+  },
+  {
+   "name": "Cry Baby Cry",
+   "niche": 77,
+   "aliases": []
+  },
+  {
+   "name": "It's Only Love",
+   "niche": 78,
+   "aliases": []
+  },
+  {
+   "name": "Dig a Pony",
+   "niche": 79,
+   "aliases": []
+  },
+  {
+   "name": "For You Blue",
+   "niche": 80,
+   "aliases": []
+  },
+  {
+   "name": "Long, Long, Long",
+   "niche": 82,
+   "aliases": []
+  },
+  {
+   "name": "Every Little Thing",
+   "niche": 82,
+   "aliases": []
+  },
+  {
+   "name": "Yes It Is",
+   "niche": 84,
+   "aliases": []
+  },
+  {
+   "name": "Old Brown Shoe",
+   "niche": 86,
+   "aliases": []
+  },
+  {
+   "name": "The Inner Light",
+   "niche": 89,
+   "aliases": []
+  },
+  {
+   "name": "You Know My Name (Look Up the Number)",
+   "niche": 91,
+   "aliases": [
+    "You Know My Name"
+   ]
+  }
+ ]
+}

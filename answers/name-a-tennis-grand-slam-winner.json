@@ -1,0 +1,716 @@
+{
+ "prompt": "Name a tennis Grand Slam winner",
+ "model": "sonnet",
+ "complete_set": false,
+ "answers": [
+  {
+   "name": "Roger Federer",
+   "niche": 2,
+   "aliases": [
+    "Federer",
+    "Fed"
+   ]
+  },
+  {
+   "name": "Serena Williams",
+   "niche": 4,
+   "aliases": [
+    "Serena"
+   ]
+  },
+  {
+   "name": "Rafael Nadal",
+   "niche": 5,
+   "aliases": [
+    "Nadal",
+    "Rafa"
+   ]
+  },
+  {
+   "name": "Novak Djokovic",
+   "niche": 6,
+   "aliases": [
+    "Djokovic",
+    "Nole"
+   ]
+  },
+  {
+   "name": "Venus Williams",
+   "niche": 15,
+   "aliases": [
+    "Venus"
+   ]
+  },
+  {
+   "name": "Andy Murray",
+   "niche": 16,
+   "aliases": [
+    "Murray",
+    "Sir Andy Murray"
+   ]
+  },
+  {
+   "name": "Carlos Alcaraz",
+   "niche": 18,
+   "aliases": [
+    "Alcaraz",
+    "Carlitos"
+   ]
+  },
+  {
+   "name": "Andre Agassi",
+   "niche": 20,
+   "aliases": [
+    "Agassi"
+   ]
+  },
+  {
+   "name": "Pete Sampras",
+   "niche": 20,
+   "aliases": [
+    "Sampras"
+   ]
+  },
+  {
+   "name": "Maria Sharapova",
+   "niche": 22,
+   "aliases": [
+    "Sharapova"
+   ]
+  },
+  {
+   "name": "John McEnroe",
+   "niche": 24,
+   "aliases": [
+    "McEnroe"
+   ]
+  },
+  {
+   "name": "Steffi Graf",
+   "niche": 26,
+   "aliases": [
+    "Graf",
+    "Stefanie Graf"
+   ]
+  },
+  {
+   "name": "Jannik Sinner",
+   "niche": 26,
+   "aliases": [
+    "Sinner"
+   ]
+  },
+  {
+   "name": "Björn Borg",
+   "niche": 27,
+   "aliases": [
+    "Borg"
+   ]
+  },
+  {
+   "name": "Martina Navratilova",
+   "niche": 28,
+   "aliases": [
+    "Navratilova"
+   ]
+  },
+  {
+   "name": "Billie Jean King",
+   "niche": 32,
+   "aliases": [
+    "BJK",
+    "Billie Jean Moffitt"
+   ]
+  },
+  {
+   "name": "Emma Raducanu",
+   "niche": 32,
+   "aliases": [
+    "Raducanu"
+   ]
+  },
+  {
+   "name": "Boris Becker",
+   "niche": 33,
+   "aliases": [
+    "Becker"
+   ]
+  },
+  {
+   "name": "Naomi Osaka",
+   "niche": 33,
+   "aliases": [
+    "Osaka"
+   ]
+  },
+  {
+   "name": "Coco Gauff",
+   "niche": 33,
+   "aliases": [
+    "Gauff",
+    "Cori Gauff"
+   ]
+  },
+  {
+   "name": "Jimmy Connors",
+   "niche": 38,
+   "aliases": [
+    "Connors",
+    "Jimbo"
+   ]
+  },
+  {
+   "name": "Iga Świątek",
+   "niche": 38,
+   "aliases": [
+    "Swiatek"
+   ]
+  },
+  {
+   "name": "Chris Evert",
+   "niche": 39,
+   "aliases": [
+    "Evert",
+    "Chris Evert Lloyd"
+   ]
+  },
+  {
+   "name": "Andy Roddick",
+   "niche": 39,
+   "aliases": [
+    "Roddick",
+    "A-Rod"
+   ]
+  },
+  {
+   "name": "Monica Seles",
+   "niche": 40,
+   "aliases": [
+    "Seles"
+   ]
+  },
+  {
+   "name": "Rod Laver",
+   "niche": 40,
+   "aliases": [
+    "Laver",
+    "Rocket"
+   ]
+  },
+  {
+   "name": "Aryna Sabalenka",
+   "niche": 42,
+   "aliases": [
+    "Sabalenka"
+   ]
+  },
+  {
+   "name": "Arthur Ashe",
+   "niche": 44,
+   "aliases": [
+    "Ashe"
+   ]
+  },
+  {
+   "name": "Stan Wawrinka",
+   "niche": 45,
+   "aliases": [
+    "Wawrinka",
+    "Stanislas Wawrinka"
+   ]
+  },
+  {
+   "name": "Martina Hingis",
+   "niche": 46,
+   "aliases": [
+    "Hingis"
+   ]
+  },
+  {
+   "name": "Daniil Medvedev",
+   "niche": 47,
+   "aliases": [
+    "Medvedev"
+   ]
+  },
+  {
+   "name": "Lleyton Hewitt",
+   "niche": 48,
+   "aliases": [
+    "Hewitt"
+   ]
+  },
+  {
+   "name": "Fred Perry",
+   "niche": 48,
+   "aliases": [
+    "Perry"
+   ]
+  },
+  {
+   "name": "Margaret Court",
+   "niche": 48,
+   "aliases": [
+    "Margaret Smith Court",
+    "Margaret Smith"
+   ]
+  },
+  {
+   "name": "Ashleigh Barty",
+   "niche": 49,
+   "aliases": [
+    "Ash Barty",
+    "Barty"
+   ]
+  },
+  {
+   "name": "Ivan Lendl",
+   "niche": 50,
+   "aliases": [
+    "Lendl"
+   ]
+  },
+  {
+   "name": "Goran Ivanišević",
+   "niche": 52,
+   "aliases": [
+    "Ivanisevic"
+   ]
+  },
+  {
+   "name": "Kim Clijsters",
+   "niche": 52,
+   "aliases": [
+    "Clijsters"
+   ]
+  },
+  {
+   "name": "Simona Halep",
+   "niche": 52,
+   "aliases": [
+    "Halep"
+   ]
+  },
+  {
+   "name": "Stefan Edberg",
+   "niche": 54,
+   "aliases": [
+    "Edberg"
+   ]
+  },
+  {
+   "name": "Justine Henin",
+   "niche": 55,
+   "aliases": [
+    "Henin",
+    "Justine Henin-Hardenne"
+   ]
+  },
+  {
+   "name": "Juan Martín del Potro",
+   "niche": 55,
+   "aliases": [
+    "del Potro",
+    "Delpo"
+   ]
+  },
+  {
+   "name": "Li Na",
+   "niche": 55,
+   "aliases": []
+  },
+  {
+   "name": "Caroline Wozniacki",
+   "niche": 55,
+   "aliases": [
+    "Wozniacki"
+   ]
+  },
+  {
+   "name": "Virginia Wade",
+   "niche": 56,
+   "aliases": [
+    "Wade"
+   ]
+  },
+  {
+   "name": "Marat Safin",
+   "niche": 57,
+   "aliases": [
+    "Safin"
+   ]
+  },
+  {
+   "name": "Dominic Thiem",
+   "niche": 57,
+   "aliases": [
+    "Thiem"
+   ]
+  },
+  {
+   "name": "Petra Kvitová",
+   "niche": 57,
+   "aliases": [
+    "Kvitova"
+   ]
+  },
+  {
+   "name": "Mats Wilander",
+   "niche": 58,
+   "aliases": [
+    "Wilander"
+   ]
+  },
+  {
+   "name": "Jim Courier",
+   "niche": 58,
+   "aliases": [
+    "Courier"
+   ]
+  },
+  {
+   "name": "Angelique Kerber",
+   "niche": 58,
+   "aliases": [
+    "Kerber"
+   ]
+  },
+  {
+   "name": "Victoria Azarenka",
+   "niche": 58,
+   "aliases": [
+    "Azarenka",
+    "Vika"
+   ]
+  },
+  {
+   "name": "Elena Rybakina",
+   "niche": 58,
+   "aliases": [
+    "Rybakina"
+   ]
+  },
+  {
+   "name": "Marin Čilić",
+   "niche": 60,
+   "aliases": [
+    "Cilic"
+   ]
+  },
+  {
+   "name": "Lindsay Davenport",
+   "niche": 60,
+   "aliases": [
+    "Davenport"
+   ]
+  },
+  {
+   "name": "Jennifer Capriati",
+   "niche": 60,
+   "aliases": [
+    "Capriati"
+   ]
+  },
+  {
+   "name": "Michael Chang",
+   "niche": 61,
+   "aliases": [
+    "Chang"
+   ]
+  },
+  {
+   "name": "Amélie Mauresmo",
+   "niche": 62,
+   "aliases": [
+    "Mauresmo"
+   ]
+  },
+  {
+   "name": "Pat Cash",
+   "niche": 62,
+   "aliases": [
+    "Cash"
+   ]
+  },
+  {
+   "name": "Pat Rafter",
+   "niche": 62,
+   "aliases": [
+    "Patrick Rafter",
+    "Rafter"
+   ]
+  },
+  {
+   "name": "Madison Keys",
+   "niche": 62,
+   "aliases": [
+    "Keys"
+   ]
+  },
+  {
+   "name": "Althea Gibson",
+   "niche": 62,
+   "aliases": [
+    "Gibson"
+   ]
+  },
+  {
+   "name": "Stan Smith",
+   "niche": 65,
+   "aliases": []
+  },
+  {
+   "name": "Sloane Stephens",
+   "niche": 66,
+   "aliases": [
+    "Stephens"
+   ]
+  },
+  {
+   "name": "René Lacoste",
+   "niche": 67,
+   "aliases": [
+    "Lacoste"
+   ]
+  },
+  {
+   "name": "Jeļena Ostapenko",
+   "niche": 68,
+   "aliases": [
+    "Ostapenko",
+    "Alona Ostapenko"
+   ]
+  },
+  {
+   "name": "Ilie Năstase",
+   "niche": 68,
+   "aliases": [
+    "Nastase"
+   ]
+  },
+  {
+   "name": "John Newcombe",
+   "niche": 68,
+   "aliases": [
+    "Newcombe"
+   ]
+  },
+  {
+   "name": "Ken Rosewall",
+   "niche": 68,
+   "aliases": [
+    "Rosewall"
+   ]
+  },
+  {
+   "name": "Suzanne Lenglen",
+   "niche": 68,
+   "aliases": [
+    "Lenglen"
+   ]
+  },
+  {
+   "name": "Don Budge",
+   "niche": 69,
+   "aliases": [
+    "Donald Budge",
+    "Budge"
+   ]
+  },
+  {
+   "name": "Juan Carlos Ferrero",
+   "niche": 70,
+   "aliases": [
+    "Ferrero"
+   ]
+  },
+  {
+   "name": "Michael Stich",
+   "niche": 70,
+   "aliases": [
+    "Stich"
+   ]
+  },
+  {
+   "name": "Svetlana Kuznetsova",
+   "niche": 70,
+   "aliases": [
+    "Kuznetsova"
+   ]
+  },
+  {
+   "name": "Samantha Stosur",
+   "niche": 70,
+   "aliases": [
+    "Stosur",
+    "Sam Stosur"
+   ]
+  },
+  {
+   "name": "Marion Bartoli",
+   "niche": 70,
+   "aliases": [
+    "Bartoli"
+   ]
+  },
+  {
+   "name": "Guillermo Vilas",
+   "niche": 70,
+   "aliases": [
+    "Vilas"
+   ]
+  },
+  {
+   "name": "Roy Emerson",
+   "niche": 70,
+   "aliases": [
+    "Emerson"
+   ]
+  },
+  {
+   "name": "Yevgeny Kafelnikov",
+   "niche": 71,
+   "aliases": [
+    "Kafelnikov"
+   ]
+  },
+  {
+   "name": "Richard Krajicek",
+   "niche": 72,
+   "aliases": [
+    "Krajicek"
+   ]
+  },
+  {
+   "name": "Bill Tilden",
+   "niche": 72,
+   "aliases": [
+    "Tilden",
+    "Big Bill Tilden"
+   ]
+  },
+  {
+   "name": "Carlos Moyá",
+   "niche": 73,
+   "aliases": [
+    "Moya"
+   ]
+  },
+  {
+   "name": "Francesca Schiavone",
+   "niche": 75,
+   "aliases": [
+    "Schiavone"
+   ]
+  },
+  {
+   "name": "Markéta Vondroušová",
+   "niche": 75,
+   "aliases": [
+    "Vondrousova"
+   ]
+  },
+  {
+   "name": "Sergi Bruguera",
+   "niche": 76,
+   "aliases": [
+    "Bruguera"
+   ]
+  },
+  {
+   "name": "Flavia Pennetta",
+   "niche": 76,
+   "aliases": [
+    "Pennetta"
+   ]
+  },
+  {
+   "name": "Helen Wills",
+   "niche": 77,
+   "aliases": [
+    "Helen Wills Moody"
+   ]
+  },
+  {
+   "name": "Maureen Connolly",
+   "niche": 78,
+   "aliases": [
+    "Little Mo"
+   ]
+  },
+  {
+   "name": "Manuel Santana",
+   "niche": 79,
+   "aliases": [
+    "Santana"
+   ]
+  },
+  {
+   "name": "Petr Korda",
+   "niche": 80,
+   "aliases": [
+    "Korda"
+   ]
+  },
+  {
+   "name": "Adriano Panatta",
+   "niche": 82,
+   "aliases": [
+    "Panatta"
+   ]
+  },
+  {
+   "name": "Vitas Gerulaitis",
+   "niche": 83,
+   "aliases": [
+    "Gerulaitis"
+   ]
+  },
+  {
+   "name": "Gastón Gaudio",
+   "niche": 84,
+   "aliases": [
+    "Gaudio"
+   ]
+  },
+  {
+   "name": "Albert Costa",
+   "niche": 84,
+   "aliases": []
+  },
+  {
+   "name": "Thomas Johansson",
+   "niche": 86,
+   "aliases": []
+  },
+  {
+   "name": "Andrés Gómez",
+   "niche": 86,
+   "aliases": []
+  },
+  {
+   "name": "Jan Kodeš",
+   "niche": 87,
+   "aliases": []
+  },
+  {
+   "name": "Johan Kriek",
+   "niche": 91,
+   "aliases": [
+    "Kriek"
+   ]
+  },
+  {
+   "name": "Mark Edmondson",
+   "niche": 94,
+   "aliases": [
+    "Edmondson"
+   ]
+  },
+  {
+   "name": "Brian Teacher",
+   "niche": 95,
+   "aliases": []
+  }
+ ]
+}

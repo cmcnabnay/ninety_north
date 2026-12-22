@@ -1,0 +1,357 @@
+{
+ "prompt": "Name a U.S. president",
+ "model": "sonnet",
+ "complete_set": true,
+ "answers": [
+  {
+   "name": "George Washington",
+   "niche": 3,
+   "aliases": [
+    "Washington"
+   ]
+  },
+  {
+   "name": "Abraham Lincoln",
+   "niche": 6,
+   "aliases": [
+    "Lincoln",
+    "Abe Lincoln",
+    "Honest Abe"
+   ]
+  },
+  {
+   "name": "Donald Trump",
+   "niche": 7,
+   "aliases": [
+    "Trump",
+    "Donald J. Trump"
+   ]
+  },
+  {
+   "name": "Barack Obama",
+   "niche": 11,
+   "aliases": [
+    "Obama",
+    "Barack H. Obama"
+   ]
+  },
+  {
+   "name": "Joe Biden",
+   "niche": 14,
+   "aliases": [
+    "Biden",
+    "Joseph Biden",
+    "Joseph R. Biden"
+   ]
+  },
+  {
+   "name": "John F. Kennedy",
+   "niche": 17,
+   "aliases": [
+    "JFK",
+    "Kennedy",
+    "Jack Kennedy"
+   ]
+  },
+  {
+   "name": "Thomas Jefferson",
+   "niche": 19,
+   "aliases": [
+    "Jefferson"
+   ]
+  },
+  {
+   "name": "George W. Bush",
+   "niche": 22,
+   "aliases": [
+    "Bush Jr.",
+    "Dubya",
+    "George Bush Jr.",
+    "Bush 43"
+   ]
+  },
+  {
+   "name": "Bill Clinton",
+   "niche": 22,
+   "aliases": [
+    "Clinton",
+    "William Clinton",
+    "William Jefferson Clinton"
+   ]
+  },
+  {
+   "name": "Ronald Reagan",
+   "niche": 24,
+   "aliases": [
+    "Reagan",
+    "Ronald W. Reagan"
+   ]
+  },
+  {
+   "name": "Franklin D. Roosevelt",
+   "niche": 27,
+   "aliases": [
+    "FDR",
+    "Franklin Roosevelt",
+    "Franklin Delano Roosevelt"
+   ]
+  },
+  {
+   "name": "Richard Nixon",
+   "niche": 29,
+   "aliases": [
+    "Nixon",
+    "Richard M. Nixon",
+    "Tricky Dick"
+   ]
+  },
+  {
+   "name": "Theodore Roosevelt",
+   "niche": 30,
+   "aliases": [
+    "Teddy Roosevelt",
+    "Teddy",
+    "TR"
+   ]
+  },
+  {
+   "name": "George H. W. Bush",
+   "niche": 35,
+   "aliases": [
+    "George Bush Sr.",
+    "Bush Sr.",
+    "Bush 41",
+    "George Herbert Walker Bush"
+   ]
+  },
+  {
+   "name": "John Adams",
+   "niche": 35,
+   "aliases": []
+  },
+  {
+   "name": "Jimmy Carter",
+   "niche": 36,
+   "aliases": [
+    "Carter",
+    "James Earl Carter"
+   ]
+  },
+  {
+   "name": "Dwight D. Eisenhower",
+   "niche": 40,
+   "aliases": [
+    "Eisenhower",
+    "Ike",
+    "Dwight Eisenhower"
+   ]
+  },
+  {
+   "name": "Harry S. Truman",
+   "niche": 42,
+   "aliases": [
+    "Truman",
+    "Harry Truman"
+   ]
+  },
+  {
+   "name": "Andrew Jackson",
+   "niche": 42,
+   "aliases": [
+    "Jackson",
+    "Old Hickory"
+   ]
+  },
+  {
+   "name": "James Madison",
+   "niche": 46,
+   "aliases": [
+    "Madison"
+   ]
+  },
+  {
+   "name": "Ulysses S. Grant",
+   "niche": 46,
+   "aliases": [
+    "Grant",
+    "Ulysses Grant",
+    "U.S. Grant"
+   ]
+  },
+  {
+   "name": "Lyndon B. Johnson",
+   "niche": 46,
+   "aliases": [
+    "LBJ",
+    "Lyndon Johnson"
+   ]
+  },
+  {
+   "name": "Woodrow Wilson",
+   "niche": 50,
+   "aliases": [
+    "Wilson"
+   ]
+  },
+  {
+   "name": "Gerald Ford",
+   "niche": 51,
+   "aliases": [
+    "Ford",
+    "Gerald R. Ford",
+    "Jerry Ford"
+   ]
+  },
+  {
+   "name": "James Monroe",
+   "niche": 53,
+   "aliases": [
+    "Monroe"
+   ]
+  },
+  {
+   "name": "John Quincy Adams",
+   "niche": 54,
+   "aliases": [
+    "JQA",
+    "Quincy Adams"
+   ]
+  },
+  {
+   "name": "Herbert Hoover",
+   "niche": 56,
+   "aliases": [
+    "Hoover"
+   ]
+  },
+  {
+   "name": "William Howard Taft",
+   "niche": 58,
+   "aliases": [
+    "Taft",
+    "William Taft"
+   ]
+  },
+  {
+   "name": "Andrew Johnson",
+   "niche": 61,
+   "aliases": []
+  },
+  {
+   "name": "Calvin Coolidge",
+   "niche": 64,
+   "aliases": [
+    "Coolidge",
+    "Silent Cal"
+   ]
+  },
+  {
+   "name": "Martin Van Buren",
+   "niche": 65,
+   "aliases": [
+    "Van Buren"
+   ]
+  },
+  {
+   "name": "William McKinley",
+   "niche": 66,
+   "aliases": [
+    "McKinley"
+   ]
+  },
+  {
+   "name": "Grover Cleveland",
+   "niche": 66,
+   "aliases": [
+    "Cleveland"
+   ]
+  },
+  {
+   "name": "James K. Polk",
+   "niche": 69,
+   "aliases": [
+    "Polk",
+    "James Polk"
+   ]
+  },
+  {
+   "name": "William Henry Harrison",
+   "niche": 70,
+   "aliases": [
+    "William Harrison"
+   ]
+  },
+  {
+   "name": "Warren G. Harding",
+   "niche": 72,
+   "aliases": [
+    "Harding",
+    "Warren Harding"
+   ]
+  },
+  {
+   "name": "Zachary Taylor",
+   "niche": 73,
+   "aliases": [
+    "Taylor"
+   ]
+  },
+  {
+   "name": "James A. Garfield",
+   "niche": 73,
+   "aliases": [
+    "Garfield",
+    "James Garfield"
+   ]
+  },
+  {
+   "name": "James Buchanan",
+   "niche": 75,
+   "aliases": [
+    "Buchanan"
+   ]
+  },
+  {
+   "name": "John Tyler",
+   "niche": 77,
+   "aliases": [
+    "Tyler"
+   ]
+  },
+  {
+   "name": "Millard Fillmore",
+   "niche": 78,
+   "aliases": [
+    "Fillmore"
+   ]
+  },
+  {
+   "name": "Rutherford B. Hayes",
+   "niche": 79,
+   "aliases": [
+    "Hayes",
+    "Rutherford Hayes"
+   ]
+  },
+  {
+   "name": "Franklin Pierce",
+   "niche": 81,
+   "aliases": [
+    "Pierce"
+   ]
+  },
+  {
+   "name": "Benjamin Harrison",
+   "niche": 82,
+   "aliases": []
+  },
+  {
+   "name": "Chester A. Arthur",
+   "niche": 85,
+   "aliases": [
+    "Chester Arthur",
+    "Arthur"
+   ]
+  }
+ ]
+}

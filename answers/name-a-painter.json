@@ -1,0 +1,707 @@
+{
+ "prompt": "Name a painter",
+ "model": "sonnet",
+ "complete_set": false,
+ "answers": [
+  {
+   "name": "Leonardo da Vinci",
+   "niche": 3,
+   "aliases": [
+    "Da Vinci",
+    "Leonardo"
+   ]
+  },
+  {
+   "name": "Pablo Picasso",
+   "niche": 5,
+   "aliases": [
+    "Picasso"
+   ]
+  },
+  {
+   "name": "Vincent van Gogh",
+   "niche": 6,
+   "aliases": [
+    "Van Gogh",
+    "Vincent"
+   ]
+  },
+  {
+   "name": "Claude Monet",
+   "niche": 13,
+   "aliases": [
+    "Monet"
+   ]
+  },
+  {
+   "name": "Michelangelo",
+   "niche": 14,
+   "aliases": [
+    "Michelangelo Buonarroti",
+    "Michaelangelo"
+   ]
+  },
+  {
+   "name": "Rembrandt",
+   "niche": 17,
+   "aliases": [
+    "Rembrandt van Rijn"
+   ]
+  },
+  {
+   "name": "Salvador Dalí",
+   "niche": 18,
+   "aliases": [
+    "Dali"
+   ]
+  },
+  {
+   "name": "Frida Kahlo",
+   "niche": 22,
+   "aliases": [
+    "Kahlo",
+    "Frida"
+   ]
+  },
+  {
+   "name": "Bob Ross",
+   "niche": 23,
+   "aliases": []
+  },
+  {
+   "name": "Andy Warhol",
+   "niche": 24,
+   "aliases": [
+    "Warhol"
+   ]
+  },
+  {
+   "name": "Raphael",
+   "niche": 24,
+   "aliases": [
+    "Raffaello Sanzio",
+    "Raffaello"
+   ]
+  },
+  {
+   "name": "Jackson Pollock",
+   "niche": 27,
+   "aliases": [
+    "Pollock"
+   ]
+  },
+  {
+   "name": "Henri Matisse",
+   "niche": 32,
+   "aliases": [
+    "Matisse"
+   ]
+  },
+  {
+   "name": "Johannes Vermeer",
+   "niche": 33,
+   "aliases": [
+    "Vermeer",
+    "Jan Vermeer"
+   ]
+  },
+  {
+   "name": "Georgia O'Keeffe",
+   "niche": 34,
+   "aliases": [
+    "O'Keeffe"
+   ]
+  },
+  {
+   "name": "Pierre-Auguste Renoir",
+   "niche": 34,
+   "aliases": [
+    "Renoir"
+   ]
+  },
+  {
+   "name": "Edvard Munch",
+   "niche": 37,
+   "aliases": [
+    "Munch"
+   ]
+  },
+  {
+   "name": "Sandro Botticelli",
+   "niche": 37,
+   "aliases": [
+    "Botticelli"
+   ]
+  },
+  {
+   "name": "Paul Cézanne",
+   "niche": 39,
+   "aliases": [
+    "Cezanne"
+   ]
+  },
+  {
+   "name": "Gustav Klimt",
+   "niche": 40,
+   "aliases": [
+    "Klimt"
+   ]
+  },
+  {
+   "name": "Caravaggio",
+   "niche": 40,
+   "aliases": [
+    "Michelangelo Merisi da Caravaggio"
+   ]
+  },
+  {
+   "name": "Édouard Manet",
+   "niche": 41,
+   "aliases": [
+    "Manet"
+   ]
+  },
+  {
+   "name": "Edgar Degas",
+   "niche": 41,
+   "aliases": [
+    "Degas"
+   ]
+  },
+  {
+   "name": "Paul Gauguin",
+   "niche": 43,
+   "aliases": [
+    "Gauguin"
+   ]
+  },
+  {
+   "name": "René Magritte",
+   "niche": 44,
+   "aliases": [
+    "Magritte"
+   ]
+  },
+  {
+   "name": "Francisco Goya",
+   "niche": 45,
+   "aliases": [
+    "Goya"
+   ]
+  },
+  {
+   "name": "J. M. W. Turner",
+   "niche": 46,
+   "aliases": [
+    "Turner",
+    "William Turner",
+    "Joseph Mallord William Turner"
+   ]
+  },
+  {
+   "name": "Titian",
+   "niche": 46,
+   "aliases": [
+    "Tiziano Vecellio",
+    "Tiziano"
+   ]
+  },
+  {
+   "name": "Edward Hopper",
+   "niche": 47,
+   "aliases": [
+    "Hopper"
+   ]
+  },
+  {
+   "name": "Wassily Kandinsky",
+   "niche": 47,
+   "aliases": [
+    "Kandinsky",
+    "Vasily Kandinsky"
+   ]
+  },
+  {
+   "name": "Mark Rothko",
+   "niche": 48,
+   "aliases": [
+    "Rothko"
+   ]
+  },
+  {
+   "name": "Norman Rockwell",
+   "niche": 48,
+   "aliases": [
+    "Rockwell"
+   ]
+  },
+  {
+   "name": "Diego Velázquez",
+   "niche": 49,
+   "aliases": [
+    "Velazquez"
+   ]
+  },
+  {
+   "name": "Piet Mondrian",
+   "niche": 50,
+   "aliases": [
+    "Mondrian"
+   ]
+  },
+  {
+   "name": "Jean-Michel Basquiat",
+   "niche": 50,
+   "aliases": [
+    "Basquiat"
+   ]
+  },
+  {
+   "name": "Peter Paul Rubens",
+   "niche": 50,
+   "aliases": [
+    "Rubens"
+   ]
+  },
+  {
+   "name": "Henri de Toulouse-Lautrec",
+   "niche": 51,
+   "aliases": [
+    "Toulouse-Lautrec",
+    "Lautrec"
+   ]
+  },
+  {
+   "name": "El Greco",
+   "niche": 53,
+   "aliases": [
+    "Domenikos Theotokopoulos"
+   ]
+  },
+  {
+   "name": "John Constable",
+   "niche": 54,
+   "aliases": [
+    "Constable"
+   ]
+  },
+  {
+   "name": "Georges Seurat",
+   "niche": 54,
+   "aliases": [
+    "Seurat"
+   ]
+  },
+  {
+   "name": "David Hockney",
+   "niche": 54,
+   "aliases": [
+    "Hockney"
+   ]
+  },
+  {
+   "name": "Joan Miró",
+   "niche": 56,
+   "aliases": [
+    "Miro"
+   ]
+  },
+  {
+   "name": "Jan van Eyck",
+   "niche": 57,
+   "aliases": [
+    "Van Eyck"
+   ]
+  },
+  {
+   "name": "Marc Chagall",
+   "niche": 57,
+   "aliases": [
+    "Chagall"
+   ]
+  },
+  {
+   "name": "Diego Rivera",
+   "niche": 57,
+   "aliases": [
+    "Rivera"
+   ]
+  },
+  {
+   "name": "Roy Lichtenstein",
+   "niche": 58,
+   "aliases": [
+    "Lichtenstein"
+   ]
+  },
+  {
+   "name": "Eugène Delacroix",
+   "niche": 58,
+   "aliases": [
+    "Delacroix"
+   ]
+  },
+  {
+   "name": "Pieter Bruegel the Elder",
+   "niche": 58,
+   "aliases": [
+    "Bruegel",
+    "Brueghel"
+   ]
+  },
+  {
+   "name": "Albrecht Dürer",
+   "niche": 59,
+   "aliases": [
+    "Durer",
+    "Duerer"
+   ]
+  },
+  {
+   "name": "Jacques-Louis David",
+   "niche": 60,
+   "aliases": [
+    "David"
+   ]
+  },
+  {
+   "name": "William Blake",
+   "niche": 60,
+   "aliases": [
+    "Blake"
+   ]
+  },
+  {
+   "name": "Francis Bacon",
+   "niche": 61,
+   "aliases": []
+  },
+  {
+   "name": "Mary Cassatt",
+   "niche": 61,
+   "aliases": [
+    "Cassatt"
+   ]
+  },
+  {
+   "name": "Paul Klee",
+   "niche": 62,
+   "aliases": [
+    "Klee"
+   ]
+  },
+  {
+   "name": "Camille Pissarro",
+   "niche": 62,
+   "aliases": [
+    "Pissarro"
+   ]
+  },
+  {
+   "name": "Amedeo Modigliani",
+   "niche": 62,
+   "aliases": [
+    "Modigliani"
+   ]
+  },
+  {
+   "name": "Willem de Kooning",
+   "niche": 63,
+   "aliases": [
+    "De Kooning"
+   ]
+  },
+  {
+   "name": "Yayoi Kusama",
+   "niche": 63,
+   "aliases": [
+    "Kusama"
+   ]
+  },
+  {
+   "name": "Giotto",
+   "niche": 65,
+   "aliases": [
+    "Giotto di Bondone"
+   ]
+  },
+  {
+   "name": "Kazimir Malevich",
+   "niche": 66,
+   "aliases": [
+    "Malevich"
+   ]
+  },
+  {
+   "name": "Artemisia Gentileschi",
+   "niche": 66,
+   "aliases": [
+    "Gentileschi",
+    "Artemisia"
+   ]
+  },
+  {
+   "name": "L. S. Lowry",
+   "niche": 66,
+   "aliases": [
+    "Lowry"
+   ]
+  },
+  {
+   "name": "Winslow Homer",
+   "niche": 68,
+   "aliases": []
+  },
+  {
+   "name": "Caspar David Friedrich",
+   "niche": 68,
+   "aliases": [
+    "Friedrich"
+   ]
+  },
+  {
+   "name": "Gustave Courbet",
+   "niche": 68,
+   "aliases": [
+    "Courbet"
+   ]
+  },
+  {
+   "name": "Hans Holbein the Younger",
+   "niche": 68,
+   "aliases": [
+    "Holbein"
+   ]
+  },
+  {
+   "name": "Anthony van Dyck",
+   "niche": 70,
+   "aliases": [
+    "Van Dyck"
+   ]
+  },
+  {
+   "name": "Tintoretto",
+   "niche": 72,
+   "aliases": [
+    "Jacopo Robusti"
+   ]
+  },
+  {
+   "name": "Jean-François Millet",
+   "niche": 72,
+   "aliases": [
+    "Millet"
+   ]
+  },
+  {
+   "name": "Lucian Freud",
+   "niche": 72,
+   "aliases": []
+  },
+  {
+   "name": "Berthe Morisot",
+   "niche": 73,
+   "aliases": [
+    "Morisot"
+   ]
+  },
+  {
+   "name": "Jean-Auguste-Dominique Ingres",
+   "niche": 73,
+   "aliases": [
+    "Ingres"
+   ]
+  },
+  {
+   "name": "Dante Gabriel Rossetti",
+   "niche": 73,
+   "aliases": [
+    "Rossetti"
+   ]
+  },
+  {
+   "name": "Alfred Sisley",
+   "niche": 74,
+   "aliases": [
+    "Sisley"
+   ]
+  },
+  {
+   "name": "Frans Hals",
+   "niche": 74,
+   "aliases": [
+    "Hals"
+   ]
+  },
+  {
+   "name": "Jean-Honoré Fragonard",
+   "niche": 75,
+   "aliases": [
+    "Fragonard"
+   ]
+  },
+  {
+   "name": "Gerhard Richter",
+   "niche": 75,
+   "aliases": [
+    "Richter"
+   ]
+  },
+  {
+   "name": "Giorgio de Chirico",
+   "niche": 76,
+   "aliases": [
+    "De Chirico"
+   ]
+  },
+  {
+   "name": "Tamara de Lempicka",
+   "niche": 76,
+   "aliases": [
+    "Lempicka"
+   ]
+  },
+  {
+   "name": "William Hogarth",
+   "niche": 76,
+   "aliases": [
+    "Hogarth"
+   ]
+  },
+  {
+   "name": "Nicolas Poussin",
+   "niche": 77,
+   "aliases": [
+    "Poussin"
+   ]
+  },
+  {
+   "name": "Hilma af Klint",
+   "niche": 79,
+   "aliases": [
+    "af Klint"
+   ]
+  },
+  {
+   "name": "Ilya Repin",
+   "niche": 79,
+   "aliases": [
+    "Repin"
+   ]
+  },
+  {
+   "name": "Masaccio",
+   "niche": 80,
+   "aliases": []
+  },
+  {
+   "name": "Piero della Francesca",
+   "niche": 80,
+   "aliases": []
+  },
+  {
+   "name": "Andrea Mantegna",
+   "niche": 81,
+   "aliases": [
+    "Mantegna"
+   ]
+  },
+  {
+   "name": "Giorgione",
+   "niche": 83,
+   "aliases": []
+  },
+  {
+   "name": "Zdzisław Beksiński",
+   "niche": 83,
+   "aliases": [
+    "Beksinski"
+   ]
+  },
+  {
+   "name": "Ivan Aivazovsky",
+   "niche": 83,
+   "aliases": [
+    "Aivazovsky"
+   ]
+  },
+  {
+   "name": "Joaquín Sorolla",
+   "niche": 84,
+   "aliases": [
+    "Sorolla"
+   ]
+  },
+  {
+   "name": "Rosa Bonheur",
+   "niche": 84,
+   "aliases": [
+    "Bonheur"
+   ]
+  },
+  {
+   "name": "Georges de La Tour",
+   "niche": 85,
+   "aliases": [
+    "La Tour"
+   ]
+  },
+  {
+   "name": "Anders Zorn",
+   "niche": 86,
+   "aliases": [
+    "Zorn"
+   ]
+  },
+  {
+   "name": "Parmigianino",
+   "niche": 87,
+   "aliases": []
+  },
+  {
+   "name": "Sofonisba Anguissola",
+   "niche": 88,
+   "aliases": [
+    "Anguissola"
+   ]
+  },
+  {
+   "name": "Vilhelm Hammershøi",
+   "niche": 89,
+   "aliases": [
+    "Hammershoi"
+   ]
+  },
+  {
+   "name": "Judith Leyster",
+   "niche": 90,
+   "aliases": [
+    "Leyster"
+   ]
+  },
+  {
+   "name": "Carel Fabritius",
+   "niche": 91,
+   "aliases": [
+    "Fabritius"
+   ]
+  },
+  {
+   "name": "Joachim Patinir",
+   "niche": 95,
+   "aliases": [
+    "Patinir",
+    "Patenier"
+   ]
+  },
+  {
+   "name": "Hercules Segers",
+   "niche": 97,
+   "aliases": [
+    "Seghers",
+    "Hercules Seghers"
+   ]
+  }
+ ]
+}

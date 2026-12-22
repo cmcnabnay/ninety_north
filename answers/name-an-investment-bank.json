@@ -1,0 +1,714 @@
+{
+ "prompt": "Name an investment bank",
+ "model": "sonnet",
+ "complete_set": false,
+ "answers": [
+  {
+   "name": "Goldman Sachs",
+   "niche": 2,
+   "aliases": [
+    "Goldman",
+    "GS",
+    "Goldman Sachs Group"
+   ]
+  },
+  {
+   "name": "Morgan Stanley",
+   "niche": 10,
+   "aliases": [
+    "MS"
+   ]
+  },
+  {
+   "name": "JPMorgan Chase",
+   "niche": 11,
+   "aliases": [
+    "JP Morgan",
+    "JPM",
+    "Chase"
+   ]
+  },
+  {
+   "name": "Lehman Brothers",
+   "niche": 18,
+   "aliases": [
+    "Lehman"
+   ]
+  },
+  {
+   "name": "Bank of America Securities",
+   "niche": 21,
+   "aliases": [
+    "BofA",
+    "Bank of America",
+    "BofA Securities",
+    "Bank of America Merrill Lynch",
+    "BAML"
+   ]
+  },
+  {
+   "name": "Merrill Lynch",
+   "niche": 23,
+   "aliases": [
+    "Merrill"
+   ]
+  },
+  {
+   "name": "Citigroup",
+   "niche": 24,
+   "aliases": [
+    "Citi",
+    "Citibank"
+   ]
+  },
+  {
+   "name": "Barclays",
+   "niche": 27,
+   "aliases": [
+    "Barclays Capital",
+    "BarCap"
+   ]
+  },
+  {
+   "name": "Credit Suisse",
+   "niche": 27,
+   "aliases": [
+    "CS",
+    "Credit Suisse First Boston",
+    "CSFB"
+   ]
+  },
+  {
+   "name": "Deutsche Bank",
+   "niche": 28,
+   "aliases": [
+    "DB",
+    "Deutsche"
+   ]
+  },
+  {
+   "name": "UBS",
+   "niche": 30,
+   "aliases": [
+    "Union Bank of Switzerland",
+    "UBS Investment Bank"
+   ]
+  },
+  {
+   "name": "Bear Stearns",
+   "niche": 32,
+   "aliases": [
+    "Bear"
+   ]
+  },
+  {
+   "name": "Lazard",
+   "niche": 39,
+   "aliases": [
+    "Lazard Frères"
+   ]
+  },
+  {
+   "name": "Rothschild & Co",
+   "niche": 41,
+   "aliases": [
+    "Rothschild",
+    "N M Rothschild"
+   ]
+  },
+  {
+   "name": "Evercore",
+   "niche": 43,
+   "aliases": [
+    "Evercore ISI"
+   ]
+  },
+  {
+   "name": "HSBC",
+   "niche": 43,
+   "aliases": []
+  },
+  {
+   "name": "Wells Fargo Securities",
+   "niche": 44,
+   "aliases": [
+    "Wells Fargo"
+   ]
+  },
+  {
+   "name": "BNP Paribas",
+   "niche": 46,
+   "aliases": [
+    "BNP"
+   ]
+  },
+  {
+   "name": "Nomura",
+   "niche": 47,
+   "aliases": [
+    "Nomura Securities"
+   ]
+  },
+  {
+   "name": "Jefferies",
+   "niche": 47,
+   "aliases": [
+    "Jefferies Group"
+   ]
+  },
+  {
+   "name": "Moelis & Company",
+   "niche": 52,
+   "aliases": [
+    "Moelis"
+   ]
+  },
+  {
+   "name": "RBC Capital Markets",
+   "niche": 52,
+   "aliases": [
+    "RBC",
+    "Royal Bank of Canada"
+   ]
+  },
+  {
+   "name": "Salomon Brothers",
+   "niche": 52,
+   "aliases": [
+    "Salomon",
+    "Salomon Smith Barney"
+   ]
+  },
+  {
+   "name": "Barings",
+   "niche": 52,
+   "aliases": [
+    "Barings Bank",
+    "Baring Brothers"
+   ]
+  },
+  {
+   "name": "Centerview Partners",
+   "niche": 54,
+   "aliases": [
+    "Centerview"
+   ]
+  },
+  {
+   "name": "Houlihan Lokey",
+   "niche": 55,
+   "aliases": [
+    "Houlihan",
+    "HL"
+   ]
+  },
+  {
+   "name": "Société Générale",
+   "niche": 55,
+   "aliases": [
+    "SocGen"
+   ]
+  },
+  {
+   "name": "Raymond James",
+   "niche": 55,
+   "aliases": [
+    "RayJay"
+   ]
+  },
+  {
+   "name": "Santander",
+   "niche": 55,
+   "aliases": [
+    "Santander CIB"
+   ]
+  },
+  {
+   "name": "Smith Barney",
+   "niche": 56,
+   "aliases": []
+  },
+  {
+   "name": "PJT Partners",
+   "niche": 57,
+   "aliases": [
+    "PJT"
+   ]
+  },
+  {
+   "name": "Macquarie",
+   "niche": 57,
+   "aliases": [
+    "Macquarie Capital",
+    "Macquarie Group"
+   ]
+  },
+  {
+   "name": "BMO Capital Markets",
+   "niche": 57,
+   "aliases": [
+    "BMO",
+    "Bank of Montreal"
+   ]
+  },
+  {
+   "name": "Cantor Fitzgerald",
+   "niche": 57,
+   "aliases": [
+    "Cantor"
+   ]
+  },
+  {
+   "name": "Mizuho",
+   "niche": 58,
+   "aliases": [
+    "Mizuho Securities"
+   ]
+  },
+  {
+   "name": "Perella Weinberg Partners",
+   "niche": 60,
+   "aliases": [
+    "Perella Weinberg",
+    "PWP"
+   ]
+  },
+  {
+   "name": "Scotiabank",
+   "niche": 60,
+   "aliases": [
+    "Scotia Capital"
+   ]
+  },
+  {
+   "name": "Guggenheim Securities",
+   "niche": 61,
+   "aliases": [
+    "Guggenheim"
+   ]
+  },
+  {
+   "name": "TD Cowen",
+   "niche": 61,
+   "aliases": [
+    "Cowen",
+    "TD Securities",
+    "Cowen and Company"
+   ]
+  },
+  {
+   "name": "Drexel Burnham Lambert",
+   "niche": 62,
+   "aliases": [
+    "Drexel",
+    "Drexel Burnham"
+   ]
+  },
+  {
+   "name": "William Blair",
+   "niche": 62,
+   "aliases": [
+    "Blair"
+   ]
+  },
+  {
+   "name": "Piper Sandler",
+   "niche": 62,
+   "aliases": [
+    "Piper Jaffray",
+    "Piper"
+   ]
+  },
+  {
+   "name": "ING",
+   "niche": 62,
+   "aliases": [
+    "ING Barings"
+   ]
+  },
+  {
+   "name": "Stifel",
+   "niche": 63,
+   "aliases": [
+    "Stifel Nicolaus"
+   ]
+  },
+  {
+   "name": "Robert W. Baird",
+   "niche": 64,
+   "aliases": [
+    "Baird"
+   ]
+  },
+  {
+   "name": "Mitsubishi UFJ Securities",
+   "niche": 64,
+   "aliases": [
+    "MUFG",
+    "MUFG Securities"
+   ]
+  },
+  {
+   "name": "Truist Securities",
+   "niche": 67,
+   "aliases": [
+    "Truist",
+    "SunTrust Robinson Humphrey"
+   ]
+  },
+  {
+   "name": "Greenhill & Co.",
+   "niche": 67,
+   "aliases": [
+    "Greenhill"
+   ]
+  },
+  {
+   "name": "Schroders",
+   "niche": 67,
+   "aliases": [
+    "Schroder"
+   ]
+  },
+  {
+   "name": "Qatalyst Partners",
+   "niche": 68,
+   "aliases": [
+    "Qatalyst"
+   ]
+  },
+  {
+   "name": "SMBC Nikko",
+   "niche": 68,
+   "aliases": [
+    "Nikko Securities",
+    "SMBC"
+   ]
+  },
+  {
+   "name": "Natixis",
+   "niche": 68,
+   "aliases": []
+  },
+  {
+   "name": "Allen & Company",
+   "niche": 68,
+   "aliases": [
+    "Allen & Co"
+   ]
+  },
+  {
+   "name": "S. G. Warburg",
+   "niche": 68,
+   "aliases": [
+    "Warburg"
+   ]
+  },
+  {
+   "name": "E. F. Hutton",
+   "niche": 68,
+   "aliases": [
+    "Hutton"
+   ]
+  },
+  {
+   "name": "Dean Witter",
+   "niche": 68,
+   "aliases": [
+    "Dean Witter Reynolds"
+   ]
+  },
+  {
+   "name": "KeyBanc Capital Markets",
+   "niche": 69,
+   "aliases": [
+    "KeyBanc"
+   ]
+  },
+  {
+   "name": "Harris Williams",
+   "niche": 72,
+   "aliases": []
+  },
+  {
+   "name": "Kleinwort Benson",
+   "niche": 72,
+   "aliases": [
+    "Dresdner Kleinwort",
+    "Kleinwort"
+   ]
+  },
+  {
+   "name": "Donaldson, Lufkin & Jenrette",
+   "niche": 72,
+   "aliases": [
+    "DLJ"
+   ]
+  },
+  {
+   "name": "Lincoln International",
+   "niche": 73,
+   "aliases": []
+  },
+  {
+   "name": "Kidder, Peabody & Co.",
+   "niche": 73,
+   "aliases": [
+    "Kidder Peabody",
+    "Kidder"
+   ]
+  },
+  {
+   "name": "CITIC Securities",
+   "niche": 73,
+   "aliases": [
+    "CITIC"
+   ]
+  },
+  {
+   "name": "Canaccord Genuity",
+   "niche": 74,
+   "aliases": [
+    "Canaccord"
+   ]
+  },
+  {
+   "name": "BTG Pactual",
+   "niche": 74,
+   "aliases": [
+    "BTG"
+   ]
+  },
+  {
+   "name": "Cazenove",
+   "niche": 75,
+   "aliases": [
+    "JPMorgan Cazenove"
+   ]
+  },
+  {
+   "name": "China International Capital Corporation",
+   "niche": 75,
+   "aliases": [
+    "CICC"
+   ]
+  },
+  {
+   "name": "Mediobanca",
+   "niche": 75,
+   "aliases": []
+  },
+  {
+   "name": "LionTree",
+   "niche": 76,
+   "aliases": [
+    "Liontree Advisors"
+   ]
+  },
+  {
+   "name": "Kuhn, Loeb & Co.",
+   "niche": 76,
+   "aliases": [
+    "Kuhn Loeb"
+   ]
+  },
+  {
+   "name": "Berenberg",
+   "niche": 76,
+   "aliases": [
+    "Berenberg Bank"
+   ]
+  },
+  {
+   "name": "Morgan Grenfell",
+   "niche": 77,
+   "aliases": [
+    "Deutsche Morgan Grenfell"
+   ]
+  },
+  {
+   "name": "Dillon, Read & Co.",
+   "niche": 78,
+   "aliases": [
+    "Dillon Read"
+   ]
+  },
+  {
+   "name": "B. Riley Securities",
+   "niche": 78,
+   "aliases": [
+    "B Riley"
+   ]
+  },
+  {
+   "name": "Wasserstein Perella",
+   "niche": 80,
+   "aliases": []
+  },
+  {
+   "name": "Alex. Brown & Sons",
+   "niche": 80,
+   "aliases": [
+    "Alex Brown"
+   ]
+  },
+  {
+   "name": "Needham & Company",
+   "niche": 80,
+   "aliases": [
+    "Needham"
+   ]
+  },
+  {
+   "name": "Kotak Investment Banking",
+   "niche": 80,
+   "aliases": [
+    "Kotak Mahindra Capital"
+   ]
+  },
+  {
+   "name": "Hambros Bank",
+   "niche": 81,
+   "aliases": [
+    "Hambros"
+   ]
+  },
+  {
+   "name": "Robertson Stephens",
+   "niche": 82,
+   "aliases": []
+  },
+  {
+   "name": "Renaissance Capital",
+   "niche": 82,
+   "aliases": [
+    "RenCap"
+   ]
+  },
+  {
+   "name": "Leerink Partners",
+   "niche": 83,
+   "aliases": [
+    "Leerink",
+    "SVB Leerink"
+   ]
+  },
+  {
+   "name": "JMP Securities",
+   "niche": 83,
+   "aliases": [
+    "Citizens JMP",
+    "JMP"
+   ]
+  },
+  {
+   "name": "Numis",
+   "niche": 83,
+   "aliases": [
+    "Deutsche Numis"
+   ]
+  },
+  {
+   "name": "Hambrecht & Quist",
+   "niche": 84,
+   "aliases": [
+    "H&Q"
+   ]
+  },
+  {
+   "name": "Montgomery Securities",
+   "niche": 84,
+   "aliases": []
+  },
+  {
+   "name": "Peel Hunt",
+   "niche": 84,
+   "aliases": []
+  },
+  {
+   "name": "Roth Capital Partners",
+   "niche": 85,
+   "aliases": [
+    "Roth",
+    "Roth MKM"
+   ]
+  },
+  {
+   "name": "Hill Samuel",
+   "niche": 86,
+   "aliases": []
+  },
+  {
+   "name": "Financial Technology Partners",
+   "niche": 86,
+   "aliases": [
+    "FT Partners"
+   ]
+  },
+  {
+   "name": "M. Klein & Company",
+   "niche": 87,
+   "aliases": [
+    "M Klein"
+   ]
+  },
+  {
+   "name": "Ducera Partners",
+   "niche": 88,
+   "aliases": [
+    "Ducera"
+   ]
+  },
+  {
+   "name": "L.F. Rothschild",
+   "niche": 89,
+   "aliases": []
+  },
+  {
+   "name": "Robey Warshaw",
+   "niche": 89,
+   "aliases": []
+  },
+  {
+   "name": "GCA Altium",
+   "niche": 89,
+   "aliases": [
+    "GCA",
+    "Altium"
+   ]
+  },
+  {
+   "name": "White Weld & Co.",
+   "niche": 90,
+   "aliases": [
+    "White Weld"
+   ]
+  },
+  {
+   "name": "Blyth & Co.",
+   "niche": 92,
+   "aliases": [
+    "Blyth Eastman Dillon"
+   ]
+  },
+  {
+   "name": "Zaoui & Co",
+   "niche": 92,
+   "aliases": [
+    "Zaoui"
+   ]
+  },
+  {
+   "name": "Union Square Advisors",
+   "niche": 93,
+   "aliases": []
+  },
+  {
+   "name": "Halsey, Stuart & Co.",
+   "niche": 94,
+   "aliases": [
+    "Halsey Stuart"
+   ]
+  }
+ ]
+}

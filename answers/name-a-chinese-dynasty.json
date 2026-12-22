@@ -1,0 +1,690 @@
+{
+ "prompt": "Name a Chinese dynasty",
+ "model": "sonnet",
+ "complete_set": false,
+ "answers": [
+  {
+   "name": "Ming dynasty",
+   "niche": 2,
+   "aliases": [
+    "Ming",
+    "Great Ming"
+   ]
+  },
+  {
+   "name": "Qing dynasty",
+   "niche": 8,
+   "aliases": [
+    "Qing",
+    "Ching",
+    "Manchu dynasty",
+    "Great Qing"
+   ]
+  },
+  {
+   "name": "Han dynasty",
+   "niche": 13,
+   "aliases": [
+    "Han"
+   ]
+  },
+  {
+   "name": "Tang dynasty",
+   "niche": 15,
+   "aliases": [
+    "Tang",
+    "Great Tang"
+   ]
+  },
+  {
+   "name": "Qin dynasty",
+   "niche": 18,
+   "aliases": [
+    "Qin",
+    "Chin dynasty",
+    "Ch'in"
+   ]
+  },
+  {
+   "name": "Song dynasty",
+   "niche": 22,
+   "aliases": [
+    "Song",
+    "Sung"
+   ]
+  },
+  {
+   "name": "Yuan dynasty",
+   "niche": 26,
+   "aliases": [
+    "Yuan",
+    "Mongol dynasty",
+    "Great Yuan"
+   ]
+  },
+  {
+   "name": "Zhou dynasty",
+   "niche": 32,
+   "aliases": [
+    "Zhou",
+    "Chou"
+   ]
+  },
+  {
+   "name": "Shang dynasty",
+   "niche": 35,
+   "aliases": [
+    "Shang",
+    "Yin dynasty",
+    "Yin"
+   ]
+  },
+  {
+   "name": "Sui dynasty",
+   "niche": 39,
+   "aliases": [
+    "Sui"
+   ]
+  },
+  {
+   "name": "Xia dynasty",
+   "niche": 40,
+   "aliases": [
+    "Xia",
+    "Hsia"
+   ]
+  },
+  {
+   "name": "Jin dynasty (266–420)",
+   "niche": 46,
+   "aliases": [
+    "Jin",
+    "Sima Jin"
+   ]
+  },
+  {
+   "name": "Western Han",
+   "niche": 50,
+   "aliases": [
+    "Former Han"
+   ]
+  },
+  {
+   "name": "Eastern Han",
+   "niche": 52,
+   "aliases": [
+    "Later Han (25–220)"
+   ]
+  },
+  {
+   "name": "Northern Song",
+   "niche": 52,
+   "aliases": []
+  },
+  {
+   "name": "Southern Song",
+   "niche": 53,
+   "aliases": []
+  },
+  {
+   "name": "Cao Wei",
+   "niche": 54,
+   "aliases": [
+    "Wei (Three Kingdoms)"
+   ]
+  },
+  {
+   "name": "Shu Han",
+   "niche": 54,
+   "aliases": [
+    "Shu",
+    "Kingdom of Shu"
+   ]
+  },
+  {
+   "name": "Eastern Wu",
+   "niche": 56,
+   "aliases": [
+    "Wu",
+    "Sun Wu",
+    "Dong Wu"
+   ]
+  },
+  {
+   "name": "Jurchen Jin dynasty",
+   "niche": 57,
+   "aliases": [
+    "Great Jin",
+    "Jin (1115–1234)"
+   ]
+  },
+  {
+   "name": "Western Zhou",
+   "niche": 58,
+   "aliases": []
+  },
+  {
+   "name": "Liao dynasty",
+   "niche": 59,
+   "aliases": [
+    "Liao",
+    "Khitan Empire",
+    "Khitan Liao"
+   ]
+  },
+  {
+   "name": "Eastern Zhou",
+   "niche": 59,
+   "aliases": []
+  },
+  {
+   "name": "Northern Wei",
+   "niche": 62,
+   "aliases": [
+    "Tuoba Wei",
+    "Yuan Wei"
+   ]
+  },
+  {
+   "name": "Western Jin",
+   "niche": 62,
+   "aliases": []
+  },
+  {
+   "name": "Eastern Jin",
+   "niche": 63,
+   "aliases": []
+  },
+  {
+   "name": "Western Xia",
+   "niche": 63,
+   "aliases": [
+    "Xi Xia",
+    "Tangut Empire"
+   ]
+  },
+  {
+   "name": "Xin dynasty",
+   "niche": 68,
+   "aliases": [
+    "Xin",
+    "Wang Mang dynasty"
+   ]
+  },
+  {
+   "name": "Liang dynasty",
+   "niche": 70,
+   "aliases": [
+    "Southern Liang dynasty",
+    "Xiao Liang",
+    "Liang (502–557)"
+   ]
+  },
+  {
+   "name": "Southern Ming",
+   "niche": 71,
+   "aliases": []
+  },
+  {
+   "name": "Wu Zhou",
+   "niche": 71,
+   "aliases": [
+    "Zhou (690–705)",
+    "Second Zhou"
+   ]
+  },
+  {
+   "name": "Later Jin (1616–1636)",
+   "niche": 72,
+   "aliases": [
+    "Manchu Later Jin"
+   ]
+  },
+  {
+   "name": "Chen dynasty",
+   "niche": 72,
+   "aliases": [
+    "Chen",
+    "Southern Chen"
+   ]
+  },
+  {
+   "name": "Liu Song",
+   "niche": 73,
+   "aliases": [
+    "Song (420–479)",
+    "Former Song"
+   ]
+  },
+  {
+   "name": "Southern Qi",
+   "niche": 74,
+   "aliases": [
+    "Qi (479–502)",
+    "Xiao Qi"
+   ]
+  },
+  {
+   "name": "Later Tang",
+   "niche": 74,
+   "aliases": []
+  },
+  {
+   "name": "Northern Qi",
+   "niche": 75,
+   "aliases": [
+    "Gao Qi"
+   ]
+  },
+  {
+   "name": "Northern Zhou",
+   "niche": 75,
+   "aliases": [
+    "Yuwen Zhou"
+   ]
+  },
+  {
+   "name": "Later Liang (Five Dynasties)",
+   "niche": 75,
+   "aliases": [
+    "Zhu Liang",
+    "Later Liang (907–923)"
+   ]
+  },
+  {
+   "name": "Northern Yuan",
+   "niche": 75,
+   "aliases": []
+  },
+  {
+   "name": "Nanzhao",
+   "niche": 75,
+   "aliases": [
+    "Nan Chao"
+   ]
+  },
+  {
+   "name": "Later Jin (Five Dynasties)",
+   "niche": 76,
+   "aliases": [
+    "Shi Jin",
+    "Later Jin (936–947)"
+   ]
+  },
+  {
+   "name": "Later Zhou",
+   "niche": 76,
+   "aliases": [
+    "Chai Zhou"
+   ]
+  },
+  {
+   "name": "Dali Kingdom",
+   "niche": 76,
+   "aliases": [
+    "Dali"
+   ]
+  },
+  {
+   "name": "Taiping Heavenly Kingdom",
+   "niche": 76,
+   "aliases": [
+    "Taiping Tianguo"
+   ]
+  },
+  {
+   "name": "Eastern Wei",
+   "niche": 77,
+   "aliases": []
+  },
+  {
+   "name": "Western Wei",
+   "niche": 77,
+   "aliases": []
+  },
+  {
+   "name": "Later Han (Five Dynasties)",
+   "niche": 77,
+   "aliases": [
+    "Later Han (947–951)"
+   ]
+  },
+  {
+   "name": "Shun dynasty",
+   "niche": 78,
+   "aliases": [
+    "Great Shun",
+    "Li Zicheng's Shun"
+   ]
+  },
+  {
+   "name": "Western Liao",
+   "niche": 78,
+   "aliases": [
+    "Qara Khitai",
+    "Kara-Khitai"
+   ]
+  },
+  {
+   "name": "Southern Tang",
+   "niche": 79,
+   "aliases": [
+    "Nan Tang"
+   ]
+  },
+  {
+   "name": "Former Qin",
+   "niche": 81,
+   "aliases": [
+    "Fu Qin"
+   ]
+  },
+  {
+   "name": "Wuyue",
+   "niche": 82,
+   "aliases": []
+  },
+  {
+   "name": "Former Zhao",
+   "niche": 83,
+   "aliases": [
+    "Han-Zhao"
+   ]
+  },
+  {
+   "name": "Western Chu",
+   "niche": 83,
+   "aliases": [
+    "Xiang Yu's Chu"
+   ]
+  },
+  {
+   "name": "Later Zhao",
+   "niche": 84,
+   "aliases": [
+    "Shi Zhao"
+   ]
+  },
+  {
+   "name": "Former Yan",
+   "niche": 84,
+   "aliases": []
+  },
+  {
+   "name": "Southern Han",
+   "niche": 84,
+   "aliases": [
+    "Nan Han"
+   ]
+  },
+  {
+   "name": "Northern Han",
+   "niche": 84,
+   "aliases": [
+    "Bei Han"
+   ]
+  },
+  {
+   "name": "Empire of China (1915–1916)",
+   "niche": 84,
+   "aliases": [
+    "Hongxian",
+    "Yuan Shikai's empire"
+   ]
+  },
+  {
+   "name": "Later Qin",
+   "niche": 85,
+   "aliases": [
+    "Yao Qin"
+   ]
+  },
+  {
+   "name": "Cheng Han",
+   "niche": 85,
+   "aliases": []
+  },
+  {
+   "name": "Later Yan",
+   "niche": 85,
+   "aliases": []
+  },
+  {
+   "name": "Northern Liang",
+   "niche": 87,
+   "aliases": []
+  },
+  {
+   "name": "Hu Xia",
+   "niche": 87,
+   "aliases": [
+    "Helian Xia"
+   ]
+  },
+  {
+   "name": "Xi dynasty",
+   "niche": 88,
+   "aliases": [
+    "Great Xi",
+    "Zhang Xianzhong's Xi"
+   ]
+  },
+  {
+   "name": "Southern Yan",
+   "niche": 88,
+   "aliases": []
+  },
+  {
+   "name": "Northern Yan",
+   "niche": 88,
+   "aliases": []
+  },
+  {
+   "name": "Yang Wu",
+   "niche": 88,
+   "aliases": [
+    "Southern Wu"
+   ]
+  },
+  {
+   "name": "Later Liang (Sixteen Kingdoms)",
+   "niche": 89,
+   "aliases": [
+    "Lü Liang"
+   ]
+  },
+  {
+   "name": "Southern Liang (Sixteen Kingdoms)",
+   "niche": 89,
+   "aliases": [
+    "Tufa Liang"
+   ]
+  },
+  {
+   "name": "Western Liang (Sixteen Kingdoms)",
+   "niche": 89,
+   "aliases": []
+  },
+  {
+   "name": "Ma Chu",
+   "niche": 89,
+   "aliases": [
+    "Southern Chu"
+   ]
+  },
+  {
+   "name": "Great Yan (An Lushan)",
+   "niche": 89,
+   "aliases": [
+    "An Lushan's Yan"
+   ]
+  },
+  {
+   "name": "Kingdom of Tungning",
+   "niche": 89,
+   "aliases": [
+    "Zheng dynasty",
+    "Tungning"
+   ]
+  },
+  {
+   "name": "Jingnan",
+   "niche": 90,
+   "aliases": [
+    "Nanping"
+   ]
+  },
+  {
+   "name": "Ran Wei",
+   "niche": 91,
+   "aliases": []
+  },
+  {
+   "name": "Great Qi (Huang Chao)",
+   "niche": 91,
+   "aliases": [
+    "Huang Chao's Qi"
+   ]
+  },
+  {
+   "name": "Dai",
+   "niche": 92,
+   "aliases": [
+    "Tuoba Dai"
+   ]
+  },
+  {
+   "name": "Western Yan",
+   "niche": 93,
+   "aliases": []
+  },
+  {
+   "name": "Western Liang (555–587)",
+   "niche": 93,
+   "aliases": [
+    "Later Liang of Jiangling"
+   ]
+  },
+  {
+   "name": "Northern Liao",
+   "niche": 93,
+   "aliases": []
+  },
+  {
+   "name": "Chen Han",
+   "niche": 93,
+   "aliases": [
+    "Han (Chen Youliang)"
+   ]
+  },
+  {
+   "name": "Wu Zhou (Wu Sangui)",
+   "niche": 93,
+   "aliases": [
+    "Zhou (Wu Sangui)"
+   ]
+  },
+  {
+   "name": "Zhang Chu",
+   "niche": 94,
+   "aliases": [
+    "Chen Sheng's Chu"
+   ]
+  },
+  {
+   "name": "Chouchi",
+   "niche": 95,
+   "aliases": [
+    "Former Chouchi"
+   ]
+  },
+  {
+   "name": "Huan Chu",
+   "niche": 95,
+   "aliases": []
+  },
+  {
+   "name": "Da Qi (Liu Yu)",
+   "niche": 95,
+   "aliases": [
+    "Puppet Qi",
+    "Liu Qi"
+   ]
+  },
+  {
+   "name": "Zhong dynasty",
+   "niche": 95,
+   "aliases": [
+    "Zhong Shi",
+    "Yuan Shu's dynasty"
+   ]
+  },
+  {
+   "name": "Eastern Liao",
+   "niche": 96,
+   "aliases": []
+  },
+  {
+   "name": "Xia (Dou Jiande)",
+   "niche": 96,
+   "aliases": []
+  },
+  {
+   "name": "Zhai Wei",
+   "niche": 97,
+   "aliases": []
+  },
+  {
+   "name": "Hou Han",
+   "niche": 97,
+   "aliases": [
+    "Hou Jing's Han"
+   ]
+  },
+  {
+   "name": "Qi (Li Maozhen)",
+   "niche": 97,
+   "aliases": [
+    "Qi of Fengxiang"
+   ]
+  },
+  {
+   "name": "Yan (Liu Shouguang)",
+   "niche": 97,
+   "aliases": []
+  },
+  {
+   "name": "Da Chu (Zhang Bangchang)",
+   "niche": 97,
+   "aliases": [
+    "Zhang Chu (1127)"
+   ]
+  },
+  {
+   "name": "Cheng (Gongsun Shu)",
+   "niche": 97,
+   "aliases": [
+    "Chengjia"
+   ]
+  },
+  {
+   "name": "Zheng (Wang Shichong)",
+   "niche": 97,
+   "aliases": []
+  },
+  {
+   "name": "Western Shu (Qiao Zong)",
+   "niche": 98,
+   "aliases": [
+    "Qiao Shu"
+   ]
+  },
+  {
+   "name": "Yin (Five Dynasties)",
+   "niche": 98,
+   "aliases": [
+    "Wang Yanzheng's Yin"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,632 @@
+{
+ "prompt": "Name an airline",
+ "model": "sonnet",
+ "complete_set": false,
+ "answers": [
+  {
+   "name": "American Airlines",
+   "niche": 4,
+   "aliases": [
+    "American",
+    "AA"
+   ]
+  },
+  {
+   "name": "Delta Air Lines",
+   "niche": 5,
+   "aliases": [
+    "Delta",
+    "DL"
+   ]
+  },
+  {
+   "name": "United Airlines",
+   "niche": 9,
+   "aliases": [
+    "United",
+    "UA"
+   ]
+  },
+  {
+   "name": "British Airways",
+   "niche": 12,
+   "aliases": [
+    "BA"
+   ]
+  },
+  {
+   "name": "Southwest Airlines",
+   "niche": 14,
+   "aliases": [
+    "Southwest",
+    "SWA"
+   ]
+  },
+  {
+   "name": "Ryanair",
+   "niche": 15,
+   "aliases": []
+  },
+  {
+   "name": "Emirates",
+   "niche": 16,
+   "aliases": [
+    "Emirates Airline",
+    "Fly Emirates"
+   ]
+  },
+  {
+   "name": "Lufthansa",
+   "niche": 19,
+   "aliases": [
+    "Deutsche Lufthansa"
+   ]
+  },
+  {
+   "name": "Air France",
+   "niche": 20,
+   "aliases": []
+  },
+  {
+   "name": "Qantas",
+   "niche": 22,
+   "aliases": [
+    "Qantas Airways"
+   ]
+  },
+  {
+   "name": "JetBlue",
+   "niche": 23,
+   "aliases": [
+    "JetBlue Airways"
+   ]
+  },
+  {
+   "name": "easyJet",
+   "niche": 23,
+   "aliases": []
+  },
+  {
+   "name": "Air Canada",
+   "niche": 24,
+   "aliases": []
+  },
+  {
+   "name": "Qatar Airways",
+   "niche": 25,
+   "aliases": [
+    "Qatar"
+   ]
+  },
+  {
+   "name": "Spirit Airlines",
+   "niche": 26,
+   "aliases": [
+    "Spirit"
+   ]
+  },
+  {
+   "name": "Virgin Atlantic",
+   "niche": 27,
+   "aliases": [
+    "Virgin Atlantic Airways"
+   ]
+  },
+  {
+   "name": "Alaska Airlines",
+   "niche": 30,
+   "aliases": [
+    "Alaska Air"
+   ]
+  },
+  {
+   "name": "KLM",
+   "niche": 31,
+   "aliases": [
+    "KLM Royal Dutch Airlines",
+    "Royal Dutch Airlines"
+   ]
+  },
+  {
+   "name": "Frontier Airlines",
+   "niche": 32,
+   "aliases": [
+    "Frontier"
+   ]
+  },
+  {
+   "name": "Singapore Airlines",
+   "niche": 32,
+   "aliases": [
+    "SIA"
+   ]
+  },
+  {
+   "name": "Aer Lingus",
+   "niche": 34,
+   "aliases": []
+  },
+  {
+   "name": "WestJet",
+   "niche": 37,
+   "aliases": []
+  },
+  {
+   "name": "Hawaiian Airlines",
+   "niche": 38,
+   "aliases": [
+    "Hawaiian"
+   ]
+  },
+  {
+   "name": "Cathay Pacific",
+   "niche": 39,
+   "aliases": [
+    "Cathay"
+   ]
+  },
+  {
+   "name": "Turkish Airlines",
+   "niche": 39,
+   "aliases": [
+    "Turk Hava Yollari",
+    "THY"
+   ]
+  },
+  {
+   "name": "Etihad Airways",
+   "niche": 40,
+   "aliases": [
+    "Etihad"
+   ]
+  },
+  {
+   "name": "Air India",
+   "niche": 40,
+   "aliases": []
+  },
+  {
+   "name": "Japan Airlines",
+   "niche": 42,
+   "aliases": [
+    "JAL"
+   ]
+  },
+  {
+   "name": "Iberia",
+   "niche": 43,
+   "aliases": [
+    "Iberia Airlines"
+   ]
+  },
+  {
+   "name": "Air New Zealand",
+   "niche": 44,
+   "aliases": [
+    "Air NZ"
+   ]
+  },
+  {
+   "name": "Alitalia",
+   "niche": 45,
+   "aliases": []
+  },
+  {
+   "name": "Wizz Air",
+   "niche": 46,
+   "aliases": []
+  },
+  {
+   "name": "Aeroméxico",
+   "niche": 47,
+   "aliases": []
+  },
+  {
+   "name": "Aeroflot",
+   "niche": 47,
+   "aliases": []
+  },
+  {
+   "name": "Icelandair",
+   "niche": 48,
+   "aliases": []
+  },
+  {
+   "name": "Swiss International Air Lines",
+   "niche": 48,
+   "aliases": [
+    "Swiss",
+    "Swiss Air Lines"
+   ]
+  },
+  {
+   "name": "Korean Air",
+   "niche": 48,
+   "aliases": [
+    "Korean Airlines"
+   ]
+  },
+  {
+   "name": "Allegiant Air",
+   "niche": 49,
+   "aliases": [
+    "Allegiant"
+   ]
+  },
+  {
+   "name": "AirAsia",
+   "niche": 50,
+   "aliases": []
+  },
+  {
+   "name": "All Nippon Airways",
+   "niche": 52,
+   "aliases": [
+    "ANA"
+   ]
+  },
+  {
+   "name": "Air China",
+   "niche": 52,
+   "aliases": []
+  },
+  {
+   "name": "Scandinavian Airlines",
+   "niche": 52,
+   "aliases": [
+    "SAS"
+   ]
+  },
+  {
+   "name": "Norwegian Air Shuttle",
+   "niche": 52,
+   "aliases": [
+    "Norwegian",
+    "Norwegian Air"
+   ]
+  },
+  {
+   "name": "Jet2",
+   "niche": 52,
+   "aliases": [
+    "Jet2.com"
+   ]
+  },
+  {
+   "name": "Malaysia Airlines",
+   "niche": 52,
+   "aliases": []
+  },
+  {
+   "name": "China Southern Airlines",
+   "niche": 55,
+   "aliases": [
+    "China Southern"
+   ]
+  },
+  {
+   "name": "El Al",
+   "niche": 55,
+   "aliases": [
+    "El Al Israel Airlines"
+   ]
+  },
+  {
+   "name": "China Eastern Airlines",
+   "niche": 56,
+   "aliases": [
+    "China Eastern"
+   ]
+  },
+  {
+   "name": "IndiGo",
+   "niche": 56,
+   "aliases": []
+  },
+  {
+   "name": "LATAM Airlines",
+   "niche": 56,
+   "aliases": [
+    "LATAM"
+   ]
+  },
+  {
+   "name": "Thai Airways",
+   "niche": 56,
+   "aliases": [
+    "Thai Airways International"
+   ]
+  },
+  {
+   "name": "Avianca",
+   "niche": 57,
+   "aliases": []
+  },
+  {
+   "name": "Austrian Airlines",
+   "niche": 57,
+   "aliases": [
+    "Austrian"
+   ]
+  },
+  {
+   "name": "EgyptAir",
+   "niche": 59,
+   "aliases": []
+  },
+  {
+   "name": "Copa Airlines",
+   "niche": 60,
+   "aliases": [
+    "Copa"
+   ]
+  },
+  {
+   "name": "Sun Country Airlines",
+   "niche": 60,
+   "aliases": [
+    "Sun Country"
+   ]
+  },
+  {
+   "name": "Saudia",
+   "niche": 62,
+   "aliases": [
+    "Saudi Arabian Airlines",
+    "Saudi Airlines"
+   ]
+  },
+  {
+   "name": "Ethiopian Airlines",
+   "niche": 62,
+   "aliases": [
+    "Ethiopian"
+   ]
+  },
+  {
+   "name": "Philippine Airlines",
+   "niche": 62,
+   "aliases": [
+    "PAL"
+   ]
+  },
+  {
+   "name": "Vietnam Airlines",
+   "niche": 62,
+   "aliases": []
+  },
+  {
+   "name": "South African Airways",
+   "niche": 62,
+   "aliases": [
+    "SAA"
+   ]
+  },
+  {
+   "name": "Porter Airlines",
+   "niche": 63,
+   "aliases": [
+    "Porter"
+   ]
+  },
+  {
+   "name": "Kenya Airways",
+   "niche": 66,
+   "aliases": []
+  },
+  {
+   "name": "Pakistan International Airlines",
+   "niche": 66,
+   "aliases": [
+    "PIA"
+   ]
+  },
+  {
+   "name": "Cebu Pacific",
+   "niche": 67,
+   "aliases": [
+    "Cebu Pacific Air"
+   ]
+  },
+  {
+   "name": "Aerolíneas Argentinas",
+   "niche": 67,
+   "aliases": []
+  },
+  {
+   "name": "Aegean Airlines",
+   "niche": 68,
+   "aliases": [
+    "Aegean"
+   ]
+  },
+  {
+   "name": "Eurowings",
+   "niche": 68,
+   "aliases": []
+  },
+  {
+   "name": "Fiji Airways",
+   "niche": 68,
+   "aliases": [
+    "Air Pacific"
+   ]
+  },
+  {
+   "name": "Royal Air Maroc",
+   "niche": 69,
+   "aliases": [
+    "RAM"
+   ]
+  },
+  {
+   "name": "Hainan Airlines",
+   "niche": 70,
+   "aliases": []
+  },
+  {
+   "name": "Gol Linhas Aéreas",
+   "niche": 70,
+   "aliases": [
+    "Gol",
+    "GOL Airlines"
+   ]
+  },
+  {
+   "name": "Azul Brazilian Airlines",
+   "niche": 70,
+   "aliases": [
+    "Azul"
+   ]
+  },
+  {
+   "name": "Royal Jordanian",
+   "niche": 70,
+   "aliases": []
+  },
+  {
+   "name": "Oman Air",
+   "niche": 70,
+   "aliases": []
+  },
+  {
+   "name": "SriLankan Airlines",
+   "niche": 70,
+   "aliases": []
+  },
+  {
+   "name": "Condor",
+   "niche": 70,
+   "aliases": [
+    "Condor Airlines"
+   ]
+  },
+  {
+   "name": "airBaltic",
+   "niche": 72,
+   "aliases": []
+  },
+  {
+   "name": "Transavia",
+   "niche": 72,
+   "aliases": []
+  },
+  {
+   "name": "Cayman Airways",
+   "niche": 76,
+   "aliases": []
+  },
+  {
+   "name": "Air Mauritius",
+   "niche": 76,
+   "aliases": []
+  },
+  {
+   "name": "Azerbaijan Airlines",
+   "niche": 77,
+   "aliases": [
+    "AZAL"
+   ]
+  },
+  {
+   "name": "Luxair",
+   "niche": 78,
+   "aliases": []
+  },
+  {
+   "name": "Air Astana",
+   "niche": 78,
+   "aliases": []
+  },
+  {
+   "name": "RwandAir",
+   "niche": 78,
+   "aliases": [
+    "Rwanda Air"
+   ]
+  },
+  {
+   "name": "Biman Bangladesh Airlines",
+   "niche": 79,
+   "aliases": [
+    "Biman"
+   ]
+  },
+  {
+   "name": "Air Tahiti Nui",
+   "niche": 79,
+   "aliases": []
+  },
+  {
+   "name": "Loganair",
+   "niche": 80,
+   "aliases": []
+  },
+  {
+   "name": "TAROM",
+   "niche": 80,
+   "aliases": []
+  },
+  {
+   "name": "Uzbekistan Airways",
+   "niche": 80,
+   "aliases": []
+  },
+  {
+   "name": "Air Greenland",
+   "niche": 80,
+   "aliases": []
+  },
+  {
+   "name": "Air Seychelles",
+   "niche": 82,
+   "aliases": []
+  },
+  {
+   "name": "Air Niugini",
+   "niche": 85,
+   "aliases": []
+  },
+  {
+   "name": "Air Vanuatu",
+   "niche": 87,
+   "aliases": []
+  },
+  {
+   "name": "Solomon Airlines",
+   "niche": 89,
+   "aliases": []
+  },
+  {
+   "name": "Atlantic Airways",
+   "niche": 89,
+   "aliases": []
+  },
+  {
+   "name": "TAAG Angola Airlines",
+   "niche": 89,
+   "aliases": [
+    "TAAG"
+   ]
+  },
+  {
+   "name": "Aircalin",
+   "niche": 90,
+   "aliases": [
+    "Air Calédonie International"
+   ]
+  },
+  {
+   "name": "Mandarin Airlines",
+   "niche": 90,
+   "aliases": []
+  },
+  {
+   "name": "Drukair",
+   "niche": 91,
+   "aliases": [
+    "Royal Bhutan Airlines"
+   ]
+  }
+ ]
+}

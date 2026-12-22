@@ -1,0 +1,723 @@
+{
+ "prompt": "Name a famous explorer",
+ "model": "sonnet",
+ "complete_set": false,
+ "answers": [
+  {
+   "name": "Christopher Columbus",
+   "niche": 2,
+   "aliases": [
+    "Columbus",
+    "Cristoforo Colombo",
+    "Cristóbal Colón"
+   ]
+  },
+  {
+   "name": "Marco Polo",
+   "niche": 12,
+   "aliases": []
+  },
+  {
+   "name": "Ferdinand Magellan",
+   "niche": 13,
+   "aliases": [
+    "Magellan",
+    "Fernão de Magalhães",
+    "Fernando de Magallanes"
+   ]
+  },
+  {
+   "name": "Vasco da Gama",
+   "niche": 22,
+   "aliases": [
+    "da Gama"
+   ]
+  },
+  {
+   "name": "James Cook",
+   "niche": 24,
+   "aliases": [
+    "Captain Cook",
+    "Captain James Cook",
+    "Cook"
+   ]
+  },
+  {
+   "name": "Lewis and Clark",
+   "niche": 27,
+   "aliases": [
+    "Lewis and Clark Expedition"
+   ]
+  },
+  {
+   "name": "Hernán Cortés",
+   "niche": 29,
+   "aliases": [
+    "Cortes",
+    "Hernando Cortez",
+    "Cortez"
+   ]
+  },
+  {
+   "name": "Francis Drake",
+   "niche": 31,
+   "aliases": [
+    "Sir Francis Drake",
+    "Drake"
+   ]
+  },
+  {
+   "name": "Leif Erikson",
+   "niche": 31,
+   "aliases": [
+    "Leif Ericson",
+    "Leif Eriksson",
+    "Leif the Lucky"
+   ]
+  },
+  {
+   "name": "Amerigo Vespucci",
+   "niche": 33,
+   "aliases": [
+    "Vespucci"
+   ]
+  },
+  {
+   "name": "Francisco Pizarro",
+   "niche": 36,
+   "aliases": [
+    "Pizarro"
+   ]
+  },
+  {
+   "name": "Juan Ponce de León",
+   "niche": 36,
+   "aliases": [
+    "Ponce de Leon"
+   ]
+  },
+  {
+   "name": "David Livingstone",
+   "niche": 36,
+   "aliases": [
+    "Dr. Livingstone",
+    "Livingstone"
+   ]
+  },
+  {
+   "name": "Ernest Shackleton",
+   "niche": 37,
+   "aliases": [
+    "Shackleton",
+    "Sir Ernest Shackleton"
+   ]
+  },
+  {
+   "name": "Neil Armstrong",
+   "niche": 38,
+   "aliases": [
+    "Armstrong"
+   ]
+  },
+  {
+   "name": "Roald Amundsen",
+   "niche": 39,
+   "aliases": [
+    "Amundsen"
+   ]
+  },
+  {
+   "name": "Henry Hudson",
+   "niche": 41,
+   "aliases": [
+    "Hudson"
+   ]
+  },
+  {
+   "name": "John Cabot",
+   "niche": 42,
+   "aliases": [
+    "Giovanni Caboto",
+    "Cabot"
+   ]
+  },
+  {
+   "name": "Edmund Hillary",
+   "niche": 44,
+   "aliases": [
+    "Sir Edmund Hillary",
+    "Hillary"
+   ]
+  },
+  {
+   "name": "Hernando de Soto",
+   "niche": 45,
+   "aliases": [
+    "de Soto"
+   ]
+  },
+  {
+   "name": "Robert Falcon Scott",
+   "niche": 45,
+   "aliases": [
+    "Captain Scott",
+    "Scott of the Antarctic",
+    "Robert Scott"
+   ]
+  },
+  {
+   "name": "Bartolomeu Dias",
+   "niche": 47,
+   "aliases": [
+    "Bartholomew Diaz",
+    "Dias",
+    "Diaz"
+   ]
+  },
+  {
+   "name": "Jacques Cartier",
+   "niche": 47,
+   "aliases": [
+    "Cartier"
+   ]
+  },
+  {
+   "name": "Francisco Vázquez de Coronado",
+   "niche": 49,
+   "aliases": [
+    "Coronado"
+   ]
+  },
+  {
+   "name": "Vasco Núñez de Balboa",
+   "niche": 49,
+   "aliases": [
+    "Balboa"
+   ]
+  },
+  {
+   "name": "Walter Raleigh",
+   "niche": 50,
+   "aliases": [
+    "Sir Walter Raleigh",
+    "Raleigh",
+    "Ralegh"
+   ]
+  },
+  {
+   "name": "Ibn Battuta",
+   "niche": 50,
+   "aliases": [
+    "Ibn Batuta",
+    "Ibn Battutah"
+   ]
+  },
+  {
+   "name": "Sacagawea",
+   "niche": 50,
+   "aliases": [
+    "Sacajawea",
+    "Sakakawea"
+   ]
+  },
+  {
+   "name": "Erik the Red",
+   "niche": 50,
+   "aliases": [
+    "Eric the Red",
+    "Erik Thorvaldsson"
+   ]
+  },
+  {
+   "name": "Samuel de Champlain",
+   "niche": 51,
+   "aliases": [
+    "Champlain"
+   ]
+  },
+  {
+   "name": "Jacques Cousteau",
+   "niche": 52,
+   "aliases": [
+    "Cousteau"
+   ]
+  },
+  {
+   "name": "Daniel Boone",
+   "niche": 52,
+   "aliases": [
+    "Boone"
+   ]
+  },
+  {
+   "name": "Yuri Gagarin",
+   "niche": 52,
+   "aliases": [
+    "Gagarin"
+   ]
+  },
+  {
+   "name": "Zheng He",
+   "niche": 53,
+   "aliases": [
+    "Cheng Ho"
+   ]
+  },
+  {
+   "name": "Henry Morton Stanley",
+   "niche": 54,
+   "aliases": [
+    "Stanley",
+    "H. M. Stanley"
+   ]
+  },
+  {
+   "name": "Amelia Earhart",
+   "niche": 55,
+   "aliases": [
+    "Earhart"
+   ]
+  },
+  {
+   "name": "Prince Henry the Navigator",
+   "niche": 55,
+   "aliases": [
+    "Henry the Navigator",
+    "Infante Dom Henrique"
+   ]
+  },
+  {
+   "name": "Abel Tasman",
+   "niche": 57,
+   "aliases": [
+    "Tasman"
+   ]
+  },
+  {
+   "name": "Tenzing Norgay",
+   "niche": 57,
+   "aliases": [
+    "Tensing",
+    "Norgay"
+   ]
+  },
+  {
+   "name": "Robert Peary",
+   "niche": 58,
+   "aliases": [
+    "Peary",
+    "Admiral Peary"
+   ]
+  },
+  {
+   "name": "René-Robert Cavelier de La Salle",
+   "niche": 60,
+   "aliases": [
+    "La Salle",
+    "Sieur de La Salle"
+   ]
+  },
+  {
+   "name": "Pedro Álvares Cabral",
+   "niche": 60,
+   "aliases": [
+    "Cabral"
+   ]
+  },
+  {
+   "name": "Giovanni da Verrazzano",
+   "niche": 62,
+   "aliases": [
+    "Verrazzano",
+    "Verrazano"
+   ]
+  },
+  {
+   "name": "Zebulon Pike",
+   "niche": 62,
+   "aliases": [
+    "Pike"
+   ]
+  },
+  {
+   "name": "George Vancouver",
+   "niche": 62,
+   "aliases": [
+    "Captain Vancouver"
+   ]
+  },
+  {
+   "name": "Vitus Bering",
+   "niche": 63,
+   "aliases": [
+    "Bering"
+   ]
+  },
+  {
+   "name": "John Franklin",
+   "niche": 63,
+   "aliases": [
+    "Sir John Franklin",
+    "Franklin"
+   ]
+  },
+  {
+   "name": "Alexander von Humboldt",
+   "niche": 63,
+   "aliases": [
+    "Humboldt"
+   ]
+  },
+  {
+   "name": "John Smith",
+   "niche": 63,
+   "aliases": [
+    "Captain John Smith"
+   ]
+  },
+  {
+   "name": "Louis Jolliet",
+   "niche": 65,
+   "aliases": [
+    "Joliet",
+    "Jolliet"
+   ]
+  },
+  {
+   "name": "John C. Frémont",
+   "niche": 65,
+   "aliases": [
+    "Fremont",
+    "The Pathfinder"
+   ]
+  },
+  {
+   "name": "Richard Francis Burton",
+   "niche": 66,
+   "aliases": [
+    "Sir Richard Burton"
+   ]
+  },
+  {
+   "name": "Fridtjof Nansen",
+   "niche": 66,
+   "aliases": [
+    "Nansen"
+   ]
+  },
+  {
+   "name": "Martin Frobisher",
+   "niche": 68,
+   "aliases": [
+    "Frobisher"
+   ]
+  },
+  {
+   "name": "Francisco de Orellana",
+   "niche": 68,
+   "aliases": [
+    "Orellana"
+   ]
+  },
+  {
+   "name": "Cabeza de Vaca",
+   "niche": 68,
+   "aliases": [
+    "Álvar Núñez Cabeza de Vaca"
+   ]
+  },
+  {
+   "name": "Kit Carson",
+   "niche": 68,
+   "aliases": []
+  },
+  {
+   "name": "Richard E. Byrd",
+   "niche": 69,
+   "aliases": [
+    "Admiral Byrd",
+    "Byrd"
+   ]
+  },
+  {
+   "name": "John Hanning Speke",
+   "niche": 70,
+   "aliases": [
+    "Speke"
+   ]
+  },
+  {
+   "name": "Alexander Mackenzie",
+   "niche": 70,
+   "aliases": [
+    "Sir Alexander Mackenzie"
+   ]
+  },
+  {
+   "name": "Percy Fawcett",
+   "niche": 70,
+   "aliases": [
+    "Colonel Fawcett",
+    "Fawcett"
+   ]
+  },
+  {
+   "name": "Matthew Henson",
+   "niche": 70,
+   "aliases": [
+    "Henson"
+   ]
+  },
+  {
+   "name": "Matthew Flinders",
+   "niche": 70,
+   "aliases": [
+    "Flinders"
+   ]
+  },
+  {
+   "name": "John Wesley Powell",
+   "niche": 70,
+   "aliases": [
+    "Major Powell"
+   ]
+  },
+  {
+   "name": "Mungo Park",
+   "niche": 72,
+   "aliases": []
+  },
+  {
+   "name": "Willem Barentsz",
+   "niche": 72,
+   "aliases": [
+    "William Barents",
+    "Barents"
+   ]
+  },
+  {
+   "name": "Louis-Antoine de Bougainville",
+   "niche": 72,
+   "aliases": [
+    "Bougainville"
+   ]
+  },
+  {
+   "name": "Burke and Wills",
+   "niche": 72,
+   "aliases": []
+  },
+  {
+   "name": "Jim Bridger",
+   "niche": 73,
+   "aliases": [
+    "Bridger"
+   ]
+  },
+  {
+   "name": "Juan Sebastián Elcano",
+   "niche": 74,
+   "aliases": [
+    "Elcano",
+    "del Cano"
+   ]
+  },
+  {
+   "name": "Gertrude Bell",
+   "niche": 74,
+   "aliases": []
+  },
+  {
+   "name": "Jean-François de La Pérouse",
+   "niche": 75,
+   "aliases": [
+    "La Perouse"
+   ]
+  },
+  {
+   "name": "James Clark Ross",
+   "niche": 75,
+   "aliases": []
+  },
+  {
+   "name": "Xuanzang",
+   "niche": 76,
+   "aliases": [
+    "Hsuan-tsang",
+    "Tripitaka"
+   ]
+  },
+  {
+   "name": "David Thompson",
+   "niche": 78,
+   "aliases": []
+  },
+  {
+   "name": "Simon Fraser",
+   "niche": 78,
+   "aliases": []
+  },
+  {
+   "name": "Frederick Cook",
+   "niche": 78,
+   "aliases": [
+    "Dr. Frederick Cook"
+   ]
+  },
+  {
+   "name": "Pytheas",
+   "niche": 80,
+   "aliases": [
+    "Pytheas of Massalia"
+   ]
+  },
+  {
+   "name": "Pierre-Esprit Radisson",
+   "niche": 80,
+   "aliases": [
+    "Radisson"
+   ]
+  },
+  {
+   "name": "Mary Kingsley",
+   "niche": 80,
+   "aliases": []
+  },
+  {
+   "name": "Wilfred Thesiger",
+   "niche": 80,
+   "aliases": [
+    "Thesiger"
+   ]
+  },
+  {
+   "name": "Sven Hedin",
+   "niche": 80,
+   "aliases": [
+    "Hedin"
+   ]
+  },
+  {
+   "name": "Ludwig Leichhardt",
+   "niche": 82,
+   "aliases": [
+    "Leichhardt"
+   ]
+  },
+  {
+   "name": "Étienne Brûlé",
+   "niche": 82,
+   "aliases": [
+    "Brule"
+   ]
+  },
+  {
+   "name": "Isabella Bird",
+   "niche": 82,
+   "aliases": [
+    "Isabella Bird Bishop"
+   ]
+  },
+  {
+   "name": "Freya Stark",
+   "niche": 82,
+   "aliases": []
+  },
+  {
+   "name": "Pierre Savorgnan de Brazza",
+   "niche": 82,
+   "aliases": [
+    "de Brazza",
+    "Brazza"
+   ]
+  },
+  {
+   "name": "John McDouall Stuart",
+   "niche": 84,
+   "aliases": []
+  },
+  {
+   "name": "Umberto Nobile",
+   "niche": 84,
+   "aliases": [
+    "Nobile"
+   ]
+  },
+  {
+   "name": "Aurel Stein",
+   "niche": 84,
+   "aliases": [
+    "Sir Marc Aurel Stein"
+   ]
+  },
+  {
+   "name": "Samuel Baker",
+   "niche": 84,
+   "aliases": [
+    "Sir Samuel White Baker"
+   ]
+  },
+  {
+   "name": "James Bruce",
+   "niche": 85,
+   "aliases": []
+  },
+  {
+   "name": "Dirk Hartog",
+   "niche": 85,
+   "aliases": [
+    "Hartog"
+   ]
+  },
+  {
+   "name": "René Caillié",
+   "niche": 86,
+   "aliases": [
+    "Caillie"
+   ]
+  },
+  {
+   "name": "Heinrich Barth",
+   "niche": 88,
+   "aliases": []
+  },
+  {
+   "name": "William of Rubruck",
+   "niche": 89,
+   "aliases": [
+    "Rubruck",
+    "Willem van Rubroeck"
+   ]
+  },
+  {
+   "name": "Afanasy Nikitin",
+   "niche": 90,
+   "aliases": [
+    "Nikitin"
+   ]
+  },
+  {
+   "name": "Álvaro de Mendaña",
+   "niche": 90,
+   "aliases": [
+    "Mendana"
+   ]
+  },
+  {
+   "name": "Semyon Dezhnev",
+   "niche": 92,
+   "aliases": [
+    "Dezhnyov",
+    "Dezhnev"
+   ]
+  },
+  {
+   "name": "Pedro Fernandes de Queirós",
+   "niche": 92,
+   "aliases": [
+    "Quirós",
+    "Queiros"
+   ]
+  }
+ ]
+}

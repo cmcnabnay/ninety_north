@@ -1,0 +1,528 @@
+{
+ "prompt": "Name a band from the 1980s",
+ "model": "sonnet",
+ "complete_set": false,
+ "answers": [
+  {
+   "name": "Queen",
+   "niche": 6,
+   "aliases": []
+  },
+  {
+   "name": "U2",
+   "niche": 8,
+   "aliases": []
+  },
+  {
+   "name": "Duran Duran",
+   "niche": 11,
+   "aliases": []
+  },
+  {
+   "name": "Guns N' Roses",
+   "niche": 13,
+   "aliases": [
+    "GNR",
+    "Guns and Roses"
+   ]
+  },
+  {
+   "name": "Bon Jovi",
+   "niche": 14,
+   "aliases": []
+  },
+  {
+   "name": "The Police",
+   "niche": 16,
+   "aliases": []
+  },
+  {
+   "name": "Depeche Mode",
+   "niche": 18,
+   "aliases": []
+  },
+  {
+   "name": "The Cure",
+   "niche": 18,
+   "aliases": []
+  },
+  {
+   "name": "Metallica",
+   "niche": 20,
+   "aliases": []
+  },
+  {
+   "name": "Journey",
+   "niche": 21,
+   "aliases": []
+  },
+  {
+   "name": "Wham!",
+   "niche": 21,
+   "aliases": []
+  },
+  {
+   "name": "Def Leppard",
+   "niche": 22,
+   "aliases": [
+    "Def Leopard"
+   ]
+  },
+  {
+   "name": "The Smiths",
+   "niche": 22,
+   "aliases": []
+  },
+  {
+   "name": "a-ha",
+   "niche": 23,
+   "aliases": [
+    "aha"
+   ]
+  },
+  {
+   "name": "Van Halen",
+   "niche": 23,
+   "aliases": []
+  },
+  {
+   "name": "Eurythmics",
+   "niche": 25,
+   "aliases": []
+  },
+  {
+   "name": "INXS",
+   "niche": 26,
+   "aliases": [
+    "In Excess"
+   ]
+  },
+  {
+   "name": "R.E.M.",
+   "niche": 26,
+   "aliases": []
+  },
+  {
+   "name": "Mötley Crüe",
+   "niche": 26,
+   "aliases": []
+  },
+  {
+   "name": "Culture Club",
+   "niche": 27,
+   "aliases": []
+  },
+  {
+   "name": "Tears for Fears",
+   "niche": 29,
+   "aliases": [
+    "TFF"
+   ]
+  },
+  {
+   "name": "New Order",
+   "niche": 31,
+   "aliases": []
+  },
+  {
+   "name": "Talking Heads",
+   "niche": 31,
+   "aliases": []
+  },
+  {
+   "name": "Dire Straits",
+   "niche": 31,
+   "aliases": []
+  },
+  {
+   "name": "Pet Shop Boys",
+   "niche": 32,
+   "aliases": []
+  },
+  {
+   "name": "Toto",
+   "niche": 34,
+   "aliases": []
+  },
+  {
+   "name": "Spandau Ballet",
+   "niche": 35,
+   "aliases": []
+  },
+  {
+   "name": "Blondie",
+   "niche": 35,
+   "aliases": []
+  },
+  {
+   "name": "Poison",
+   "niche": 36,
+   "aliases": []
+  },
+  {
+   "name": "Iron Maiden",
+   "niche": 36,
+   "aliases": []
+  },
+  {
+   "name": "Genesis",
+   "niche": 37,
+   "aliases": []
+  },
+  {
+   "name": "Foreigner",
+   "niche": 39,
+   "aliases": []
+  },
+  {
+   "name": "The Bangles",
+   "niche": 39,
+   "aliases": []
+  },
+  {
+   "name": "Simple Minds",
+   "niche": 39,
+   "aliases": []
+  },
+  {
+   "name": "The Go-Go's",
+   "niche": 41,
+   "aliases": []
+  },
+  {
+   "name": "Madness",
+   "niche": 41,
+   "aliases": []
+  },
+  {
+   "name": "Men at Work",
+   "niche": 42,
+   "aliases": []
+  },
+  {
+   "name": "Red Hot Chili Peppers",
+   "niche": 42,
+   "aliases": [
+    "RHCP"
+   ]
+  },
+  {
+   "name": "Europe",
+   "niche": 43,
+   "aliases": []
+  },
+  {
+   "name": "Whitesnake",
+   "niche": 43,
+   "aliases": []
+  },
+  {
+   "name": "The Human League",
+   "niche": 43,
+   "aliases": []
+  },
+  {
+   "name": "Bananarama",
+   "niche": 47,
+   "aliases": []
+  },
+  {
+   "name": "Joy Division",
+   "niche": 48,
+   "aliases": []
+  },
+  {
+   "name": "Megadeth",
+   "niche": 48,
+   "aliases": []
+  },
+  {
+   "name": "Devo",
+   "niche": 49,
+   "aliases": []
+  },
+  {
+   "name": "Run-DMC",
+   "niche": 49,
+   "aliases": []
+  },
+  {
+   "name": "Twisted Sister",
+   "niche": 49,
+   "aliases": []
+  },
+  {
+   "name": "A Flock of Seagulls",
+   "niche": 50,
+   "aliases": []
+  },
+  {
+   "name": "Orchestral Manoeuvres in the Dark",
+   "niche": 53,
+   "aliases": [
+    "OMD"
+   ]
+  },
+  {
+   "name": "The Stone Roses",
+   "niche": 54,
+   "aliases": []
+  },
+  {
+   "name": "Alphaville",
+   "niche": 56,
+   "aliases": []
+  },
+  {
+   "name": "Echo & the Bunnymen",
+   "niche": 57,
+   "aliases": []
+  },
+  {
+   "name": "Siouxsie and the Banshees",
+   "niche": 57,
+   "aliases": []
+  },
+  {
+   "name": "ABC",
+   "niche": 58,
+   "aliases": []
+  },
+  {
+   "name": "Kajagoogoo",
+   "niche": 58,
+   "aliases": []
+  },
+  {
+   "name": "Sonic Youth",
+   "niche": 60,
+   "aliases": []
+  },
+  {
+   "name": "The Psychedelic Furs",
+   "niche": 60,
+   "aliases": []
+  },
+  {
+   "name": "Talk Talk",
+   "niche": 61,
+   "aliases": []
+  },
+  {
+   "name": "Dead Kennedys",
+   "niche": 62,
+   "aliases": [
+    "DK"
+   ]
+  },
+  {
+   "name": "Black Flag",
+   "niche": 63,
+   "aliases": []
+  },
+  {
+   "name": "Bauhaus",
+   "niche": 65,
+   "aliases": []
+  },
+  {
+   "name": "The Jesus and Mary Chain",
+   "niche": 65,
+   "aliases": [
+    "JAMC"
+   ]
+  },
+  {
+   "name": "Big Country",
+   "niche": 65,
+   "aliases": []
+  },
+  {
+   "name": "XTC",
+   "niche": 66,
+   "aliases": []
+  },
+  {
+   "name": "Cocteau Twins",
+   "niche": 67,
+   "aliases": []
+  },
+  {
+   "name": "The Church",
+   "niche": 67,
+   "aliases": []
+  },
+  {
+   "name": "The Replacements",
+   "niche": 68,
+   "aliases": []
+  },
+  {
+   "name": "Japan",
+   "niche": 69,
+   "aliases": []
+  },
+  {
+   "name": "Hüsker Dü",
+   "niche": 70,
+   "aliases": []
+  },
+  {
+   "name": "The Fall",
+   "niche": 72,
+   "aliases": []
+  },
+  {
+   "name": "Gang of Four",
+   "niche": 72,
+   "aliases": []
+  },
+  {
+   "name": "Bad Brains",
+   "niche": 72,
+   "aliases": []
+  },
+  {
+   "name": "Minor Threat",
+   "niche": 72,
+   "aliases": []
+  },
+  {
+   "name": "Fugazi",
+   "niche": 73,
+   "aliases": []
+  },
+  {
+   "name": "Aztec Camera",
+   "niche": 74,
+   "aliases": []
+  },
+  {
+   "name": "Prefab Sprout",
+   "niche": 74,
+   "aliases": []
+  },
+  {
+   "name": "The Teardrop Explodes",
+   "niche": 76,
+   "aliases": []
+  },
+  {
+   "name": "Minutemen",
+   "niche": 77,
+   "aliases": []
+  },
+  {
+   "name": "Orange Juice",
+   "niche": 77,
+   "aliases": []
+  },
+  {
+   "name": "The Go-Betweens",
+   "niche": 80,
+   "aliases": []
+  },
+  {
+   "name": "Big Black",
+   "niche": 80,
+   "aliases": []
+  },
+  {
+   "name": "Diamond Head",
+   "niche": 80,
+   "aliases": []
+  },
+  {
+   "name": "Galaxie 500",
+   "niche": 82,
+   "aliases": []
+  },
+  {
+   "name": "The Chameleons",
+   "niche": 84,
+   "aliases": [
+    "Chameleons UK"
+   ]
+  },
+  {
+   "name": "Mission of Burma",
+   "niche": 84,
+   "aliases": []
+  },
+  {
+   "name": "The Dream Syndicate",
+   "niche": 85,
+   "aliases": []
+  },
+  {
+   "name": "Wipers",
+   "niche": 87,
+   "aliases": []
+  },
+  {
+   "name": "Young Marble Giants",
+   "niche": 87,
+   "aliases": []
+  },
+  {
+   "name": "Tygers of Pan Tang",
+   "niche": 87,
+   "aliases": []
+  },
+  {
+   "name": "The Sound",
+   "niche": 89,
+   "aliases": []
+  },
+  {
+   "name": "The Comsat Angels",
+   "niche": 89,
+   "aliases": []
+  },
+  {
+   "name": "Felt",
+   "niche": 89,
+   "aliases": []
+  },
+  {
+   "name": "The Monochrome Set",
+   "niche": 89,
+   "aliases": []
+  },
+  {
+   "name": "Josef K",
+   "niche": 91,
+   "aliases": []
+  },
+  {
+   "name": "Cirith Ungol",
+   "niche": 92,
+   "aliases": []
+  },
+  {
+   "name": "And Also the Trees",
+   "niche": 93,
+   "aliases": []
+  },
+  {
+   "name": "Manilla Road",
+   "niche": 93,
+   "aliases": []
+  },
+  {
+   "name": "The Wake",
+   "niche": 95,
+   "aliases": []
+  },
+  {
+   "name": "The June Brides",
+   "niche": 95,
+   "aliases": []
+  },
+  {
+   "name": "The Nightingales",
+   "niche": 95,
+   "aliases": []
+  }
+ ]
+}

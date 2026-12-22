@@ -1,0 +1,691 @@
+{
+ "prompt": "Name a rugby term",
+ "model": "sonnet",
+ "complete_set": false,
+ "answers": [
+  {
+   "name": "Try",
+   "niche": 2,
+   "aliases": [
+    "touchdown try"
+   ]
+  },
+  {
+   "name": "Scrum",
+   "niche": 5,
+   "aliases": [
+    "scrummage"
+   ]
+  },
+  {
+   "name": "Tackle",
+   "niche": 11,
+   "aliases": [
+    "tackling"
+   ]
+  },
+  {
+   "name": "Conversion",
+   "niche": 15,
+   "aliases": [
+    "convert",
+    "conversion kick"
+   ]
+  },
+  {
+   "name": "Line-out",
+   "niche": 17,
+   "aliases": []
+  },
+  {
+   "name": "Ruck",
+   "niche": 19,
+   "aliases": [
+    "rucking"
+   ]
+  },
+  {
+   "name": "Maul",
+   "niche": 23,
+   "aliases": [
+    "mauling",
+    "rolling maul",
+    "driving maul"
+   ]
+  },
+  {
+   "name": "Knock-on",
+   "niche": 27,
+   "aliases": [
+    "knocked on"
+   ]
+  },
+  {
+   "name": "Offside",
+   "niche": 28,
+   "aliases": [
+    "offsides"
+   ]
+  },
+  {
+   "name": "Penalty",
+   "niche": 28,
+   "aliases": [
+    "penalty kick"
+   ]
+  },
+  {
+   "name": "Drop goal",
+   "niche": 29,
+   "aliases": [
+    "dropped goal",
+    "field goal"
+   ]
+  },
+  {
+   "name": "Forward pass",
+   "niche": 30,
+   "aliases": [
+    "throw forward"
+   ]
+  },
+  {
+   "name": "Hooker",
+   "niche": 31,
+   "aliases": [
+    "rake"
+   ]
+  },
+  {
+   "name": "Fly-half",
+   "niche": 33,
+   "aliases": [
+    "out-half",
+    "outside half",
+    "stand-off",
+    "first five-eighth"
+   ]
+  },
+  {
+   "name": "Prop",
+   "niche": 33,
+   "aliases": [
+    "prop forward",
+    "loosehead prop",
+    "tighthead prop"
+   ]
+  },
+  {
+   "name": "Scrum-half",
+   "niche": 34,
+   "aliases": [
+    "halfback"
+   ]
+  },
+  {
+   "name": "Sin bin",
+   "niche": 37,
+   "aliases": [
+    "the bin"
+   ]
+  },
+  {
+   "name": "Winger",
+   "niche": 39,
+   "aliases": [
+    "wing",
+    "wing three-quarter"
+   ]
+  },
+  {
+   "name": "Full-back",
+   "niche": 40,
+   "aliases": []
+  },
+  {
+   "name": "Flanker",
+   "niche": 40,
+   "aliases": [
+    "wing forward",
+    "breakaway"
+   ]
+  },
+  {
+   "name": "Try line",
+   "niche": 40,
+   "aliases": [
+    "goal line"
+   ]
+  },
+  {
+   "name": "Kick-off",
+   "niche": 40,
+   "aliases": []
+  },
+  {
+   "name": "Yellow card",
+   "niche": 42,
+   "aliases": []
+  },
+  {
+   "name": "Centre",
+   "niche": 44,
+   "aliases": [
+    "center",
+    "inside centre",
+    "outside centre"
+   ]
+  },
+  {
+   "name": "Red card",
+   "niche": 44,
+   "aliases": []
+  },
+  {
+   "name": "Lock",
+   "niche": 45,
+   "aliases": [
+    "second row",
+    "lock forward"
+   ]
+  },
+  {
+   "name": "Number eight",
+   "niche": 45,
+   "aliases": [
+    "number 8",
+    "No. 8",
+    "eightman"
+   ]
+  },
+  {
+   "name": "Pack",
+   "niche": 45,
+   "aliases": [
+    "forwards pack"
+   ]
+  },
+  {
+   "name": "Offload",
+   "niche": 46,
+   "aliases": []
+  },
+  {
+   "name": "Dummy pass",
+   "niche": 47,
+   "aliases": [
+    "dummy",
+    "selling a dummy"
+   ]
+  },
+  {
+   "name": "Up and under",
+   "niche": 47,
+   "aliases": [
+    "garryowen",
+    "bomb"
+   ]
+  },
+  {
+   "name": "Sidestep",
+   "niche": 48,
+   "aliases": [
+    "step"
+   ]
+  },
+  {
+   "name": "Turnover",
+   "niche": 48,
+   "aliases": []
+  },
+  {
+   "name": "High tackle",
+   "niche": 48,
+   "aliases": [
+    "head-high tackle"
+   ]
+  },
+  {
+   "name": "Touchline",
+   "niche": 49,
+   "aliases": [
+    "sideline"
+   ]
+  },
+  {
+   "name": "Penalty try",
+   "niche": 50,
+   "aliases": []
+  },
+  {
+   "name": "Advantage",
+   "niche": 50,
+   "aliases": [
+    "playing advantage"
+   ]
+  },
+  {
+   "name": "Touch",
+   "niche": 50,
+   "aliases": [
+    "into touch"
+   ]
+  },
+  {
+   "name": "Hand-off",
+   "niche": 50,
+   "aliases": [
+    "fend",
+    "fend-off",
+    "stiff arm"
+   ]
+  },
+  {
+   "name": "Front row",
+   "niche": 50,
+   "aliases": []
+  },
+  {
+   "name": "Breakdown",
+   "niche": 52,
+   "aliases": []
+  },
+  {
+   "name": "Free kick",
+   "niche": 52,
+   "aliases": []
+  },
+  {
+   "name": "Grubber kick",
+   "niche": 54,
+   "aliases": [
+    "grubber",
+    "grubber kick through"
+   ]
+  },
+  {
+   "name": "Spear tackle",
+   "niche": 54,
+   "aliases": [
+    "tip tackle"
+   ]
+  },
+  {
+   "name": "Mark",
+   "niche": 55,
+   "aliases": [
+    "calling a mark"
+   ]
+  },
+  {
+   "name": "Crouch, bind, set",
+   "niche": 55,
+   "aliases": [
+    "crouch touch pause engage",
+    "scrum engagement"
+   ]
+  },
+  {
+   "name": "Set piece",
+   "niche": 55,
+   "aliases": []
+  },
+  {
+   "name": "Dot down",
+   "niche": 55,
+   "aliases": [
+    "grounding",
+    "touch down"
+   ]
+  },
+  {
+   "name": "In-goal area",
+   "niche": 57,
+   "aliases": [
+    "in-goal",
+    "try zone"
+   ]
+  },
+  {
+   "name": "Chip kick",
+   "niche": 57,
+   "aliases": [
+    "chip and chase",
+    "chip"
+   ]
+  },
+  {
+   "name": "Back row",
+   "niche": 57,
+   "aliases": [
+    "loose forwards",
+    "loose trio"
+   ]
+  },
+  {
+   "name": "Blindside",
+   "niche": 57,
+   "aliases": []
+  },
+  {
+   "name": "Phase",
+   "niche": 57,
+   "aliases": [
+    "phases",
+    "phase play"
+   ]
+  },
+  {
+   "name": "Box kick",
+   "niche": 58,
+   "aliases": []
+  },
+  {
+   "name": "Grand Slam",
+   "niche": 58,
+   "aliases": []
+  },
+  {
+   "name": "Tighthead",
+   "niche": 59,
+   "aliases": []
+  },
+  {
+   "name": "Blood bin",
+   "niche": 60,
+   "aliases": [
+    "blood replacement"
+   ]
+  },
+  {
+   "name": "Television match official",
+   "niche": 60,
+   "aliases": [
+    "TMO"
+   ]
+  },
+  {
+   "name": "Openside",
+   "niche": 61,
+   "aliases": []
+  },
+  {
+   "name": "Loosehead",
+   "niche": 61,
+   "aliases": []
+  },
+  {
+   "name": "Spiral pass",
+   "niche": 62,
+   "aliases": [
+    "spin pass",
+    "torpedo pass"
+   ]
+  },
+  {
+   "name": "Drop-out",
+   "niche": 62,
+   "aliases": [
+    "22 drop-out",
+    "goal line drop-out",
+    "22-metre drop-out"
+   ]
+  },
+  {
+   "name": "Obstruction",
+   "niche": 62,
+   "aliases": []
+  },
+  {
+   "name": "Hospital pass",
+   "niche": 62,
+   "aliases": [
+    "hospital ball"
+   ]
+  },
+  {
+   "name": "Put-in",
+   "niche": 63,
+   "aliases": [
+    "scrum feed",
+    "feed"
+   ]
+  },
+  {
+   "name": "Overlap",
+   "niche": 63,
+   "aliases": []
+  },
+  {
+   "name": "Bonus point",
+   "niche": 63,
+   "aliases": [
+    "try bonus point"
+   ]
+  },
+  {
+   "name": "Skip pass",
+   "niche": 67,
+   "aliases": [
+    "miss pass",
+    "cut-out pass"
+   ]
+  },
+  {
+   "name": "Pop pass",
+   "niche": 67,
+   "aliases": []
+  },
+  {
+   "name": "Dump tackle",
+   "niche": 67,
+   "aliases": []
+  },
+  {
+   "name": "Wooden spoon",
+   "niche": 67,
+   "aliases": []
+  },
+  {
+   "name": "Jackal",
+   "niche": 68,
+   "aliases": [
+    "jackler",
+    "jackaling"
+   ]
+  },
+  {
+   "name": "Cleanout",
+   "niche": 68,
+   "aliases": [
+    "clear-out",
+    "clearing out"
+   ]
+  },
+  {
+   "name": "Switch",
+   "niche": 68,
+   "aliases": [
+    "scissors",
+    "scissor pass"
+   ]
+  },
+  {
+   "name": "Quick throw-in",
+   "niche": 68,
+   "aliases": [
+    "quick lineout",
+    "quick throw"
+   ]
+  },
+  {
+   "name": "Pick and go",
+   "niche": 68,
+   "aliases": [
+    "pick and drive"
+   ]
+  },
+  {
+   "name": "Jumper",
+   "niche": 69,
+   "aliases": [
+    "lineout jumper"
+   ]
+  },
+  {
+   "name": "Choke tackle",
+   "niche": 70,
+   "aliases": []
+  },
+  {
+   "name": "50:22",
+   "niche": 70,
+   "aliases": [
+    "50-22 kick",
+    "5022",
+    "50-22"
+   ]
+  },
+  {
+   "name": "Crash ball",
+   "niche": 70,
+   "aliases": []
+  },
+  {
+   "name": "Tap tackle",
+   "niche": 70,
+   "aliases": [
+    "ankle tap"
+   ]
+  },
+  {
+   "name": "Loop",
+   "niche": 72,
+   "aliases": [
+    "loop move",
+    "wraparound"
+   ]
+  },
+  {
+   "name": "Blitz defence",
+   "niche": 72,
+   "aliases": [
+    "rush defence",
+    "blitz"
+   ]
+  },
+  {
+   "name": "Pill",
+   "niche": 72,
+   "aliases": []
+  },
+  {
+   "name": "Uncontested scrum",
+   "niche": 72,
+   "aliases": [
+    "golden oldies scrum"
+   ]
+  },
+  {
+   "name": "Lifter",
+   "niche": 72,
+   "aliases": [
+    "lifting"
+   ]
+  },
+  {
+   "name": "Wheeled scrum",
+   "niche": 73,
+   "aliases": [
+    "wheeling the scrum",
+    "wheel"
+   ]
+  },
+  {
+   "name": "Accidental offside",
+   "niche": 74,
+   "aliases": []
+  },
+  {
+   "name": "Drift defence",
+   "niche": 78,
+   "aliases": [
+    "slide defence"
+   ]
+  },
+  {
+   "name": "Pod",
+   "niche": 78,
+   "aliases": [
+    "forward pod"
+   ]
+  },
+  {
+   "name": "Truck and trailer",
+   "niche": 79,
+   "aliases": []
+  },
+  {
+   "name": "Tackle gate",
+   "niche": 79,
+   "aliases": [
+    "the gate"
+   ]
+  },
+  {
+   "name": "Hindmost foot",
+   "niche": 80,
+   "aliases": [
+    "last feet",
+    "offside line at the ruck"
+   ]
+  },
+  {
+   "name": "Flying wedge",
+   "niche": 81,
+   "aliases": []
+  },
+  {
+   "name": "Pillar",
+   "niche": 83,
+   "aliases": [
+    "guard",
+    "pillar and post"
+   ]
+  },
+  {
+   "name": "Peel",
+   "niche": 84,
+   "aliases": [
+    "peeling off",
+    "lineout peel"
+   ]
+  },
+  {
+   "name": "Cavalry charge",
+   "niche": 86,
+   "aliases": []
+  },
+  {
+   "name": "Boring in",
+   "niche": 86,
+   "aliases": [
+    "boring"
+   ]
+  },
+  {
+   "name": "Willie away",
+   "niche": 93,
+   "aliases": [
+    "Willie-away move"
+   ]
+  },
+  {
+   "name": "99 call",
+   "niche": 94,
+   "aliases": [
+    "ninety-nine call"
+   ]
+  }
+ ]
+}

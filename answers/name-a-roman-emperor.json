@@ -1,0 +1,671 @@
+{
+ "prompt": "Name a Roman emperor",
+ "model": "sonnet",
+ "complete_set": false,
+ "answers": [
+  {
+   "name": "Augustus",
+   "niche": 6,
+   "aliases": [
+    "Octavian",
+    "Octavianus",
+    "Caesar Augustus",
+    "Gaius Octavius"
+   ]
+  },
+  {
+   "name": "Nero",
+   "niche": 9,
+   "aliases": [
+    "Nero Claudius Caesar"
+   ]
+  },
+  {
+   "name": "Caligula",
+   "niche": 14,
+   "aliases": [
+    "Gaius",
+    "Gaius Caesar Germanicus"
+   ]
+  },
+  {
+   "name": "Marcus Aurelius",
+   "niche": 15,
+   "aliases": [
+    "Marcus Aurelius Antoninus"
+   ]
+  },
+  {
+   "name": "Constantine the Great",
+   "niche": 17,
+   "aliases": [
+    "Constantine",
+    "Constantine I"
+   ]
+  },
+  {
+   "name": "Hadrian",
+   "niche": 23,
+   "aliases": [
+    "Publius Aelius Hadrianus"
+   ]
+  },
+  {
+   "name": "Claudius",
+   "niche": 24,
+   "aliases": [
+    "Claudius I",
+    "Tiberius Claudius Nero Germanicus"
+   ]
+  },
+  {
+   "name": "Tiberius",
+   "niche": 27,
+   "aliases": [
+    "Tiberius Caesar"
+   ]
+  },
+  {
+   "name": "Commodus",
+   "niche": 28,
+   "aliases": [
+    "Lucius Aurelius Commodus"
+   ]
+  },
+  {
+   "name": "Trajan",
+   "niche": 28,
+   "aliases": [
+    "Traianus"
+   ]
+  },
+  {
+   "name": "Vespasian",
+   "niche": 38,
+   "aliases": [
+    "Vespasianus"
+   ]
+  },
+  {
+   "name": "Diocletian",
+   "niche": 38,
+   "aliases": [
+    "Diocletianus"
+   ]
+  },
+  {
+   "name": "Titus",
+   "niche": 40,
+   "aliases": [
+    "Titus Flavius Vespasianus"
+   ]
+  },
+  {
+   "name": "Justinian I",
+   "niche": 42,
+   "aliases": [
+    "Justinian",
+    "Justinian the Great"
+   ]
+  },
+  {
+   "name": "Caracalla",
+   "niche": 43,
+   "aliases": [
+    "Antoninus Caracalla"
+   ]
+  },
+  {
+   "name": "Domitian",
+   "niche": 45,
+   "aliases": [
+    "Domitianus"
+   ]
+  },
+  {
+   "name": "Antoninus Pius",
+   "niche": 48,
+   "aliases": [
+    "Antoninus"
+   ]
+  },
+  {
+   "name": "Septimius Severus",
+   "niche": 49,
+   "aliases": [
+    "Severus"
+   ]
+  },
+  {
+   "name": "Romulus Augustulus",
+   "niche": 52,
+   "aliases": [
+    "Romulus Augustus"
+   ]
+  },
+  {
+   "name": "Julian",
+   "niche": 53,
+   "aliases": [
+    "Julian the Apostate",
+    "Julianus"
+   ]
+  },
+  {
+   "name": "Nerva",
+   "niche": 54,
+   "aliases": [
+    "Marcus Cocceius Nerva"
+   ]
+  },
+  {
+   "name": "Theodosius I",
+   "niche": 54,
+   "aliases": [
+    "Theodosius",
+    "Theodosius the Great"
+   ]
+  },
+  {
+   "name": "Elagabalus",
+   "niche": 55,
+   "aliases": [
+    "Heliogabalus"
+   ]
+  },
+  {
+   "name": "Aurelian",
+   "niche": 57,
+   "aliases": [
+    "Aurelianus"
+   ]
+  },
+  {
+   "name": "Galba",
+   "niche": 58,
+   "aliases": [
+    "Servius Sulpicius Galba"
+   ]
+  },
+  {
+   "name": "Otho",
+   "niche": 60,
+   "aliases": [
+    "Marcus Salvius Otho"
+   ]
+  },
+  {
+   "name": "Vitellius",
+   "niche": 61,
+   "aliases": [
+    "Aulus Vitellius"
+   ]
+  },
+  {
+   "name": "Lucius Verus",
+   "niche": 61,
+   "aliases": [
+    "Verus"
+   ]
+  },
+  {
+   "name": "Valerian",
+   "niche": 64,
+   "aliases": [
+    "Valerianus"
+   ]
+  },
+  {
+   "name": "Severus Alexander",
+   "niche": 64,
+   "aliases": [
+    "Alexander Severus"
+   ]
+  },
+  {
+   "name": "Constantine XI",
+   "niche": 64,
+   "aliases": [
+    "Constantine XI Palaiologos",
+    "Constantine Palaeologus"
+   ]
+  },
+  {
+   "name": "Honorius",
+   "niche": 65,
+   "aliases": [
+    "Flavius Honorius"
+   ]
+  },
+  {
+   "name": "Heraclius",
+   "niche": 65,
+   "aliases": [
+    "Herakleios"
+   ]
+  },
+  {
+   "name": "Pertinax",
+   "niche": 66,
+   "aliases": [
+    "Publius Helvius Pertinax"
+   ]
+  },
+  {
+   "name": "Geta",
+   "niche": 66,
+   "aliases": [
+    "Publius Septimius Geta"
+   ]
+  },
+  {
+   "name": "Maximinus Thrax",
+   "niche": 67,
+   "aliases": [
+    "Maximinus I",
+    "Maximinus the Thracian"
+   ]
+  },
+  {
+   "name": "Philip the Arab",
+   "niche": 68,
+   "aliases": [
+    "Philip I",
+    "Philippus Arabs"
+   ]
+  },
+  {
+   "name": "Maxentius",
+   "niche": 68,
+   "aliases": []
+  },
+  {
+   "name": "Valens",
+   "niche": 68,
+   "aliases": [
+    "Flavius Valens"
+   ]
+  },
+  {
+   "name": "Basil II",
+   "niche": 68,
+   "aliases": [
+    "Basil the Bulgar Slayer"
+   ]
+  },
+  {
+   "name": "Decius",
+   "niche": 70,
+   "aliases": [
+    "Trajan Decius"
+   ]
+  },
+  {
+   "name": "Gallienus",
+   "niche": 70,
+   "aliases": []
+  },
+  {
+   "name": "Constantius Chlorus",
+   "niche": 70,
+   "aliases": [
+    "Constantius I"
+   ]
+  },
+  {
+   "name": "Galerius",
+   "niche": 70,
+   "aliases": []
+  },
+  {
+   "name": "Constantius II",
+   "niche": 70,
+   "aliases": []
+  },
+  {
+   "name": "Constantine II",
+   "niche": 70,
+   "aliases": []
+  },
+  {
+   "name": "Valentinian I",
+   "niche": 71,
+   "aliases": []
+  },
+  {
+   "name": "Macrinus",
+   "niche": 72,
+   "aliases": [
+    "Opellius Macrinus"
+   ]
+  },
+  {
+   "name": "Didius Julianus",
+   "niche": 72,
+   "aliases": [
+    "Didius Julian"
+   ]
+  },
+  {
+   "name": "Gordian III",
+   "niche": 72,
+   "aliases": []
+  },
+  {
+   "name": "Maximian",
+   "niche": 72,
+   "aliases": [
+    "Maximianus"
+   ]
+  },
+  {
+   "name": "Licinius",
+   "niche": 72,
+   "aliases": [
+    "Licinius I"
+   ]
+  },
+  {
+   "name": "Gratian",
+   "niche": 72,
+   "aliases": [
+    "Gratianus"
+   ]
+  },
+  {
+   "name": "Arcadius",
+   "niche": 72,
+   "aliases": []
+  },
+  {
+   "name": "Probus",
+   "niche": 74,
+   "aliases": [
+    "Marcus Aurelius Probus"
+   ]
+  },
+  {
+   "name": "Valentinian III",
+   "niche": 74,
+   "aliases": []
+  },
+  {
+   "name": "Jovian",
+   "niche": 75,
+   "aliases": [
+    "Jovianus"
+   ]
+  },
+  {
+   "name": "Leo I",
+   "niche": 75,
+   "aliases": [
+    "Leo the Thracian"
+   ]
+  },
+  {
+   "name": "Marcian",
+   "niche": 76,
+   "aliases": [
+    "Marcianus"
+   ]
+  },
+  {
+   "name": "Majorian",
+   "niche": 76,
+   "aliases": [
+    "Majorianus"
+   ]
+  },
+  {
+   "name": "Julius Nepos",
+   "niche": 76,
+   "aliases": [
+    "Nepos"
+   ]
+  },
+  {
+   "name": "Gordian I",
+   "niche": 76,
+   "aliases": []
+  },
+  {
+   "name": "Tacitus",
+   "niche": 76,
+   "aliases": [
+    "Marcus Claudius Tacitus"
+   ]
+  },
+  {
+   "name": "Leo III the Isaurian",
+   "niche": 76,
+   "aliases": [
+    "Leo III"
+   ]
+  },
+  {
+   "name": "Anastasius I",
+   "niche": 77,
+   "aliases": [
+    "Anastasius I Dicorus"
+   ]
+  },
+  {
+   "name": "Valentinian II",
+   "niche": 78,
+   "aliases": []
+  },
+  {
+   "name": "Magnus Maximus",
+   "niche": 78,
+   "aliases": [
+    "Macsen Wledig"
+   ]
+  },
+  {
+   "name": "Gordian II",
+   "niche": 79,
+   "aliases": []
+  },
+  {
+   "name": "Maurice",
+   "niche": 80,
+   "aliases": [
+    "Mauricius"
+   ]
+  },
+  {
+   "name": "Justin II",
+   "niche": 80,
+   "aliases": []
+  },
+  {
+   "name": "Carus",
+   "niche": 81,
+   "aliases": []
+  },
+  {
+   "name": "Pupienus",
+   "niche": 82,
+   "aliases": [
+    "Pupienus Maximus"
+   ]
+  },
+  {
+   "name": "Balbinus",
+   "niche": 82,
+   "aliases": []
+  },
+  {
+   "name": "Trebonianus Gallus",
+   "niche": 82,
+   "aliases": []
+  },
+  {
+   "name": "Carinus",
+   "niche": 82,
+   "aliases": []
+  },
+  {
+   "name": "Numerian",
+   "niche": 82,
+   "aliases": [
+    "Numerianus"
+   ]
+  },
+  {
+   "name": "Anthemius",
+   "niche": 82,
+   "aliases": []
+  },
+  {
+   "name": "Phocas",
+   "niche": 82,
+   "aliases": [
+    "Phokas"
+   ]
+  },
+  {
+   "name": "Michael VIII Palaiologos",
+   "niche": 82,
+   "aliases": [
+    "Michael VIII"
+   ]
+  },
+  {
+   "name": "Manuel I Komnenos",
+   "niche": 82,
+   "aliases": [
+    "Manuel I Comnenus"
+   ]
+  },
+  {
+   "name": "Maximinus Daia",
+   "niche": 84,
+   "aliases": [
+    "Maximinus II",
+    "Maximinus Daza"
+   ]
+  },
+  {
+   "name": "Magnentius",
+   "niche": 84,
+   "aliases": []
+  },
+  {
+   "name": "Nikephoros II Phokas",
+   "niche": 84,
+   "aliases": [
+    "Nicephorus II"
+   ]
+  },
+  {
+   "name": "John I Tzimiskes",
+   "niche": 85,
+   "aliases": [
+    "John Tzimisces"
+   ]
+  },
+  {
+   "name": "Postumus",
+   "niche": 85,
+   "aliases": [
+    "Marcus Postumus"
+   ]
+  },
+  {
+   "name": "Aemilian",
+   "niche": 86,
+   "aliases": [
+    "Aemilianus"
+   ]
+  },
+  {
+   "name": "Severus II",
+   "niche": 86,
+   "aliases": [
+    "Flavius Valerius Severus"
+   ]
+  },
+  {
+   "name": "Constantius III",
+   "niche": 86,
+   "aliases": []
+  },
+  {
+   "name": "Florian",
+   "niche": 87,
+   "aliases": [
+    "Florianus"
+   ]
+  },
+  {
+   "name": "Eugenius",
+   "niche": 87,
+   "aliases": []
+  },
+  {
+   "name": "Olybrius",
+   "niche": 87,
+   "aliases": []
+  },
+  {
+   "name": "Tiberius II Constantine",
+   "niche": 87,
+   "aliases": [
+    "Tiberius II"
+   ]
+  },
+  {
+   "name": "Quintillus",
+   "niche": 88,
+   "aliases": []
+  },
+  {
+   "name": "Libius Severus",
+   "niche": 88,
+   "aliases": [
+    "Severus III"
+   ]
+  },
+  {
+   "name": "Glycerius",
+   "niche": 88,
+   "aliases": []
+  },
+  {
+   "name": "Philip II",
+   "niche": 89,
+   "aliases": [
+    "Philippus II",
+    "Philip the Younger"
+   ]
+  },
+  {
+   "name": "Volusianus",
+   "niche": 90,
+   "aliases": [
+    "Volusian"
+   ]
+  },
+  {
+   "name": "Hostilian",
+   "niche": 90,
+   "aliases": [
+    "Hostilianus"
+   ]
+  },
+  {
+   "name": "Joannes",
+   "niche": 90,
+   "aliases": [
+    "John the Usurper"
+   ]
+  },
+  {
+   "name": "Herennius Etruscus",
+   "niche": 91,
+   "aliases": []
+  }
+ ]
+}

@@ -1,0 +1,701 @@
+{
+ "prompt": "Name a lake",
+ "model": "sonnet",
+ "complete_set": false,
+ "answers": [
+  {
+   "name": "Lake Superior",
+   "niche": 6,
+   "aliases": [
+    "Superior"
+   ]
+  },
+  {
+   "name": "Lake Michigan",
+   "niche": 12,
+   "aliases": [
+    "Michigan"
+   ]
+  },
+  {
+   "name": "Lake Victoria",
+   "niche": 16,
+   "aliases": [
+    "Victoria Nyanza",
+    "Nalubaale"
+   ]
+  },
+  {
+   "name": "Lake Erie",
+   "niche": 17,
+   "aliases": [
+    "Erie"
+   ]
+  },
+  {
+   "name": "Lake Huron",
+   "niche": 18,
+   "aliases": [
+    "Huron"
+   ]
+  },
+  {
+   "name": "Lake Ontario",
+   "niche": 19,
+   "aliases": [
+    "Ontario"
+   ]
+  },
+  {
+   "name": "Lake Baikal",
+   "niche": 21,
+   "aliases": [
+    "Baikal",
+    "Baykal",
+    "Ozero Baykal"
+   ]
+  },
+  {
+   "name": "Loch Ness",
+   "niche": 22,
+   "aliases": [
+    "Lake Ness",
+    "Ness"
+   ]
+  },
+  {
+   "name": "Lake Tahoe",
+   "niche": 25,
+   "aliases": [
+    "Tahoe"
+   ]
+  },
+  {
+   "name": "Lake Titicaca",
+   "niche": 28,
+   "aliases": [
+    "Titicaca"
+   ]
+  },
+  {
+   "name": "Caspian Sea",
+   "niche": 33,
+   "aliases": [
+    "Caspian"
+   ]
+  },
+  {
+   "name": "Lake Como",
+   "niche": 33,
+   "aliases": [
+    "Lago di Como",
+    "Como"
+   ]
+  },
+  {
+   "name": "Great Salt Lake",
+   "niche": 34,
+   "aliases": []
+  },
+  {
+   "name": "Lake Tanganyika",
+   "niche": 35,
+   "aliases": [
+    "Tanganyika"
+   ]
+  },
+  {
+   "name": "Dead Sea",
+   "niche": 36,
+   "aliases": [
+    "Salt Sea"
+   ]
+  },
+  {
+   "name": "Lake Geneva",
+   "niche": 36,
+   "aliases": [
+    "Lac Léman",
+    "Lake Leman",
+    "Genfersee"
+   ]
+  },
+  {
+   "name": "Windermere",
+   "niche": 39,
+   "aliases": [
+    "Lake Windermere"
+   ]
+  },
+  {
+   "name": "Lake Garda",
+   "niche": 40,
+   "aliases": [
+    "Lago di Garda",
+    "Garda"
+   ]
+  },
+  {
+   "name": "Lake Mead",
+   "niche": 40,
+   "aliases": [
+    "Mead"
+   ]
+  },
+  {
+   "name": "Crater Lake",
+   "niche": 41,
+   "aliases": []
+  },
+  {
+   "name": "Loch Lomond",
+   "niche": 42,
+   "aliases": [
+    "Lomond"
+   ]
+  },
+  {
+   "name": "Lake Louise",
+   "niche": 43,
+   "aliases": []
+  },
+  {
+   "name": "Lake Malawi",
+   "niche": 44,
+   "aliases": [
+    "Lake Nyasa",
+    "Lake Niassa"
+   ]
+  },
+  {
+   "name": "Lake Chad",
+   "niche": 46,
+   "aliases": [
+    "Chad"
+   ]
+  },
+  {
+   "name": "Aral Sea",
+   "niche": 49,
+   "aliases": [
+    "Aral"
+   ]
+  },
+  {
+   "name": "Lake Champlain",
+   "niche": 49,
+   "aliases": [
+    "Champlain"
+   ]
+  },
+  {
+   "name": "Lake Okeechobee",
+   "niche": 50,
+   "aliases": [
+    "Okeechobee"
+   ]
+  },
+  {
+   "name": "Lake Winnipeg",
+   "niche": 50,
+   "aliases": [
+    "Winnipeg"
+   ]
+  },
+  {
+   "name": "Great Bear Lake",
+   "niche": 51,
+   "aliases": []
+  },
+  {
+   "name": "Great Slave Lake",
+   "niche": 52,
+   "aliases": []
+  },
+  {
+   "name": "Lake Powell",
+   "niche": 52,
+   "aliases": []
+  },
+  {
+   "name": "Lake Placid",
+   "niche": 52,
+   "aliases": []
+  },
+  {
+   "name": "Lake Maggiore",
+   "niche": 54,
+   "aliases": [
+    "Lago Maggiore"
+   ]
+  },
+  {
+   "name": "Lake Constance",
+   "niche": 54,
+   "aliases": [
+    "Bodensee"
+   ]
+  },
+  {
+   "name": "Lake Balaton",
+   "niche": 55,
+   "aliases": [
+    "Balaton"
+   ]
+  },
+  {
+   "name": "Lake Pontchartrain",
+   "niche": 55,
+   "aliases": [
+    "Pontchartrain"
+   ]
+  },
+  {
+   "name": "Lake Bled",
+   "niche": 57,
+   "aliases": [
+    "Blejsko jezero"
+   ]
+  },
+  {
+   "name": "Lake Lucerne",
+   "niche": 57,
+   "aliases": [
+    "Vierwaldstättersee"
+   ]
+  },
+  {
+   "name": "Lake Ladoga",
+   "niche": 58,
+   "aliases": [
+    "Ladoga"
+   ]
+  },
+  {
+   "name": "Lake Zurich",
+   "niche": 58,
+   "aliases": [
+    "Zürichsee"
+   ]
+  },
+  {
+   "name": "Lake Nicaragua",
+   "niche": 59,
+   "aliases": [
+    "Cocibolca"
+   ]
+  },
+  {
+   "name": "Lake District's Ullswater",
+   "niche": 60,
+   "aliases": [
+    "Ullswater"
+   ]
+  },
+  {
+   "name": "Lake Maracaibo",
+   "niche": 60,
+   "aliases": [
+    "Maracaibo"
+   ]
+  },
+  {
+   "name": "Lough Neagh",
+   "niche": 60,
+   "aliases": [
+    "Lake Neagh"
+   ]
+  },
+  {
+   "name": "Lake Taupo",
+   "niche": 60,
+   "aliases": [
+    "Taupō"
+   ]
+  },
+  {
+   "name": "Moraine Lake",
+   "niche": 60,
+   "aliases": []
+  },
+  {
+   "name": "Lake Eyre",
+   "niche": 61,
+   "aliases": [
+    "Kati Thanda",
+    "Kati Thanda-Lake Eyre"
+   ]
+  },
+  {
+   "name": "Lake Volta",
+   "niche": 62,
+   "aliases": [
+    "Volta Lake"
+   ]
+  },
+  {
+   "name": "Lake Kariba",
+   "niche": 62,
+   "aliases": [
+    "Kariba"
+   ]
+  },
+  {
+   "name": "Lake Havasu",
+   "niche": 62,
+   "aliases": []
+  },
+  {
+   "name": "Lake Turkana",
+   "niche": 63,
+   "aliases": [
+    "Lake Rudolf",
+    "Turkana"
+   ]
+  },
+  {
+   "name": "Lake Albert",
+   "niche": 63,
+   "aliases": [
+    "Albert Nyanza"
+   ]
+  },
+  {
+   "name": "Salton Sea",
+   "niche": 63,
+   "aliases": []
+  },
+  {
+   "name": "Flathead Lake",
+   "niche": 65,
+   "aliases": []
+  },
+  {
+   "name": "Lake Manitoba",
+   "niche": 65,
+   "aliases": []
+  },
+  {
+   "name": "Lake Atitlán",
+   "niche": 66,
+   "aliases": [
+    "Atitlan",
+    "Lago de Atitlán"
+   ]
+  },
+  {
+   "name": "Lake Onega",
+   "niche": 67,
+   "aliases": [
+    "Onega"
+   ]
+  },
+  {
+   "name": "Lake Athabasca",
+   "niche": 67,
+   "aliases": [
+    "Athabasca"
+   ]
+  },
+  {
+   "name": "Coniston Water",
+   "niche": 67,
+   "aliases": [
+    "Coniston"
+   ]
+  },
+  {
+   "name": "Lake Wakatipu",
+   "niche": 68,
+   "aliases": [
+    "Wakatipu"
+   ]
+  },
+  {
+   "name": "Tonlé Sap",
+   "niche": 68,
+   "aliases": [
+    "Tonle Sap Lake"
+   ]
+  },
+  {
+   "name": "Lake Simcoe",
+   "niche": 68,
+   "aliases": [
+    "Simcoe"
+   ]
+  },
+  {
+   "name": "Lake Winnebago",
+   "niche": 68,
+   "aliases": [
+    "Winnebago"
+   ]
+  },
+  {
+   "name": "Lake Vänern",
+   "niche": 68,
+   "aliases": [
+    "Vanern"
+   ]
+  },
+  {
+   "name": "Lake Issyk-Kul",
+   "niche": 70,
+   "aliases": [
+    "Issyk Kul",
+    "Ysyk-Köl"
+   ]
+  },
+  {
+   "name": "Lake Ohrid",
+   "niche": 70,
+   "aliases": [
+    "Ohrid"
+   ]
+  },
+  {
+   "name": "Lake Van",
+   "niche": 71,
+   "aliases": [
+    "Van Gölü"
+   ]
+  },
+  {
+   "name": "Lake Urmia",
+   "niche": 72,
+   "aliases": [
+    "Urmia",
+    "Orumiyeh"
+   ]
+  },
+  {
+   "name": "Lake Annecy",
+   "niche": 72,
+   "aliases": [
+    "Lac d'Annecy"
+   ]
+  },
+  {
+   "name": "Lake Kivu",
+   "niche": 72,
+   "aliases": [
+    "Kivu"
+   ]
+  },
+  {
+   "name": "Lake Nakuru",
+   "niche": 72,
+   "aliases": [
+    "Nakuru"
+   ]
+  },
+  {
+   "name": "Lake Natron",
+   "niche": 73,
+   "aliases": [
+    "Natron"
+   ]
+  },
+  {
+   "name": "Qinghai Lake",
+   "niche": 74,
+   "aliases": [
+    "Koko Nor"
+   ]
+  },
+  {
+   "name": "Poyang Lake",
+   "niche": 74,
+   "aliases": [
+    "Lake Poyang"
+   ]
+  },
+  {
+   "name": "Lake Saimaa",
+   "niche": 74,
+   "aliases": [
+    "Saimaa"
+   ]
+  },
+  {
+   "name": "Lake Hallstatt",
+   "niche": 74,
+   "aliases": [
+    "Hallstätter See"
+   ]
+  },
+  {
+   "name": "Lake Chapala",
+   "niche": 75,
+   "aliases": [
+    "Chapala"
+   ]
+  },
+  {
+   "name": "Lake Nipigon",
+   "niche": 76,
+   "aliases": [
+    "Nipigon"
+   ]
+  },
+  {
+   "name": "Lake Peipus",
+   "niche": 76,
+   "aliases": [
+    "Peipsi",
+    "Lake Chudskoye"
+   ]
+  },
+  {
+   "name": "Lake Trasimeno",
+   "niche": 76,
+   "aliases": [
+    "Trasimene",
+    "Lake Trasimene"
+   ]
+  },
+  {
+   "name": "Reindeer Lake",
+   "niche": 77,
+   "aliases": []
+  },
+  {
+   "name": "Lough Corrib",
+   "niche": 77,
+   "aliases": [
+    "Corrib"
+   ]
+  },
+  {
+   "name": "Lake Edward",
+   "niche": 77,
+   "aliases": []
+  },
+  {
+   "name": "Lake Sevan",
+   "niche": 77,
+   "aliases": [
+    "Sevan"
+   ]
+  },
+  {
+   "name": "Lake Skadar",
+   "niche": 78,
+   "aliases": [
+    "Lake Scutari",
+    "Lake Shkodër"
+   ]
+  },
+  {
+   "name": "Lake Vostok",
+   "niche": 78,
+   "aliases": [
+    "Vostok"
+   ]
+  },
+  {
+   "name": "Lake Neusiedl",
+   "niche": 79,
+   "aliases": [
+    "Neusiedler See",
+    "Fertő"
+   ]
+  },
+  {
+   "name": "Lake Assal",
+   "niche": 82,
+   "aliases": [
+    "Lac Assal"
+   ]
+  },
+  {
+   "name": "Lake Mweru",
+   "niche": 83,
+   "aliases": [
+    "Mweru"
+   ]
+  },
+  {
+   "name": "Lake Poopó",
+   "niche": 83,
+   "aliases": [
+    "Poopo"
+   ]
+  },
+  {
+   "name": "Lake Khövsgöl",
+   "niche": 83,
+   "aliases": [
+    "Khovsgol",
+    "Hovsgol",
+    "Khuvsgul"
+   ]
+  },
+  {
+   "name": "Lake Prespa",
+   "niche": 84,
+   "aliases": [
+    "Prespa"
+   ]
+  },
+  {
+   "name": "Lake Argentino",
+   "niche": 85,
+   "aliases": [
+    "Lago Argentino"
+   ]
+  },
+  {
+   "name": "General Carrera Lake",
+   "niche": 86,
+   "aliases": [
+    "Lake Buenos Aires"
+   ]
+  },
+  {
+   "name": "Lake Khanka",
+   "niche": 87,
+   "aliases": [
+    "Khanka",
+    "Xingkai Lake"
+   ]
+  },
+  {
+   "name": "Lake Bangweulu",
+   "niche": 88,
+   "aliases": [
+    "Bangweulu"
+   ]
+  },
+  {
+   "name": "Lake Uvs",
+   "niche": 89,
+   "aliases": [
+    "Uvs Nuur"
+   ]
+  },
+  {
+   "name": "Lake Rukwa",
+   "niche": 90,
+   "aliases": [
+    "Rukwa"
+   ]
+  },
+  {
+   "name": "Lake Taymyr",
+   "niche": 90,
+   "aliases": [
+    "Lake Taimyr",
+    "Taymyr"
+   ]
+  },
+  {
+   "name": "Lake Matano",
+   "niche": 93,
+   "aliases": [
+    "Matano"
+   ]
+  }
+ ]
+}

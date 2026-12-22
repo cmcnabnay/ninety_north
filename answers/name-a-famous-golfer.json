@@ -1,0 +1,684 @@
+{
+ "prompt": "Name a famous golfer",
+ "model": "sonnet",
+ "complete_set": false,
+ "answers": [
+  {
+   "name": "Tiger Woods",
+   "niche": 1,
+   "aliases": [
+    "Eldrick Woods",
+    "Tiger",
+    "Eldrick Tont Woods"
+   ]
+  },
+  {
+   "name": "Jack Nicklaus",
+   "niche": 12,
+   "aliases": [
+    "The Golden Bear",
+    "Nicklaus"
+   ]
+  },
+  {
+   "name": "Rory McIlroy",
+   "niche": 14,
+   "aliases": [
+    "Rory",
+    "McIlroy",
+    "Rors"
+   ]
+  },
+  {
+   "name": "Arnold Palmer",
+   "niche": 16,
+   "aliases": [
+    "Arnie",
+    "The King"
+   ]
+  },
+  {
+   "name": "Phil Mickelson",
+   "niche": 17,
+   "aliases": [
+    "Lefty",
+    "Mickelson"
+   ]
+  },
+  {
+   "name": "Scottie Scheffler",
+   "niche": 23,
+   "aliases": [
+    "Scheffler"
+   ]
+  },
+  {
+   "name": "Jordan Spieth",
+   "niche": 31,
+   "aliases": [
+    "Spieth"
+   ]
+  },
+  {
+   "name": "Bryson DeChambeau",
+   "niche": 31,
+   "aliases": [
+    "Bryson",
+    "DeChambeau"
+   ]
+  },
+  {
+   "name": "John Daly",
+   "niche": 33,
+   "aliases": [
+    "Long John",
+    "Daly"
+   ]
+  },
+  {
+   "name": "Gary Player",
+   "niche": 34,
+   "aliases": [
+    "The Black Knight"
+   ]
+  },
+  {
+   "name": "Brooks Koepka",
+   "niche": 34,
+   "aliases": [
+    "Koepka"
+   ]
+  },
+  {
+   "name": "Greg Norman",
+   "niche": 34,
+   "aliases": [
+    "The Great White Shark",
+    "The Shark"
+   ]
+  },
+  {
+   "name": "Ben Hogan",
+   "niche": 36,
+   "aliases": [
+    "Hogan",
+    "The Hawk"
+   ]
+  },
+  {
+   "name": "Dustin Johnson",
+   "niche": 37,
+   "aliases": [
+    "DJ"
+   ]
+  },
+  {
+   "name": "Tom Watson",
+   "niche": 38,
+   "aliases": []
+  },
+  {
+   "name": "Jon Rahm",
+   "niche": 39,
+   "aliases": [
+    "Rahm",
+    "Rahmbo"
+   ]
+  },
+  {
+   "name": "Rickie Fowler",
+   "niche": 39,
+   "aliases": [
+    "Fowler"
+   ]
+  },
+  {
+   "name": "Justin Thomas",
+   "niche": 41,
+   "aliases": [
+    "JT"
+   ]
+  },
+  {
+   "name": "Bobby Jones",
+   "niche": 43,
+   "aliases": [
+    "Robert Tyre Jones Jr."
+   ]
+  },
+  {
+   "name": "Nick Faldo",
+   "niche": 43,
+   "aliases": [
+    "Sir Nick Faldo",
+    "Faldo"
+   ]
+  },
+  {
+   "name": "Sam Snead",
+   "niche": 44,
+   "aliases": [
+    "Slammin' Sammy",
+    "Snead"
+   ]
+  },
+  {
+   "name": "Seve Ballesteros",
+   "niche": 44,
+   "aliases": [
+    "Seve",
+    "Severiano Ballesteros",
+    "Ballesteros"
+   ]
+  },
+  {
+   "name": "Sergio García",
+   "niche": 44,
+   "aliases": [
+    "Sergio"
+   ]
+  },
+  {
+   "name": "Annika Sörenstam",
+   "niche": 45,
+   "aliases": [
+    "Annika"
+   ]
+  },
+  {
+   "name": "Xander Schauffele",
+   "niche": 47,
+   "aliases": [
+    "Schauffele",
+    "Xander"
+   ]
+  },
+  {
+   "name": "Bubba Watson",
+   "niche": 47,
+   "aliases": [
+    "Gerry Watson",
+    "Bubba"
+   ]
+  },
+  {
+   "name": "Lee Trevino",
+   "niche": 48,
+   "aliases": [
+    "Supermex",
+    "Trevino"
+   ]
+  },
+  {
+   "name": "Collin Morikawa",
+   "niche": 49,
+   "aliases": [
+    "Morikawa"
+   ]
+  },
+  {
+   "name": "Fred Couples",
+   "niche": 49,
+   "aliases": [
+    "Freddie Couples",
+    "Boom Boom"
+   ]
+  },
+  {
+   "name": "Ernie Els",
+   "niche": 49,
+   "aliases": [
+    "The Big Easy",
+    "Els"
+   ]
+  },
+  {
+   "name": "Michelle Wie",
+   "niche": 49,
+   "aliases": [
+    "Michelle Wie West"
+   ]
+  },
+  {
+   "name": "Tommy Fleetwood",
+   "niche": 50,
+   "aliases": [
+    "Fleetwood"
+   ]
+  },
+  {
+   "name": "Justin Rose",
+   "niche": 50,
+   "aliases": [
+    "Rose"
+   ]
+  },
+  {
+   "name": "Hideki Matsuyama",
+   "niche": 51,
+   "aliases": [
+    "Matsuyama"
+   ]
+  },
+  {
+   "name": "Vijay Singh",
+   "niche": 52,
+   "aliases": [
+    "Vijay"
+   ]
+  },
+  {
+   "name": "Nelly Korda",
+   "niche": 52,
+   "aliases": [
+    "Korda"
+   ]
+  },
+  {
+   "name": "Adam Scott",
+   "niche": 53,
+   "aliases": []
+  },
+  {
+   "name": "Payne Stewart",
+   "niche": 54,
+   "aliases": []
+  },
+  {
+   "name": "Jason Day",
+   "niche": 54,
+   "aliases": []
+  },
+  {
+   "name": "Patrick Reed",
+   "niche": 54,
+   "aliases": [
+    "Captain America"
+   ]
+  },
+  {
+   "name": "Shane Lowry",
+   "niche": 56,
+   "aliases": [
+    "Lowry"
+   ]
+  },
+  {
+   "name": "Viktor Hovland",
+   "niche": 56,
+   "aliases": [
+    "Hovland"
+   ]
+  },
+  {
+   "name": "Ian Poulter",
+   "niche": 57,
+   "aliases": [
+    "Poulter"
+   ]
+  },
+  {
+   "name": "Cameron Smith",
+   "niche": 57,
+   "aliases": [
+    "Cam Smith"
+   ]
+  },
+  {
+   "name": "Byron Nelson",
+   "niche": 57,
+   "aliases": [
+    "Lord Byron"
+   ]
+  },
+  {
+   "name": "Colin Montgomerie",
+   "niche": 57,
+   "aliases": [
+    "Monty"
+   ]
+  },
+  {
+   "name": "Lee Westwood",
+   "niche": 58,
+   "aliases": [
+    "Westwood"
+   ]
+  },
+  {
+   "name": "Bernhard Langer",
+   "niche": 58,
+   "aliases": [
+    "Langer"
+   ]
+  },
+  {
+   "name": "Patrick Cantlay",
+   "niche": 59,
+   "aliases": [
+    "Cantlay"
+   ]
+  },
+  {
+   "name": "Walter Hagen",
+   "niche": 59,
+   "aliases": [
+    "The Haig"
+   ]
+  },
+  {
+   "name": "Babe Didrikson Zaharias",
+   "niche": 60,
+   "aliases": [
+    "Babe Zaharias",
+    "Babe Didrikson",
+    "Mildred Zaharias"
+   ]
+  },
+  {
+   "name": "Tony Finau",
+   "niche": 60,
+   "aliases": [
+    "Finau"
+   ]
+  },
+  {
+   "name": "Max Homa",
+   "niche": 61,
+   "aliases": [
+    "Homa"
+   ]
+  },
+  {
+   "name": "Padraig Harrington",
+   "niche": 61,
+   "aliases": [
+    "Paddy Harrington"
+   ]
+  },
+  {
+   "name": "Jim Furyk",
+   "niche": 61,
+   "aliases": [
+    "Furyk"
+   ]
+  },
+  {
+   "name": "Gene Sarazen",
+   "niche": 62,
+   "aliases": [
+    "The Squire"
+   ]
+  },
+  {
+   "name": "Henrik Stenson",
+   "niche": 62,
+   "aliases": [
+    "Stenson"
+   ]
+  },
+  {
+   "name": "Lydia Ko",
+   "niche": 62,
+   "aliases": []
+  },
+  {
+   "name": "Lexi Thompson",
+   "niche": 62,
+   "aliases": [
+    "Alexis Thompson"
+   ]
+  },
+  {
+   "name": "Nancy Lopez",
+   "niche": 63,
+   "aliases": []
+  },
+  {
+   "name": "Chi Chi Rodriguez",
+   "niche": 66,
+   "aliases": [
+    "Juan Rodríguez"
+   ]
+  },
+  {
+   "name": "David Duval",
+   "niche": 66,
+   "aliases": [
+    "Duval"
+   ]
+  },
+  {
+   "name": "Fuzzy Zoeller",
+   "niche": 67,
+   "aliases": [
+    "Frank Urban Zoeller"
+   ]
+  },
+  {
+   "name": "Charley Hull",
+   "niche": 67,
+   "aliases": []
+  },
+  {
+   "name": "Louis Oosthuizen",
+   "niche": 67,
+   "aliases": [
+    "Oosthuizen",
+    "King Louie"
+   ]
+  },
+  {
+   "name": "Harry Vardon",
+   "niche": 68,
+   "aliases": [
+    "Vardon"
+   ]
+  },
+  {
+   "name": "Will Zalatoris",
+   "niche": 68,
+   "aliases": [
+    "Zalatoris"
+   ]
+  },
+  {
+   "name": "Raymond Floyd",
+   "niche": 69,
+   "aliases": [
+    "Ray Floyd"
+   ]
+  },
+  {
+   "name": "Wyndham Clark",
+   "niche": 69,
+   "aliases": []
+  },
+  {
+   "name": "Tom Kite",
+   "niche": 70,
+   "aliases": []
+  },
+  {
+   "name": "José María Olazábal",
+   "niche": 70,
+   "aliases": [
+    "Olazabal",
+    "Ollie"
+   ]
+  },
+  {
+   "name": "Hale Irwin",
+   "niche": 71,
+   "aliases": []
+  },
+  {
+   "name": "Brooke Henderson",
+   "niche": 71,
+   "aliases": []
+  },
+  {
+   "name": "Ian Woosnam",
+   "niche": 71,
+   "aliases": [
+    "Woosie"
+   ]
+  },
+  {
+   "name": "Robert MacIntyre",
+   "niche": 71,
+   "aliases": [
+    "Bob MacIntyre"
+   ]
+  },
+  {
+   "name": "Billy Casper",
+   "niche": 72,
+   "aliases": []
+  },
+  {
+   "name": "Laura Davies",
+   "niche": 72,
+   "aliases": [
+    "Dame Laura Davies"
+   ]
+  },
+  {
+   "name": "Young Tom Morris",
+   "niche": 72,
+   "aliases": [
+    "Tom Morris Jr."
+   ]
+  },
+  {
+   "name": "Nick Price",
+   "niche": 72,
+   "aliases": []
+  },
+  {
+   "name": "Min Woo Lee",
+   "niche": 72,
+   "aliases": []
+  },
+  {
+   "name": "Francis Ouimet",
+   "niche": 73,
+   "aliases": [
+    "Ouimet"
+   ]
+  },
+  {
+   "name": "Lorena Ochoa",
+   "niche": 73,
+   "aliases": []
+  },
+  {
+   "name": "Sandy Lyle",
+   "niche": 73,
+   "aliases": []
+  },
+  {
+   "name": "Miguel Ángel Jiménez",
+   "niche": 73,
+   "aliases": [
+    "The Mechanic"
+   ]
+  },
+  {
+   "name": "Tony Jacklin",
+   "niche": 73,
+   "aliases": []
+  },
+  {
+   "name": "Ángel Cabrera",
+   "niche": 75,
+   "aliases": [
+    "El Pato"
+   ]
+  },
+  {
+   "name": "Se Ri Pak",
+   "niche": 78,
+   "aliases": [
+    "Pak Se-ri"
+   ]
+  },
+  {
+   "name": "Kathy Whitworth",
+   "niche": 79,
+   "aliases": []
+  },
+  {
+   "name": "Mickey Wright",
+   "niche": 80,
+   "aliases": [
+    "Mary Kathryn Wright"
+   ]
+  },
+  {
+   "name": "Charlie Sifford",
+   "niche": 80,
+   "aliases": []
+  },
+  {
+   "name": "Peter Thomson",
+   "niche": 81,
+   "aliases": []
+  },
+  {
+   "name": "Bobby Locke",
+   "niche": 82,
+   "aliases": [
+    "Arthur D'Arcy Locke"
+   ]
+  },
+  {
+   "name": "Moe Norman",
+   "niche": 83,
+   "aliases": [
+    "Murray Norman"
+   ]
+  },
+  {
+   "name": "Roberto De Vicenzo",
+   "niche": 84,
+   "aliases": [
+    "De Vicenzo"
+   ]
+  },
+  {
+   "name": "Tommy Armour",
+   "niche": 84,
+   "aliases": [
+    "The Silver Scot"
+   ]
+  },
+  {
+   "name": "Calvin Peete",
+   "niche": 85,
+   "aliases": []
+  },
+  {
+   "name": "Jimmy Demaret",
+   "niche": 86,
+   "aliases": []
+  },
+  {
+   "name": "James Braid",
+   "niche": 87,
+   "aliases": []
+  },
+  {
+   "name": "J.H. Taylor",
+   "niche": 89,
+   "aliases": [
+    "John Henry Taylor"
+   ]
+  },
+  {
+   "name": "Willie Park Sr.",
+   "niche": 93,
+   "aliases": []
+  }
+ ]
+}

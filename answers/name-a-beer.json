@@ -1,0 +1,682 @@
+{
+ "prompt": "Name a beer",
+ "model": "sonnet",
+ "complete_set": false,
+ "answers": [
+  {
+   "name": "Budweiser",
+   "niche": 3,
+   "aliases": [
+    "Bud"
+   ]
+  },
+  {
+   "name": "Heineken",
+   "niche": 10,
+   "aliases": []
+  },
+  {
+   "name": "Corona Extra",
+   "niche": 11,
+   "aliases": [
+    "Corona"
+   ]
+  },
+  {
+   "name": "Guinness Draught",
+   "niche": 13,
+   "aliases": [
+    "Guinness"
+   ]
+  },
+  {
+   "name": "Bud Light",
+   "niche": 14,
+   "aliases": [
+    "Budweiser Light"
+   ]
+  },
+  {
+   "name": "Coors Light",
+   "niche": 18,
+   "aliases": [
+    "Silver Bullet",
+    "Coors"
+   ]
+  },
+  {
+   "name": "Miller Lite",
+   "niche": 21,
+   "aliases": [
+    "Miller Light"
+   ]
+  },
+  {
+   "name": "Stella Artois",
+   "niche": 22,
+   "aliases": [
+    "Stella"
+   ]
+  },
+  {
+   "name": "Carlsberg",
+   "niche": 27,
+   "aliases": [
+    "Carlsberg Pilsner"
+   ]
+  },
+  {
+   "name": "Modelo Especial",
+   "niche": 28,
+   "aliases": [
+    "Modelo"
+   ]
+  },
+  {
+   "name": "Michelob Ultra",
+   "niche": 31,
+   "aliases": [
+    "Mich Ultra"
+   ]
+  },
+  {
+   "name": "Foster's Lager",
+   "niche": 33,
+   "aliases": [
+    "Fosters"
+   ]
+  },
+  {
+   "name": "Blue Moon Belgian White",
+   "niche": 33,
+   "aliases": [
+    "Blue Moon"
+   ]
+  },
+  {
+   "name": "Pabst Blue Ribbon",
+   "niche": 34,
+   "aliases": [
+    "PBR",
+    "Pabst"
+   ]
+  },
+  {
+   "name": "Beck's",
+   "niche": 35,
+   "aliases": []
+  },
+  {
+   "name": "Coors Banquet",
+   "niche": 36,
+   "aliases": [
+    "Coors Original"
+   ]
+  },
+  {
+   "name": "Samuel Adams Boston Lager",
+   "niche": 36,
+   "aliases": [
+    "Sam Adams",
+    "Samuel Adams"
+   ]
+  },
+  {
+   "name": "Dos Equis Lager Especial",
+   "niche": 37,
+   "aliases": [
+    "Dos Equis",
+    "XX"
+   ]
+  },
+  {
+   "name": "Peroni Nastro Azzurro",
+   "niche": 39,
+   "aliases": [
+    "Peroni",
+    "Nastro Azzurro"
+   ]
+  },
+  {
+   "name": "Miller High Life",
+   "niche": 42,
+   "aliases": [
+    "High Life"
+   ]
+  },
+  {
+   "name": "Carling",
+   "niche": 43,
+   "aliases": [
+    "Carling Black Label"
+   ]
+  },
+  {
+   "name": "Asahi Super Dry",
+   "niche": 43,
+   "aliases": [
+    "Asahi"
+   ]
+  },
+  {
+   "name": "Amstel Lager",
+   "niche": 46,
+   "aliases": [
+    "Amstel"
+   ]
+  },
+  {
+   "name": "Busch",
+   "niche": 46,
+   "aliases": [
+    "Busch Beer"
+   ]
+  },
+  {
+   "name": "Natural Light",
+   "niche": 48,
+   "aliases": [
+    "Natty Light",
+    "Natty"
+   ]
+  },
+  {
+   "name": "Yuengling Traditional Lager",
+   "niche": 49,
+   "aliases": [
+    "Yuengling"
+   ]
+  },
+  {
+   "name": "Sapporo Premium",
+   "niche": 49,
+   "aliases": [
+    "Sapporo"
+   ]
+  },
+  {
+   "name": "San Miguel Pale Pilsen",
+   "niche": 49,
+   "aliases": [
+    "San Miguel"
+   ]
+  },
+  {
+   "name": "Kronenbourg 1664",
+   "niche": 50,
+   "aliases": [
+    "1664",
+    "Kronenbourg"
+   ]
+  },
+  {
+   "name": "Hoegaarden",
+   "niche": 50,
+   "aliases": [
+    "Hoegaarden Wit"
+   ]
+  },
+  {
+   "name": "Tiger Beer",
+   "niche": 50,
+   "aliases": [
+    "Tiger"
+   ]
+  },
+  {
+   "name": "Tecate",
+   "niche": 50,
+   "aliases": []
+  },
+  {
+   "name": "Newcastle Brown Ale",
+   "niche": 50,
+   "aliases": [
+    "Newcastle",
+    "Newkie Brown"
+   ]
+  },
+  {
+   "name": "Red Stripe",
+   "niche": 51,
+   "aliases": []
+  },
+  {
+   "name": "Tsingtao",
+   "niche": 52,
+   "aliases": [
+    "Qingdao beer"
+   ]
+  },
+  {
+   "name": "Pilsner Urquell",
+   "niche": 53,
+   "aliases": [
+    "Plzeňský Prazdroj"
+   ]
+  },
+  {
+   "name": "Kingfisher",
+   "niche": 53,
+   "aliases": [
+    "Kingfisher Premium"
+   ]
+  },
+  {
+   "name": "Sierra Nevada Pale Ale",
+   "niche": 53,
+   "aliases": [
+    "Sierra Nevada"
+   ]
+  },
+  {
+   "name": "Rolling Rock",
+   "niche": 55,
+   "aliases": []
+  },
+  {
+   "name": "Molson Canadian",
+   "niche": 55,
+   "aliases": [
+    "Molson"
+   ]
+  },
+  {
+   "name": "Labatt Blue",
+   "niche": 56,
+   "aliases": [
+    "Labatt"
+   ]
+  },
+  {
+   "name": "Fat Tire",
+   "niche": 57,
+   "aliases": [
+    "Fat Tire Amber Ale"
+   ]
+  },
+  {
+   "name": "Grolsch",
+   "niche": 57,
+   "aliases": []
+  },
+  {
+   "name": "Estrella Damm",
+   "niche": 57,
+   "aliases": []
+  },
+  {
+   "name": "BrewDog Punk IPA",
+   "niche": 57,
+   "aliases": [
+    "Punk IPA"
+   ]
+  },
+  {
+   "name": "Singha",
+   "niche": 58,
+   "aliases": [
+    "Singha Beer"
+   ]
+  },
+  {
+   "name": "Tennent's Lager",
+   "niche": 58,
+   "aliases": [
+    "Tennents"
+   ]
+  },
+  {
+   "name": "Victoria Bitter",
+   "niche": 59,
+   "aliases": [
+    "VB"
+   ]
+  },
+  {
+   "name": "Chang",
+   "niche": 60,
+   "aliases": [
+    "Chang Beer"
+   ]
+  },
+  {
+   "name": "Kilkenny",
+   "niche": 60,
+   "aliases": [
+    "Kilkenny Irish Cream Ale"
+   ]
+  },
+  {
+   "name": "Smithwick's",
+   "niche": 61,
+   "aliases": []
+  },
+  {
+   "name": "Cobra",
+   "niche": 61,
+   "aliases": [
+    "Cobra Beer"
+   ]
+  },
+  {
+   "name": "Chimay Blue",
+   "niche": 62,
+   "aliases": [
+    "Chimay",
+    "Chimay Grande Réserve"
+   ]
+  },
+  {
+   "name": "Paulaner Hefe-Weißbier",
+   "niche": 63,
+   "aliases": [
+    "Paulaner"
+   ]
+  },
+  {
+   "name": "Erdinger Weissbier",
+   "niche": 63,
+   "aliases": [
+    "Erdinger"
+   ]
+  },
+  {
+   "name": "Lagunitas IPA",
+   "niche": 63,
+   "aliases": [
+    "Lagunitas"
+   ]
+  },
+  {
+   "name": "Duvel",
+   "niche": 64,
+   "aliases": []
+  },
+  {
+   "name": "London Pride",
+   "niche": 64,
+   "aliases": [
+    "Fuller's London Pride"
+   ]
+  },
+  {
+   "name": "Delirium Tremens",
+   "niche": 66,
+   "aliases": []
+  },
+  {
+   "name": "Budweiser Budvar",
+   "niche": 66,
+   "aliases": [
+    "Budvar",
+    "Czechvar"
+   ]
+  },
+  {
+   "name": "Staropramen",
+   "niche": 67,
+   "aliases": []
+  },
+  {
+   "name": "Brahma",
+   "niche": 67,
+   "aliases": [
+    "Brahma Chopp"
+   ]
+  },
+  {
+   "name": "Lone Star",
+   "niche": 67,
+   "aliases": []
+  },
+  {
+   "name": "Mythos",
+   "niche": 68,
+   "aliases": []
+  },
+  {
+   "name": "Tetley's Bitter",
+   "niche": 68,
+   "aliases": [
+    "Tetleys"
+   ]
+  },
+  {
+   "name": "Żywiec",
+   "niche": 68,
+   "aliases": []
+  },
+  {
+   "name": "Hamm's",
+   "niche": 68,
+   "aliases": [
+    "Hamm's Beer",
+    "Hamms",
+    "Hamm's Lager"
+   ]
+  },
+  {
+   "name": "Tyskie",
+   "niche": 69,
+   "aliases": [
+    "Tyskie Gronie"
+   ]
+  },
+  {
+   "name": "Quilmes",
+   "niche": 69,
+   "aliases": [
+    "Quilmes Cristal"
+   ]
+  },
+  {
+   "name": "Franziskaner Weissbier",
+   "niche": 70,
+   "aliases": [
+    "Franziskaner"
+   ]
+  },
+  {
+   "name": "Presidente",
+   "niche": 70,
+   "aliases": []
+  },
+  {
+   "name": "Two Hearted Ale",
+   "niche": 72,
+   "aliases": [
+    "Bell's Two Hearted"
+   ]
+  },
+  {
+   "name": "Dogfish Head 60 Minute IPA",
+   "niche": 72,
+   "aliases": [
+    "60 Minute IPA"
+   ]
+  },
+  {
+   "name": "Weihenstephaner Hefeweissbier",
+   "niche": 73,
+   "aliases": [
+    "Weihenstephan"
+   ]
+  },
+  {
+   "name": "Olympia",
+   "niche": 73,
+   "aliases": [
+    "Olympia Beer",
+    "Oly"
+   ]
+  },
+  {
+   "name": "Narragansett Lager",
+   "niche": 74,
+   "aliases": [
+    "Narragansett",
+    "Gansett"
+   ]
+  },
+  {
+   "name": "Guinness Foreign Extra Stout",
+   "niche": 75,
+   "aliases": [
+    "FES"
+   ]
+  },
+  {
+   "name": "Pliny the Elder",
+   "niche": 75,
+   "aliases": []
+  },
+  {
+   "name": "Heady Topper",
+   "niche": 79,
+   "aliases": [
+    "The Alchemist Heady Topper"
+   ]
+  },
+  {
+   "name": "Founders Breakfast Stout",
+   "niche": 79,
+   "aliases": [
+    "Breakfast Stout"
+   ]
+  },
+  {
+   "name": "La Fin du Monde",
+   "niche": 79,
+   "aliases": [
+    "Unibroue La Fin du Monde"
+   ]
+  },
+  {
+   "name": "Orval",
+   "niche": 79,
+   "aliases": []
+  },
+  {
+   "name": "Westmalle Tripel",
+   "niche": 80,
+   "aliases": []
+  },
+  {
+   "name": "Augustiner Helles",
+   "niche": 80,
+   "aliases": [
+    "Augustiner Lagerbier Hell"
+   ]
+  },
+  {
+   "name": "Coopers Sparkling Ale",
+   "niche": 81,
+   "aliases": []
+  },
+  {
+   "name": "Rochefort 10",
+   "niche": 82,
+   "aliases": [
+    "Trappistes Rochefort 10"
+   ]
+  },
+  {
+   "name": "Westvleteren 12",
+   "niche": 82,
+   "aliases": [
+    "Westy 12"
+   ]
+  },
+  {
+   "name": "Timothy Taylor's Landlord",
+   "niche": 82,
+   "aliases": [
+    "Landlord"
+   ]
+  },
+  {
+   "name": "Jever Pilsener",
+   "niche": 82,
+   "aliases": [
+    "Jever"
+   ]
+  },
+  {
+   "name": "Saison Dupont",
+   "niche": 83,
+   "aliases": []
+  },
+  {
+   "name": "Aecht Schlenkerla Rauchbier",
+   "niche": 86,
+   "aliases": [
+    "Schlenkerla"
+   ]
+  },
+  {
+   "name": "Cantillon Gueuze",
+   "niche": 86,
+   "aliases": [
+    "Cantillon Gueuze 100% Lambic"
+   ]
+  },
+  {
+   "name": "Rodenbach Grand Cru",
+   "niche": 86,
+   "aliases": []
+  },
+  {
+   "name": "Schneider Aventinus",
+   "niche": 87,
+   "aliases": [
+    "Aventinus"
+   ]
+  },
+  {
+   "name": "Harvey's Sussex Best Bitter",
+   "niche": 89,
+   "aliases": [
+    "Harveys Best"
+   ]
+  },
+  {
+   "name": "Samichlaus",
+   "niche": 91,
+   "aliases": [
+    "Samichlaus Classic"
+   ]
+  },
+  {
+   "name": "Thomas Hardy's Ale",
+   "niche": 92,
+   "aliases": []
+  },
+  {
+   "name": "Taras Boulba",
+   "niche": 93,
+   "aliases": [
+    "Brasserie de la Senne Taras Boulba"
+   ]
+  },
+  {
+   "name": "Traquair House Ale",
+   "niche": 93,
+   "aliases": []
+  },
+  {
+   "name": "Sinebrychoff Porter",
+   "niche": 93,
+   "aliases": [
+    "Koff Porter"
+   ]
+  },
+  {
+   "name": "Orval Petite",
+   "niche": 98,
+   "aliases": [
+    "Petite Orval"
+   ]
+  }
+ ]
+}

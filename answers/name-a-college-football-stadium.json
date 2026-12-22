@@ -1,0 +1,719 @@
+{
+ "prompt": "Name a college football stadium",
+ "model": "deepseek-v4.1-flash-free",
+ "complete_set": false,
+ "answers": [
+  {
+   "name": "Michigan Stadium",
+   "niche": 1,
+   "aliases": [
+    "The Big House"
+   ]
+  },
+  {
+   "name": "Beaver Stadium",
+   "niche": 2,
+   "aliases": []
+  },
+  {
+   "name": "Ohio Stadium",
+   "niche": 3,
+   "aliases": [
+    "The Horseshoe"
+   ]
+  },
+  {
+   "name": "Tiger Stadium",
+   "niche": 4,
+   "aliases": [
+    "LSU Tiger Stadium",
+    "Death Valley"
+   ]
+  },
+  {
+   "name": "Notre Dame Stadium",
+   "niche": 5,
+   "aliases": []
+  },
+  {
+   "name": "Bryant-Denny Stadium",
+   "niche": 6,
+   "aliases": [
+    "Bryant-Denny"
+   ]
+  },
+  {
+   "name": "Sanford Stadium",
+   "niche": 7,
+   "aliases": [
+    "Between the Hedges"
+   ]
+  },
+  {
+   "name": "Ben Hill Griffin Stadium",
+   "niche": 8,
+   "aliases": [
+    "The Swamp"
+   ]
+  },
+  {
+   "name": "Neyland Stadium",
+   "niche": 9,
+   "aliases": [
+    "Neyland"
+   ]
+  },
+  {
+   "name": "Jordan-Hare Stadium",
+   "niche": 10,
+   "aliases": [
+    "Jordan-Hare"
+   ]
+  },
+  {
+   "name": "Doak Campbell Stadium",
+   "niche": 11,
+   "aliases": [
+    "Doak Campbell"
+   ]
+  },
+  {
+   "name": "Autzen Stadium",
+   "niche": 12,
+   "aliases": [
+    "Autzen"
+   ]
+  },
+  {
+   "name": "Husky Stadium",
+   "niche": 13,
+   "aliases": [
+    "Washington Husky Stadium"
+   ]
+  },
+  {
+   "name": "Camp Randall Stadium",
+   "niche": 14,
+   "aliases": [
+    "Camp Randall"
+   ]
+  },
+  {
+   "name": "Kinnick Stadium",
+   "niche": 15,
+   "aliases": [
+    "Kinnick"
+   ]
+  },
+  {
+   "name": "Darrell K Royal-Texas Memorial Stadium",
+   "niche": 16,
+   "aliases": [
+    "DKR-Texas Memorial Stadium",
+    "DKR",
+    "Texas Memorial Stadium"
+   ]
+  },
+  {
+   "name": "Kyle Field",
+   "niche": 17,
+   "aliases": []
+  },
+  {
+   "name": "Gaylord Family Oklahoma Memorial Stadium",
+   "niche": 18,
+   "aliases": [
+    "Oklahoma Memorial Stadium",
+    "Owen Field",
+    "The Palace on the Prairie"
+   ]
+  },
+  {
+   "name": "Williams-Brice Stadium",
+   "niche": 19,
+   "aliases": [
+    "Williams-Brice"
+   ]
+  },
+  {
+   "name": "Memorial Stadium (Nebraska)",
+   "niche": 20,
+   "aliases": [
+    "Nebraska Memorial Stadium",
+    "Tom Osborne Field"
+   ]
+  },
+  {
+   "name": "Clemson Memorial Stadium",
+   "niche": 21,
+   "aliases": [
+    "Memorial Stadium (Clemson)"
+   ]
+  },
+  {
+   "name": "Donald W. Reynolds Razorback Stadium",
+   "niche": 22,
+   "aliases": [
+    "Razorback Stadium",
+    "DWR Razorback Stadium"
+   ]
+  },
+  {
+   "name": "Faurot Field",
+   "niche": 23,
+   "aliases": [
+    "Faurot Field at Memorial Stadium",
+    "The Zou",
+    "Memorial Stadium (Missouri)"
+   ]
+  },
+  {
+   "name": "Vaught-Hemingway Stadium",
+   "niche": 24,
+   "aliases": [
+    "Vaught-Hemingway"
+   ]
+  },
+  {
+   "name": "Davis Wade Stadium",
+   "niche": 25,
+   "aliases": [
+    "Davis Wade Stadium at Scott Field",
+    "Scott Field",
+    "Davis Wade"
+   ]
+  },
+  {
+   "name": "Lane Stadium",
+   "niche": 26,
+   "aliases": [
+    "Worsham Field"
+   ]
+  },
+  {
+   "name": "Carter-Finley Stadium",
+   "niche": 27,
+   "aliases": [
+    "Carter-Finley"
+   ]
+  },
+  {
+   "name": "Kenan Memorial Stadium",
+   "niche": 28,
+   "aliases": [
+    "Kenan Stadium",
+    "Kenan"
+   ]
+  },
+  {
+   "name": "Wallace Wade Stadium",
+   "niche": 29,
+   "aliases": [
+    "Wallace Wade"
+   ]
+  },
+  {
+   "name": "Bobby Dodd Stadium",
+   "niche": 30,
+   "aliases": [
+    "Bobby Dodd",
+    "Grant Field"
+   ]
+  },
+  {
+   "name": "Milan Puskar Stadium",
+   "niche": 31,
+   "aliases": [
+    "Mountaineer Field",
+    "West Virginia Mountaineer Field"
+   ]
+  },
+  {
+   "name": "Nippert Stadium",
+   "niche": 32,
+   "aliases": [
+    "Nippert"
+   ]
+  },
+  {
+   "name": "Ross-Ade Stadium",
+   "niche": 33,
+   "aliases": [
+    "Ross-Ade"
+   ]
+  },
+  {
+   "name": "Spartan Stadium",
+   "niche": 34,
+   "aliases": [
+    "Michigan State Spartan Stadium"
+   ]
+  },
+  {
+   "name": "Huntington Bank Stadium",
+   "niche": 35,
+   "aliases": [
+    "TCF Bank Stadium"
+   ]
+  },
+  {
+   "name": "SHI Stadium",
+   "niche": 36,
+   "aliases": [
+    "Rutgers Stadium"
+   ]
+  },
+  {
+   "name": "SECU Stadium",
+   "niche": 37,
+   "aliases": [
+    "Byrd Stadium",
+    "Maryland Stadium"
+   ]
+  },
+  {
+   "name": "Alumni Stadium",
+   "niche": 38,
+   "aliases": [
+    "Boston College Alumni Stadium",
+    "BC Alumni Stadium"
+   ]
+  },
+  {
+   "name": "JMA Wireless Dome",
+   "niche": 39,
+   "aliases": [
+    "Carrier Dome",
+    "JMA Dome"
+   ]
+  },
+  {
+   "name": "Scott Stadium",
+   "niche": 40,
+   "aliases": [
+    "Virginia Scott Stadium"
+   ]
+  },
+  {
+   "name": "Jack Trice Stadium",
+   "niche": 41,
+   "aliases": [
+    "Jack Trice"
+   ]
+  },
+  {
+   "name": "Bill Snyder Family Football Stadium",
+   "niche": 42,
+   "aliases": [
+    "Bill Snyder Family Stadium",
+    "Bill Snyder Stadium",
+    "Snyder Family Stadium"
+   ]
+  },
+  {
+   "name": "Boone Pickens Stadium",
+   "niche": 43,
+   "aliases": [
+    "Boone Pickens",
+    "Lewis Field"
+   ]
+  },
+  {
+   "name": "Jones AT&T Stadium",
+   "niche": 44,
+   "aliases": [
+    "Jones Stadium"
+   ]
+  },
+  {
+   "name": "Amon G. Carter Stadium",
+   "niche": 45,
+   "aliases": [
+    "Amon G. Carter",
+    "Amon Carter Stadium"
+   ]
+  },
+  {
+   "name": "McLane Stadium",
+   "niche": 46,
+   "aliases": [
+    "Baylor McLane Stadium"
+   ]
+  },
+  {
+   "name": "Gerald J. Ford Stadium",
+   "niche": 47,
+   "aliases": [
+    "Gerald Ford Stadium",
+    "Ford Stadium"
+   ]
+  },
+  {
+   "name": "TDECU Stadium",
+   "niche": 48,
+   "aliases": [
+    "John O'Quinn Field at TDECU Stadium"
+   ]
+  },
+  {
+   "name": "FBC Mortgage Stadium",
+   "niche": 49,
+   "aliases": [
+    "Bounce House"
+   ]
+  },
+  {
+   "name": "L&N Federal Credit Union Stadium",
+   "niche": 50,
+   "aliases": [
+    "Cardinal Stadium",
+    "Papa John's Cardinal Stadium",
+    "Papa John's Stadium"
+   ]
+  },
+  {
+   "name": "Martin Stadium",
+   "niche": 51,
+   "aliases": [
+    "Gesa Field",
+    "Gesa Field at Martin Stadium",
+    "Washington State Martin Stadium"
+   ]
+  },
+  {
+   "name": "Reser Stadium",
+   "niche": 52,
+   "aliases": [
+    "Reser"
+   ]
+  },
+  {
+   "name": "California Memorial Stadium",
+   "niche": 53,
+   "aliases": [
+    "Cal Memorial Stadium"
+   ]
+  },
+  {
+   "name": "Folsom Field",
+   "niche": 54,
+   "aliases": [
+    "Colorado Folsom Field"
+   ]
+  },
+  {
+   "name": "Rice-Eccles Stadium",
+   "niche": 55,
+   "aliases": [
+    "Rice-Eccles"
+   ]
+  },
+  {
+   "name": "LaVell Edwards Stadium",
+   "niche": 56,
+   "aliases": [
+    "LaVell Edwards"
+   ]
+  },
+  {
+   "name": "Mountain America Stadium",
+   "niche": 57,
+   "aliases": [
+    "Sun Devil Stadium",
+    "ASU Sun Devil Stadium"
+   ]
+  },
+  {
+   "name": "Arizona Stadium",
+   "niche": 58,
+   "aliases": []
+  },
+  {
+   "name": "Los Angeles Memorial Coliseum",
+   "niche": 59,
+   "aliases": [
+    "LA Memorial Coliseum",
+    "Los Angeles Coliseum",
+    "The Coliseum"
+   ]
+  },
+  {
+   "name": "Rose Bowl",
+   "niche": 60,
+   "aliases": [
+    "Rose Bowl Stadium"
+   ]
+  },
+  {
+   "name": "Stanford Stadium",
+   "niche": 61,
+   "aliases": []
+  },
+  {
+   "name": "Albertsons Stadium",
+   "niche": 62,
+   "aliases": [
+    "Bronco Stadium",
+    "The Blue"
+   ]
+  },
+  {
+   "name": "Falcon Stadium",
+   "niche": 63,
+   "aliases": [
+    "Air Force Falcon Stadium"
+   ]
+  },
+  {
+   "name": "Maverik Stadium",
+   "niche": 64,
+   "aliases": [
+    "Merlin Olsen Field at Maverik Stadium",
+    "Romney Stadium"
+   ]
+  },
+  {
+   "name": "Canvas Stadium",
+   "niche": 65,
+   "aliases": [
+    "Colorado State Stadium",
+    "Sonny Lubick Field at Canvas Stadium"
+   ]
+  },
+  {
+   "name": "War Memorial Stadium",
+   "niche": 66,
+   "aliases": [
+    "Wyoming War Memorial Stadium"
+   ]
+  },
+  {
+   "name": "Mackay Stadium",
+   "niche": 67,
+   "aliases": [
+    "Mackay"
+   ]
+  },
+  {
+   "name": "CEFCU Stadium",
+   "niche": 68,
+   "aliases": []
+  },
+  {
+   "name": "Valley Children's Stadium",
+   "niche": 69,
+   "aliases": [
+    "Bulldog Stadium",
+    "Fresno State Bulldog Stadium"
+   ]
+  },
+  {
+   "name": "Snapdragon Stadium",
+   "niche": 70,
+   "aliases": [
+    "Snapdragon"
+   ]
+  },
+  {
+   "name": "Navy-Marine Corps Memorial Stadium",
+   "niche": 71,
+   "aliases": [
+    "Navy Memorial Stadium",
+    "Navy-Marine Corps Stadium"
+   ]
+  },
+  {
+   "name": "Michie Stadium",
+   "niche": 72,
+   "aliases": [
+    "Michie"
+   ]
+  },
+  {
+   "name": "Harvard Stadium",
+   "niche": 73,
+   "aliases": []
+  },
+  {
+   "name": "Yale Bowl",
+   "niche": 74,
+   "aliases": []
+  },
+  {
+   "name": "Franklin Field",
+   "niche": 75,
+   "aliases": []
+  },
+  {
+   "name": "Rice Stadium",
+   "niche": 76,
+   "aliases": []
+  },
+  {
+   "name": "Skelly Field at H.A. Chapman Stadium",
+   "niche": 77,
+   "aliases": [
+    "Chapman Stadium",
+    "Skelly Field",
+    "H.A. Chapman Stadium"
+   ]
+  },
+  {
+   "name": "Yulman Stadium",
+   "niche": 78,
+   "aliases": [
+    "Yulman"
+   ]
+  },
+  {
+   "name": "Simmons Bank Liberty Stadium",
+   "niche": 79,
+   "aliases": [
+    "Liberty Bowl Memorial Stadium",
+    "Liberty Bowl"
+   ]
+  },
+  {
+   "name": "Protective Stadium",
+   "niche": 80,
+   "aliases": []
+  },
+  {
+   "name": "Alamodome",
+   "niche": 81,
+   "aliases": []
+  },
+  {
+   "name": "Sun Bowl",
+   "niche": 82,
+   "aliases": [
+    "Sun Bowl Stadium"
+   ]
+  },
+  {
+   "name": "Kidd Brewer Stadium",
+   "niche": 83,
+   "aliases": [
+    "Kidd Brewer"
+   ]
+  },
+  {
+   "name": "Paulson Stadium",
+   "niche": 84,
+   "aliases": [
+    "Allen E. Paulson Stadium"
+   ]
+  },
+  {
+   "name": "Brooks Stadium",
+   "niche": 85,
+   "aliases": []
+  },
+  {
+   "name": "Bridgeforth Stadium",
+   "niche": 86,
+   "aliases": [
+    "Bridgeforth Stadium and Zane Showker Field",
+    "Zane Showker Field"
+   ]
+  },
+  {
+   "name": "Washington-Grizzly Stadium",
+   "niche": 87,
+   "aliases": [
+    "Washington-Grizzly"
+   ]
+  },
+  {
+   "name": "Fargodome",
+   "niche": 88,
+   "aliases": []
+  },
+  {
+   "name": "Dana J. Dykhouse Stadium",
+   "niche": 89,
+   "aliases": [
+    "Dykhouse Stadium",
+    "Dana Dykhouse Stadium"
+   ]
+  },
+  {
+   "name": "Roos Field",
+   "niche": 90,
+   "aliases": [
+    "The Inferno",
+    "Eastern Washington Roos Field"
+   ]
+  },
+  {
+   "name": "Kibbie Dome",
+   "niche": 91,
+   "aliases": []
+  },
+  {
+   "name": "Walkup Skydome",
+   "niche": 92,
+   "aliases": [
+    "J. Lawrence Walkup Skydome",
+    "Skydome"
+   ]
+  },
+  {
+   "name": "Clarence T.C. Ching Athletics Complex",
+   "niche": 93,
+   "aliases": [
+    "Clarence T.C. Ching Field",
+    "T.C. Ching Field",
+    "Ching Field"
+   ]
+  },
+  {
+   "name": "Pratt & Whitney Stadium at Rentschler Field",
+   "niche": 94,
+   "aliases": [
+    "Rentschler Field",
+    "Pratt & Whitney Stadium"
+   ]
+  },
+  {
+   "name": "Fitton Field",
+   "niche": 95,
+   "aliases": []
+  },
+  {
+   "name": "Robins Stadium",
+   "niche": 96,
+   "aliases": [
+    "E. Claiborne Robins Stadium"
+   ]
+  },
+  {
+   "name": "Zable Stadium",
+   "niche": 97,
+   "aliases": [
+    "Walter J. Zable Stadium at Cary Field",
+    "Cary Field"
+   ]
+  },
+  {
+   "name": "Lubbers Stadium",
+   "niche": 98,
+   "aliases": [
+    "Donald R. Lubbers Stadium"
+   ]
+  },
+  {
+   "name": "Carnie Smith Stadium",
+   "niche": 99,
+   "aliases": [
+    "Carnie Smith Stadium at Brandenburg Field",
+    "Brandenburg Field"
+   ]
+  },
+  {
+   "name": "Perkins Stadium",
+   "niche": 100,
+   "aliases": []
+  }
+ ]
+}

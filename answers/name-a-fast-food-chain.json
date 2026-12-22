@@ -1,0 +1,587 @@
+{
+ "prompt": "Name a fast food chain",
+ "model": "sonnet",
+ "complete_set": false,
+ "answers": [
+  {
+   "name": "McDonald's",
+   "niche": 1,
+   "aliases": [
+    "Maccas",
+    "Mickey D's",
+    "McD's"
+   ]
+  },
+  {
+   "name": "Burger King",
+   "niche": 10,
+   "aliases": [
+    "BK",
+    "Hungry Jack's"
+   ]
+  },
+  {
+   "name": "KFC",
+   "niche": 12,
+   "aliases": [
+    "Kentucky Fried Chicken"
+   ]
+  },
+  {
+   "name": "Subway",
+   "niche": 14,
+   "aliases": []
+  },
+  {
+   "name": "Wendy's",
+   "niche": 15,
+   "aliases": []
+  },
+  {
+   "name": "Taco Bell",
+   "niche": 16,
+   "aliases": []
+  },
+  {
+   "name": "Chick-fil-A",
+   "niche": 20,
+   "aliases": []
+  },
+  {
+   "name": "Pizza Hut",
+   "niche": 24,
+   "aliases": []
+  },
+  {
+   "name": "Five Guys",
+   "niche": 27,
+   "aliases": [
+    "Five Guys Burgers and Fries"
+   ]
+  },
+  {
+   "name": "In-N-Out Burger",
+   "niche": 27,
+   "aliases": [
+    "In-N-Out",
+    "In and Out"
+   ]
+  },
+  {
+   "name": "Domino's",
+   "niche": 28,
+   "aliases": [
+    "Domino's Pizza"
+   ]
+  },
+  {
+   "name": "Popeyes",
+   "niche": 28,
+   "aliases": [
+    "Popeyes Louisiana Kitchen"
+   ]
+  },
+  {
+   "name": "Chipotle",
+   "niche": 29,
+   "aliases": [
+    "Chipotle Mexican Grill"
+   ]
+  },
+  {
+   "name": "Sonic Drive-In",
+   "niche": 33,
+   "aliases": [
+    "Sonic"
+   ]
+  },
+  {
+   "name": "Arby's",
+   "niche": 33,
+   "aliases": []
+  },
+  {
+   "name": "Dairy Queen",
+   "niche": 34,
+   "aliases": [
+    "DQ"
+   ]
+  },
+  {
+   "name": "Dunkin'",
+   "niche": 38,
+   "aliases": [
+    "Dunkin Donuts"
+   ]
+  },
+  {
+   "name": "Jack in the Box",
+   "niche": 38,
+   "aliases": []
+  },
+  {
+   "name": "Little Caesars",
+   "niche": 39,
+   "aliases": [
+    "Little Caesar's Pizza"
+   ]
+  },
+  {
+   "name": "Papa John's",
+   "niche": 39,
+   "aliases": []
+  },
+  {
+   "name": "Panda Express",
+   "niche": 39,
+   "aliases": []
+  },
+  {
+   "name": "Carl's Jr.",
+   "niche": 40,
+   "aliases": []
+  },
+  {
+   "name": "Whataburger",
+   "niche": 40,
+   "aliases": []
+  },
+  {
+   "name": "Shake Shack",
+   "niche": 40,
+   "aliases": []
+  },
+  {
+   "name": "Starbucks",
+   "niche": 42,
+   "aliases": []
+  },
+  {
+   "name": "White Castle",
+   "niche": 43,
+   "aliases": []
+  },
+  {
+   "name": "Hardee's",
+   "niche": 44,
+   "aliases": []
+  },
+  {
+   "name": "Raising Cane's",
+   "niche": 45,
+   "aliases": [
+    "Cane's",
+    "Raising Canes Chicken Fingers"
+   ]
+  },
+  {
+   "name": "Tim Hortons",
+   "niche": 47,
+   "aliases": [
+    "Timmies"
+   ]
+  },
+  {
+   "name": "Nando's",
+   "niche": 48,
+   "aliases": []
+  },
+  {
+   "name": "Culver's",
+   "niche": 49,
+   "aliases": []
+  },
+  {
+   "name": "Jollibee",
+   "niche": 50,
+   "aliases": []
+  },
+  {
+   "name": "Jimmy John's",
+   "niche": 52,
+   "aliases": []
+  },
+  {
+   "name": "Jersey Mike's",
+   "niche": 52,
+   "aliases": [
+    "Jersey Mike's Subs"
+   ]
+  },
+  {
+   "name": "Wingstop",
+   "niche": 52,
+   "aliases": []
+  },
+  {
+   "name": "Greggs",
+   "niche": 52,
+   "aliases": []
+  },
+  {
+   "name": "Del Taco",
+   "niche": 53,
+   "aliases": []
+  },
+  {
+   "name": "A&W",
+   "niche": 54,
+   "aliases": [
+    "A&W Restaurants"
+   ]
+  },
+  {
+   "name": "Steak 'n Shake",
+   "niche": 55,
+   "aliases": [
+    "Steak and Shake"
+   ]
+  },
+  {
+   "name": "Quiznos",
+   "niche": 55,
+   "aliases": []
+  },
+  {
+   "name": "Bojangles",
+   "niche": 56,
+   "aliases": []
+  },
+  {
+   "name": "Qdoba",
+   "niche": 56,
+   "aliases": [
+    "Qdoba Mexican Eats"
+   ]
+  },
+  {
+   "name": "Long John Silver's",
+   "niche": 56,
+   "aliases": [
+    "LJS"
+   ]
+  },
+  {
+   "name": "Zaxby's",
+   "niche": 57,
+   "aliases": []
+  },
+  {
+   "name": "Church's Texas Chicken",
+   "niche": 57,
+   "aliases": [
+    "Church's Chicken",
+    "Texas Chicken"
+   ]
+  },
+  {
+   "name": "Smashburger",
+   "niche": 58,
+   "aliases": []
+  },
+  {
+   "name": "Firehouse Subs",
+   "niche": 59,
+   "aliases": []
+  },
+  {
+   "name": "Checkers",
+   "niche": 60,
+   "aliases": [
+    "Checkers Drive-In"
+   ]
+  },
+  {
+   "name": "Auntie Anne's",
+   "niche": 60,
+   "aliases": []
+  },
+  {
+   "name": "Pret A Manger",
+   "niche": 60,
+   "aliases": [
+    "Pret"
+   ]
+  },
+  {
+   "name": "El Pollo Loco",
+   "niche": 61,
+   "aliases": []
+  },
+  {
+   "name": "Moe's Southwest Grill",
+   "niche": 63,
+   "aliases": [
+    "Moe's"
+   ]
+  },
+  {
+   "name": "Rally's",
+   "niche": 65,
+   "aliases": []
+  },
+  {
+   "name": "Krystal",
+   "niche": 66,
+   "aliases": []
+  },
+  {
+   "name": "Potbelly",
+   "niche": 66,
+   "aliases": [
+    "Potbelly Sandwich Works"
+   ]
+  },
+  {
+   "name": "Cook Out",
+   "niche": 66,
+   "aliases": []
+  },
+  {
+   "name": "Freddy's Frozen Custard & Steakburgers",
+   "niche": 67,
+   "aliases": [
+    "Freddy's"
+   ]
+  },
+  {
+   "name": "Wimpy",
+   "niche": 67,
+   "aliases": []
+  },
+  {
+   "name": "Captain D's",
+   "niche": 68,
+   "aliases": []
+  },
+  {
+   "name": "Habit Burger & Grill",
+   "niche": 68,
+   "aliases": [
+    "The Habit",
+    "Habit Burger Grill"
+   ]
+  },
+  {
+   "name": "Guzman y Gomez",
+   "niche": 68,
+   "aliases": [
+    "GYG"
+   ]
+  },
+  {
+   "name": "MOS Burger",
+   "niche": 68,
+   "aliases": [
+    "Mos"
+   ]
+  },
+  {
+   "name": "Yoshinoya",
+   "niche": 69,
+   "aliases": []
+  },
+  {
+   "name": "Harvey's",
+   "niche": 70,
+   "aliases": []
+  },
+  {
+   "name": "Red Rooster",
+   "niche": 70,
+   "aliases": []
+  },
+  {
+   "name": "Quick",
+   "niche": 72,
+   "aliases": [
+    "Quick Burger"
+   ]
+  },
+  {
+   "name": "Vkusno i tochka",
+   "niche": 72,
+   "aliases": [
+    "Vkusno & tochka",
+    "Tasty and that's it"
+   ]
+  },
+  {
+   "name": "Pollo Campero",
+   "niche": 72,
+   "aliases": []
+  },
+  {
+   "name": "Lotteria",
+   "niche": 73,
+   "aliases": []
+  },
+  {
+   "name": "Supermac's",
+   "niche": 74,
+   "aliases": []
+  },
+  {
+   "name": "New York Fries",
+   "niche": 74,
+   "aliases": []
+  },
+  {
+   "name": "Chowking",
+   "niche": 77,
+   "aliases": []
+  },
+  {
+   "name": "Al Baik",
+   "niche": 77,
+   "aliases": []
+  },
+  {
+   "name": "Max Burgers",
+   "niche": 78,
+   "aliases": [
+    "Max Hamburgare"
+   ]
+  },
+  {
+   "name": "Steers",
+   "niche": 78,
+   "aliases": []
+  },
+  {
+   "name": "Morley's",
+   "niche": 79,
+   "aliases": []
+  },
+  {
+   "name": "Sukiya",
+   "niche": 79,
+   "aliases": []
+  },
+  {
+   "name": "Mang Inasal",
+   "niche": 79,
+   "aliases": []
+  },
+  {
+   "name": "Bob's",
+   "niche": 79,
+   "aliases": []
+  },
+  {
+   "name": "Nordsee",
+   "niche": 80,
+   "aliases": []
+  },
+  {
+   "name": "Chicken Licken",
+   "niche": 80,
+   "aliases": []
+  },
+  {
+   "name": "Dick's Drive-In",
+   "niche": 80,
+   "aliases": [
+    "Dick's"
+   ]
+  },
+  {
+   "name": "BurgerFuel",
+   "niche": 81,
+   "aliases": []
+  },
+  {
+   "name": "Burgerville",
+   "niche": 81,
+   "aliases": []
+  },
+  {
+   "name": "Matsuya",
+   "niche": 82,
+   "aliases": []
+  },
+  {
+   "name": "FEBO",
+   "niche": 82,
+   "aliases": []
+  },
+  {
+   "name": "Goody's",
+   "niche": 82,
+   "aliases": [
+    "Goody's Burger House"
+   ]
+  },
+  {
+   "name": "Habib's",
+   "niche": 82,
+   "aliases": []
+  },
+  {
+   "name": "Greenwich Pizza",
+   "niche": 85,
+   "aliases": [
+    "Greenwich"
+   ]
+  },
+  {
+   "name": "Chicken Treat",
+   "niche": 86,
+   "aliases": []
+  },
+  {
+   "name": "Teremok",
+   "niche": 86,
+   "aliases": []
+  },
+  {
+   "name": "Bembos",
+   "niche": 86,
+   "aliases": []
+  },
+  {
+   "name": "Georgie Pie",
+   "niche": 87,
+   "aliases": []
+  },
+  {
+   "name": "Freshness Burger",
+   "niche": 87,
+   "aliases": []
+  },
+  {
+   "name": "Giraffas",
+   "niche": 88,
+   "aliases": []
+  },
+  {
+   "name": "Kudu",
+   "niche": 89,
+   "aliases": []
+  },
+  {
+   "name": "Wallace",
+   "niche": 90,
+   "aliases": [
+    "Hualaishi"
+   ]
+  },
+  {
+   "name": "Mr. Bigg's",
+   "niche": 90,
+   "aliases": []
+  },
+  {
+   "name": "Texas Chicken Malaysia's rival Ayamas",
+   "niche": 91,
+   "aliases": [
+    "Ayamas"
+   ]
+  },
+  {
+   "name": "Kochlöffel",
+   "niche": 92,
+   "aliases": []
+  }
+ ]
+}

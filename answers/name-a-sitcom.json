@@ -1,0 +1,544 @@
+{
+ "prompt": "Name a sitcom",
+ "model": "sonnet",
+ "complete_set": false,
+ "answers": [
+  {
+   "name": "Friends",
+   "niche": 1,
+   "aliases": []
+  },
+  {
+   "name": "The Office",
+   "niche": 5,
+   "aliases": [
+    "The Office US",
+    "The Office UK"
+   ]
+  },
+  {
+   "name": "Seinfeld",
+   "niche": 6,
+   "aliases": []
+  },
+  {
+   "name": "The Big Bang Theory",
+   "niche": 12,
+   "aliases": [
+    "TBBT"
+   ]
+  },
+  {
+   "name": "How I Met Your Mother",
+   "niche": 15,
+   "aliases": [
+    "HIMYM"
+   ]
+  },
+  {
+   "name": "Modern Family",
+   "niche": 19,
+   "aliases": []
+  },
+  {
+   "name": "Parks and Recreation",
+   "niche": 20,
+   "aliases": [
+    "Parks and Rec"
+   ]
+  },
+  {
+   "name": "Brooklyn Nine-Nine",
+   "niche": 22,
+   "aliases": [
+    "Brooklyn 99",
+    "B99"
+   ]
+  },
+  {
+   "name": "The Simpsons",
+   "niche": 24,
+   "aliases": []
+  },
+  {
+   "name": "The Fresh Prince of Bel-Air",
+   "niche": 25,
+   "aliases": [
+    "Fresh Prince"
+   ]
+  },
+  {
+   "name": "Frasier",
+   "niche": 26,
+   "aliases": []
+  },
+  {
+   "name": "Cheers",
+   "niche": 27,
+   "aliases": []
+  },
+  {
+   "name": "Two and a Half Men",
+   "niche": 28,
+   "aliases": [
+    "2.5 Men"
+   ]
+  },
+  {
+   "name": "Full House",
+   "niche": 31,
+   "aliases": []
+  },
+  {
+   "name": "Community",
+   "niche": 32,
+   "aliases": []
+  },
+  {
+   "name": "It's Always Sunny in Philadelphia",
+   "niche": 33,
+   "aliases": [
+    "Always Sunny",
+    "IASIP"
+   ]
+  },
+  {
+   "name": "Schitt's Creek",
+   "niche": 33,
+   "aliases": []
+  },
+  {
+   "name": "Everybody Loves Raymond",
+   "niche": 34,
+   "aliases": []
+  },
+  {
+   "name": "I Love Lucy",
+   "niche": 34,
+   "aliases": []
+  },
+  {
+   "name": "Scrubs",
+   "niche": 35,
+   "aliases": []
+  },
+  {
+   "name": "That '70s Show",
+   "niche": 37,
+   "aliases": []
+  },
+  {
+   "name": "New Girl",
+   "niche": 38,
+   "aliases": []
+  },
+  {
+   "name": "M*A*S*H",
+   "niche": 38,
+   "aliases": []
+  },
+  {
+   "name": "The Golden Girls",
+   "niche": 38,
+   "aliases": []
+  },
+  {
+   "name": "Arrested Development",
+   "niche": 39,
+   "aliases": []
+  },
+  {
+   "name": "Only Fools and Horses",
+   "niche": 39,
+   "aliases": []
+  },
+  {
+   "name": "Malcolm in the Middle",
+   "niche": 39,
+   "aliases": []
+  },
+  {
+   "name": "Fawlty Towers",
+   "niche": 40,
+   "aliases": []
+  },
+  {
+   "name": "Young Sheldon",
+   "niche": 40,
+   "aliases": []
+  },
+  {
+   "name": "Will & Grace",
+   "niche": 41,
+   "aliases": []
+  },
+  {
+   "name": "The Good Place",
+   "niche": 42,
+   "aliases": []
+  },
+  {
+   "name": "Abbott Elementary",
+   "niche": 43,
+   "aliases": []
+  },
+  {
+   "name": "Ted Lasso",
+   "niche": 45,
+   "aliases": []
+  },
+  {
+   "name": "The Brady Bunch",
+   "niche": 45,
+   "aliases": []
+  },
+  {
+   "name": "The IT Crowd",
+   "niche": 46,
+   "aliases": []
+  },
+  {
+   "name": "Roseanne",
+   "niche": 47,
+   "aliases": []
+  },
+  {
+   "name": "The Cosby Show",
+   "niche": 47,
+   "aliases": []
+  },
+  {
+   "name": "The Inbetweeners",
+   "niche": 47,
+   "aliases": []
+  },
+  {
+   "name": "Happy Days",
+   "niche": 47,
+   "aliases": []
+  },
+  {
+   "name": "Family Matters",
+   "niche": 48,
+   "aliases": []
+  },
+  {
+   "name": "Blackadder",
+   "niche": 49,
+   "aliases": []
+  },
+  {
+   "name": "Curb Your Enthusiasm",
+   "niche": 49,
+   "aliases": [
+    "Curb"
+   ]
+  },
+  {
+   "name": "Sabrina the Teenage Witch",
+   "niche": 51,
+   "aliases": [
+    "Sabrina"
+   ]
+  },
+  {
+   "name": "Peep Show",
+   "niche": 52,
+   "aliases": []
+  },
+  {
+   "name": "Gavin & Stacey",
+   "niche": 52,
+   "aliases": []
+  },
+  {
+   "name": "Boy Meets World",
+   "niche": 52,
+   "aliases": []
+  },
+  {
+   "name": "Fleabag",
+   "niche": 52,
+   "aliases": []
+  },
+  {
+   "name": "Bewitched",
+   "niche": 53,
+   "aliases": []
+  },
+  {
+   "name": "The Vicar of Dibley",
+   "niche": 54,
+   "aliases": []
+  },
+  {
+   "name": "Veep",
+   "niche": 54,
+   "aliases": []
+  },
+  {
+   "name": "Derry Girls",
+   "niche": 55,
+   "aliases": []
+  },
+  {
+   "name": "Dad's Army",
+   "niche": 56,
+   "aliases": []
+  },
+  {
+   "name": "The Middle",
+   "niche": 57,
+   "aliases": []
+  },
+  {
+   "name": "Absolutely Fabulous",
+   "niche": 57,
+   "aliases": [
+    "Ab Fab"
+   ]
+  },
+  {
+   "name": "Mom",
+   "niche": 58,
+   "aliases": []
+  },
+  {
+   "name": "All in the Family",
+   "niche": 58,
+   "aliases": []
+  },
+  {
+   "name": "The Mary Tyler Moore Show",
+   "niche": 59,
+   "aliases": [
+    "Mary Tyler Moore"
+   ]
+  },
+  {
+   "name": "The Jeffersons",
+   "niche": 60,
+   "aliases": []
+  },
+  {
+   "name": "3rd Rock from the Sun",
+   "niche": 61,
+   "aliases": [
+    "Third Rock from the Sun"
+   ]
+  },
+  {
+   "name": "Red Dwarf",
+   "niche": 61,
+   "aliases": []
+  },
+  {
+   "name": "Taxi",
+   "niche": 62,
+   "aliases": []
+  },
+  {
+   "name": "The Honeymooners",
+   "niche": 62,
+   "aliases": []
+  },
+  {
+   "name": "The Dick Van Dyke Show",
+   "niche": 64,
+   "aliases": []
+  },
+  {
+   "name": "Black Books",
+   "niche": 65,
+   "aliases": []
+  },
+  {
+   "name": "Spin City",
+   "niche": 65,
+   "aliases": []
+  },
+  {
+   "name": "Sanford and Son",
+   "niche": 66,
+   "aliases": []
+  },
+  {
+   "name": "'Allo 'Allo!",
+   "niche": 66,
+   "aliases": []
+  },
+  {
+   "name": "Good Times",
+   "niche": 67,
+   "aliases": []
+  },
+  {
+   "name": "Yes Minister",
+   "niche": 67,
+   "aliases": []
+  },
+  {
+   "name": "Living Single",
+   "niche": 68,
+   "aliases": []
+  },
+  {
+   "name": "Spaced",
+   "niche": 68,
+   "aliases": []
+  },
+  {
+   "name": "One Foot in the Grave",
+   "niche": 68,
+   "aliases": []
+  },
+  {
+   "name": "A Different World",
+   "niche": 70,
+   "aliases": []
+  },
+  {
+   "name": "The Young Ones",
+   "niche": 70,
+   "aliases": []
+  },
+  {
+   "name": "The Thick of It",
+   "niche": 70,
+   "aliases": []
+  },
+  {
+   "name": "NewsRadio",
+   "niche": 72,
+   "aliases": []
+  },
+  {
+   "name": "Newhart",
+   "niche": 72,
+   "aliases": []
+  },
+  {
+   "name": "The Good Life",
+   "niche": 72,
+   "aliases": [
+    "Good Neighbors"
+   ]
+  },
+  {
+   "name": "Corner Gas",
+   "niche": 72,
+   "aliases": []
+  },
+  {
+   "name": "Wings",
+   "niche": 73,
+   "aliases": []
+  },
+  {
+   "name": "The Bob Newhart Show",
+   "niche": 73,
+   "aliases": []
+  },
+  {
+   "name": "Porridge",
+   "niche": 73,
+   "aliases": []
+  },
+  {
+   "name": "Happy Endings",
+   "niche": 74,
+   "aliases": []
+  },
+  {
+   "name": "Not Going Out",
+   "niche": 76,
+   "aliases": []
+  },
+  {
+   "name": "Steptoe and Son",
+   "niche": 76,
+   "aliases": []
+  },
+  {
+   "name": "Green Wing",
+   "niche": 79,
+   "aliases": []
+  },
+  {
+   "name": "Detectorists",
+   "niche": 79,
+   "aliases": []
+  },
+  {
+   "name": "Better Off Ted",
+   "niche": 80,
+   "aliases": []
+  },
+  {
+   "name": "Don't Trust the B---- in Apartment 23",
+   "niche": 80,
+   "aliases": [
+    "Apartment 23"
+   ]
+  },
+  {
+   "name": "Police Squad!",
+   "niche": 80,
+   "aliases": []
+  },
+  {
+   "name": "Rising Damp",
+   "niche": 81,
+   "aliases": []
+  },
+  {
+   "name": "Sports Night",
+   "niche": 82,
+   "aliases": []
+  },
+  {
+   "name": "Soap",
+   "niche": 82,
+   "aliases": []
+  },
+  {
+   "name": "Garth Marenghi's Darkplace",
+   "niche": 85,
+   "aliases": [
+    "Darkplace"
+   ]
+  },
+  {
+   "name": "Nathan Barley",
+   "niche": 89,
+   "aliases": []
+  },
+  {
+   "name": "Ever Decreasing Circles",
+   "niche": 90,
+   "aliases": []
+  },
+  {
+   "name": "Car 54, Where Are You?",
+   "niche": 90,
+   "aliases": [
+    "Car 54"
+   ]
+  },
+  {
+   "name": "Herman's Head",
+   "niche": 93,
+   "aliases": []
+  },
+  {
+   "name": "Chelmsford 123",
+   "niche": 95,
+   "aliases": []
+  },
+  {
+   "name": "Nightingales",
+   "niche": 96,
+   "aliases": []
+  }
+ ]
+}

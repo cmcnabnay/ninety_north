@@ -1,0 +1,810 @@
+{
+ "prompt": "Name a looksmaxxing term",
+ "model": "sonnet",
+ "complete_set": false,
+ "answers": [
+  {
+   "name": "Mewing",
+   "niche": 2,
+   "aliases": [
+    "mew",
+    "tongue posture",
+    "orthotropic mewing"
+   ]
+  },
+  {
+   "name": "Mogging",
+   "niche": 11,
+   "aliases": [
+    "mog",
+    "mogged",
+    "mogs"
+   ]
+  },
+  {
+   "name": "Looksmaxxing",
+   "niche": 14,
+   "aliases": [
+    "looksmax",
+    "looks maxing"
+   ]
+  },
+  {
+   "name": "Canthal tilt",
+   "niche": 17,
+   "aliases": [
+    "positive canthal tilt",
+    "PCT",
+    "eye tilt"
+   ]
+  },
+  {
+   "name": "Bonesmashing",
+   "niche": 18,
+   "aliases": [
+    "bonesmash"
+   ]
+  },
+  {
+   "name": "Hunter eyes",
+   "niche": 19,
+   "aliases": [
+    "hunter eye"
+   ]
+  },
+  {
+   "name": "Chad",
+   "niche": 20,
+   "aliases": [
+    "gigachad's little brother",
+    "chads"
+   ]
+  },
+  {
+   "name": "Jawline",
+   "niche": 22,
+   "aliases": [
+    "jaw",
+    "chiseled jawline"
+   ]
+  },
+  {
+   "name": "Gymmaxxing",
+   "niche": 28,
+   "aliases": [
+    "gymcelling"
+   ]
+  },
+  {
+   "name": "Gigachad",
+   "niche": 30,
+   "aliases": []
+  },
+  {
+   "name": "Softmaxxing",
+   "niche": 32,
+   "aliases": [
+    "softmax"
+   ]
+  },
+  {
+   "name": "Sub-5",
+   "niche": 34,
+   "aliases": [
+    "subfive"
+   ]
+  },
+  {
+   "name": "Hardmaxxing",
+   "niche": 35,
+   "aliases": [
+    "hardmax"
+   ]
+  },
+  {
+   "name": "Heightmaxxing",
+   "niche": 36,
+   "aliases": []
+  },
+  {
+   "name": "Foid",
+   "niche": 37,
+   "aliases": [
+    "femoid"
+   ]
+  },
+  {
+   "name": "PSL scale",
+   "niche": 38,
+   "aliases": [
+    "PSL",
+    "PSL rating"
+   ]
+  },
+  {
+   "name": "Jelqing",
+   "niche": 38,
+   "aliases": [
+    "jelq"
+   ]
+  },
+  {
+   "name": "Skinmaxxing",
+   "niche": 38,
+   "aliases": [
+    "skincaremaxxing"
+   ]
+  },
+  {
+   "name": "Framemogging",
+   "niche": 39,
+   "aliases": [
+    "frame mog",
+    "frame mogged"
+   ]
+  },
+  {
+   "name": "Blackpill",
+   "niche": 39,
+   "aliases": [
+    "blackpilled"
+   ]
+  },
+  {
+   "name": "Prey eyes",
+   "niche": 40,
+   "aliases": [
+    "prey eye"
+   ]
+  },
+  {
+   "name": "Ascension",
+   "niche": 40,
+   "aliases": [
+    "ascend",
+    "ascending"
+   ]
+  },
+  {
+   "name": "Frame",
+   "niche": 42,
+   "aliases": [
+    "framemog frame",
+    "body frame"
+   ]
+  },
+  {
+   "name": "Negative canthal tilt",
+   "niche": 42,
+   "aliases": [
+    "NCT"
+   ]
+  },
+  {
+   "name": "Incel",
+   "niche": 42,
+   "aliases": [
+    "involuntary celibate"
+   ]
+  },
+  {
+   "name": "Hollow cheeks",
+   "niche": 43,
+   "aliases": [
+    "hollow cheek"
+   ]
+  },
+  {
+   "name": "Hairmaxxing",
+   "niche": 44,
+   "aliases": []
+  },
+  {
+   "name": "Mogger",
+   "niche": 45,
+   "aliases": []
+  },
+  {
+   "name": "Zygos",
+   "niche": 45,
+   "aliases": [
+    "zygomatic bones",
+    "zygomatics",
+    "cheekbones"
+   ]
+  },
+  {
+   "name": "Maxilla",
+   "niche": 46,
+   "aliases": [
+    "upper jaw"
+   ]
+  },
+  {
+   "name": "Cope",
+   "niche": 46,
+   "aliases": [
+    "coping"
+   ]
+  },
+  {
+   "name": "Normie",
+   "niche": 47,
+   "aliases": [
+    "normies"
+   ]
+  },
+  {
+   "name": "Hard chewing",
+   "niche": 47,
+   "aliases": [
+    "mastic gum",
+    "chewing",
+    "jawmaxxing"
+   ]
+  },
+  {
+   "name": "Hypergamy",
+   "niche": 47,
+   "aliases": [
+    "hypergamous",
+    "hypergamous dating"
+   ]
+  },
+  {
+   "name": "Starvemaxxing",
+   "niche": 48,
+   "aliases": [
+    "starvemax"
+   ]
+  },
+  {
+   "name": "HTN",
+   "niche": 48,
+   "aliases": [
+    "high tier normie"
+   ]
+  },
+  {
+   "name": "It's over",
+   "niche": 48,
+   "aliases": [
+    "it's so over"
+   ]
+  },
+  {
+   "name": "Stacylite",
+   "niche": 48,
+   "aliases": [
+    "stacy lite",
+    "stacy-lite",
+    "staceylite"
+   ]
+  },
+  {
+   "name": "LTN",
+   "niche": 49,
+   "aliases": [
+    "low tier normie"
+   ]
+  },
+  {
+   "name": "Sleepmaxxing",
+   "niche": 49,
+   "aliases": []
+  },
+  {
+   "name": "Redpill",
+   "niche": 50,
+   "aliases": [
+    "redpilled"
+   ]
+  },
+  {
+   "name": "Chadlite",
+   "niche": 50,
+   "aliases": [
+    "chadlight"
+   ]
+  },
+  {
+   "name": "Stacy",
+   "niche": 50,
+   "aliases": [
+    "Stacey"
+   ]
+  },
+  {
+   "name": "Debloating",
+   "niche": 50,
+   "aliases": [
+    "debloat",
+    "debloatmaxxing"
+   ]
+  },
+  {
+   "name": "HTB",
+   "niche": 50,
+   "aliases": [
+    "high tier becky",
+    "high-tier becky"
+   ]
+  },
+  {
+   "name": "MTN",
+   "niche": 51,
+   "aliases": [
+    "mid tier normie"
+   ]
+  },
+  {
+   "name": "MTB",
+   "niche": 51,
+   "aliases": [
+    "mid tier becky",
+    "mid-tier becky"
+   ]
+  },
+  {
+   "name": "Leanmaxxing",
+   "niche": 52,
+   "aliases": []
+  },
+  {
+   "name": "Smellmaxxing",
+   "niche": 52,
+   "aliases": [
+    "scentmaxxing",
+    "fragrancemaxxing"
+   ]
+  },
+  {
+   "name": "Betabuxx",
+   "niche": 52,
+   "aliases": [
+    "beta buxx",
+    "beta bux",
+    "betabux",
+    "beta bucks"
+   ]
+  },
+  {
+   "name": "Recessed chin",
+   "niche": 53,
+   "aliases": [
+    "weak chin",
+    "recessed jaw"
+   ]
+  },
+  {
+   "name": "LTB",
+   "niche": 53,
+   "aliases": [
+    "low tier becky",
+    "low-tier becky"
+   ]
+  },
+  {
+   "name": "Philtrum",
+   "niche": 54,
+   "aliases": []
+  },
+  {
+   "name": "Forward growth",
+   "niche": 54,
+   "aliases": [
+    "forward maxillary growth"
+   ]
+  },
+  {
+   "name": "Limb lengthening",
+   "niche": 56,
+   "aliases": [
+    "LL",
+    "leg lengthening surgery"
+   ]
+  },
+  {
+   "name": "Halo effect",
+   "niche": 57,
+   "aliases": [
+    "halo"
+   ]
+  },
+  {
+   "name": "Moneymaxxing",
+   "niche": 57,
+   "aliases": []
+  },
+  {
+   "name": "Peptides",
+   "niche": 57,
+   "aliases": [
+    "peptide"
+   ]
+  },
+  {
+   "name": "True Eve",
+   "niche": 57,
+   "aliases": [
+    "true eve",
+    "true-eve",
+    "gigastacy",
+    "tue eve"
+   ]
+  },
+  {
+   "name": "Facial thirds",
+   "niche": 58,
+   "aliases": [
+    "facial thirds ratio"
+   ]
+  },
+  {
+   "name": "Gonial angle",
+   "niche": 58,
+   "aliases": [
+    "jaw angle"
+   ]
+  },
+  {
+   "name": "Minoxidil",
+   "niche": 58,
+   "aliases": [
+    "min",
+    "minox"
+   ]
+  },
+  {
+   "name": "Bodymaxxed MTB",
+   "niche": 58,
+   "aliases": [
+    "body maxxed mtb",
+    "bodymaxxed mid tier becky",
+    "bodymaxxed mid-tier becky"
+   ]
+  },
+  {
+   "name": "FWHR",
+   "niche": 59,
+   "aliases": [
+    "facial width to height ratio"
+   ]
+  },
+  {
+   "name": "Stylemaxxing",
+   "niche": 59,
+   "aliases": [
+    "fashionmaxxing"
+   ]
+  },
+  {
+   "name": "Manlet",
+   "niche": 60,
+   "aliases": []
+  },
+  {
+   "name": "Jestermaxxing",
+   "niche": 60,
+   "aliases": [
+    "jestermax"
+   ]
+  },
+  {
+   "name": "JBG",
+   "niche": 60,
+   "aliases": [
+    "just be gay"
+   ]
+  },
+  {
+   "name": "Dimorphism",
+   "niche": 61,
+   "aliases": [
+    "sexual dimorphism",
+    "dimorphic"
+   ]
+  },
+  {
+   "name": "Finasteride",
+   "niche": 61,
+   "aliases": [
+    "fin"
+   ]
+  },
+  {
+   "name": "Norwood scale",
+   "niche": 62,
+   "aliases": [
+    "Norwood",
+    "Hamilton-Norwood scale"
+   ]
+  },
+  {
+   "name": "Accutane",
+   "niche": 62,
+   "aliases": [
+    "isotretinoin"
+   ]
+  },
+  {
+   "name": "Double jaw surgery",
+   "niche": 62,
+   "aliases": [
+    "bimax",
+    "bimaxillary osteotomy"
+   ]
+  },
+  {
+   "name": "KHHV",
+   "niche": 62,
+   "aliases": [
+    "kissless hugless handholdless virgin",
+    "kissless handholdless hugless virgin"
+   ]
+  },
+  {
+   "name": "Becky",
+   "niche": 63,
+   "aliases": []
+  },
+  {
+   "name": "Chin tucking",
+   "niche": 63,
+   "aliases": [
+    "chin tucks"
+   ]
+  },
+  {
+   "name": "Neckmaxxing",
+   "niche": 64,
+   "aliases": [
+    "neck training"
+   ]
+  },
+  {
+   "name": "Marlon",
+   "niche": 64,
+   "aliases": [
+    "marlon looksmaxxing",
+    "marlon looksmax"
+   ]
+  },
+  {
+   "name": "Statusmaxxing",
+   "niche": 65,
+   "aliases": []
+  },
+  {
+   "name": "IPD",
+   "niche": 66,
+   "aliases": [
+    "interpupillary distance"
+   ]
+  },
+  {
+   "name": "HGH",
+   "niche": 66,
+   "aliases": [
+    "human growth hormone",
+    "GH"
+   ]
+  },
+  {
+   "name": "Hexumlite",
+   "niche": 66,
+   "aliases": [
+    "hexum lite",
+    "hexum-lite",
+    "hexum"
+   ]
+  },
+  {
+   "name": "Scleral show",
+   "niche": 67,
+   "aliases": [
+    "lower scleral show"
+   ]
+  },
+  {
+   "name": "Surgerymaxxing",
+   "niche": 67,
+   "aliases": []
+  },
+  {
+   "name": "Truecel",
+   "niche": 68,
+   "aliases": []
+  },
+  {
+   "name": "Heightcel",
+   "niche": 68,
+   "aliases": [
+    "manlet cel"
+   ]
+  },
+  {
+   "name": "Ramus",
+   "niche": 68,
+   "aliases": [
+    "ramus length"
+   ]
+  },
+  {
+   "name": "Supraorbital ridge",
+   "niche": 69,
+   "aliases": [
+    "brow ridge"
+   ]
+  },
+  {
+   "name": "Retatrutide",
+   "niche": 70,
+   "aliases": [
+    "reta"
+   ]
+  },
+  {
+   "name": "Canthoplasty",
+   "niche": 70,
+   "aliases": [
+    "canthopexy"
+   ]
+  },
+  {
+   "name": "Failo",
+   "niche": 71,
+   "aliases": [
+    "failos"
+   ]
+  },
+  {
+   "name": "Adam Lite",
+   "niche": 72,
+   "aliases": []
+  },
+  {
+   "name": "Slayer",
+   "niche": 72,
+   "aliases": []
+  },
+  {
+   "name": "Infraorbital rim",
+   "niche": 72,
+   "aliases": [
+    "infraorbitals",
+    "infraorbital support"
+   ]
+  },
+  {
+   "name": "Melanotan",
+   "niche": 72,
+   "aliases": [
+    "MT2",
+    "melanotan II"
+   ]
+  },
+  {
+   "name": "True Adam",
+   "niche": 73,
+   "aliases": []
+  },
+  {
+   "name": "Phenotype",
+   "niche": 73,
+   "aliases": [
+    "pheno"
+   ]
+  },
+  {
+   "name": "Genioplasty",
+   "niche": 73,
+   "aliases": [
+    "sliding genioplasty",
+    "chin surgery"
+   ]
+  },
+  {
+   "name": "Rope",
+   "niche": 74,
+   "aliases": [
+    "ropemaxxing"
+   ]
+  },
+  {
+   "name": "Thumbpulling",
+   "niche": 74,
+   "aliases": []
+  },
+  {
+   "name": "Mentalcel",
+   "niche": 75,
+   "aliases": []
+  },
+  {
+   "name": "Nasolabial folds",
+   "niche": 75,
+   "aliases": [
+    "smile lines"
+   ]
+  },
+  {
+   "name": "Downswung maxilla",
+   "niche": 76,
+   "aliases": [
+    "downward growth"
+   ]
+  },
+  {
+   "name": "Neoteny",
+   "niche": 76,
+   "aliases": [
+    "neotenous"
+   ]
+  },
+  {
+   "name": "LDAR",
+   "niche": 77,
+   "aliases": [
+    "lie down and rot"
+   ]
+  },
+  {
+   "name": "Brutal",
+   "niche": 78,
+   "aliases": [
+    "brutal blackpill"
+   ]
+  },
+  {
+   "name": "Ricecel",
+   "niche": 79,
+   "aliases": []
+  },
+  {
+   "name": "Currycel",
+   "niche": 80,
+   "aliases": []
+  },
+  {
+   "name": "Clavicle lengthening",
+   "niche": 80,
+   "aliases": [
+    "clavicular lengthening",
+    "clavicle surgery"
+   ]
+  },
+  {
+   "name": "ESR",
+   "niche": 82,
+   "aliases": [
+    "eye spacing ratio"
+   ]
+  },
+  {
+   "name": "Orbital vector",
+   "niche": 83,
+   "aliases": [
+    "negative orbital vector",
+    "positive orbital vector"
+   ]
+  },
+  {
+   "name": "MSE",
+   "niche": 83,
+   "aliases": [
+    "MARPE",
+    "maxillary skeletal expander",
+    "palate expander"
+   ]
+  },
+  {
+   "name": "Le Fort I",
+   "niche": 84,
+   "aliases": [
+    "lefort 1",
+    "Le Fort osteotomy"
+   ]
+  }
+ ]
+}

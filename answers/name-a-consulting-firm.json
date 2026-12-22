@@ -1,0 +1,659 @@
+{
+ "prompt": "Name a consulting firm",
+ "model": "sonnet",
+ "complete_set": false,
+ "answers": [
+  {
+   "name": "McKinsey & Company",
+   "niche": 1,
+   "aliases": [
+    "McKinsey",
+    "McK",
+    "McKinsey and Co"
+   ]
+  },
+  {
+   "name": "Boston Consulting Group",
+   "niche": 8,
+   "aliases": [
+    "BCG"
+   ]
+  },
+  {
+   "name": "Deloitte",
+   "niche": 9,
+   "aliases": [
+    "Deloitte Consulting",
+    "Deloitte Touche Tohmatsu"
+   ]
+  },
+  {
+   "name": "Bain & Company",
+   "niche": 11,
+   "aliases": [
+    "Bain",
+    "Bain and Co"
+   ]
+  },
+  {
+   "name": "Accenture",
+   "niche": 14,
+   "aliases": [
+    "Andersen Consulting"
+   ]
+  },
+  {
+   "name": "PwC",
+   "niche": 18,
+   "aliases": [
+    "PricewaterhouseCoopers"
+   ]
+  },
+  {
+   "name": "EY",
+   "niche": 20,
+   "aliases": [
+    "Ernst & Young"
+   ]
+  },
+  {
+   "name": "KPMG",
+   "niche": 21,
+   "aliases": [
+    "KPMG Advisory"
+   ]
+  },
+  {
+   "name": "Booz Allen Hamilton",
+   "niche": 32,
+   "aliases": [
+    "Booz Allen",
+    "BAH"
+   ]
+  },
+  {
+   "name": "IBM Consulting",
+   "niche": 37,
+   "aliases": [
+    "IBM",
+    "IBM Global Business Services"
+   ]
+  },
+  {
+   "name": "Oliver Wyman",
+   "niche": 38,
+   "aliases": []
+  },
+  {
+   "name": "Kearney",
+   "niche": 40,
+   "aliases": [
+    "A.T. Kearney",
+    "AT Kearney"
+   ]
+  },
+  {
+   "name": "Capgemini",
+   "niche": 40,
+   "aliases": [
+    "Capgemini Invent"
+   ]
+  },
+  {
+   "name": "Gartner",
+   "niche": 44,
+   "aliases": []
+  },
+  {
+   "name": "Strategy&",
+   "niche": 48,
+   "aliases": [
+    "Booz & Company",
+    "Booz and Co"
+   ]
+  },
+  {
+   "name": "Tata Consultancy Services",
+   "niche": 48,
+   "aliases": [
+    "TCS"
+   ]
+  },
+  {
+   "name": "Mercer",
+   "niche": 49,
+   "aliases": []
+  },
+  {
+   "name": "Roland Berger",
+   "niche": 50,
+   "aliases": []
+  },
+  {
+   "name": "L.E.K. Consulting",
+   "niche": 51,
+   "aliases": [
+    "LEK"
+   ]
+  },
+  {
+   "name": "FTI Consulting",
+   "niche": 52,
+   "aliases": [
+    "FTI"
+   ]
+  },
+  {
+   "name": "Cognizant",
+   "niche": 52,
+   "aliases": []
+  },
+  {
+   "name": "Grant Thornton",
+   "niche": 52,
+   "aliases": []
+  },
+  {
+   "name": "Alvarez & Marsal",
+   "niche": 53,
+   "aliases": [
+    "A&M"
+   ]
+  },
+  {
+   "name": "Infosys Consulting",
+   "niche": 53,
+   "aliases": [
+    "Infosys"
+   ]
+  },
+  {
+   "name": "BDO",
+   "niche": 54,
+   "aliases": [
+    "BDO Global"
+   ]
+  },
+  {
+   "name": "Slalom",
+   "niche": 56,
+   "aliases": [
+    "Slalom Consulting"
+   ]
+  },
+  {
+   "name": "ZS Associates",
+   "niche": 57,
+   "aliases": [
+    "ZS"
+   ]
+  },
+  {
+   "name": "Willis Towers Watson",
+   "niche": 57,
+   "aliases": [
+    "WTW",
+    "Towers Watson"
+   ]
+  },
+  {
+   "name": "Monitor Deloitte",
+   "niche": 58,
+   "aliases": [
+    "Monitor Group",
+    "Monitor"
+   ]
+  },
+  {
+   "name": "Aon",
+   "niche": 58,
+   "aliases": [
+    "Aon Hewitt"
+   ]
+  },
+  {
+   "name": "Wipro",
+   "niche": 58,
+   "aliases": []
+  },
+  {
+   "name": "Parthenon-EY",
+   "niche": 60,
+   "aliases": [
+    "EY-Parthenon",
+    "The Parthenon Group",
+    "Parthenon"
+   ]
+  },
+  {
+   "name": "AlixPartners",
+   "niche": 60,
+   "aliases": []
+  },
+  {
+   "name": "Protiviti",
+   "niche": 60,
+   "aliases": []
+  },
+  {
+   "name": "RSM",
+   "niche": 60,
+   "aliases": [
+    "McGladrey"
+   ]
+  },
+  {
+   "name": "PA Consulting",
+   "niche": 61,
+   "aliases": [
+    "PA Consulting Group"
+   ]
+  },
+  {
+   "name": "Huron Consulting Group",
+   "niche": 62,
+   "aliases": [
+    "Huron"
+   ]
+  },
+  {
+   "name": "Guidehouse",
+   "niche": 62,
+   "aliases": []
+  },
+  {
+   "name": "CGI",
+   "niche": 62,
+   "aliases": [
+    "CGI Group"
+   ]
+  },
+  {
+   "name": "Arthur D. Little",
+   "niche": 63,
+   "aliases": [
+    "ADL"
+   ]
+  },
+  {
+   "name": "Korn Ferry",
+   "niche": 63,
+   "aliases": [
+    "Hay Group"
+   ]
+  },
+  {
+   "name": "NTT Data",
+   "niche": 63,
+   "aliases": []
+  },
+  {
+   "name": "Simon-Kucher",
+   "niche": 66,
+   "aliases": [
+    "Simon-Kucher & Partners",
+    "SKP"
+   ]
+  },
+  {
+   "name": "Atos",
+   "niche": 66,
+   "aliases": []
+  },
+  {
+   "name": "Forrester",
+   "niche": 66,
+   "aliases": [
+    "Forrester Research"
+   ]
+  },
+  {
+   "name": "Gallup",
+   "niche": 67,
+   "aliases": []
+  },
+  {
+   "name": "BearingPoint",
+   "niche": 67,
+   "aliases": []
+  },
+  {
+   "name": "West Monroe",
+   "niche": 68,
+   "aliases": [
+    "West Monroe Partners"
+   ]
+  },
+  {
+   "name": "Charles River Associates",
+   "niche": 68,
+   "aliases": [
+    "CRA",
+    "CRA International"
+   ]
+  },
+  {
+   "name": "Publicis Sapient",
+   "niche": 68,
+   "aliases": [
+    "Sapient",
+    "SapientNitro"
+   ]
+  },
+  {
+   "name": "Thoughtworks",
+   "niche": 68,
+   "aliases": []
+  },
+  {
+   "name": "Arup",
+   "niche": 68,
+   "aliases": [
+    "Ove Arup"
+   ]
+  },
+  {
+   "name": "AECOM",
+   "niche": 68,
+   "aliases": []
+  },
+  {
+   "name": "Analysis Group",
+   "niche": 70,
+   "aliases": []
+  },
+  {
+   "name": "Cornerstone Research",
+   "niche": 70,
+   "aliases": []
+  },
+  {
+   "name": "Navigant",
+   "niche": 70,
+   "aliases": [
+    "Navigant Consulting"
+   ]
+  },
+  {
+   "name": "ICF",
+   "niche": 70,
+   "aliases": [
+    "ICF International"
+   ]
+  },
+  {
+   "name": "Milliman",
+   "niche": 70,
+   "aliases": []
+  },
+  {
+   "name": "IQVIA",
+   "niche": 70,
+   "aliases": [
+    "IMS Health",
+    "Quintiles"
+   ]
+  },
+  {
+   "name": "MITRE",
+   "niche": 72,
+   "aliases": [
+    "The MITRE Corporation"
+   ]
+  },
+  {
+   "name": "Leidos",
+   "niche": 72,
+   "aliases": []
+  },
+  {
+   "name": "WSP",
+   "niche": 72,
+   "aliases": [
+    "WSP Global"
+   ]
+  },
+  {
+   "name": "The Bridgespan Group",
+   "niche": 73,
+   "aliases": [
+    "Bridgespan"
+   ]
+  },
+  {
+   "name": "Porsche Consulting",
+   "niche": 73,
+   "aliases": []
+  },
+  {
+   "name": "NERA Economic Consulting",
+   "niche": 75,
+   "aliases": [
+    "NERA"
+   ]
+  },
+  {
+   "name": "The Brattle Group",
+   "niche": 75,
+   "aliases": [
+    "Brattle"
+   ]
+  },
+  {
+   "name": "Sopra Steria",
+   "niche": 75,
+   "aliases": []
+  },
+  {
+   "name": "Compass Lexecon",
+   "niche": 76,
+   "aliases": []
+  },
+  {
+   "name": "Berkeley Research Group",
+   "niche": 76,
+   "aliases": [
+    "BRG"
+   ]
+  },
+  {
+   "name": "OC&C Strategy Consultants",
+   "niche": 77,
+   "aliases": [
+    "OC&C"
+   ]
+  },
+  {
+   "name": "ERM",
+   "niche": 77,
+   "aliases": [
+    "Environmental Resources Management"
+   ]
+  },
+  {
+   "name": "Gallagher",
+   "niche": 78,
+   "aliases": [
+    "Arthur J. Gallagher"
+   ]
+  },
+  {
+   "name": "Ramboll",
+   "niche": 78,
+   "aliases": [
+    "Rambøll"
+   ]
+  },
+  {
+   "name": "Sia Partners",
+   "niche": 79,
+   "aliases": [
+    "Sia"
+   ]
+  },
+  {
+   "name": "Dalberg",
+   "niche": 80,
+   "aliases": [
+    "Dalberg Global Development Advisors"
+   ]
+  },
+  {
+   "name": "Baringa",
+   "niche": 80,
+   "aliases": [
+    "Baringa Partners"
+   ]
+  },
+  {
+   "name": "Wavestone",
+   "niche": 80,
+   "aliases": [
+    "Solucom"
+   ]
+  },
+  {
+   "name": "ClearView Healthcare Partners",
+   "niche": 81,
+   "aliases": [
+    "ClearView"
+   ]
+  },
+  {
+   "name": "Marakon",
+   "niche": 81,
+   "aliases": [
+    "Marakon Associates"
+   ]
+  },
+  {
+   "name": "Innosight",
+   "niche": 81,
+   "aliases": []
+  },
+  {
+   "name": "North Highland",
+   "niche": 81,
+   "aliases": []
+  },
+  {
+   "name": "Trinity Life Sciences",
+   "niche": 82,
+   "aliases": [
+    "Trinity Partners"
+   ]
+  },
+  {
+   "name": "Nomura Research Institute",
+   "niche": 82,
+   "aliases": [
+    "NRI"
+   ]
+  },
+  {
+   "name": "Chartis",
+   "niche": 83,
+   "aliases": [
+    "The Chartis Group"
+   ]
+  },
+  {
+   "name": "Altman Solon",
+   "niche": 83,
+   "aliases": [
+    "Altman Vilandrie & Company"
+   ]
+  },
+  {
+   "name": "Point B",
+   "niche": 85,
+   "aliases": []
+  },
+  {
+   "name": "Health Advances",
+   "niche": 86,
+   "aliases": []
+  },
+  {
+   "name": "FSG",
+   "niche": 86,
+   "aliases": [
+    "Foundation Strategy Group"
+   ]
+  },
+  {
+   "name": "Kaiser Associates",
+   "niche": 86,
+   "aliases": []
+  },
+  {
+   "name": "CIL Management Consultants",
+   "niche": 87,
+   "aliases": [
+    "CIL"
+   ]
+  },
+  {
+   "name": "Horváth",
+   "niche": 87,
+   "aliases": [
+    "Horváth & Partners"
+   ]
+  },
+  {
+   "name": "Efficio",
+   "niche": 88,
+   "aliases": [
+    "Efficio Consulting"
+   ]
+  },
+  {
+   "name": "Eurogroup Consulting",
+   "niche": 88,
+   "aliases": [
+    "Eurogroup"
+   ]
+  },
+  {
+   "name": "ECG Management Consultants",
+   "niche": 89,
+   "aliases": [
+    "ECG"
+   ]
+  },
+  {
+   "name": "Cambridge Group",
+   "niche": 89,
+   "aliases": []
+  },
+  {
+   "name": "Implement Consulting Group",
+   "niche": 89,
+   "aliases": [
+    "Implement"
+   ]
+  },
+  {
+   "name": "zeb",
+   "niche": 91,
+   "aliases": [
+    "zeb consulting"
+   ]
+  },
+  {
+   "name": "Quantis",
+   "niche": 91,
+   "aliases": []
+  },
+  {
+   "name": "Kepler Cannon",
+   "niche": 92,
+   "aliases": []
+  },
+  {
+   "name": "Q_Perior",
+   "niche": 92,
+   "aliases": []
+  }
+ ]
+}

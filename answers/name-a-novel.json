@@ -1,0 +1,607 @@
+{
+ "prompt": "Name a novel",
+ "model": "sonnet",
+ "complete_set": false,
+ "answers": [
+  {
+   "name": "To Kill a Mockingbird",
+   "niche": 3,
+   "aliases": [
+    "Mockingbird"
+   ]
+  },
+  {
+   "name": "Pride and Prejudice",
+   "niche": 10,
+   "aliases": [
+    "P&P"
+   ]
+  },
+  {
+   "name": "The Great Gatsby",
+   "niche": 11,
+   "aliases": [
+    "Gatsby"
+   ]
+  },
+  {
+   "name": "Harry Potter and the Philosopher's Stone",
+   "niche": 14,
+   "aliases": [
+    "Harry Potter and the Sorcerer's Stone",
+    "Philosopher's Stone",
+    "Sorcerer's Stone",
+    "Harry Potter 1"
+   ]
+  },
+  {
+   "name": "Nineteen Eighty-Four",
+   "niche": 15,
+   "aliases": [
+    "1984"
+   ]
+  },
+  {
+   "name": "Moby-Dick",
+   "niche": 18,
+   "aliases": [
+    "The Whale",
+    "Moby-Dick; or, The Whale"
+   ]
+  },
+  {
+   "name": "The Catcher in the Rye",
+   "niche": 19,
+   "aliases": []
+  },
+  {
+   "name": "The Hobbit",
+   "niche": 22,
+   "aliases": [
+    "The Hobbit, or There and Back Again",
+    "There and Back Again"
+   ]
+  },
+  {
+   "name": "Of Mice and Men",
+   "niche": 23,
+   "aliases": []
+  },
+  {
+   "name": "Animal Farm",
+   "niche": 23,
+   "aliases": []
+  },
+  {
+   "name": "Frankenstein",
+   "niche": 24,
+   "aliases": [
+    "Frankenstein; or, The Modern Prometheus",
+    "The Modern Prometheus"
+   ]
+  },
+  {
+   "name": "Jane Eyre",
+   "niche": 26,
+   "aliases": []
+  },
+  {
+   "name": "Lord of the Flies",
+   "niche": 26,
+   "aliases": []
+  },
+  {
+   "name": "War and Peace",
+   "niche": 27,
+   "aliases": [
+    "Voyna i mir"
+   ]
+  },
+  {
+   "name": "Dracula",
+   "niche": 28,
+   "aliases": []
+  },
+  {
+   "name": "Wuthering Heights",
+   "niche": 29,
+   "aliases": []
+  },
+  {
+   "name": "The Hunger Games",
+   "niche": 30,
+   "aliases": []
+  },
+  {
+   "name": "Great Expectations",
+   "niche": 31,
+   "aliases": []
+  },
+  {
+   "name": "Little Women",
+   "niche": 32,
+   "aliases": []
+  },
+  {
+   "name": "Fahrenheit 451",
+   "niche": 33,
+   "aliases": [
+    "451"
+   ]
+  },
+  {
+   "name": "Twilight",
+   "niche": 33,
+   "aliases": []
+  },
+  {
+   "name": "Brave New World",
+   "niche": 34,
+   "aliases": []
+  },
+  {
+   "name": "A Tale of Two Cities",
+   "niche": 36,
+   "aliases": []
+  },
+  {
+   "name": "The Da Vinci Code",
+   "niche": 37,
+   "aliases": []
+  },
+  {
+   "name": "Don Quixote",
+   "niche": 38,
+   "aliases": [
+    "Don Quijote",
+    "Don Quixote de la Mancha"
+   ]
+  },
+  {
+   "name": "Oliver Twist",
+   "niche": 38,
+   "aliases": [
+    "The Parish Boy's Progress"
+   ]
+  },
+  {
+   "name": "Anna Karenina",
+   "niche": 39,
+   "aliases": [
+    "Anna Karenin"
+   ]
+  },
+  {
+   "name": "Adventures of Huckleberry Finn",
+   "niche": 39,
+   "aliases": [
+    "Huckleberry Finn",
+    "Huck Finn"
+   ]
+  },
+  {
+   "name": "The Grapes of Wrath",
+   "niche": 40,
+   "aliases": []
+  },
+  {
+   "name": "The Picture of Dorian Gray",
+   "niche": 41,
+   "aliases": [
+    "Dorian Gray"
+   ]
+  },
+  {
+   "name": "Emma",
+   "niche": 42,
+   "aliases": []
+  },
+  {
+   "name": "The Alchemist",
+   "niche": 42,
+   "aliases": [
+    "O Alquimista"
+   ]
+  },
+  {
+   "name": "Catch-22",
+   "niche": 42,
+   "aliases": []
+  },
+  {
+   "name": "Les Misérables",
+   "niche": 43,
+   "aliases": [
+    "Les Mis"
+   ]
+  },
+  {
+   "name": "Life of Pi",
+   "niche": 46,
+   "aliases": []
+  },
+  {
+   "name": "The Kite Runner",
+   "niche": 47,
+   "aliases": []
+  },
+  {
+   "name": "Gone with the Wind",
+   "niche": 47,
+   "aliases": []
+  },
+  {
+   "name": "The Book Thief",
+   "niche": 47,
+   "aliases": []
+  },
+  {
+   "name": "Ulysses",
+   "niche": 48,
+   "aliases": []
+  },
+  {
+   "name": "One Hundred Years of Solitude",
+   "niche": 49,
+   "aliases": [
+    "100 Years of Solitude",
+    "Cien años de soledad"
+   ]
+  },
+  {
+   "name": "Slaughterhouse-Five",
+   "niche": 50,
+   "aliases": [
+    "Slaughterhouse 5",
+    "The Children's Crusade"
+   ]
+  },
+  {
+   "name": "The Outsiders",
+   "niche": 50,
+   "aliases": []
+  },
+  {
+   "name": "David Copperfield",
+   "niche": 51,
+   "aliases": []
+  },
+  {
+   "name": "A Clockwork Orange",
+   "niche": 51,
+   "aliases": []
+  },
+  {
+   "name": "Lolita",
+   "niche": 52,
+   "aliases": []
+  },
+  {
+   "name": "The Brothers Karamazov",
+   "niche": 53,
+   "aliases": [
+    "The Karamazov Brothers"
+   ]
+  },
+  {
+   "name": "The Color Purple",
+   "niche": 53,
+   "aliases": [
+    "The Colour Purple"
+   ]
+  },
+  {
+   "name": "On the Road",
+   "niche": 55,
+   "aliases": []
+  },
+  {
+   "name": "Madame Bovary",
+   "niche": 57,
+   "aliases": []
+  },
+  {
+   "name": "East of Eden",
+   "niche": 57,
+   "aliases": []
+  },
+  {
+   "name": "Mrs Dalloway",
+   "niche": 58,
+   "aliases": []
+  },
+  {
+   "name": "The Stranger",
+   "niche": 58,
+   "aliases": [
+    "The Outsider",
+    "L'Étranger"
+   ]
+  },
+  {
+   "name": "Things Fall Apart",
+   "niche": 59,
+   "aliases": []
+  },
+  {
+   "name": "Persuasion",
+   "niche": 60,
+   "aliases": []
+  },
+  {
+   "name": "Middlemarch",
+   "niche": 61,
+   "aliases": []
+  },
+  {
+   "name": "Never Let Me Go",
+   "niche": 62,
+   "aliases": []
+  },
+  {
+   "name": "Tess of the d'Urbervilles",
+   "niche": 62,
+   "aliases": [
+    "Tess"
+   ]
+  },
+  {
+   "name": "Invisible Man",
+   "niche": 63,
+   "aliases": []
+  },
+  {
+   "name": "The Secret History",
+   "niche": 64,
+   "aliases": []
+  },
+  {
+   "name": "Infinite Jest",
+   "niche": 64,
+   "aliases": []
+  },
+  {
+   "name": "The Remains of the Day",
+   "niche": 65,
+   "aliases": []
+  },
+  {
+   "name": "Vanity Fair",
+   "niche": 65,
+   "aliases": []
+  },
+  {
+   "name": "To the Lighthouse",
+   "niche": 65,
+   "aliases": []
+  },
+  {
+   "name": "Blood Meridian",
+   "niche": 66,
+   "aliases": [
+    "Blood Meridian, or the Evening Redness in the West"
+   ]
+  },
+  {
+   "name": "Midnight's Children",
+   "niche": 66,
+   "aliases": []
+  },
+  {
+   "name": "The Master and Margarita",
+   "niche": 67,
+   "aliases": [
+    "Master i Margarita"
+   ]
+  },
+  {
+   "name": "Gravity's Rainbow",
+   "niche": 72,
+   "aliases": []
+  },
+  {
+   "name": "Wide Sargasso Sea",
+   "niche": 73,
+   "aliases": []
+  },
+  {
+   "name": "The Moonstone",
+   "niche": 73,
+   "aliases": []
+  },
+  {
+   "name": "The Magic Mountain",
+   "niche": 74,
+   "aliases": [
+    "Der Zauberberg"
+   ]
+  },
+  {
+   "name": "Stoner",
+   "niche": 75,
+   "aliases": []
+  },
+  {
+   "name": "Dead Souls",
+   "niche": 75,
+   "aliases": []
+  },
+  {
+   "name": "Pale Fire",
+   "niche": 76,
+   "aliases": []
+  },
+  {
+   "name": "The Tale of Genji",
+   "niche": 76,
+   "aliases": [
+    "Genji Monogatari"
+   ]
+  },
+  {
+   "name": "Tristram Shandy",
+   "niche": 77,
+   "aliases": [
+    "The Life and Opinions of Tristram Shandy, Gentleman"
+   ]
+  },
+  {
+   "name": "If on a winter's night a traveler",
+   "niche": 79,
+   "aliases": [
+    "If on a winter's night a traveller",
+    "Se una notte d'inverno un viaggiatore"
+   ]
+  },
+  {
+   "name": "The Leopard",
+   "niche": 79,
+   "aliases": [
+    "Il Gattopardo"
+   ]
+  },
+  {
+   "name": "The Good Soldier",
+   "niche": 79,
+   "aliases": [
+    "The Saddest Story"
+   ]
+  },
+  {
+   "name": "Pedro Páramo",
+   "niche": 82,
+   "aliases": []
+  },
+  {
+   "name": "Berlin Alexanderplatz",
+   "niche": 82,
+   "aliases": []
+  },
+  {
+   "name": "Oblomov",
+   "niche": 82,
+   "aliases": []
+  },
+  {
+   "name": "Hopscotch",
+   "niche": 83,
+   "aliases": [
+    "Rayuela"
+   ]
+  },
+  {
+   "name": "Austerlitz",
+   "niche": 84,
+   "aliases": []
+  },
+  {
+   "name": "The Man Without Qualities",
+   "niche": 87,
+   "aliases": [
+    "Der Mann ohne Eigenschaften"
+   ]
+  },
+  {
+   "name": "Life: A User's Manual",
+   "niche": 87,
+   "aliases": [
+    "La Vie mode d'emploi"
+   ]
+  },
+  {
+   "name": "New Grub Street",
+   "niche": 88,
+   "aliases": []
+  },
+  {
+   "name": "Independent People",
+   "niche": 89,
+   "aliases": [
+    "Sjálfstætt fólk"
+   ]
+  },
+  {
+   "name": "The Sot-Weed Factor",
+   "niche": 89,
+   "aliases": []
+  },
+  {
+   "name": "The Recognitions",
+   "niche": 89,
+   "aliases": []
+  },
+  {
+   "name": "Zeno's Conscience",
+   "niche": 89,
+   "aliases": [
+    "Confessions of Zeno",
+    "La coscienza di Zeno"
+   ]
+  },
+  {
+   "name": "The Private Memoirs and Confessions of a Justified Sinner",
+   "niche": 90,
+   "aliases": [
+    "Confessions of a Justified Sinner",
+    "Justified Sinner"
+   ]
+  },
+  {
+   "name": "The Posthumous Memoirs of Brás Cubas",
+   "niche": 90,
+   "aliases": [
+    "Epitaph of a Small Winner",
+    "Memórias Póstumas de Brás Cubas"
+   ]
+  },
+  {
+   "name": "The Tartar Steppe",
+   "niche": 90,
+   "aliases": [
+    "Il deserto dei Tartari",
+    "The Stronghold"
+   ]
+  },
+  {
+   "name": "The Man Who Loved Children",
+   "niche": 90,
+   "aliases": []
+  },
+  {
+   "name": "The Saragossa Manuscript",
+   "niche": 91,
+   "aliases": [
+    "The Manuscript Found in Saragossa"
+   ]
+  },
+  {
+   "name": "Wittgenstein's Mistress",
+   "niche": 91,
+   "aliases": []
+  },
+  {
+   "name": "Simplicius Simplicissimus",
+   "niche": 92,
+   "aliases": [
+    "Simplicissimus"
+   ]
+  },
+  {
+   "name": "The Land of Green Plums",
+   "niche": 93,
+   "aliases": [
+    "Herztier"
+   ]
+  },
+  {
+   "name": "Miss MacIntosh, My Darling",
+   "niche": 97,
+   "aliases": []
+  },
+  {
+   "name": "Hebdomeros",
+   "niche": 98,
+   "aliases": []
+  }
+ ]
+}

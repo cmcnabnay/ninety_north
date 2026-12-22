@@ -1,0 +1,716 @@
+{
+ "prompt": "Name a classical composer",
+ "model": "sonnet",
+ "complete_set": false,
+ "answers": [
+  {
+   "name": "Wolfgang Amadeus Mozart",
+   "niche": 2,
+   "aliases": [
+    "Mozart",
+    "W. A. Mozart"
+   ]
+  },
+  {
+   "name": "Ludwig van Beethoven",
+   "niche": 4,
+   "aliases": [
+    "Beethoven"
+   ]
+  },
+  {
+   "name": "Johann Sebastian Bach",
+   "niche": 8,
+   "aliases": [
+    "Bach",
+    "J. S. Bach"
+   ]
+  },
+  {
+   "name": "Pyotr Ilyich Tchaikovsky",
+   "niche": 15,
+   "aliases": [
+    "Tchaikovsky",
+    "Tschaikowsky",
+    "Chaikovsky"
+   ]
+  },
+  {
+   "name": "Frédéric Chopin",
+   "niche": 16,
+   "aliases": [
+    "Chopin",
+    "Fryderyk Chopin"
+   ]
+  },
+  {
+   "name": "Antonio Vivaldi",
+   "niche": 18,
+   "aliases": [
+    "Vivaldi"
+   ]
+  },
+  {
+   "name": "Joseph Haydn",
+   "niche": 23,
+   "aliases": [
+    "Haydn",
+    "Franz Joseph Haydn"
+   ]
+  },
+  {
+   "name": "Johannes Brahms",
+   "niche": 24,
+   "aliases": [
+    "Brahms"
+   ]
+  },
+  {
+   "name": "George Frideric Handel",
+   "niche": 25,
+   "aliases": [
+    "Handel",
+    "Georg Friedrich Händel"
+   ]
+  },
+  {
+   "name": "Franz Schubert",
+   "niche": 27,
+   "aliases": [
+    "Schubert"
+   ]
+  },
+  {
+   "name": "Claude Debussy",
+   "niche": 28,
+   "aliases": [
+    "Debussy"
+   ]
+  },
+  {
+   "name": "Richard Wagner",
+   "niche": 29,
+   "aliases": [
+    "Wagner"
+   ]
+  },
+  {
+   "name": "Franz Liszt",
+   "niche": 32,
+   "aliases": [
+    "Liszt",
+    "Ferenc Liszt"
+   ]
+  },
+  {
+   "name": "Giuseppe Verdi",
+   "niche": 33,
+   "aliases": [
+    "Verdi"
+   ]
+  },
+  {
+   "name": "Igor Stravinsky",
+   "niche": 35,
+   "aliases": [
+    "Stravinsky"
+   ]
+  },
+  {
+   "name": "Sergei Rachmaninoff",
+   "niche": 35,
+   "aliases": [
+    "Rachmaninoff",
+    "Rachmaninov"
+   ]
+  },
+  {
+   "name": "Robert Schumann",
+   "niche": 36,
+   "aliases": [
+    "Schumann"
+   ]
+  },
+  {
+   "name": "Antonín Dvořák",
+   "niche": 38,
+   "aliases": [
+    "Dvorak"
+   ]
+  },
+  {
+   "name": "Felix Mendelssohn",
+   "niche": 38,
+   "aliases": [
+    "Mendelssohn"
+   ]
+  },
+  {
+   "name": "Johann Strauss II",
+   "niche": 39,
+   "aliases": [
+    "Johann Strauss Jr.",
+    "Strauss the Younger"
+   ]
+  },
+  {
+   "name": "Giacomo Puccini",
+   "niche": 40,
+   "aliases": [
+    "Puccini"
+   ]
+  },
+  {
+   "name": "Maurice Ravel",
+   "niche": 40,
+   "aliases": [
+    "Ravel"
+   ]
+  },
+  {
+   "name": "Gustav Mahler",
+   "niche": 42,
+   "aliases": [
+    "Mahler"
+   ]
+  },
+  {
+   "name": "Sergei Prokofiev",
+   "niche": 44,
+   "aliases": [
+    "Prokofiev"
+   ]
+  },
+  {
+   "name": "Dmitri Shostakovich",
+   "niche": 45,
+   "aliases": [
+    "Shostakovich"
+   ]
+  },
+  {
+   "name": "Johann Pachelbel",
+   "niche": 46,
+   "aliases": [
+    "Pachelbel"
+   ]
+  },
+  {
+   "name": "Gioachino Rossini",
+   "niche": 46,
+   "aliases": [
+    "Rossini"
+   ]
+  },
+  {
+   "name": "Edvard Grieg",
+   "niche": 46,
+   "aliases": [
+    "Grieg"
+   ]
+  },
+  {
+   "name": "Erik Satie",
+   "niche": 48,
+   "aliases": [
+    "Satie"
+   ]
+  },
+  {
+   "name": "Richard Strauss",
+   "niche": 48,
+   "aliases": []
+  },
+  {
+   "name": "George Gershwin",
+   "niche": 48,
+   "aliases": [
+    "Gershwin"
+   ]
+  },
+  {
+   "name": "Camille Saint-Saëns",
+   "niche": 49,
+   "aliases": [
+    "Saint-Saens"
+   ]
+  },
+  {
+   "name": "Edward Elgar",
+   "niche": 49,
+   "aliases": [
+    "Elgar"
+   ]
+  },
+  {
+   "name": "Georges Bizet",
+   "niche": 50,
+   "aliases": [
+    "Bizet"
+   ]
+  },
+  {
+   "name": "Aaron Copland",
+   "niche": 50,
+   "aliases": [
+    "Copland"
+   ]
+  },
+  {
+   "name": "Antonio Salieri",
+   "niche": 50,
+   "aliases": [
+    "Salieri"
+   ]
+  },
+  {
+   "name": "Hector Berlioz",
+   "niche": 52,
+   "aliases": [
+    "Berlioz"
+   ]
+  },
+  {
+   "name": "Gustav Holst",
+   "niche": 53,
+   "aliases": [
+    "Holst"
+   ]
+  },
+  {
+   "name": "Jean Sibelius",
+   "niche": 54,
+   "aliases": [
+    "Sibelius"
+   ]
+  },
+  {
+   "name": "Leonard Bernstein",
+   "niche": 54,
+   "aliases": [
+    "Bernstein"
+   ]
+  },
+  {
+   "name": "Béla Bartók",
+   "niche": 55,
+   "aliases": [
+    "Bartok"
+   ]
+  },
+  {
+   "name": "Modest Mussorgsky",
+   "niche": 55,
+   "aliases": [
+    "Mussorgsky",
+    "Moussorgsky"
+   ]
+  },
+  {
+   "name": "Philip Glass",
+   "niche": 55,
+   "aliases": [
+    "Glass"
+   ]
+  },
+  {
+   "name": "Niccolò Paganini",
+   "niche": 55,
+   "aliases": [
+    "Paganini"
+   ]
+  },
+  {
+   "name": "Nikolai Rimsky-Korsakov",
+   "niche": 56,
+   "aliases": [
+    "Rimsky-Korsakov"
+   ]
+  },
+  {
+   "name": "Anton Bruckner",
+   "niche": 57,
+   "aliases": [
+    "Bruckner"
+   ]
+  },
+  {
+   "name": "Gabriel Fauré",
+   "niche": 57,
+   "aliases": [
+    "Faure"
+   ]
+  },
+  {
+   "name": "Henry Purcell",
+   "niche": 58,
+   "aliases": [
+    "Purcell"
+   ]
+  },
+  {
+   "name": "Claudio Monteverdi",
+   "niche": 59,
+   "aliases": [
+    "Monteverdi"
+   ]
+  },
+  {
+   "name": "Arnold Schoenberg",
+   "niche": 60,
+   "aliases": [
+    "Schoenberg",
+    "Schönberg"
+   ]
+  },
+  {
+   "name": "Carl Orff",
+   "niche": 60,
+   "aliases": [
+    "Orff"
+   ]
+  },
+  {
+   "name": "John Cage",
+   "niche": 60,
+   "aliases": [
+    "Cage"
+   ]
+  },
+  {
+   "name": "Ralph Vaughan Williams",
+   "niche": 61,
+   "aliases": [
+    "Vaughan Williams"
+   ]
+  },
+  {
+   "name": "Benjamin Britten",
+   "niche": 61,
+   "aliases": [
+    "Britten"
+   ]
+  },
+  {
+   "name": "Gaetano Donizetti",
+   "niche": 62,
+   "aliases": [
+    "Donizetti"
+   ]
+  },
+  {
+   "name": "Clara Schumann",
+   "niche": 62,
+   "aliases": [
+    "Clara Wieck"
+   ]
+  },
+  {
+   "name": "Georg Philipp Telemann",
+   "niche": 63,
+   "aliases": [
+    "Telemann"
+   ]
+  },
+  {
+   "name": "Arcangelo Corelli",
+   "niche": 65,
+   "aliases": [
+    "Corelli"
+   ]
+  },
+  {
+   "name": "Vincenzo Bellini",
+   "niche": 66,
+   "aliases": [
+    "Bellini"
+   ]
+  },
+  {
+   "name": "Giovanni Pierluigi da Palestrina",
+   "niche": 67,
+   "aliases": [
+    "Palestrina"
+   ]
+  },
+  {
+   "name": "Tomaso Albinoni",
+   "niche": 67,
+   "aliases": [
+    "Albinoni"
+   ]
+  },
+  {
+   "name": "Carl Maria von Weber",
+   "niche": 68,
+   "aliases": [
+    "Weber"
+   ]
+  },
+  {
+   "name": "Alexander Borodin",
+   "niche": 68,
+   "aliases": [
+    "Borodin"
+   ]
+  },
+  {
+   "name": "Jean-Baptiste Lully",
+   "niche": 69,
+   "aliases": [
+    "Lully"
+   ]
+  },
+  {
+   "name": "Jean-Philippe Rameau",
+   "niche": 69,
+   "aliases": [
+    "Rameau"
+   ]
+  },
+  {
+   "name": "César Franck",
+   "niche": 70,
+   "aliases": [
+    "Franck"
+   ]
+  },
+  {
+   "name": "Fanny Mendelssohn",
+   "niche": 70,
+   "aliases": [
+    "Fanny Hensel"
+   ]
+  },
+  {
+   "name": "Carl Philipp Emanuel Bach",
+   "niche": 70,
+   "aliases": [
+    "C. P. E. Bach"
+   ]
+  },
+  {
+   "name": "Christoph Willibald Gluck",
+   "niche": 71,
+   "aliases": [
+    "Gluck"
+   ]
+  },
+  {
+   "name": "Alexander Scriabin",
+   "niche": 72,
+   "aliases": [
+    "Scriabin",
+    "Skryabin"
+   ]
+  },
+  {
+   "name": "Luigi Boccherini",
+   "niche": 72,
+   "aliases": [
+    "Boccherini"
+   ]
+  },
+  {
+   "name": "Francis Poulenc",
+   "niche": 73,
+   "aliases": [
+    "Poulenc"
+   ]
+  },
+  {
+   "name": "Olivier Messiaen",
+   "niche": 73,
+   "aliases": [
+    "Messiaen"
+   ]
+  },
+  {
+   "name": "Alban Berg",
+   "niche": 75,
+   "aliases": [
+    "Berg"
+   ]
+  },
+  {
+   "name": "Anton Webern",
+   "niche": 76,
+   "aliases": [
+    "Webern"
+   ]
+  },
+  {
+   "name": "György Ligeti",
+   "niche": 76,
+   "aliases": [
+    "Ligeti"
+   ]
+  },
+  {
+   "name": "Max Bruch",
+   "niche": 76,
+   "aliases": [
+    "Bruch"
+   ]
+  },
+  {
+   "name": "Paul Hindemith",
+   "niche": 77,
+   "aliases": [
+    "Hindemith"
+   ]
+  },
+  {
+   "name": "William Byrd",
+   "niche": 77,
+   "aliases": [
+    "Byrd"
+   ]
+  },
+  {
+   "name": "Josquin des Prez",
+   "niche": 78,
+   "aliases": [
+    "Josquin"
+   ]
+  },
+  {
+   "name": "Carl Nielsen",
+   "niche": 79,
+   "aliases": [
+    "Nielsen"
+   ]
+  },
+  {
+   "name": "Dieterich Buxtehude",
+   "niche": 80,
+   "aliases": [
+    "Buxtehude"
+   ]
+  },
+  {
+   "name": "Amy Beach",
+   "niche": 81,
+   "aliases": [
+    "Mrs. H. H. A. Beach"
+   ]
+  },
+  {
+   "name": "Joseph Bologne, Chevalier de Saint-Georges",
+   "niche": 81,
+   "aliases": [
+    "Chevalier de Saint-Georges",
+    "Joseph Boulogne"
+   ]
+  },
+  {
+   "name": "Florence Price",
+   "niche": 82,
+   "aliases": []
+  },
+  {
+   "name": "Guillaume de Machaut",
+   "niche": 83,
+   "aliases": [
+    "Machaut"
+   ]
+  },
+  {
+   "name": "Orlande de Lassus",
+   "niche": 83,
+   "aliases": [
+    "Orlando di Lasso",
+    "Lassus"
+   ]
+  },
+  {
+   "name": "Heinrich Schütz",
+   "niche": 83,
+   "aliases": [
+    "Schutz"
+   ]
+  },
+  {
+   "name": "Johann Nepomuk Hummel",
+   "niche": 84,
+   "aliases": [
+    "Hummel"
+   ]
+  },
+  {
+   "name": "Karol Szymanowski",
+   "niche": 85,
+   "aliases": [
+    "Szymanowski"
+   ]
+  },
+  {
+   "name": "Carlo Gesualdo",
+   "niche": 85,
+   "aliases": [
+    "Gesualdo"
+   ]
+  },
+  {
+   "name": "Charles-Valentin Alkan",
+   "niche": 89,
+   "aliases": [
+    "Alkan"
+   ]
+  },
+  {
+   "name": "Johannes Ockeghem",
+   "niche": 90,
+   "aliases": [
+    "Ockeghem"
+   ]
+  },
+  {
+   "name": "Pérotin",
+   "niche": 91,
+   "aliases": [
+    "Perotinus"
+   ]
+  },
+  {
+   "name": "Nikolai Medtner",
+   "niche": 91,
+   "aliases": [
+    "Medtner"
+   ]
+  },
+  {
+   "name": "Jan Dismas Zelenka",
+   "niche": 92,
+   "aliases": [
+    "Zelenka"
+   ]
+  },
+  {
+   "name": "Franz Berwald",
+   "niche": 94,
+   "aliases": [
+    "Berwald"
+   ]
+  },
+  {
+   "name": "Havergal Brian",
+   "niche": 95,
+   "aliases": []
+  },
+  {
+   "name": "Kaikhosru Shapurji Sorabji",
+   "niche": 95,
+   "aliases": [
+    "Sorabji"
+   ]
+  },
+  {
+   "name": "Joseph Martin Kraus",
+   "niche": 96,
+   "aliases": [
+    "Kraus"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,687 @@
+{
+ "prompt": "Name a famous bridge",
+ "model": "sonnet",
+ "complete_set": false,
+ "answers": [
+  {
+   "name": "Golden Gate Bridge",
+   "niche": 2,
+   "aliases": [
+    "Golden Gate"
+   ]
+  },
+  {
+   "name": "Brooklyn Bridge",
+   "niche": 11,
+   "aliases": []
+  },
+  {
+   "name": "Tower Bridge",
+   "niche": 12,
+   "aliases": [
+    "London Tower Bridge"
+   ]
+  },
+  {
+   "name": "London Bridge",
+   "niche": 15,
+   "aliases": []
+  },
+  {
+   "name": "Sydney Harbour Bridge",
+   "niche": 19,
+   "aliases": [
+    "Harbour Bridge",
+    "The Coathanger",
+    "Sydney Harbor Bridge"
+   ]
+  },
+  {
+   "name": "Rialto Bridge",
+   "niche": 33,
+   "aliases": [
+    "Ponte di Rialto"
+   ]
+  },
+  {
+   "name": "Ponte Vecchio",
+   "niche": 34,
+   "aliases": [
+    "Old Bridge of Florence"
+   ]
+  },
+  {
+   "name": "Bridge of Sighs",
+   "niche": 37,
+   "aliases": [
+    "Ponte dei Sospiri"
+   ]
+  },
+  {
+   "name": "Manhattan Bridge",
+   "niche": 37,
+   "aliases": []
+  },
+  {
+   "name": "Charles Bridge",
+   "niche": 40,
+   "aliases": [
+    "Karluv Most"
+   ]
+  },
+  {
+   "name": "San Francisco–Oakland Bay Bridge",
+   "niche": 40,
+   "aliases": [
+    "Bay Bridge",
+    "Oakland Bay Bridge"
+   ]
+  },
+  {
+   "name": "George Washington Bridge",
+   "niche": 41,
+   "aliases": [
+    "GWB",
+    "GW Bridge"
+   ]
+  },
+  {
+   "name": "Millau Viaduct",
+   "niche": 44,
+   "aliases": [
+    "Viaduc de Millau",
+    "Millau Bridge"
+   ]
+  },
+  {
+   "name": "Millennium Bridge",
+   "niche": 46,
+   "aliases": [
+    "London Millennium Footbridge",
+    "Wobbly Bridge"
+   ]
+  },
+  {
+   "name": "Forth Bridge",
+   "niche": 47,
+   "aliases": [
+    "Forth Rail Bridge",
+    "Firth of Forth Bridge"
+   ]
+  },
+  {
+   "name": "Westminster Bridge",
+   "niche": 47,
+   "aliases": []
+  },
+  {
+   "name": "Bridge on the River Kwai",
+   "niche": 48,
+   "aliases": [
+    "River Kwai Bridge"
+   ]
+  },
+  {
+   "name": "Verrazzano-Narrows Bridge",
+   "niche": 49,
+   "aliases": [
+    "Verrazano Bridge",
+    "Verrazzano Bridge"
+   ]
+  },
+  {
+   "name": "Pont Neuf",
+   "niche": 49,
+   "aliases": []
+  },
+  {
+   "name": "Williamsburg Bridge",
+   "niche": 50,
+   "aliases": []
+  },
+  {
+   "name": "Pont du Gard",
+   "niche": 50,
+   "aliases": []
+  },
+  {
+   "name": "Széchenyi Chain Bridge",
+   "niche": 50,
+   "aliases": [
+    "Chain Bridge",
+    "Budapest Chain Bridge",
+    "Lánchíd"
+   ]
+  },
+  {
+   "name": "Tacoma Narrows Bridge",
+   "niche": 50,
+   "aliases": [
+    "Galloping Gertie"
+   ]
+  },
+  {
+   "name": "Francis Scott Key Bridge",
+   "niche": 50,
+   "aliases": [
+    "Key Bridge",
+    "Baltimore Key Bridge"
+   ]
+  },
+  {
+   "name": "Pont d'Avignon",
+   "niche": 52,
+   "aliases": [
+    "Pont Saint-Bénézet",
+    "Avignon Bridge"
+   ]
+  },
+  {
+   "name": "Mackinac Bridge",
+   "niche": 53,
+   "aliases": [
+    "Mighty Mac"
+   ]
+  },
+  {
+   "name": "Queensboro Bridge",
+   "niche": 54,
+   "aliases": [
+    "59th Street Bridge",
+    "Ed Koch Queensboro Bridge"
+   ]
+  },
+  {
+   "name": "Akashi Kaikyō Bridge",
+   "niche": 55,
+   "aliases": [
+    "Akashi Bridge",
+    "Pearl Bridge"
+   ]
+  },
+  {
+   "name": "Stari Most",
+   "niche": 55,
+   "aliases": [
+    "Mostar Bridge",
+    "Old Bridge of Mostar"
+   ]
+  },
+  {
+   "name": "Clifton Suspension Bridge",
+   "niche": 55,
+   "aliases": [
+    "Clifton Bridge"
+   ]
+  },
+  {
+   "name": "Øresund Bridge",
+   "niche": 55,
+   "aliases": [
+    "Oresund Bridge"
+   ]
+  },
+  {
+   "name": "Edmund Pettus Bridge",
+   "niche": 55,
+   "aliases": [
+    "Pettus Bridge"
+   ]
+  },
+  {
+   "name": "Pont Alexandre III",
+   "niche": 57,
+   "aliases": [
+    "Alexander III Bridge"
+   ]
+  },
+  {
+   "name": "Glenfinnan Viaduct",
+   "niche": 57,
+   "aliases": [
+    "Harry Potter Bridge"
+   ]
+  },
+  {
+   "name": "Chapel Bridge",
+   "niche": 58,
+   "aliases": [
+    "Kapellbrücke"
+   ]
+  },
+  {
+   "name": "Bosphorus Bridge",
+   "niche": 60,
+   "aliases": [
+    "15 July Martyrs Bridge",
+    "First Bosphorus Bridge"
+   ]
+  },
+  {
+   "name": "Vasco da Gama Bridge",
+   "niche": 60,
+   "aliases": [
+    "Ponte Vasco da Gama"
+   ]
+  },
+  {
+   "name": "Howrah Bridge",
+   "niche": 60,
+   "aliases": [
+    "Rabindra Setu"
+   ]
+  },
+  {
+   "name": "Seven Mile Bridge",
+   "niche": 61,
+   "aliases": [
+    "7 Mile Bridge"
+   ]
+  },
+  {
+   "name": "Tyne Bridge",
+   "niche": 61,
+   "aliases": []
+  },
+  {
+   "name": "25 de Abril Bridge",
+   "niche": 62,
+   "aliases": [
+    "Ponte 25 de Abril"
+   ]
+  },
+  {
+   "name": "Dom Luís I Bridge",
+   "niche": 62,
+   "aliases": [
+    "Luiz I Bridge",
+    "Ponte Dom Luís"
+   ]
+  },
+  {
+   "name": "Lake Pontchartrain Causeway",
+   "niche": 62,
+   "aliases": [
+    "Pontchartrain Causeway"
+   ]
+  },
+  {
+   "name": "Ambassador Bridge",
+   "niche": 62,
+   "aliases": []
+  },
+  {
+   "name": "Capilano Suspension Bridge",
+   "niche": 62,
+   "aliases": [
+    "Capilano Bridge"
+   ]
+  },
+  {
+   "name": "Iron Bridge",
+   "niche": 62,
+   "aliases": []
+  },
+  {
+   "name": "Ha'penny Bridge",
+   "niche": 62,
+   "aliases": [
+    "Halfpenny Bridge",
+    "Liffey Bridge"
+   ]
+  },
+  {
+   "name": "Galata Bridge",
+   "niche": 63,
+   "aliases": []
+  },
+  {
+   "name": "Hong Kong–Zhuhai–Macau Bridge",
+   "niche": 63,
+   "aliases": [
+    "HZMB"
+   ]
+  },
+  {
+   "name": "Sunshine Skyway Bridge",
+   "niche": 65,
+   "aliases": [
+    "Skyway Bridge"
+   ]
+  },
+  {
+   "name": "Bixby Creek Bridge",
+   "niche": 65,
+   "aliases": [
+    "Bixby Bridge"
+   ]
+  },
+  {
+   "name": "Lions Gate Bridge",
+   "niche": 65,
+   "aliases": [
+    "First Narrows Bridge"
+   ]
+  },
+  {
+   "name": "Confederation Bridge",
+   "niche": 65,
+   "aliases": []
+  },
+  {
+   "name": "New River Gorge Bridge",
+   "niche": 66,
+   "aliases": []
+  },
+  {
+   "name": "Golden Bridge (Da Nang)",
+   "niche": 66,
+   "aliases": [
+    "Cau Vang",
+    "Hands Bridge"
+   ]
+  },
+  {
+   "name": "Hangzhou Bay Bridge",
+   "niche": 68,
+   "aliases": []
+  },
+  {
+   "name": "Royal Gorge Bridge",
+   "niche": 68,
+   "aliases": []
+  },
+  {
+   "name": "Ponte Sant'Angelo",
+   "niche": 68,
+   "aliases": [
+    "Bridge of Angels",
+    "Pons Aelius"
+   ]
+  },
+  {
+   "name": "Ponte Morandi",
+   "niche": 68,
+   "aliases": [
+    "Morandi Bridge",
+    "Polcevera Viaduct"
+   ]
+  },
+  {
+   "name": "Puente Nuevo",
+   "niche": 68,
+   "aliases": [
+    "Ronda Bridge"
+   ]
+  },
+  {
+   "name": "Dragon Bridge (Da Nang)",
+   "niche": 68,
+   "aliases": [
+    "Cau Rong"
+   ]
+  },
+  {
+   "name": "Rainbow Bridge (Tokyo)",
+   "niche": 68,
+   "aliases": [
+    "Tokyo Rainbow Bridge"
+   ]
+  },
+  {
+   "name": "Danyang–Kunshan Grand Bridge",
+   "niche": 70,
+   "aliases": []
+  },
+  {
+   "name": "Pegasus Bridge",
+   "niche": 70,
+   "aliases": [
+    "Bénouville Bridge"
+   ]
+  },
+  {
+   "name": "Hohenzollern Bridge",
+   "niche": 70,
+   "aliases": [
+    "Hohenzollernbrücke"
+   ]
+  },
+  {
+   "name": "Milvian Bridge",
+   "niche": 70,
+   "aliases": [
+    "Ponte Milvio"
+   ]
+  },
+  {
+   "name": "Hell Gate Bridge",
+   "niche": 72,
+   "aliases": []
+  },
+  {
+   "name": "Quebec Bridge",
+   "niche": 72,
+   "aliases": [
+    "Pont de Québec"
+   ]
+  },
+  {
+   "name": "Rainbow Bridge (Niagara Falls)",
+   "niche": 72,
+   "aliases": [
+    "Niagara Rainbow Bridge"
+   ]
+  },
+  {
+   "name": "Menai Suspension Bridge",
+   "niche": 72,
+   "aliases": [
+    "Menai Bridge"
+   ]
+  },
+  {
+   "name": "Gateshead Millennium Bridge",
+   "niche": 72,
+   "aliases": [
+    "Winking Eye Bridge",
+    "Blinking Eye Bridge"
+   ]
+  },
+  {
+   "name": "Mathematical Bridge",
+   "niche": 72,
+   "aliases": []
+  },
+  {
+   "name": "Carrick-a-Rede Rope Bridge",
+   "niche": 72,
+   "aliases": [
+    "Carrick-a-Rede"
+   ]
+  },
+  {
+   "name": "Erasmus Bridge",
+   "niche": 72,
+   "aliases": [
+    "Erasmusbrug",
+    "The Swan"
+   ]
+  },
+  {
+   "name": "John Frost Bridge",
+   "niche": 73,
+   "aliases": [
+    "Arnhem Bridge",
+    "John Frostbrug"
+   ]
+  },
+  {
+   "name": "Si-o-se-pol",
+   "niche": 74,
+   "aliases": [
+    "Allahverdi Khan Bridge",
+    "33 Arch Bridge"
+   ]
+  },
+  {
+   "name": "Glienicke Bridge",
+   "niche": 75,
+   "aliases": [
+    "Bridge of Spies",
+    "Glienicker Brücke"
+   ]
+  },
+  {
+   "name": "Oberbaum Bridge",
+   "niche": 75,
+   "aliases": [
+    "Oberbaumbrücke"
+   ]
+  },
+  {
+   "name": "Rio–Niterói Bridge",
+   "niche": 75,
+   "aliases": [
+    "Ponte Rio-Niterói"
+   ]
+  },
+  {
+   "name": "Rio–Antirrio Bridge",
+   "niche": 75,
+   "aliases": [
+    "Charilaos Trikoupis Bridge"
+   ]
+  },
+  {
+   "name": "Helix Bridge",
+   "niche": 75,
+   "aliases": []
+  },
+  {
+   "name": "Great Belt Bridge",
+   "niche": 75,
+   "aliases": [
+    "Storebælt Bridge"
+   ]
+  },
+  {
+   "name": "Khaju Bridge",
+   "niche": 76,
+   "aliases": [
+    "Pol-e Khaju"
+   ]
+  },
+  {
+   "name": "Samuel Beckett Bridge",
+   "niche": 76,
+   "aliases": []
+  },
+  {
+   "name": "Latin Bridge",
+   "niche": 76,
+   "aliases": [
+    "Latinska ćuprija"
+   ]
+  },
+  {
+   "name": "Victoria Falls Bridge",
+   "niche": 76,
+   "aliases": []
+  },
+  {
+   "name": "Ludendorff Bridge",
+   "niche": 77,
+   "aliases": [
+    "Bridge at Remagen",
+    "Remagen Bridge"
+   ]
+  },
+  {
+   "name": "Puente de la Mujer",
+   "niche": 77,
+   "aliases": [
+    "Woman's Bridge"
+   ]
+  },
+  {
+   "name": "Stone Arch Bridge",
+   "niche": 78,
+   "aliases": []
+  },
+  {
+   "name": "Magere Brug",
+   "niche": 79,
+   "aliases": [
+    "Skinny Bridge"
+   ]
+  },
+  {
+   "name": "Mehmed Paša Sokolović Bridge",
+   "niche": 80,
+   "aliases": [
+    "Bridge on the Drina",
+    "Višegrad Bridge"
+   ]
+  },
+  {
+   "name": "U Bein Bridge",
+   "niche": 80,
+   "aliases": []
+  },
+  {
+   "name": "Lugou Bridge",
+   "niche": 80,
+   "aliases": [
+    "Marco Polo Bridge"
+   ]
+  },
+  {
+   "name": "Russky Bridge",
+   "niche": 80,
+   "aliases": [
+    "Russian Bridge"
+   ]
+  },
+  {
+   "name": "Long Biên Bridge",
+   "niche": 83,
+   "aliases": []
+  },
+  {
+   "name": "Kintai Bridge",
+   "niche": 83,
+   "aliases": [
+    "Kintai-kyo"
+   ]
+  },
+  {
+   "name": "Alcántara Bridge",
+   "niche": 84,
+   "aliases": [
+    "Puente de Alcántara"
+   ]
+  },
+  {
+   "name": "Arta Bridge",
+   "niche": 85,
+   "aliases": [
+    "Bridge of Arta"
+   ]
+  },
+  {
+   "name": "Anji Bridge",
+   "niche": 85,
+   "aliases": [
+    "Zhaozhou Bridge"
+   ]
+  },
+  {
+   "name": "Hercilio Luz Bridge",
+   "niche": 86,
+   "aliases": [
+    "Ponte Hercílio Luz"
+   ]
+  }
+ ]
+}

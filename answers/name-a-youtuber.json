@@ -1,0 +1,675 @@
+{
+ "prompt": "Name a YouTuber",
+ "model": "sonnet",
+ "complete_set": false,
+ "answers": [
+  {
+   "name": "MrBeast",
+   "niche": 1,
+   "aliases": [
+    "Jimmy Donaldson",
+    "MrBeast6000"
+   ]
+  },
+  {
+   "name": "PewDiePie",
+   "niche": 5,
+   "aliases": [
+    "Felix Kjellberg",
+    "Pewds"
+   ]
+  },
+  {
+   "name": "Markiplier",
+   "niche": 14,
+   "aliases": [
+    "Mark Fischbach"
+   ]
+  },
+  {
+   "name": "KSI",
+   "niche": 17,
+   "aliases": [
+    "JJ Olatunji",
+    "JJ",
+    "Olajide Olatunji"
+   ]
+  },
+  {
+   "name": "Logan Paul",
+   "niche": 17,
+   "aliases": [
+    "Maverick"
+   ]
+  },
+  {
+   "name": "Jacksepticeye",
+   "niche": 20,
+   "aliases": [
+    "Sean McLoughlin"
+   ]
+  },
+  {
+   "name": "Jake Paul",
+   "niche": 21,
+   "aliases": [
+    "The Problem Child"
+   ]
+  },
+  {
+   "name": "IShowSpeed",
+   "niche": 23,
+   "aliases": [
+    "Speed",
+    "Darren Watkins Jr"
+   ]
+  },
+  {
+   "name": "Mark Rober",
+   "niche": 25,
+   "aliases": []
+  },
+  {
+   "name": "Dude Perfect",
+   "niche": 27,
+   "aliases": []
+  },
+  {
+   "name": "Dream",
+   "niche": 27,
+   "aliases": [
+    "DreamWasTaken"
+   ]
+  },
+  {
+   "name": "DanTDM",
+   "niche": 28,
+   "aliases": [
+    "Daniel Middleton",
+    "TheDiamondMinecart"
+   ]
+  },
+  {
+   "name": "Ninja",
+   "niche": 30,
+   "aliases": [
+    "Tyler Blevins"
+   ]
+  },
+  {
+   "name": "MKBHD",
+   "niche": 31,
+   "aliases": [
+    "Marques Brownlee"
+   ]
+  },
+  {
+   "name": "David Dobrik",
+   "niche": 33,
+   "aliases": []
+  },
+  {
+   "name": "Emma Chamberlain",
+   "niche": 34,
+   "aliases": []
+  },
+  {
+   "name": "James Charles",
+   "niche": 36,
+   "aliases": []
+  },
+  {
+   "name": "Sidemen",
+   "niche": 37,
+   "aliases": []
+  },
+  {
+   "name": "Smosh",
+   "niche": 38,
+   "aliases": []
+  },
+  {
+   "name": "Shane Dawson",
+   "niche": 38,
+   "aliases": []
+  },
+  {
+   "name": "Ryan's World",
+   "niche": 39,
+   "aliases": [
+    "Ryan Kaji",
+    "Ryan ToysReview"
+   ]
+  },
+  {
+   "name": "SSSniperWolf",
+   "niche": 39,
+   "aliases": [
+    "Lia Shelesh"
+   ]
+  },
+  {
+   "name": "Zoella",
+   "niche": 40,
+   "aliases": [
+    "Zoe Sugg"
+   ]
+  },
+  {
+   "name": "Casey Neistat",
+   "niche": 41,
+   "aliases": [
+    "Neistat"
+   ]
+  },
+  {
+   "name": "Jenna Marbles",
+   "niche": 41,
+   "aliases": [
+    "Jenna Mourey"
+   ]
+  },
+  {
+   "name": "TommyInnit",
+   "niche": 41,
+   "aliases": [
+    "Tom Simons"
+   ]
+  },
+  {
+   "name": "Pokimane",
+   "niche": 41,
+   "aliases": [
+    "Imane Anys"
+   ]
+  },
+  {
+   "name": "penguinz0",
+   "niche": 41,
+   "aliases": [
+    "MoistCr1TiKaL",
+    "Charlie White",
+    "Cr1TiKaL"
+   ]
+  },
+  {
+   "name": "VanossGaming",
+   "niche": 42,
+   "aliases": [
+    "Vanoss",
+    "Evan Fong"
+   ]
+  },
+  {
+   "name": "Jeffree Star",
+   "niche": 42,
+   "aliases": []
+  },
+  {
+   "name": "Technoblade",
+   "niche": 43,
+   "aliases": []
+  },
+  {
+   "name": "Lilly Singh",
+   "niche": 45,
+   "aliases": [
+    "IISuperwomanII",
+    "Superwoman"
+   ]
+  },
+  {
+   "name": "Ali-A",
+   "niche": 46,
+   "aliases": [
+    "Alastair Aiken"
+   ]
+  },
+  {
+   "name": "Linus Tech Tips",
+   "niche": 46,
+   "aliases": [
+    "Linus Sebastian",
+    "LTT"
+   ]
+  },
+  {
+   "name": "The Game Theorists",
+   "niche": 46,
+   "aliases": [
+    "MatPat",
+    "Game Theory",
+    "Matthew Patrick"
+   ]
+  },
+  {
+   "name": "Rhett & Link",
+   "niche": 47,
+   "aliases": [
+    "Good Mythical Morning",
+    "GMM"
+   ]
+  },
+  {
+   "name": "Miniminter",
+   "niche": 48,
+   "aliases": [
+    "Simon Minter"
+   ]
+  },
+  {
+   "name": "Unspeakable",
+   "niche": 49,
+   "aliases": [
+    "UnspeakableGaming",
+    "Nathan Graham"
+   ]
+  },
+  {
+   "name": "Ludwig",
+   "niche": 49,
+   "aliases": [
+    "Ludwig Ahgren"
+   ]
+  },
+  {
+   "name": "CoryxKenshin",
+   "niche": 49,
+   "aliases": [
+    "Cory",
+    "Cory Williams"
+   ]
+  },
+  {
+   "name": "PrestonPlayz",
+   "niche": 50,
+   "aliases": [
+    "Preston",
+    "Preston Arsement"
+   ]
+  },
+  {
+   "name": "GeorgeNotFound",
+   "niche": 50,
+   "aliases": [
+    "George Davidson"
+   ]
+  },
+  {
+   "name": "Stampylonghead",
+   "niche": 51,
+   "aliases": [
+    "Stampy",
+    "Stampy Cat",
+    "Joseph Garrett"
+   ]
+  },
+  {
+   "name": "Veritasium",
+   "niche": 51,
+   "aliases": [
+    "Derek Muller"
+   ]
+  },
+  {
+   "name": "CaptainSparklez",
+   "niche": 52,
+   "aliases": [
+    "Jordan Maron"
+   ]
+  },
+  {
+   "name": "Valkyrae",
+   "niche": 52,
+   "aliases": [
+    "Rae",
+    "Rachell Hofstetter"
+   ]
+  },
+  {
+   "name": "Ryan Trahan",
+   "niche": 54,
+   "aliases": []
+  },
+  {
+   "name": "Dan Howell",
+   "niche": 54,
+   "aliases": [
+    "danisnotonfire",
+    "Daniel Howell"
+   ]
+  },
+  {
+   "name": "Corpse Husband",
+   "niche": 55,
+   "aliases": [
+    "Corpse"
+   ]
+  },
+  {
+   "name": "Philip DeFranco",
+   "niche": 55,
+   "aliases": [
+    "sxephil",
+    "Phil DeFranco"
+   ]
+  },
+  {
+   "name": "Ray William Johnson",
+   "niche": 57,
+   "aliases": [
+    "RWJ",
+    "Equals Three"
+   ]
+  },
+  {
+   "name": "Tom Scott",
+   "niche": 57,
+   "aliases": []
+  },
+  {
+   "name": "Tyler Oakley",
+   "niche": 57,
+   "aliases": []
+  },
+  {
+   "name": "Danny Gonzalez",
+   "niche": 58,
+   "aliases": []
+  },
+  {
+   "name": "Game Grumps",
+   "niche": 58,
+   "aliases": []
+  },
+  {
+   "name": "Drew Gooden",
+   "niche": 59,
+   "aliases": []
+  },
+  {
+   "name": "Michael Reeves",
+   "niche": 59,
+   "aliases": []
+  },
+  {
+   "name": "Michelle Phan",
+   "niche": 59,
+   "aliases": []
+  },
+  {
+   "name": "AmazingPhil",
+   "niche": 59,
+   "aliases": [
+    "Phil Lester"
+   ]
+  },
+  {
+   "name": "Kurtis Conner",
+   "niche": 60,
+   "aliases": []
+  },
+  {
+   "name": "Jacksfilms",
+   "niche": 60,
+   "aliases": [
+    "Jack Douglass"
+   ]
+  },
+  {
+   "name": "videogamedunkey",
+   "niche": 60,
+   "aliases": [
+    "Dunkey",
+    "Jason Gastrow"
+   ]
+  },
+  {
+   "name": "Joshua Weissman",
+   "niche": 61,
+   "aliases": []
+  },
+  {
+   "name": "Airrack",
+   "niche": 61,
+   "aliases": [
+    "Eric Decker"
+   ]
+  },
+  {
+   "name": "Joey Graceffa",
+   "niche": 61,
+   "aliases": []
+  },
+  {
+   "name": "Ninja Kidz TV",
+   "niche": 62,
+   "aliases": [
+    "Ninja Kidz"
+   ]
+  },
+  {
+   "name": "Safiya Nygaard",
+   "niche": 63,
+   "aliases": [
+    "Safiya"
+   ]
+  },
+  {
+   "name": "Fred Figglehorn",
+   "niche": 64,
+   "aliases": [
+    "Fred",
+    "Lucas Cruikshank"
+   ]
+  },
+  {
+   "name": "CGP Grey",
+   "niche": 65,
+   "aliases": []
+  },
+  {
+   "name": "Angry Video Game Nerd",
+   "niche": 65,
+   "aliases": [
+    "AVGN",
+    "James Rolfe",
+    "Cinemassacre"
+   ]
+  },
+  {
+   "name": "NileRed",
+   "niche": 65,
+   "aliases": [
+    "Nigel Braun"
+   ]
+  },
+  {
+   "name": "Smarter Every Day",
+   "niche": 66,
+   "aliases": [
+    "Destin Sandlin"
+   ]
+  },
+  {
+   "name": "Yes Theory",
+   "niche": 66,
+   "aliases": []
+  },
+  {
+   "name": "William Osman",
+   "niche": 68,
+   "aliases": []
+  },
+  {
+   "name": "Jerma985",
+   "niche": 70,
+   "aliases": [
+    "Jerma"
+   ]
+  },
+  {
+   "name": "Internet Historian",
+   "niche": 70,
+   "aliases": []
+  },
+  {
+   "name": "hbomberguy",
+   "niche": 70,
+   "aliases": [
+    "Harry Brewis",
+    "Hbomb"
+   ]
+  },
+  {
+   "name": "Primitive Technology",
+   "niche": 71,
+   "aliases": [
+    "John Plant"
+   ]
+  },
+  {
+   "name": "3Blue1Brown",
+   "niche": 72,
+   "aliases": [
+    "Grant Sanderson",
+    "3b1b"
+   ]
+  },
+  {
+   "name": "Numberphile",
+   "niche": 72,
+   "aliases": [
+    "Brady Haran"
+   ]
+  },
+  {
+   "name": "Scott the Woz",
+   "niche": 72,
+   "aliases": [
+    "Scott Wozniak"
+   ]
+  },
+  {
+   "name": "Stuff Made Here",
+   "niche": 73,
+   "aliases": [
+    "Shane Wighton"
+   ]
+  },
+  {
+   "name": "ContraPoints",
+   "niche": 73,
+   "aliases": [
+    "Natalie Wynn"
+   ]
+  },
+  {
+   "name": "Lockpicking Lawyer",
+   "niche": 73,
+   "aliases": [
+    "LPL"
+   ]
+  },
+  {
+   "name": "TotalBiscuit",
+   "niche": 75,
+   "aliases": [
+    "John Bain"
+   ]
+  },
+  {
+   "name": "LEMMiNO",
+   "niche": 76,
+   "aliases": []
+  },
+  {
+   "name": "Lindsay Ellis",
+   "niche": 76,
+   "aliases": []
+  },
+  {
+   "name": "Defunctland",
+   "niche": 76,
+   "aliases": [
+    "Kevin Perjurer"
+   ]
+  },
+  {
+   "name": "Tasting History",
+   "niche": 76,
+   "aliases": [
+    "Max Miller"
+   ]
+  },
+  {
+   "name": "Technology Connections",
+   "niche": 79,
+   "aliases": [
+    "Alec Watson"
+   ]
+  },
+  {
+   "name": "Summoning Salt",
+   "niche": 80,
+   "aliases": []
+  },
+  {
+   "name": "Captain Disillusion",
+   "niche": 80,
+   "aliases": [
+    "Alan Melikdjanian"
+   ]
+  },
+  {
+   "name": "Ask a Mortician",
+   "niche": 82,
+   "aliases": [
+    "Caitlin Doughty"
+   ]
+  },
+  {
+   "name": "Townsends",
+   "niche": 83,
+   "aliases": [
+    "Jas. Townsend and Son",
+    "Jon Townsend"
+   ]
+  },
+  {
+   "name": "Jon Bois",
+   "niche": 85,
+   "aliases": []
+  },
+  {
+   "name": "Ahoy",
+   "niche": 87,
+   "aliases": [
+    "XboxAhoy",
+    "Stuart Brown"
+   ]
+  },
+  {
+   "name": "AvE",
+   "niche": 89,
+   "aliases": []
+  },
+  {
+   "name": "This Old Tony",
+   "niche": 89,
+   "aliases": []
+  },
+  {
+   "name": "Clickspring",
+   "niche": 93,
+   "aliases": []
+  },
+  {
+   "name": "Charlie Schmidt",
+   "niche": 95,
+   "aliases": [
+    "Keyboard Cat creator"
+   ]
+  }
+ ]
+}

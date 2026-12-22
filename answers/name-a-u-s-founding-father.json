@@ -1,0 +1,564 @@
+{
+ "prompt": "Name a U.S. Founding Father",
+ "model": "sonnet",
+ "complete_set": false,
+ "answers": [
+  {
+   "name": "George Washington",
+   "niche": 2,
+   "aliases": [
+    "Washington",
+    "General Washington"
+   ]
+  },
+  {
+   "name": "Thomas Jefferson",
+   "niche": 5,
+   "aliases": [
+    "Jefferson"
+   ]
+  },
+  {
+   "name": "Benjamin Franklin",
+   "niche": 7,
+   "aliases": [
+    "Ben Franklin",
+    "Franklin"
+   ]
+  },
+  {
+   "name": "John Adams",
+   "niche": 11,
+   "aliases": []
+  },
+  {
+   "name": "Alexander Hamilton",
+   "niche": 13,
+   "aliases": [
+    "Hamilton"
+   ]
+  },
+  {
+   "name": "James Madison",
+   "niche": 17,
+   "aliases": [
+    "Madison"
+   ]
+  },
+  {
+   "name": "John Hancock",
+   "niche": 23,
+   "aliases": [
+    "Hancock"
+   ]
+  },
+  {
+   "name": "Samuel Adams",
+   "niche": 30,
+   "aliases": [
+    "Sam Adams"
+   ]
+  },
+  {
+   "name": "John Jay",
+   "niche": 32,
+   "aliases": [
+    "Jay"
+   ]
+  },
+  {
+   "name": "James Monroe",
+   "niche": 34,
+   "aliases": [
+    "Monroe"
+   ]
+  },
+  {
+   "name": "Patrick Henry",
+   "niche": 35,
+   "aliases": []
+  },
+  {
+   "name": "Paul Revere",
+   "niche": 40,
+   "aliases": [
+    "Revere"
+   ]
+  },
+  {
+   "name": "Thomas Paine",
+   "niche": 44,
+   "aliases": [
+    "Tom Paine"
+   ]
+  },
+  {
+   "name": "George Mason",
+   "niche": 46,
+   "aliases": []
+  },
+  {
+   "name": "John Marshall",
+   "niche": 49,
+   "aliases": []
+  },
+  {
+   "name": "Aaron Burr",
+   "niche": 50,
+   "aliases": [
+    "Burr"
+   ]
+  },
+  {
+   "name": "Roger Sherman",
+   "niche": 53,
+   "aliases": []
+  },
+  {
+   "name": "Benjamin Rush",
+   "niche": 54,
+   "aliases": [
+    "Dr. Rush"
+   ]
+  },
+  {
+   "name": "Richard Henry Lee",
+   "niche": 56,
+   "aliases": [
+    "R. H. Lee"
+   ]
+  },
+  {
+   "name": "Gouverneur Morris",
+   "niche": 57,
+   "aliases": []
+  },
+  {
+   "name": "Robert Morris",
+   "niche": 57,
+   "aliases": []
+  },
+  {
+   "name": "John Dickinson",
+   "niche": 57,
+   "aliases": []
+  },
+  {
+   "name": "Elbridge Gerry",
+   "niche": 60,
+   "aliases": []
+  },
+  {
+   "name": "James Wilson",
+   "niche": 62,
+   "aliases": []
+  },
+  {
+   "name": "John Witherspoon",
+   "niche": 62,
+   "aliases": []
+  },
+  {
+   "name": "Edmund Randolph",
+   "niche": 62,
+   "aliases": []
+  },
+  {
+   "name": "Henry Knox",
+   "niche": 62,
+   "aliases": []
+  },
+  {
+   "name": "Benjamin Harrison V",
+   "niche": 62,
+   "aliases": [
+    "Benjamin Harrison"
+   ]
+  },
+  {
+   "name": "Charles Carroll",
+   "niche": 63,
+   "aliases": [
+    "Charles Carroll of Carrollton"
+   ]
+  },
+  {
+   "name": "Samuel Chase",
+   "niche": 64,
+   "aliases": []
+  },
+  {
+   "name": "Button Gwinnett",
+   "niche": 64,
+   "aliases": [
+    "Gwinnett"
+   ]
+  },
+  {
+   "name": "Charles Cotesworth Pinckney",
+   "niche": 65,
+   "aliases": [
+    "C. C. Pinckney"
+   ]
+  },
+  {
+   "name": "Charles Pinckney",
+   "niche": 66,
+   "aliases": []
+  },
+  {
+   "name": "John Rutledge",
+   "niche": 66,
+   "aliases": []
+  },
+  {
+   "name": "George Clinton",
+   "niche": 66,
+   "aliases": []
+  },
+  {
+   "name": "Edward Rutledge",
+   "niche": 67,
+   "aliases": []
+  },
+  {
+   "name": "Rufus King",
+   "niche": 68,
+   "aliases": []
+  },
+  {
+   "name": "Caesar Rodney",
+   "niche": 68,
+   "aliases": [
+    "Cesar Rodney"
+   ]
+  },
+  {
+   "name": "Robert R. Livingston",
+   "niche": 68,
+   "aliases": [
+    "Robert Livingston",
+    "Chancellor Livingston"
+   ]
+  },
+  {
+   "name": "Oliver Ellsworth",
+   "niche": 70,
+   "aliases": []
+  },
+  {
+   "name": "William Paterson",
+   "niche": 70,
+   "aliases": [
+    "William Patterson"
+   ]
+  },
+  {
+   "name": "George Wythe",
+   "niche": 70,
+   "aliases": []
+  },
+  {
+   "name": "Stephen Hopkins",
+   "niche": 71,
+   "aliases": []
+  },
+  {
+   "name": "Josiah Bartlett",
+   "niche": 71,
+   "aliases": []
+  },
+  {
+   "name": "Robert Treat Paine",
+   "niche": 72,
+   "aliases": []
+  },
+  {
+   "name": "John Hanson",
+   "niche": 72,
+   "aliases": []
+  },
+  {
+   "name": "Francis Hopkinson",
+   "niche": 73,
+   "aliases": []
+  },
+  {
+   "name": "Oliver Wolcott",
+   "niche": 74,
+   "aliases": []
+  },
+  {
+   "name": "Samuel Huntington",
+   "niche": 75,
+   "aliases": []
+  },
+  {
+   "name": "Philip Livingston",
+   "niche": 75,
+   "aliases": []
+  },
+  {
+   "name": "Richard Stockton",
+   "niche": 75,
+   "aliases": []
+  },
+  {
+   "name": "Lewis Morris",
+   "niche": 76,
+   "aliases": []
+  },
+  {
+   "name": "Thomas McKean",
+   "niche": 76,
+   "aliases": [
+    "Thomas M'Kean"
+   ]
+  },
+  {
+   "name": "Francis Lightfoot Lee",
+   "niche": 76,
+   "aliases": []
+  },
+  {
+   "name": "Henry Laurens",
+   "niche": 76,
+   "aliases": []
+  },
+  {
+   "name": "Peyton Randolph",
+   "niche": 76,
+   "aliases": []
+  },
+  {
+   "name": "Lyman Hall",
+   "niche": 77,
+   "aliases": []
+  },
+  {
+   "name": "William Whipple",
+   "niche": 78,
+   "aliases": []
+  },
+  {
+   "name": "George Clymer",
+   "niche": 78,
+   "aliases": []
+  },
+  {
+   "name": "George Read",
+   "niche": 78,
+   "aliases": []
+  },
+  {
+   "name": "William Paca",
+   "niche": 78,
+   "aliases": []
+  },
+  {
+   "name": "William Ellery",
+   "niche": 79,
+   "aliases": []
+  },
+  {
+   "name": "William Floyd",
+   "niche": 79,
+   "aliases": []
+  },
+  {
+   "name": "Francis Lewis",
+   "niche": 79,
+   "aliases": []
+  },
+  {
+   "name": "George Ross",
+   "niche": 79,
+   "aliases": []
+  },
+  {
+   "name": "Thomas Nelson Jr.",
+   "niche": 79,
+   "aliases": [
+    "Thomas Nelson"
+   ]
+  },
+  {
+   "name": "Carter Braxton",
+   "niche": 79,
+   "aliases": []
+  },
+  {
+   "name": "John Hart",
+   "niche": 80,
+   "aliases": []
+  },
+  {
+   "name": "Abraham Clark",
+   "niche": 80,
+   "aliases": []
+  },
+  {
+   "name": "Arthur Middleton",
+   "niche": 80,
+   "aliases": []
+  },
+  {
+   "name": "George Walton",
+   "niche": 80,
+   "aliases": []
+  },
+  {
+   "name": "William Livingston",
+   "niche": 80,
+   "aliases": []
+  },
+  {
+   "name": "Thomas Mifflin",
+   "niche": 80,
+   "aliases": []
+  },
+  {
+   "name": "James McHenry",
+   "niche": 80,
+   "aliases": []
+  },
+  {
+   "name": "Matthew Thornton",
+   "niche": 81,
+   "aliases": []
+  },
+  {
+   "name": "William Hooper",
+   "niche": 81,
+   "aliases": []
+  },
+  {
+   "name": "Elias Boudinot",
+   "niche": 81,
+   "aliases": []
+  },
+  {
+   "name": "John Langdon",
+   "niche": 81,
+   "aliases": []
+  },
+  {
+   "name": "John Morton",
+   "niche": 82,
+   "aliases": []
+  },
+  {
+   "name": "Joseph Hewes",
+   "niche": 82,
+   "aliases": []
+  },
+  {
+   "name": "John Penn",
+   "niche": 82,
+   "aliases": []
+  },
+  {
+   "name": "William Blount",
+   "niche": 82,
+   "aliases": []
+  },
+  {
+   "name": "William Williams",
+   "niche": 83,
+   "aliases": []
+  },
+  {
+   "name": "Jonathan Dayton",
+   "niche": 84,
+   "aliases": []
+  },
+  {
+   "name": "George Taylor",
+   "niche": 85,
+   "aliases": []
+  },
+  {
+   "name": "Nathaniel Gorham",
+   "niche": 85,
+   "aliases": []
+  },
+  {
+   "name": "Daniel Carroll",
+   "niche": 85,
+   "aliases": []
+  },
+  {
+   "name": "Abraham Baldwin",
+   "niche": 85,
+   "aliases": []
+  },
+  {
+   "name": "Hugh Williamson",
+   "niche": 86,
+   "aliases": []
+  },
+  {
+   "name": "Nicholas Gilman",
+   "niche": 87,
+   "aliases": []
+  },
+  {
+   "name": "Jared Ingersoll",
+   "niche": 87,
+   "aliases": []
+  },
+  {
+   "name": "John Blair",
+   "niche": 87,
+   "aliases": [
+    "John Blair Jr."
+   ]
+  },
+  {
+   "name": "Gunning Bedford Jr.",
+   "niche": 88,
+   "aliases": [
+    "Gunning Bedford"
+   ]
+  },
+  {
+   "name": "David Brearley",
+   "niche": 89,
+   "aliases": [
+    "David Brearly"
+   ]
+  },
+  {
+   "name": "Thomas Fitzsimons",
+   "niche": 89,
+   "aliases": []
+  },
+  {
+   "name": "Richard Bassett",
+   "niche": 89,
+   "aliases": []
+  },
+  {
+   "name": "Daniel of St. Thomas Jenifer",
+   "niche": 89,
+   "aliases": [
+    "Daniel Jenifer"
+   ]
+  },
+  {
+   "name": "Richard Dobbs Spaight",
+   "niche": 89,
+   "aliases": []
+  },
+  {
+   "name": "William Few",
+   "niche": 89,
+   "aliases": []
+  },
+  {
+   "name": "Jacob Broom",
+   "niche": 91,
+   "aliases": []
+  }
+ ]
+}

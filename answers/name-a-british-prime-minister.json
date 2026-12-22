@@ -1,0 +1,518 @@
+{
+ "prompt": "Name a British prime minister",
+ "model": "sonnet",
+ "complete_set": true,
+ "answers": [
+  {
+   "name": "Winston Churchill",
+   "niche": 2,
+   "aliases": [
+    "Churchill",
+    "Sir Winston Churchill",
+    "Winnie"
+   ]
+  },
+  {
+   "name": "Margaret Thatcher",
+   "niche": 5,
+   "aliases": [
+    "Thatcher",
+    "Maggie Thatcher",
+    "The Iron Lady",
+    "Baroness Thatcher"
+   ]
+  },
+  {
+   "name": "Tony Blair",
+   "niche": 9,
+   "aliases": [
+    "Blair",
+    "Sir Tony Blair",
+    "Anthony Blair"
+   ]
+  },
+  {
+   "name": "Boris Johnson",
+   "niche": 10,
+   "aliases": [
+    "Boris",
+    "Johnson",
+    "BoJo",
+    "Alexander Boris de Pfeffel Johnson"
+   ]
+  },
+  {
+   "name": "Keir Starmer",
+   "niche": 16,
+   "aliases": [
+    "Starmer",
+    "Sir Keir Starmer"
+   ]
+  },
+  {
+   "name": "David Cameron",
+   "niche": 18,
+   "aliases": [
+    "Cameron",
+    "Lord Cameron",
+    "Dave Cameron"
+   ]
+  },
+  {
+   "name": "Rishi Sunak",
+   "niche": 21,
+   "aliases": [
+    "Sunak",
+    "Rishi"
+   ]
+  },
+  {
+   "name": "Theresa May",
+   "niche": 22,
+   "aliases": [
+    "May",
+    "Baroness May"
+   ]
+  },
+  {
+   "name": "Liz Truss",
+   "niche": 24,
+   "aliases": [
+    "Truss",
+    "Elizabeth Truss",
+    "Mary Elizabeth Truss"
+   ]
+  },
+  {
+   "name": "Gordon Brown",
+   "niche": 27,
+   "aliases": [
+    "Brown"
+   ]
+  },
+  {
+   "name": "Andy Burnham",
+   "niche": 30,
+   "aliases": [
+    "Burnham",
+    "Andrew Burnham"
+   ]
+  },
+  {
+   "name": "John Major",
+   "niche": 32,
+   "aliases": [
+    "Major",
+    "Sir John Major"
+   ]
+  },
+  {
+   "name": "Neville Chamberlain",
+   "niche": 34,
+   "aliases": [
+    "Chamberlain",
+    "Arthur Neville Chamberlain"
+   ]
+  },
+  {
+   "name": "Clement Attlee",
+   "niche": 42,
+   "aliases": [
+    "Attlee",
+    "Clem Attlee",
+    "Earl Attlee"
+   ]
+  },
+  {
+   "name": "Harold Wilson",
+   "niche": 43,
+   "aliases": [
+    "Wilson",
+    "James Harold Wilson"
+   ]
+  },
+  {
+   "name": "William Gladstone",
+   "niche": 44,
+   "aliases": [
+    "Gladstone",
+    "William Ewart Gladstone",
+    "W. E. Gladstone"
+   ]
+  },
+  {
+   "name": "Benjamin Disraeli",
+   "niche": 45,
+   "aliases": [
+    "Disraeli",
+    "Dizzy",
+    "Earl of Beaconsfield",
+    "Lord Beaconsfield"
+   ]
+  },
+  {
+   "name": "David Lloyd George",
+   "niche": 47,
+   "aliases": [
+    "Lloyd George",
+    "Earl Lloyd-George"
+   ]
+  },
+  {
+   "name": "Robert Walpole",
+   "niche": 50,
+   "aliases": [
+    "Walpole",
+    "Sir Robert Walpole",
+    "Earl of Orford"
+   ]
+  },
+  {
+   "name": "William Pitt the Younger",
+   "niche": 50,
+   "aliases": [
+    "Pitt the Younger",
+    "Pitt",
+    "William Pitt"
+   ]
+  },
+  {
+   "name": "Harold Macmillan",
+   "niche": 52,
+   "aliases": [
+    "Macmillan",
+    "Supermac",
+    "Earl of Stockton"
+   ]
+  },
+  {
+   "name": "Edward Heath",
+   "niche": 54,
+   "aliases": [
+    "Heath",
+    "Ted Heath",
+    "Sir Edward Heath"
+   ]
+  },
+  {
+   "name": "Duke of Wellington",
+   "niche": 55,
+   "aliases": [
+    "Wellington",
+    "Arthur Wellesley",
+    "The Iron Duke"
+   ]
+  },
+  {
+   "name": "James Callaghan",
+   "niche": 56,
+   "aliases": [
+    "Callaghan",
+    "Jim Callaghan",
+    "Sunny Jim"
+   ]
+  },
+  {
+   "name": "Robert Peel",
+   "niche": 56,
+   "aliases": [
+    "Peel",
+    "Sir Robert Peel"
+   ]
+  },
+  {
+   "name": "Anthony Eden",
+   "niche": 57,
+   "aliases": [
+    "Eden",
+    "Sir Anthony Eden",
+    "Earl of Avon"
+   ]
+  },
+  {
+   "name": "Stanley Baldwin",
+   "niche": 59,
+   "aliases": [
+    "Baldwin",
+    "Earl Baldwin"
+   ]
+  },
+  {
+   "name": "Lord Palmerston",
+   "niche": 60,
+   "aliases": [
+    "Palmerston",
+    "Henry John Temple",
+    "Viscount Palmerston",
+    "Pam"
+   ]
+  },
+  {
+   "name": "William Pitt the Elder",
+   "niche": 62,
+   "aliases": [
+    "Pitt the Elder",
+    "Earl of Chatham",
+    "Chatham"
+   ]
+  },
+  {
+   "name": "Ramsay MacDonald",
+   "niche": 63,
+   "aliases": [
+    "MacDonald",
+    "James Ramsay MacDonald"
+   ]
+  },
+  {
+   "name": "H. H. Asquith",
+   "niche": 63,
+   "aliases": [
+    "Asquith",
+    "Herbert Asquith",
+    "Herbert Henry Asquith",
+    "Earl of Oxford and Asquith"
+   ]
+  },
+  {
+   "name": "Earl Grey",
+   "niche": 63,
+   "aliases": [
+    "Grey",
+    "Charles Grey",
+    "2nd Earl Grey",
+    "Lord Grey"
+   ]
+  },
+  {
+   "name": "Lord North",
+   "niche": 65,
+   "aliases": [
+    "North",
+    "Frederick North",
+    "Earl of Guilford"
+   ]
+  },
+  {
+   "name": "Lord Melbourne",
+   "niche": 67,
+   "aliases": [
+    "Melbourne",
+    "William Lamb",
+    "Viscount Melbourne"
+   ]
+  },
+  {
+   "name": "Lord Salisbury",
+   "niche": 68,
+   "aliases": [
+    "Salisbury",
+    "Robert Gascoyne-Cecil",
+    "Marquess of Salisbury"
+   ]
+  },
+  {
+   "name": "Arthur Balfour",
+   "niche": 68,
+   "aliases": [
+    "Balfour",
+    "A. J. Balfour",
+    "Earl of Balfour"
+   ]
+  },
+  {
+   "name": "Spencer Perceval",
+   "niche": 68,
+   "aliases": [
+    "Perceval"
+   ]
+  },
+  {
+   "name": "Alec Douglas-Home",
+   "niche": 70,
+   "aliases": [
+    "Douglas-Home",
+    "Sir Alec Douglas-Home",
+    "Lord Home",
+    "Earl of Home"
+   ]
+  },
+  {
+   "name": "George Canning",
+   "niche": 73,
+   "aliases": [
+    "Canning"
+   ]
+  },
+  {
+   "name": "Lord John Russell",
+   "niche": 73,
+   "aliases": [
+    "Russell",
+    "John Russell",
+    "Earl Russell"
+   ]
+  },
+  {
+   "name": "Lord Liverpool",
+   "niche": 73,
+   "aliases": [
+    "Liverpool",
+    "Robert Jenkinson",
+    "Earl of Liverpool"
+   ]
+  },
+  {
+   "name": "Andrew Bonar Law",
+   "niche": 74,
+   "aliases": [
+    "Bonar Law",
+    "Law"
+   ]
+  },
+  {
+   "name": "Henry Campbell-Bannerman",
+   "niche": 74,
+   "aliases": [
+    "Campbell-Bannerman",
+    "Sir Henry Campbell-Bannerman",
+    "CB"
+   ]
+  },
+  {
+   "name": "Lord Rosebery",
+   "niche": 79,
+   "aliases": [
+    "Rosebery",
+    "Archibald Primrose",
+    "Earl of Rosebery"
+   ]
+  },
+  {
+   "name": "Lord Derby",
+   "niche": 79,
+   "aliases": [
+    "Derby",
+    "Edward Smith-Stanley",
+    "Earl of Derby"
+   ]
+  },
+  {
+   "name": "Lord Aberdeen",
+   "niche": 81,
+   "aliases": [
+    "Aberdeen",
+    "George Hamilton-Gordon",
+    "Earl of Aberdeen"
+   ]
+  },
+  {
+   "name": "Henry Addington",
+   "niche": 82,
+   "aliases": [
+    "Addington",
+    "Viscount Sidmouth",
+    "Lord Sidmouth"
+   ]
+  },
+  {
+   "name": "George Grenville",
+   "niche": 83,
+   "aliases": []
+  },
+  {
+   "name": "Lord Rockingham",
+   "niche": 84,
+   "aliases": [
+    "Rockingham",
+    "Charles Watson-Wentworth",
+    "Marquess of Rockingham"
+   ]
+  },
+  {
+   "name": "Henry Pelham",
+   "niche": 85,
+   "aliases": [
+    "Pelham"
+   ]
+  },
+  {
+   "name": "Duke of Newcastle",
+   "niche": 85,
+   "aliases": [
+    "Newcastle",
+    "Thomas Pelham-Holles"
+   ]
+  },
+  {
+   "name": "Lord Bute",
+   "niche": 85,
+   "aliases": [
+    "Bute",
+    "John Stuart",
+    "Earl of Bute"
+   ]
+  },
+  {
+   "name": "Duke of Portland",
+   "niche": 87,
+   "aliases": [
+    "Portland",
+    "William Cavendish-Bentinck"
+   ]
+  },
+  {
+   "name": "Duke of Grafton",
+   "niche": 87,
+   "aliases": [
+    "Grafton",
+    "Augustus FitzRoy"
+   ]
+  },
+  {
+   "name": "Lord Shelburne",
+   "niche": 89,
+   "aliases": [
+    "Shelburne",
+    "William Petty",
+    "Earl of Shelburne",
+    "Marquess of Lansdowne"
+   ]
+  },
+  {
+   "name": "William Grenville",
+   "niche": 89,
+   "aliases": [
+    "Lord Grenville",
+    "Baron Grenville"
+   ]
+  },
+  {
+   "name": "Duke of Devonshire",
+   "niche": 92,
+   "aliases": [
+    "Devonshire",
+    "William Cavendish"
+   ]
+  },
+  {
+   "name": "Lord Goderich",
+   "niche": 93,
+   "aliases": [
+    "Goderich",
+    "Viscount Goderich",
+    "F. J. Robinson",
+    "Earl of Ripon"
+   ]
+  },
+  {
+   "name": "Lord Wilmington",
+   "niche": 95,
+   "aliases": [
+    "Wilmington",
+    "Spencer Compton",
+    "Earl of Wilmington"
+   ]
+  }
+ ]
+}

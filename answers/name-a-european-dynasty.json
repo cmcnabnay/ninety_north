@@ -1,0 +1,764 @@
+{
+ "prompt": "Name a European dynasty",
+ "model": "sonnet",
+ "complete_set": false,
+ "answers": [
+  {
+   "name": "Habsburg",
+   "niche": 3,
+   "aliases": [
+    "Hapsburg",
+    "House of Austria",
+    "Habsburgs"
+   ]
+  },
+  {
+   "name": "Tudor",
+   "niche": 8,
+   "aliases": [
+    "House of Tudor",
+    "Tudors"
+   ]
+  },
+  {
+   "name": "Bourbon",
+   "niche": 12,
+   "aliases": [
+    "House of Bourbon",
+    "Bourbons",
+    "Borbón"
+   ]
+  },
+  {
+   "name": "Romanov",
+   "niche": 14,
+   "aliases": [
+    "Romanoff",
+    "House of Romanov",
+    "Romanovs"
+   ]
+  },
+  {
+   "name": "Windsor",
+   "niche": 15,
+   "aliases": [
+    "House of Windsor"
+   ]
+  },
+  {
+   "name": "Stuart",
+   "niche": 22,
+   "aliases": [
+    "Stewart",
+    "House of Stuart",
+    "Stuarts"
+   ]
+  },
+  {
+   "name": "Plantagenet",
+   "niche": 24,
+   "aliases": [
+    "House of Plantagenet",
+    "Plantagenets"
+   ]
+  },
+  {
+   "name": "Medici",
+   "niche": 27,
+   "aliases": [
+    "House of Medici",
+    "de' Medici"
+   ]
+  },
+  {
+   "name": "Hanover",
+   "niche": 30,
+   "aliases": [
+    "House of Hanover",
+    "Hanoverians"
+   ]
+  },
+  {
+   "name": "Hohenzollern",
+   "niche": 35,
+   "aliases": [
+    "House of Hohenzollern"
+   ]
+  },
+  {
+   "name": "York",
+   "niche": 35,
+   "aliases": [
+    "House of York",
+    "Yorkists"
+   ]
+  },
+  {
+   "name": "Lancaster",
+   "niche": 36,
+   "aliases": [
+    "House of Lancaster",
+    "Lancastrians"
+   ]
+  },
+  {
+   "name": "Capetian",
+   "niche": 38,
+   "aliases": [
+    "Capet",
+    "House of Capet",
+    "Capetians"
+   ]
+  },
+  {
+   "name": "Borgia",
+   "niche": 38,
+   "aliases": [
+    "House of Borgia",
+    "Borja"
+   ]
+  },
+  {
+   "name": "Carolingian",
+   "niche": 39,
+   "aliases": [
+    "Carolingians",
+    "Carlovingian"
+   ]
+  },
+  {
+   "name": "Valois",
+   "niche": 40,
+   "aliases": [
+    "House of Valois"
+   ]
+  },
+  {
+   "name": "Bonaparte",
+   "niche": 40,
+   "aliases": [
+    "House of Bonaparte",
+    "Napoleonic dynasty"
+   ]
+  },
+  {
+   "name": "Orange-Nassau",
+   "niche": 42,
+   "aliases": [
+    "House of Orange",
+    "Oranje-Nassau"
+   ]
+  },
+  {
+   "name": "Merovingian",
+   "niche": 45,
+   "aliases": [
+    "Merovingians"
+   ]
+  },
+  {
+   "name": "Savoy",
+   "niche": 47,
+   "aliases": [
+    "House of Savoy",
+    "Savoia"
+   ]
+  },
+  {
+   "name": "Normandy",
+   "niche": 47,
+   "aliases": [
+    "House of Normandy",
+    "Norman dynasty"
+   ]
+  },
+  {
+   "name": "Saxe-Coburg and Gotha",
+   "niche": 48,
+   "aliases": [
+    "Saxe-Coburg-Gotha",
+    "Sachsen-Coburg und Gotha"
+   ]
+  },
+  {
+   "name": "Angevin",
+   "niche": 52,
+   "aliases": [
+    "Anjou",
+    "House of Anjou"
+   ]
+  },
+  {
+   "name": "Sforza",
+   "niche": 53,
+   "aliases": [
+    "House of Sforza"
+   ]
+  },
+  {
+   "name": "Orléans",
+   "niche": 54,
+   "aliases": [
+    "House of Orléans",
+    "Orleanists"
+   ]
+  },
+  {
+   "name": "Wessex",
+   "niche": 54,
+   "aliases": [
+    "House of Wessex",
+    "Cerdicings"
+   ]
+  },
+  {
+   "name": "Wittelsbach",
+   "niche": 55,
+   "aliases": [
+    "House of Wittelsbach"
+   ]
+  },
+  {
+   "name": "Bruce",
+   "niche": 55,
+   "aliases": [
+    "House of Bruce"
+   ]
+  },
+  {
+   "name": "Rurik",
+   "niche": 57,
+   "aliases": [
+    "Rurikid",
+    "Rurikids",
+    "Rurikovich"
+   ]
+  },
+  {
+   "name": "Hohenstaufen",
+   "niche": 57,
+   "aliases": [
+    "Staufer",
+    "Staufen"
+   ]
+  },
+  {
+   "name": "Julio-Claudian",
+   "niche": 57,
+   "aliases": [
+    "Julio-Claudians"
+   ]
+  },
+  {
+   "name": "Braganza",
+   "niche": 58,
+   "aliases": [
+    "Bragança",
+    "House of Braganza"
+   ]
+  },
+  {
+   "name": "Grimaldi",
+   "niche": 58,
+   "aliases": [
+    "House of Grimaldi"
+   ]
+  },
+  {
+   "name": "Jagiellonian",
+   "niche": 60,
+   "aliases": [
+    "Jagiellon",
+    "Jagiellonians"
+   ]
+  },
+  {
+   "name": "Vasa",
+   "niche": 60,
+   "aliases": [
+    "Wasa",
+    "House of Vasa"
+   ]
+  },
+  {
+   "name": "Bernadotte",
+   "niche": 61,
+   "aliases": [
+    "House of Bernadotte"
+   ]
+  },
+  {
+   "name": "Visconti",
+   "niche": 61,
+   "aliases": [
+    "House of Visconti"
+   ]
+  },
+  {
+   "name": "Luxembourg",
+   "niche": 62,
+   "aliases": [
+    "House of Luxembourg",
+    "Luxemburg"
+   ]
+  },
+  {
+   "name": "Liechtenstein",
+   "niche": 62,
+   "aliases": [
+    "House of Liechtenstein"
+   ]
+  },
+  {
+   "name": "Ottonian",
+   "niche": 63,
+   "aliases": [
+    "Liudolfing",
+    "Ottonians"
+   ]
+  },
+  {
+   "name": "Piast",
+   "niche": 64,
+   "aliases": [
+    "Piasts",
+    "House of Piast"
+   ]
+  },
+  {
+   "name": "Glücksburg",
+   "niche": 64,
+   "aliases": [
+    "Schleswig-Holstein-Sonderburg-Glücksburg",
+    "House of Glücksburg"
+   ]
+  },
+  {
+   "name": "Oldenburg",
+   "niche": 65,
+   "aliases": [
+    "House of Oldenburg"
+   ]
+  },
+  {
+   "name": "Árpád",
+   "niche": 65,
+   "aliases": [
+    "Árpáds"
+   ]
+  },
+  {
+   "name": "Gonzaga",
+   "niche": 66,
+   "aliases": [
+    "House of Gonzaga"
+   ]
+  },
+  {
+   "name": "Flavian",
+   "niche": 67,
+   "aliases": [
+    "Flavians"
+   ]
+  },
+  {
+   "name": "Welf",
+   "niche": 68,
+   "aliases": [
+    "Guelph",
+    "Guelf",
+    "House of Welf"
+   ]
+  },
+  {
+   "name": "Wettin",
+   "niche": 68,
+   "aliases": [
+    "House of Wettin"
+   ]
+  },
+  {
+   "name": "Este",
+   "niche": 68,
+   "aliases": [
+    "House of Este",
+    "d'Este"
+   ]
+  },
+  {
+   "name": "Palaiologos",
+   "niche": 68,
+   "aliases": [
+    "Palaeologus",
+    "Palaiologan",
+    "Paleologue"
+   ]
+  },
+  {
+   "name": "Přemyslid",
+   "niche": 70,
+   "aliases": [
+    "Přemyslovci"
+   ]
+  },
+  {
+   "name": "Salian",
+   "niche": 70,
+   "aliases": [
+    "Salians",
+    "Franconian dynasty"
+   ]
+  },
+  {
+   "name": "Farnese",
+   "niche": 70,
+   "aliases": [
+    "House of Farnese"
+   ]
+  },
+  {
+   "name": "Godunov",
+   "niche": 70,
+   "aliases": [
+    "House of Godunov"
+   ]
+  },
+  {
+   "name": "Hesse",
+   "niche": 70,
+   "aliases": [
+    "House of Hesse",
+    "Hessen"
+   ]
+  },
+  {
+   "name": "Komnenos",
+   "niche": 72,
+   "aliases": [
+    "Comnenus",
+    "Komnenian"
+   ]
+  },
+  {
+   "name": "Macedonian dynasty",
+   "niche": 72,
+   "aliases": [
+    "Macedonians of Byzantium"
+   ]
+  },
+  {
+   "name": "Karađorđević",
+   "niche": 72,
+   "aliases": [
+    "Karageorgevich",
+    "Karadjordjevic"
+   ]
+  },
+  {
+   "name": "Lorraine",
+   "niche": 72,
+   "aliases": [
+    "House of Lorraine",
+    "Lothringen"
+   ]
+  },
+  {
+   "name": "Trastámara",
+   "niche": 72,
+   "aliases": []
+  },
+  {
+   "name": "Nemanjić",
+   "niche": 73,
+   "aliases": [
+    "Nemanyid"
+   ]
+  },
+  {
+   "name": "Severan",
+   "niche": 76,
+   "aliases": [
+    "Severans"
+   ]
+  },
+  {
+   "name": "Obrenović",
+   "niche": 76,
+   "aliases": [
+    "Obrenovich"
+   ]
+  },
+  {
+   "name": "Holstein-Gottorp",
+   "niche": 76,
+   "aliases": [
+    "House of Holstein-Gottorp"
+   ]
+  },
+  {
+   "name": "Argead",
+   "niche": 78,
+   "aliases": [
+    "Argeads",
+    "Temenid"
+   ]
+  },
+  {
+   "name": "Drăculești",
+   "niche": 78,
+   "aliases": [
+    "House of Drăculești"
+   ]
+  },
+  {
+   "name": "Balliol",
+   "niche": 78,
+   "aliases": [
+    "House of Balliol"
+   ]
+  },
+  {
+   "name": "Antigonid",
+   "niche": 79,
+   "aliases": [
+    "Antigonids"
+   ]
+  },
+  {
+   "name": "Basarab",
+   "niche": 79,
+   "aliases": [
+    "House of Basarab",
+    "Basarabids"
+   ]
+  },
+  {
+   "name": "Babenberg",
+   "niche": 79,
+   "aliases": [
+    "Babenbergs",
+    "House of Babenberg"
+   ]
+  },
+  {
+   "name": "Dunkeld",
+   "niche": 79,
+   "aliases": [
+    "House of Dunkeld",
+    "Canmore"
+   ]
+  },
+  {
+   "name": "Petrović-Njegoš",
+   "niche": 80,
+   "aliases": [
+    "Njegoš"
+   ]
+  },
+  {
+   "name": "Zogu",
+   "niche": 80,
+   "aliases": [
+    "House of Zogu"
+   ]
+  },
+  {
+   "name": "Gediminid",
+   "niche": 80,
+   "aliases": [
+    "Gediminids",
+    "Gediminas dynasty"
+   ]
+  },
+  {
+   "name": "Blois",
+   "niche": 80,
+   "aliases": [
+    "House of Blois"
+   ]
+  },
+  {
+   "name": "Hauteville",
+   "niche": 80,
+   "aliases": [
+    "House of Hauteville"
+   ]
+  },
+  {
+   "name": "Heraclian",
+   "niche": 81,
+   "aliases": [
+    "Heraclians"
+   ]
+  },
+  {
+   "name": "Barcelona",
+   "niche": 81,
+   "aliases": [
+    "House of Barcelona"
+   ]
+  },
+  {
+   "name": "Doukas",
+   "niche": 82,
+   "aliases": [
+    "Ducas",
+    "Doukid"
+   ]
+  },
+  {
+   "name": "Isaurian",
+   "niche": 82,
+   "aliases": [
+    "Syrian dynasty"
+   ]
+  },
+  {
+   "name": "Mecklenburg",
+   "niche": 82,
+   "aliases": [
+    "House of Mecklenburg",
+    "Nikloting"
+   ]
+  },
+  {
+   "name": "Uí Néill",
+   "niche": 82,
+   "aliases": [
+    "O'Neill dynasty"
+   ]
+  },
+  {
+   "name": "Yngling",
+   "niche": 84,
+   "aliases": [
+    "Ynglings",
+    "Ynglinga"
+   ]
+  },
+  {
+   "name": "Zähringen",
+   "niche": 85,
+   "aliases": [
+    "Zaehringen"
+   ]
+  },
+  {
+   "name": "Jiménez",
+   "niche": 85,
+   "aliases": [
+    "Jiménez dynasty",
+    "Ximena"
+   ]
+  },
+  {
+   "name": "Folkung",
+   "niche": 86,
+   "aliases": [
+    "House of Bjelbo",
+    "Bjälbo"
+   ]
+  },
+  {
+   "name": "Laskarid",
+   "niche": 87,
+   "aliases": [
+    "Laskaris",
+    "Lascarids"
+   ]
+  },
+  {
+   "name": "Trpimirović",
+   "niche": 87,
+   "aliases": [
+    "Trpimirid"
+   ]
+  },
+  {
+   "name": "Shishman",
+   "niche": 87,
+   "aliases": [
+    "Shishmanids"
+   ]
+  },
+  {
+   "name": "Gwynedd",
+   "niche": 87,
+   "aliases": [
+    "Aberffraw",
+    "House of Aberffraw"
+   ]
+  },
+  {
+   "name": "Kotromanić",
+   "niche": 88,
+   "aliases": []
+  },
+  {
+   "name": "Dulo",
+   "niche": 88,
+   "aliases": [
+    "Dulo clan"
+   ]
+  },
+  {
+   "name": "Knýtlinga",
+   "niche": 89,
+   "aliases": [
+    "House of Denmark",
+    "Jelling dynasty"
+   ]
+  },
+  {
+   "name": "Mușat",
+   "niche": 90,
+   "aliases": [
+    "Musatin",
+    "Bogdan-Mușat"
+   ]
+  },
+  {
+   "name": "Zweibrücken",
+   "niche": 90,
+   "aliases": [
+    "Palatinate-Zweibrücken"
+   ]
+  },
+  {
+   "name": "Terter",
+   "niche": 91,
+   "aliases": [
+    "Terterids"
+   ]
+  },
+  {
+   "name": "Krum's dynasty",
+   "niche": 92,
+   "aliases": [
+    "Krumid"
+   ]
+  },
+  {
+   "name": "Komnenodoukas",
+   "niche": 93,
+   "aliases": [
+    "Komnenos Doukas"
+   ]
+  },
+  {
+   "name": "Griffin",
+   "niche": 93,
+   "aliases": [
+    "House of Griffins",
+    "Greifen"
+   ]
+  },
+  {
+   "name": "Sverker",
+   "niche": 93,
+   "aliases": [
+    "House of Sverker"
+   ]
+  }
+ ]
+}

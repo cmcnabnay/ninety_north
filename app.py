@@ -1,0 +1,224 @@
+"""Reveal page: pick your name, climb 180° from the South Pole to the North Pole by naming
+niche things (at most 5 answers), see your gift.
+
+Run locally:  uv run uvicorn app:app --port 8800
+"""
+from __future__ import annotations
+
+import json
+import random
+import threading
+import time
+import uuid
+from pathlib import Path
+
+from fastapi import FastAPI, HTTPException
+from fastapi.responses import FileResponse
+from fastapi.staticfiles import StaticFiles
+from pydantic import BaseModel, Field
+
+import db
+import judge
+
+HERE = Path(__file__).resolve().parent
+ROUNDS = 5             # at most this many questions
+GOAL_DEG = 180.0       # degrees of latitude from 90°S to 90°N
+# Each answer's niche score (0-100) becomes degrees climbed, on a concave curve:
+# degrees = MAX_ANSWER_DEG * (niche / 100) ** exponent. The first attempt is hard (exponent 1);
+# each failed attempt softens the curve through 0.8, 0.6, 0.4 and then stays at 0.2.
+# The most one answer can earn is 72°, so it takes at least 3 answers to reach the pole.
+MAX_ANSWER_DEG = 72.0
+EXPONENTS = (1.0, 0.8, 0.6, 0.4, 0.2)
+MAX_ANSWER = 80
+PROMPT_SECONDS = 30    # each prompt expires this long after it is shown; a late answer scores 0
+GRACE_SECONDS = 1.5    # allowance for network delay on an answer sent just before the buzzer
+
+
+def degrees_for(niche: float, exponent: float = EXPONENTS[0]) -> float:
+    """Convert a 0-100 niche score to degrees climbed (0 for invalid/zero)."""
+    niche = max(0.0, min(100.0, float(niche)))
+    return MAX_ANSWER_DEG * (niche / 100.0) ** exponent if niche else 0.0
+
+NAMES: list[str] = json.loads((HERE / "names.json").read_text())
+PROMPTS: list[str] = json.loads((HERE / "prompts.json").read_text())
+
+app = FastAPI(title="Reveal page")
+app.mount("/static", StaticFiles(directory=HERE / "static"), name="static")
+
+# run_id -> {"name", "prompts", "opened": [float | None] * ROUNDS, "scores": [dict | None] * ROUNDS,
+#            "started", "finished", "exponent", "attempt"}.
+# In memory: a restart clears runs and difficulty progress.
+RUNS: dict[str, dict] = {}
+FAILS: dict[str, int] = {}   # name -> number of failed runs so far
+LOCK = threading.Lock()
+
+db.init()
+
+
+class StartRequest(BaseModel):
+    name: str
+
+
+class AnswerRequest(BaseModel):
+    round: int = Field(ge=0, lt=ROUNDS)
+    answer: str = ""
+    timed_out: bool = False  # the page's countdown hit zero
+
+
+TIMES_UP = {"valid": False, "niche": 0, "comment": "Time's up! The prompt expired.", "expired": True,
+            "matched": None, "source": "timeout"}
+
+
+def _run(run_id: str) -> dict:
+    run = RUNS.get(run_id)
+    if not run:
+        raise HTTPException(404, "That challenge has expired. Start again.")
+    return run
+
+
+def _exponent_for_fails(fails: int) -> float:
+    return EXPONENTS[min(max(0, fails), len(EXPONENTS) - 1)]
+
+
+def _climbed(run: dict) -> float:
+    """Degrees climbed so far, capped at the pole."""
+    total = sum(degrees_for(s["niche"], run["exponent"]) for s in run["scores"] if s)
+    return min(GOAL_DEG, round(total, 1))
+
+
+def _answered(run: dict) -> int:
+    return sum(1 for s in run["scores"] if s)
+
+
+def _done(run: dict) -> bool:
+    return _climbed(run) >= GOAL_DEG or _answered(run) == ROUNDS
+
+
+def _check_order(run: dict, rnd: int) -> None:
+    if _done(run):
+        raise HTTPException(409, "This climb is already over.")
+    if run["scores"][rnd] is not None:
+        raise HTTPException(409, "That round is already scored.")
+    if any(s is None for s in run["scores"][:rnd]):
+        raise HTTPException(409, "Answer the rounds in order.")
+
+
+def _record(run: dict, rnd: int, text: str, verdict: dict) -> dict:
+    with LOCK:
+        if run["scores"][rnd] is None:
+            run["scores"][rnd] = {"answer": text, "expired": False, **verdict,
+                                  "degrees": round(degrees_for(verdict["niche"], run["exponent"]), 1),
+                                  "secs": round(min(time.time() - run["opened"][rnd], PROMPT_SECONDS), 1)}
+            if _done(run) and not run["finished"]:
+                run["finished"] = time.time()
+                if _climbed(run) < GOAL_DEG:
+                    FAILS[run["name"]] = FAILS.get(run["name"], 0) + 1
+        return run["scores"][rnd]
+
+
+def _elapsed(run: dict) -> float:
+    return round((run["finished"] or time.time()) - run["started"], 1)
+
+
+@app.get("/")
+def index() -> FileResponse:
+    return FileResponse(HERE / "static" / "index.html")
+
+
+@app.get("/api/names")
+def names() -> list[str]:
+    return NAMES
+
+
+@app.get("/api/config")
+def config() -> dict:
+    return {"rounds": ROUNDS, "goal_deg": GOAL_DEG,
+            "max_answer_deg": MAX_ANSWER_DEG, "niche_exponent": EXPONENTS[0],
+            "niche_exponents": list(EXPONENTS),
+            "max_answer": MAX_ANSWER, "prompt_seconds": PROMPT_SECONDS}
+
+
+@app.get("/api/level")
+def level(name: str) -> dict:
+    if name not in NAMES:
+        raise HTTPException(400, "Pick a name from the list.")
+    with LOCK:
+        fails = FAILS.get(name, 0)
+    return {"attempt": fails + 1, "exponent": _exponent_for_fails(fails)}
+
+
+@app.post("/api/challenge/start")
+def start(req: StartRequest) -> dict:
+    if req.name not in NAMES:
+        raise HTTPException(400, "Pick a name from the list.")
+    run_id = uuid.uuid4().hex
+    prompts = random.sample(PROMPTS, ROUNDS)
+    with LOCK:
+        fails = FAILS.get(req.name, 0)
+        attempt = fails + 1
+        exponent = _exponent_for_fails(fails)
+        RUNS[run_id] = {"name": req.name, "prompts": prompts, "opened": [None] * ROUNDS,
+                        "scores": [None] * ROUNDS, "started": time.time(), "finished": None,
+                        "exponent": exponent, "attempt": attempt}
+    return {"run_id": run_id, "attempt": attempt, "exponent": exponent}  # prompts are revealed by /open
+
+
+@app.post("/api/challenge/{run_id}/round/{rnd}/open")
+def open_round(run_id: str, rnd: int) -> dict:
+    """Show a prompt and start its countdown. Opening again (e.g. after a refresh) does not reset it."""
+    run = _run(run_id)
+    if not 0 <= rnd < ROUNDS:
+        raise HTTPException(404, "No such round.")
+    _check_order(run, rnd)
+    with LOCK:
+        if run["opened"][rnd] is None:
+            run["opened"][rnd] = time.time()
+    remaining = max(0.0, run["opened"][rnd] + PROMPT_SECONDS - time.time())
+    return {"round": rnd, "prompt": run["prompts"][rnd], "seconds": PROMPT_SECONDS,
+            "remaining": round(remaining, 2)}
+
+
+@app.post("/api/challenge/{run_id}/answer")
+def answer(run_id: str, req: AnswerRequest) -> dict:
+    run = _run(run_id)
+    _check_order(run, req.round)
+    opened = run["opened"][req.round]
+    if opened is None:
+        raise HTTPException(409, "That prompt hasn't been shown yet.")
+    text = " ".join(req.answer.split())[:MAX_ANSWER]
+    late = time.time() - opened  # measured on arrival, before the judge runs
+    if late > PROMPT_SECONDS + GRACE_SECONDS or (req.timed_out and late >= PROMPT_SECONDS - GRACE_SECONDS):
+        verdict = _record(run, req.round, text, TIMES_UP)
+    else:
+        if req.timed_out:
+            raise HTTPException(409, "There's still time on the clock.")
+        if not text:
+            raise HTTPException(400, "Type an answer first.")
+        try:
+            verdict = judge.score(run["prompts"][req.round], text)
+        except judge.JudgeError as e:
+            print(f"[judge] {e}")
+            raise HTTPException(503, "The judge is unavailable. Try again.")
+        verdict = _record(run, req.round, text, verdict)
+    return {**verdict, "climbed": _climbed(run), "done": _done(run), "elapsed": _elapsed(run)}
+
+
+@app.get("/api/challenge/{run_id}/result")
+def result(run_id: str) -> dict:
+    run = _run(run_id)
+    if not _done(run):
+        raise HTTPException(409, "Keep climbing first.")
+    climbed = _climbed(run)
+    passed = climbed >= GOAL_DEG
+    out = {"passed": passed, "climbed": climbed, "goal_deg": GOAL_DEG,
+           "answers_used": _answered(run), "elapsed": _elapsed(run),
+           "attempt": run["attempt"], "exponent": run["exponent"]}
+    if not passed:
+        with LOCK:
+            out["next_exponent"] = _exponent_for_fails(FAILS.get(run["name"], 0))
+    if passed:
+        reveal = db.get_reveal(run["name"])
+        if reveal is None:
+            raise HTTPException(404, f"There's no gift on file for {run['name']} yet.")
+        out["reveal"] = reveal
+    return out

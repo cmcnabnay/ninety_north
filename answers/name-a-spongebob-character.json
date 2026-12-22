@@ -1,0 +1,640 @@
+{
+ "prompt": "Name a SpongeBob character",
+ "model": "sonnet",
+ "complete_set": false,
+ "answers": [
+  {
+   "name": "SpongeBob SquarePants",
+   "niche": 1,
+   "aliases": [
+    "SpongeBob"
+   ]
+  },
+  {
+   "name": "Patrick Star",
+   "niche": 2,
+   "aliases": [
+    "Patrick"
+   ]
+  },
+  {
+   "name": "Squidward Tentacles",
+   "niche": 3,
+   "aliases": [
+    "Squidward",
+    "Squidward Q. Tentacles"
+   ]
+  },
+  {
+   "name": "Mr. Krabs",
+   "niche": 4,
+   "aliases": [
+    "Eugene Krabs",
+    "Eugene H. Krabs",
+    "Mister Krabs"
+   ]
+  },
+  {
+   "name": "Plankton",
+   "niche": 8,
+   "aliases": [
+    "Sheldon Plankton",
+    "Sheldon J. Plankton"
+   ]
+  },
+  {
+   "name": "Sandy Cheeks",
+   "niche": 11,
+   "aliases": [
+    "Sandy"
+   ]
+  },
+  {
+   "name": "Gary the Snail",
+   "niche": 15,
+   "aliases": [
+    "Gary",
+    "Gary Wilson Jr."
+   ]
+  },
+  {
+   "name": "Mrs. Puff",
+   "niche": 20,
+   "aliases": [
+    "Poppy Puff"
+   ]
+  },
+  {
+   "name": "Pearl Krabs",
+   "niche": 30,
+   "aliases": [
+    "Pearl"
+   ]
+  },
+  {
+   "name": "Karen",
+   "niche": 34,
+   "aliases": [
+    "Karen Plankton",
+    "Computer Wife"
+   ]
+  },
+  {
+   "name": "Mermaid Man",
+   "niche": 36,
+   "aliases": [
+    "Ernie"
+   ]
+  },
+  {
+   "name": "Barnacle Boy",
+   "niche": 39,
+   "aliases": [
+    "Tim"
+   ]
+  },
+  {
+   "name": "Larry the Lobster",
+   "niche": 40,
+   "aliases": [
+    "Larry"
+   ]
+  },
+  {
+   "name": "Flying Dutchman",
+   "niche": 41,
+   "aliases": [
+    "The Dutchman"
+   ]
+  },
+  {
+   "name": "DoodleBob",
+   "niche": 46,
+   "aliases": []
+  },
+  {
+   "name": "King Neptune",
+   "niche": 48,
+   "aliases": [
+    "Neptune"
+   ]
+  },
+  {
+   "name": "Squilliam Fancyson",
+   "niche": 49,
+   "aliases": [
+    "Squilliam"
+   ]
+  },
+  {
+   "name": "Patchy the Pirate",
+   "niche": 50,
+   "aliases": [
+    "Patchy"
+   ]
+  },
+  {
+   "name": "Bubble Buddy",
+   "niche": 50,
+   "aliases": []
+  },
+  {
+   "name": "Hash-Slinging Slasher",
+   "niche": 52,
+   "aliases": []
+  },
+  {
+   "name": "Man Ray",
+   "niche": 53,
+   "aliases": []
+  },
+  {
+   "name": "Dirty Bubble",
+   "niche": 55,
+   "aliases": []
+  },
+  {
+   "name": "French Narrator",
+   "niche": 55,
+   "aliases": [
+    "Narrator"
+   ]
+  },
+  {
+   "name": "Sea Bear",
+   "niche": 55,
+   "aliases": []
+  },
+  {
+   "name": "Bubble Bass",
+   "niche": 56,
+   "aliases": []
+  },
+  {
+   "name": "Fred",
+   "niche": 57,
+   "aliases": [
+    "My Leg Guy",
+    "Fred Rechid"
+   ]
+  },
+  {
+   "name": "Mrs. Krabs",
+   "niche": 57,
+   "aliases": [
+    "Betsy Krabs",
+    "Mama Krabs"
+   ]
+  },
+  {
+   "name": "Alaskan Bull Worm",
+   "niche": 57,
+   "aliases": [
+    "Bullworm"
+   ]
+  },
+  {
+   "name": "Old Man Jenkins",
+   "niche": 58,
+   "aliases": [
+    "Jenkins"
+   ]
+  },
+  {
+   "name": "Princess Mindy",
+   "niche": 59,
+   "aliases": [
+    "Mindy"
+   ]
+  },
+  {
+   "name": "Painty the Pirate",
+   "niche": 60,
+   "aliases": [
+    "Painty"
+   ]
+  },
+  {
+   "name": "Dennis",
+   "niche": 60,
+   "aliases": [
+    "Dennis the Hitman"
+   ]
+  },
+  {
+   "name": "Grandma SquarePants",
+   "niche": 60,
+   "aliases": [
+    "Grandma"
+   ]
+  },
+  {
+   "name": "Harold SquarePants",
+   "niche": 61,
+   "aliases": [
+    "Harold"
+   ]
+  },
+  {
+   "name": "Potty the Parrot",
+   "niche": 62,
+   "aliases": [
+    "Potty"
+   ]
+  },
+  {
+   "name": "Margaret SquarePants",
+   "niche": 62,
+   "aliases": [
+    "Margaret"
+   ]
+  },
+  {
+   "name": "Tom",
+   "niche": 64,
+   "aliases": [
+    "Chocolate Guy"
+   ]
+  },
+  {
+   "name": "Nat Peterson",
+   "niche": 65,
+   "aliases": [
+    "Nat"
+   ]
+  },
+  {
+   "name": "Nosferatu",
+   "niche": 65,
+   "aliases": [
+    "Count Orlok"
+   ]
+  },
+  {
+   "name": "Kevin the Sea Cucumber",
+   "niche": 66,
+   "aliases": [
+    "Kevin"
+   ]
+  },
+  {
+   "name": "Smitty Werbenjagermanjensen",
+   "niche": 66,
+   "aliases": [
+    "Smitty"
+   ]
+  },
+  {
+   "name": "SpongeGar",
+   "niche": 67,
+   "aliases": [
+    "Primitive Sponge"
+   ]
+  },
+  {
+   "name": "Scooter",
+   "niche": 68,
+   "aliases": [
+    "Scooter the Surfer"
+   ]
+  },
+  {
+   "name": "Perch Perkins",
+   "niche": 68,
+   "aliases": []
+  },
+  {
+   "name": "Wormy",
+   "niche": 68,
+   "aliases": []
+  },
+  {
+   "name": "Health Inspector",
+   "niche": 68,
+   "aliases": []
+  },
+  {
+   "name": "Squidina Star",
+   "niche": 70,
+   "aliases": [
+    "Squidina"
+   ]
+  },
+  {
+   "name": "SpongeBuck SquarePants",
+   "niche": 72,
+   "aliases": [
+    "SpongeBuck"
+   ]
+  },
+  {
+   "name": "Patar",
+   "niche": 72,
+   "aliases": []
+  },
+  {
+   "name": "Flats the Flounder",
+   "niche": 72,
+   "aliases": [
+    "Flats"
+   ]
+  },
+  {
+   "name": "Nasty Patty",
+   "niche": 72,
+   "aliases": []
+  },
+  {
+   "name": "Stanley S. SquarePants",
+   "niche": 73,
+   "aliases": [
+    "Stanley",
+    "Cousin Stanley"
+   ]
+  },
+  {
+   "name": "Mystery the Seahorse",
+   "niche": 73,
+   "aliases": [
+    "Mystery"
+   ]
+  },
+  {
+   "name": "Spot",
+   "niche": 74,
+   "aliases": [
+    "Spot the amoeba"
+   ]
+  },
+  {
+   "name": "Jack Kahuna Laguna",
+   "niche": 75,
+   "aliases": [
+    "JKL"
+   ]
+  },
+  {
+   "name": "Sea Rhinoceros",
+   "niche": 76,
+   "aliases": [
+    "Sea Rhino"
+   ]
+  },
+  {
+   "name": "GrandPat Star",
+   "niche": 76,
+   "aliases": [
+    "GrandPat"
+   ]
+  },
+  {
+   "name": "BlackJack SquarePants",
+   "niche": 78,
+   "aliases": [
+    "BlackJack"
+   ]
+  },
+  {
+   "name": "Squog",
+   "niche": 78,
+   "aliases": []
+  },
+  {
+   "name": "Cyclops",
+   "niche": 79,
+   "aliases": []
+  },
+  {
+   "name": "Bunny Star",
+   "niche": 79,
+   "aliases": [
+    "Bunny"
+   ]
+  },
+  {
+   "name": "Triton",
+   "niche": 80,
+   "aliases": [
+    "Prince Triton"
+   ]
+  },
+  {
+   "name": "Cecil Star",
+   "niche": 80,
+   "aliases": [
+    "Cecil"
+   ]
+  },
+  {
+   "name": "Herb Star",
+   "niche": 80,
+   "aliases": [
+    "Herb"
+   ]
+  },
+  {
+   "name": "Margie Star",
+   "niche": 81,
+   "aliases": [
+    "Margie"
+   ]
+  },
+  {
+   "name": "Rocky",
+   "niche": 82,
+   "aliases": [
+    "Rocky the pet rock"
+   ]
+  },
+  {
+   "name": "Jim",
+   "niche": 82,
+   "aliases": [
+    "Jim the fry cook"
+   ]
+  },
+  {
+   "name": "Atlantis King",
+   "niche": 83,
+   "aliases": [
+    "Lord Royal Highness"
+   ]
+  },
+  {
+   "name": "Atomic Flounder",
+   "niche": 84,
+   "aliases": []
+  },
+  {
+   "name": "Incidental 7",
+   "niche": 85,
+   "aliases": []
+  },
+  {
+   "name": "Frank",
+   "niche": 85,
+   "aliases": []
+  },
+  {
+   "name": "Narlene",
+   "niche": 85,
+   "aliases": [
+    "Narlene the Narwhal"
+   ]
+  },
+  {
+   "name": "Plankton's cousin Clem",
+   "niche": 86,
+   "aliases": [
+    "Clem"
+   ]
+  },
+  {
+   "name": "Rock-a-Bye Clam",
+   "niche": 86,
+   "aliases": []
+  },
+  {
+   "name": "Master Udon",
+   "niche": 86,
+   "aliases": []
+  },
+  {
+   "name": "Nobby",
+   "niche": 86,
+   "aliases": [
+    "Nobby the Narwhal"
+   ]
+  },
+  {
+   "name": "Kenny the Cat",
+   "niche": 87,
+   "aliases": [
+    "Kenny"
+   ]
+  },
+  {
+   "name": "Sam Star",
+   "niche": 87,
+   "aliases": [
+    "Sam"
+   ]
+  },
+  {
+   "name": "Rock Bottom anglerfish",
+   "niche": 88,
+   "aliases": []
+  },
+  {
+   "name": "Shubie",
+   "niche": 88,
+   "aliases": []
+  },
+  {
+   "name": "Sandals",
+   "niche": 90,
+   "aliases": []
+  },
+  {
+   "name": "Don the Whale",
+   "niche": 90,
+   "aliases": []
+  },
+  {
+   "name": "Puffy Fluffy",
+   "niche": 90,
+   "aliases": []
+  },
+  {
+   "name": "Kyle",
+   "niche": 90,
+   "aliases": [
+    "Cousin Kyle"
+   ]
+  },
+  {
+   "name": "Rock the Pet Worm",
+   "niche": 92,
+   "aliases": []
+  },
+  {
+   "name": "Ouchie",
+   "niche": 92,
+   "aliases": []
+  },
+  {
+   "name": "Otto",
+   "niche": 92,
+   "aliases": []
+  },
+  {
+   "name": "Scales the Fish",
+   "niche": 93,
+   "aliases": []
+  },
+  {
+   "name": "Harvey",
+   "niche": 93,
+   "aliases": []
+  },
+  {
+   "name": "Charlie",
+   "niche": 93,
+   "aliases": []
+  },
+  {
+   "name": "Harold Flower",
+   "niche": 95,
+   "aliases": []
+  },
+  {
+   "name": "Sadie Rechid",
+   "niche": 95,
+   "aliases": [
+    "Sadie"
+   ]
+  },
+  {
+   "name": "Johnny Elaine",
+   "niche": 95,
+   "aliases": []
+  },
+  {
+   "name": "Debbie Rechid",
+   "niche": 95,
+   "aliases": []
+  },
+  {
+   "name": "Squidly",
+   "niche": 95,
+   "aliases": []
+  },
+  {
+   "name": "Lord Poltergeist",
+   "niche": 95,
+   "aliases": []
+  },
+  {
+   "name": "Rube",
+   "niche": 96,
+   "aliases": []
+  },
+  {
+   "name": "Ghost of Gary",
+   "niche": 97,
+   "aliases": []
+  },
+  {
+   "name": "Dennis Poseidon",
+   "niche": 97,
+   "aliases": [
+    "Poseidon"
+   ]
+  },
+  {
+   "name": "Cyclops Dennis",
+   "niche": 99,
+   "aliases": []
+  }
+ ]
+}

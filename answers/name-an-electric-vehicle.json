@@ -1,0 +1,719 @@
+{
+ "prompt": "Name an electric vehicle",
+ "model": "sonnet",
+ "complete_set": false,
+ "answers": [
+  {
+   "name": "Tesla Model 3",
+   "niche": 3,
+   "aliases": [
+    "Model 3",
+    "Tesla 3"
+   ]
+  },
+  {
+   "name": "Tesla Model S",
+   "niche": 10,
+   "aliases": [
+    "Model S"
+   ]
+  },
+  {
+   "name": "Tesla Model Y",
+   "niche": 11,
+   "aliases": [
+    "Model Y"
+   ]
+  },
+  {
+   "name": "Nissan Leaf",
+   "niche": 14,
+   "aliases": [
+    "Leaf"
+   ]
+  },
+  {
+   "name": "Tesla Model X",
+   "niche": 17,
+   "aliases": [
+    "Model X"
+   ]
+  },
+  {
+   "name": "Tesla Cybertruck",
+   "niche": 18,
+   "aliases": [
+    "Cybertruck"
+   ]
+  },
+  {
+   "name": "Electric scooter",
+   "niche": 24,
+   "aliases": [
+    "e-scooter"
+   ]
+  },
+  {
+   "name": "Electric bicycle",
+   "niche": 25,
+   "aliases": [
+    "e-bike",
+    "electric bike"
+   ]
+  },
+  {
+   "name": "Ford Mustang Mach-E",
+   "niche": 27,
+   "aliases": [
+    "Mach-E",
+    "Mustang Mach E"
+   ]
+  },
+  {
+   "name": "Golf cart",
+   "niche": 30,
+   "aliases": [
+    "golf buggy",
+    "electric golf cart"
+   ]
+  },
+  {
+   "name": "Chevrolet Bolt",
+   "niche": 31,
+   "aliases": [
+    "Chevy Bolt",
+    "Bolt EV",
+    "Bolt"
+   ]
+  },
+  {
+   "name": "Ford F-150 Lightning",
+   "niche": 31,
+   "aliases": [
+    "F-150 Lightning"
+   ]
+  },
+  {
+   "name": "Porsche Taycan",
+   "niche": 34,
+   "aliases": [
+    "Taycan"
+   ]
+  },
+  {
+   "name": "BMW i3",
+   "niche": 35,
+   "aliases": [
+    "i3"
+   ]
+  },
+  {
+   "name": "Tesla Roadster",
+   "niche": 35,
+   "aliases": [
+    "Roadster"
+   ]
+  },
+  {
+   "name": "Rivian R1T",
+   "niche": 38,
+   "aliases": [
+    "R1T"
+   ]
+  },
+  {
+   "name": "Hyundai Ioniq 5",
+   "niche": 38,
+   "aliases": [
+    "Ioniq 5"
+   ]
+  },
+  {
+   "name": "Electric train",
+   "niche": 39,
+   "aliases": [
+    "electric locomotive"
+   ]
+  },
+  {
+   "name": "Audi e-tron",
+   "niche": 40,
+   "aliases": [
+    "e-tron",
+    "Audi Q8 e-tron"
+   ]
+  },
+  {
+   "name": "Volkswagen ID.4",
+   "niche": 41,
+   "aliases": [
+    "VW ID.4",
+    "ID4"
+   ]
+  },
+  {
+   "name": "Kia EV6",
+   "niche": 42,
+   "aliases": [
+    "EV6"
+   ]
+  },
+  {
+   "name": "GMC Hummer EV",
+   "niche": 43,
+   "aliases": [
+    "Hummer EV",
+    "electric Hummer"
+   ]
+  },
+  {
+   "name": "Chevrolet Volt",
+   "niche": 44,
+   "aliases": [
+    "Chevy Volt",
+    "Volt"
+   ]
+  },
+  {
+   "name": "Segway",
+   "niche": 45,
+   "aliases": [
+    "Segway PT"
+   ]
+  },
+  {
+   "name": "Tesla Semi",
+   "niche": 46,
+   "aliases": [
+    "Semi"
+   ]
+  },
+  {
+   "name": "Lucid Air",
+   "niche": 46,
+   "aliases": [
+    "Air"
+   ]
+  },
+  {
+   "name": "Hyundai Kona Electric",
+   "niche": 47,
+   "aliases": [
+    "Kona Electric",
+    "Kona EV"
+   ]
+  },
+  {
+   "name": "Rivian R1S",
+   "niche": 48,
+   "aliases": [
+    "R1S"
+   ]
+  },
+  {
+   "name": "Volkswagen ID.3",
+   "niche": 49,
+   "aliases": [
+    "VW ID.3",
+    "ID3"
+   ]
+  },
+  {
+   "name": "Tram",
+   "niche": 50,
+   "aliases": [
+    "streetcar",
+    "trolley car"
+   ]
+  },
+  {
+   "name": "Renault Zoe",
+   "niche": 50,
+   "aliases": [
+    "Zoe"
+   ]
+  },
+  {
+   "name": "Mercedes-Benz EQS",
+   "niche": 50,
+   "aliases": [
+    "EQS",
+    "Mercedes EQS"
+   ]
+  },
+  {
+   "name": "Polestar 2",
+   "niche": 50,
+   "aliases": []
+  },
+  {
+   "name": "BMW i4",
+   "niche": 52,
+   "aliases": [
+    "i4"
+   ]
+  },
+  {
+   "name": "Volkswagen ID. Buzz",
+   "niche": 52,
+   "aliases": [
+    "ID Buzz",
+    "VW Buzz"
+   ]
+  },
+  {
+   "name": "Mobility scooter",
+   "niche": 52,
+   "aliases": []
+  },
+  {
+   "name": "Kia Niro EV",
+   "niche": 54,
+   "aliases": [
+    "e-Niro",
+    "Niro Electric"
+   ]
+  },
+  {
+   "name": "Electric wheelchair",
+   "niche": 54,
+   "aliases": [
+    "power wheelchair",
+    "powerchair"
+   ]
+  },
+  {
+   "name": "Fiat 500e",
+   "niche": 54,
+   "aliases": [
+    "500e",
+    "electric Fiat 500"
+   ]
+  },
+  {
+   "name": "Jaguar I-Pace",
+   "niche": 55,
+   "aliases": [
+    "I-Pace"
+   ]
+  },
+  {
+   "name": "Chevrolet Equinox EV",
+   "niche": 55,
+   "aliases": [
+    "Equinox EV"
+   ]
+  },
+  {
+   "name": "Mini Electric",
+   "niche": 55,
+   "aliases": [
+    "Mini Cooper SE",
+    "Mini Cooper Electric"
+   ]
+  },
+  {
+   "name": "Milk float",
+   "niche": 57,
+   "aliases": [
+    "electric milk float"
+   ]
+  },
+  {
+   "name": "Cadillac Lyriq",
+   "niche": 57,
+   "aliases": [
+    "Lyriq"
+   ]
+  },
+  {
+   "name": "BMW iX",
+   "niche": 57,
+   "aliases": [
+    "iX"
+   ]
+  },
+  {
+   "name": "Audi Q4 e-tron",
+   "niche": 58,
+   "aliases": [
+    "Q4 e-tron"
+   ]
+  },
+  {
+   "name": "Volvo XC40 Recharge",
+   "niche": 58,
+   "aliases": [
+    "XC40 Recharge",
+    "Volvo EX40"
+   ]
+  },
+  {
+   "name": "Toyota bZ4X",
+   "niche": 59,
+   "aliases": [
+    "bZ4X"
+   ]
+  },
+  {
+   "name": "Volvo EX30",
+   "niche": 59,
+   "aliases": [
+    "EX30"
+   ]
+  },
+  {
+   "name": "BYD Seal",
+   "niche": 60,
+   "aliases": [
+    "Seal"
+   ]
+  },
+  {
+   "name": "Chevrolet Silverado EV",
+   "niche": 60,
+   "aliases": [
+    "Silverado EV"
+   ]
+  },
+  {
+   "name": "Hyundai Ioniq 6",
+   "niche": 60,
+   "aliases": [
+    "Ioniq 6"
+   ]
+  },
+  {
+   "name": "Volkswagen e-Golf",
+   "niche": 60,
+   "aliases": [
+    "e-Golf",
+    "VW e-Golf"
+   ]
+  },
+  {
+   "name": "Kia EV9",
+   "niche": 61,
+   "aliases": [
+    "EV9"
+   ]
+  },
+  {
+   "name": "Trolleybus",
+   "niche": 62,
+   "aliases": [
+    "trackless trolley"
+   ]
+  },
+  {
+   "name": "BYD Dolphin",
+   "niche": 62,
+   "aliases": [
+    "Dolphin"
+   ]
+  },
+  {
+   "name": "Nissan Ariya",
+   "niche": 62,
+   "aliases": [
+    "Ariya"
+   ]
+  },
+  {
+   "name": "Chevrolet Blazer EV",
+   "niche": 62,
+   "aliases": [
+    "Blazer EV"
+   ]
+  },
+  {
+   "name": "General Motors EV1",
+   "niche": 63,
+   "aliases": [
+    "GM EV1",
+    "EV1"
+   ]
+  },
+  {
+   "name": "BYD Seagull",
+   "niche": 68,
+   "aliases": [
+    "Seagull",
+    "Dolphin Mini"
+   ]
+  },
+  {
+   "name": "Honda e",
+   "niche": 68,
+   "aliases": []
+  },
+  {
+   "name": "Xiaomi SU7",
+   "niche": 68,
+   "aliases": [
+    "SU7"
+   ]
+  },
+  {
+   "name": "Fisker Ocean",
+   "niche": 68,
+   "aliases": []
+  },
+  {
+   "name": "Renault Twizy",
+   "niche": 68,
+   "aliases": [
+    "Twizy"
+   ]
+  },
+  {
+   "name": "Renault 5 E-Tech",
+   "niche": 68,
+   "aliases": [
+    "Renault 5 electric",
+    "R5 E-Tech"
+   ]
+  },
+  {
+   "name": "Peugeot e-208",
+   "niche": 68,
+   "aliases": [
+    "e-208"
+   ]
+  },
+  {
+   "name": "Vauxhall Corsa Electric",
+   "niche": 68,
+   "aliases": [
+    "Corsa-e",
+    "Opel Corsa-e"
+   ]
+  },
+  {
+   "name": "Skoda Enyaq",
+   "niche": 68,
+   "aliases": [
+    "Enyaq"
+   ]
+  },
+  {
+   "name": "Sinclair C5",
+   "niche": 69,
+   "aliases": [
+    "C5"
+   ]
+  },
+  {
+   "name": "Dacia Spring",
+   "niche": 70,
+   "aliases": []
+  },
+  {
+   "name": "Smart EQ Fortwo",
+   "niche": 70,
+   "aliases": [
+    "Smart Fortwo Electric Drive",
+    "electric Smart car"
+   ]
+  },
+  {
+   "name": "Citroën Ami",
+   "niche": 71,
+   "aliases": [
+    "Ami"
+   ]
+  },
+  {
+   "name": "Genesis GV60",
+   "niche": 72,
+   "aliases": [
+    "GV60"
+   ]
+  },
+  {
+   "name": "Lunar Roving Vehicle",
+   "niche": 72,
+   "aliases": [
+    "moon buggy",
+    "lunar rover",
+    "LRV"
+   ]
+  },
+  {
+   "name": "Mazda MX-30",
+   "niche": 73,
+   "aliases": [
+    "MX-30"
+   ]
+  },
+  {
+   "name": "Cupra Born",
+   "niche": 74,
+   "aliases": []
+  },
+  {
+   "name": "NIO ET7",
+   "niche": 75,
+   "aliases": [
+    "ET7"
+   ]
+  },
+  {
+   "name": "Toyota RAV4 EV",
+   "niche": 75,
+   "aliases": [
+    "RAV4 EV"
+   ]
+  },
+  {
+   "name": "Lotus Eletre",
+   "niche": 76,
+   "aliases": [
+    "Eletre"
+   ]
+  },
+  {
+   "name": "XPeng P7",
+   "niche": 76,
+   "aliases": [
+    "P7"
+   ]
+  },
+  {
+   "name": "Zeekr 001",
+   "niche": 76,
+   "aliases": []
+  },
+  {
+   "name": "Mitsubishi i-MiEV",
+   "niche": 76,
+   "aliases": [
+    "i-MiEV",
+    "MiEV"
+   ]
+  },
+  {
+   "name": "Rivian EDV",
+   "niche": 76,
+   "aliases": [
+    "Amazon electric delivery van",
+    "Rivian delivery van"
+   ]
+  },
+  {
+   "name": "Wuling Hongguang Mini EV",
+   "niche": 78,
+   "aliases": [
+    "Wuling Mini EV",
+    "Hongguang Mini"
+   ]
+  },
+  {
+   "name": "Lotus Evija",
+   "niche": 79,
+   "aliases": [
+    "Evija"
+   ]
+  },
+  {
+   "name": "REVA G-Wiz",
+   "niche": 79,
+   "aliases": [
+    "G-Wiz",
+    "REVAi"
+   ]
+  },
+  {
+   "name": "Pininfarina Battista",
+   "niche": 80,
+   "aliases": [
+    "Battista"
+   ]
+  },
+  {
+   "name": "NIO EP9",
+   "niche": 80,
+   "aliases": [
+    "EP9"
+   ]
+  },
+  {
+   "name": "Detroit Electric",
+   "niche": 82,
+   "aliases": [
+    "Detroit Electric car"
+   ]
+  },
+  {
+   "name": "Microlino",
+   "niche": 83,
+   "aliases": [
+    "Micro Microlino"
+   ]
+  },
+  {
+   "name": "Ford Ranger EV",
+   "niche": 83,
+   "aliases": [
+    "Ranger EV"
+   ]
+  },
+  {
+   "name": "Zero SR/F",
+   "niche": 83,
+   "aliases": []
+  },
+  {
+   "name": "BYD K9",
+   "niche": 86,
+   "aliases": [
+    "K9 bus"
+   ]
+  },
+  {
+   "name": "Baker Electric",
+   "niche": 87,
+   "aliases": [
+    "Baker Motor Vehicle"
+   ]
+  },
+  {
+   "name": "CitiCar",
+   "niche": 89,
+   "aliases": [
+    "Sebring-Vanguard CitiCar"
+   ]
+  },
+  {
+   "name": "Lohner-Porsche",
+   "niche": 90,
+   "aliases": [
+    "Lohner Porsche Mixte"
+   ]
+  },
+  {
+   "name": "La Jamais Contente",
+   "niche": 92,
+   "aliases": [
+    "Jamais Contente"
+   ]
+  },
+  {
+   "name": "Enfield 8000",
+   "niche": 93,
+   "aliases": [
+    "Enfield Thunderbolt"
+   ]
+  },
+  {
+   "name": "Henney Kilowatt",
+   "niche": 94,
+   "aliases": []
+  },
+  {
+   "name": "Electrobat",
+   "niche": 95,
+   "aliases": []
+  }
+ ]
+}

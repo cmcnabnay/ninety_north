@@ -1,0 +1,684 @@
+{
+ "prompt": "Name a web browser",
+ "model": "sonnet",
+ "complete_set": false,
+ "answers": [
+  {
+   "name": "Google Chrome",
+   "niche": 2,
+   "aliases": [
+    "Chrome"
+   ]
+  },
+  {
+   "name": "Safari",
+   "niche": 10,
+   "aliases": [
+    "Apple Safari",
+    "Mobile Safari"
+   ]
+  },
+  {
+   "name": "Mozilla Firefox",
+   "niche": 11,
+   "aliases": [
+    "Firefox"
+   ]
+  },
+  {
+   "name": "Microsoft Edge",
+   "niche": 14,
+   "aliases": [
+    "Edge"
+   ]
+  },
+  {
+   "name": "Internet Explorer",
+   "niche": 18,
+   "aliases": [
+    "IE",
+    "MSIE",
+    "Microsoft Internet Explorer",
+    "IE6"
+   ]
+  },
+  {
+   "name": "Opera",
+   "niche": 22,
+   "aliases": [
+    "Opera Browser"
+   ]
+  },
+  {
+   "name": "Brave",
+   "niche": 32,
+   "aliases": [
+    "Brave Browser"
+   ]
+  },
+  {
+   "name": "Tor Browser",
+   "niche": 36,
+   "aliases": [
+    "Tor",
+    "The Onion Router",
+    "Tor Browser Bundle"
+   ]
+  },
+  {
+   "name": "Netscape Navigator",
+   "niche": 44,
+   "aliases": [
+    "Netscape",
+    "Navigator"
+   ]
+  },
+  {
+   "name": "DuckDuckGo Browser",
+   "niche": 45,
+   "aliases": [
+    "DuckDuckGo",
+    "DDG Browser"
+   ]
+  },
+  {
+   "name": "Opera GX",
+   "niche": 46,
+   "aliases": [
+    "GX Browser"
+   ]
+  },
+  {
+   "name": "Chromium",
+   "niche": 47,
+   "aliases": [
+    "Chromium Browser"
+   ]
+  },
+  {
+   "name": "Samsung Internet",
+   "niche": 49,
+   "aliases": [
+    "Samsung Browser",
+    "Samsung Internet Browser"
+   ]
+  },
+  {
+   "name": "Vivaldi",
+   "niche": 52,
+   "aliases": [
+    "Vivaldi Browser"
+   ]
+  },
+  {
+   "name": "UC Browser",
+   "niche": 52,
+   "aliases": [
+    "UCWeb",
+    "UC"
+   ]
+  },
+  {
+   "name": "Opera Mini",
+   "niche": 55,
+   "aliases": []
+  },
+  {
+   "name": "Arc",
+   "niche": 58,
+   "aliases": [
+    "Arc Browser"
+   ]
+  },
+  {
+   "name": "Yandex Browser",
+   "niche": 60,
+   "aliases": [
+    "Yandex"
+   ]
+  },
+  {
+   "name": "Ecosia Browser",
+   "niche": 62,
+   "aliases": [
+    "Ecosia"
+   ]
+  },
+  {
+   "name": "Mosaic",
+   "niche": 63,
+   "aliases": [
+    "NCSA Mosaic"
+   ]
+  },
+  {
+   "name": "Amazon Silk",
+   "niche": 64,
+   "aliases": [
+    "Silk",
+    "Silk Browser"
+   ]
+  },
+  {
+   "name": "AOL Explorer",
+   "niche": 66,
+   "aliases": [
+    "AOL Browser"
+   ]
+  },
+  {
+   "name": "Avast Secure Browser",
+   "niche": 66,
+   "aliases": [
+    "Avast Browser",
+    "SafeZone"
+   ]
+  },
+  {
+   "name": "Lynx",
+   "niche": 67,
+   "aliases": [
+    "Lynx Browser"
+   ]
+  },
+  {
+   "name": "Firefox Focus",
+   "niche": 67,
+   "aliases": [
+    "Firefox Klar"
+   ]
+  },
+  {
+   "name": "ChatGPT Atlas",
+   "niche": 67,
+   "aliases": [
+    "Atlas",
+    "OpenAI Atlas"
+   ]
+  },
+  {
+   "name": "Maxthon",
+   "niche": 68,
+   "aliases": [
+    "MyIE2",
+    "Maxthon Browser"
+   ]
+  },
+  {
+   "name": "Comet",
+   "niche": 68,
+   "aliases": [
+    "Perplexity Comet"
+   ]
+  },
+  {
+   "name": "Waterfox",
+   "niche": 69,
+   "aliases": []
+  },
+  {
+   "name": "Dolphin",
+   "niche": 69,
+   "aliases": [
+    "Dolphin Browser"
+   ]
+  },
+  {
+   "name": "LibreWolf",
+   "niche": 70,
+   "aliases": []
+  },
+  {
+   "name": "Konqueror",
+   "niche": 71,
+   "aliases": []
+  },
+  {
+   "name": "Zen Browser",
+   "niche": 71,
+   "aliases": [
+    "Zen"
+   ]
+  },
+  {
+   "name": "Pale Moon",
+   "niche": 72,
+   "aliases": []
+  },
+  {
+   "name": "SeaMonkey",
+   "niche": 72,
+   "aliases": []
+  },
+  {
+   "name": "Puffin",
+   "niche": 72,
+   "aliases": [
+    "Puffin Browser"
+   ]
+  },
+  {
+   "name": "Mullvad Browser",
+   "niche": 73,
+   "aliases": [
+    "Mullvad"
+   ]
+  },
+  {
+   "name": "Baidu Browser",
+   "niche": 73,
+   "aliases": [
+    "Baidu Spark"
+   ]
+  },
+  {
+   "name": "Epic Privacy Browser",
+   "niche": 74,
+   "aliases": [
+    "Epic Browser",
+    "Epic"
+   ]
+  },
+  {
+   "name": "Comodo Dragon",
+   "niche": 74,
+   "aliases": [
+    "Dragon Browser"
+   ]
+  },
+  {
+   "name": "Ungoogled Chromium",
+   "niche": 74,
+   "aliases": []
+  },
+  {
+   "name": "GNOME Web",
+   "niche": 75,
+   "aliases": [
+    "Epiphany"
+   ]
+  },
+  {
+   "name": "WorldWideWeb",
+   "niche": 75,
+   "aliases": [
+    "Nexus",
+    "World Wide Web browser"
+   ]
+  },
+  {
+   "name": "QQ Browser",
+   "niche": 76,
+   "aliases": [
+    "Tencent QQ Browser"
+   ]
+  },
+  {
+   "name": "Ladybird",
+   "niche": 76,
+   "aliases": [
+    "Ladybird Browser"
+   ]
+  },
+  {
+   "name": "Flock",
+   "niche": 77,
+   "aliases": [
+    "Flock Browser"
+   ]
+  },
+  {
+   "name": "Midori",
+   "niche": 78,
+   "aliases": [
+    "Midori Browser"
+   ]
+  },
+  {
+   "name": "360 Secure Browser",
+   "niche": 78,
+   "aliases": [
+    "360 Browser",
+    "Qihoo 360 Browser"
+   ]
+  },
+  {
+   "name": "Torch",
+   "niche": 79,
+   "aliases": [
+    "Torch Browser"
+   ]
+  },
+  {
+   "name": "Naver Whale",
+   "niche": 79,
+   "aliases": [
+    "Whale",
+    "Whale Browser"
+   ]
+  },
+  {
+   "name": "Links",
+   "niche": 79,
+   "aliases": [
+    "Links2"
+   ]
+  },
+  {
+   "name": "Floorp",
+   "niche": 80,
+   "aliases": [
+    "Floorp Browser"
+   ]
+  },
+  {
+   "name": "Camino",
+   "niche": 80,
+   "aliases": [
+    "Chimera"
+   ]
+  },
+  {
+   "name": "Kiwi Browser",
+   "niche": 80,
+   "aliases": [
+    "Kiwi"
+   ]
+  },
+  {
+   "name": "Falkon",
+   "niche": 81,
+   "aliases": [
+    "QupZilla"
+   ]
+  },
+  {
+   "name": "Orion",
+   "niche": 81,
+   "aliases": [
+    "Orion Browser",
+    "Kagi Orion"
+   ]
+  },
+  {
+   "name": "RockMelt",
+   "niche": 82,
+   "aliases": []
+  },
+  {
+   "name": "Avant Browser",
+   "niche": 82,
+   "aliases": [
+    "Avant"
+   ]
+  },
+  {
+   "name": "GNU IceCat",
+   "niche": 82,
+   "aliases": [
+    "IceCat",
+    "IceWeasel"
+   ]
+  },
+  {
+   "name": "NetSurf",
+   "niche": 82,
+   "aliases": []
+  },
+  {
+   "name": "w3m",
+   "niche": 82,
+   "aliases": []
+  },
+  {
+   "name": "Dia",
+   "niche": 82,
+   "aliases": [
+    "Dia Browser"
+   ]
+  },
+  {
+   "name": "SRWare Iron",
+   "niche": 83,
+   "aliases": [
+    "Iron Browser",
+    "Iron"
+   ]
+  },
+  {
+   "name": "Basilisk",
+   "niche": 86,
+   "aliases": [
+    "Basilisk Browser"
+   ]
+  },
+  {
+   "name": "Galeon",
+   "niche": 87,
+   "aliases": []
+  },
+  {
+   "name": "iCab",
+   "niche": 87,
+   "aliases": []
+  },
+  {
+   "name": "SigmaOS",
+   "niche": 87,
+   "aliases": []
+  },
+  {
+   "name": "Skyfire",
+   "niche": 87,
+   "aliases": [
+    "Skyfire Browser"
+   ]
+  },
+  {
+   "name": "Nyxt",
+   "niche": 88,
+   "aliases": [
+    "Next Browser"
+   ]
+  },
+  {
+   "name": "Sidekick",
+   "niche": 88,
+   "aliases": [
+    "Sidekick Browser"
+   ]
+  },
+  {
+   "name": "CoolNovo",
+   "niche": 89,
+   "aliases": [
+    "ChromePlus"
+   ]
+  },
+  {
+   "name": "Lunascape",
+   "niche": 89,
+   "aliases": []
+  },
+  {
+   "name": "surf",
+   "niche": 89,
+   "aliases": [
+    "suckless surf"
+   ]
+  },
+  {
+   "name": "Amaya",
+   "niche": 89,
+   "aliases": [
+    "W3C Amaya"
+   ]
+  },
+  {
+   "name": "Min",
+   "niche": 89,
+   "aliases": [
+    "Min Browser"
+   ]
+  },
+  {
+   "name": "TheWorld Browser",
+   "niche": 91,
+   "aliases": [
+    "The World Browser"
+   ]
+  },
+  {
+   "name": "Luakit",
+   "niche": 91,
+   "aliases": []
+  },
+  {
+   "name": "Browsh",
+   "niche": 91,
+   "aliases": []
+  },
+  {
+   "name": "Line Mode Browser",
+   "niche": 91,
+   "aliases": [
+    "LMB"
+   ]
+  },
+  {
+   "name": "Cello",
+   "niche": 91,
+   "aliases": [
+    "Cello Browser"
+   ]
+  },
+  {
+   "name": "Blazer",
+   "niche": 91,
+   "aliases": [
+    "Palm Blazer"
+   ]
+  },
+  {
+   "name": "Arena",
+   "niche": 92,
+   "aliases": [
+    "Arena Browser"
+   ]
+  },
+  {
+   "name": "Cyberdog",
+   "niche": 92,
+   "aliases": []
+  },
+  {
+   "name": "Otter Browser",
+   "niche": 92,
+   "aliases": [
+    "Otter"
+   ]
+  },
+  {
+   "name": "GreenBrowser",
+   "niche": 93,
+   "aliases": []
+  },
+  {
+   "name": "uzbl",
+   "niche": 93,
+   "aliases": [
+    "Uzbl Browser"
+   ]
+  },
+  {
+   "name": "Vimb",
+   "niche": 93,
+   "aliases": [
+    "vimprobable"
+   ]
+  },
+  {
+   "name": "ViolaWWW",
+   "niche": 93,
+   "aliases": [
+    "Viola"
+   ]
+  },
+  {
+   "name": "IBM WebExplorer",
+   "niche": 93,
+   "aliases": [
+    "WebExplorer"
+   ]
+  },
+  {
+   "name": "Shiira",
+   "niche": 93,
+   "aliases": []
+  },
+  {
+   "name": "Beaker Browser",
+   "niche": 93,
+   "aliases": [
+    "Beaker"
+   ]
+  },
+  {
+   "name": "Voyager",
+   "niche": 93,
+   "aliases": [
+    "Amiga Voyager"
+   ]
+  },
+  {
+   "name": "Abrowser",
+   "niche": 93,
+   "aliases": []
+  },
+  {
+   "name": "NetPositive",
+   "niche": 93,
+   "aliases": [
+    "Net+"
+   ]
+  },
+  {
+   "name": "Erwise",
+   "niche": 94,
+   "aliases": []
+  },
+  {
+   "name": "IBrowse",
+   "niche": 94,
+   "aliases": []
+  },
+  {
+   "name": "AWeb",
+   "niche": 95,
+   "aliases": [
+    "Amiga AWeb"
+   ]
+  },
+  {
+   "name": "MidasWWW",
+   "niche": 96,
+   "aliases": [
+    "Midas"
+   ]
+  },
+  {
+   "name": "Sunrise Browser",
+   "niche": 96,
+   "aliases": [
+    "Sunrise"
+   ]
+  },
+  {
+   "name": "Roccat Browser",
+   "niche": 96,
+   "aliases": [
+    "Roccat"
+   ]
+  }
+ ]
+}

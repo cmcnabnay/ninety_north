@@ -1,0 +1,625 @@
+{
+ "prompt": "Name a video game",
+ "model": "sonnet",
+ "complete_set": false,
+ "answers": [
+  {
+   "name": "Minecraft",
+   "niche": 3,
+   "aliases": [
+    "MC"
+   ]
+  },
+  {
+   "name": "Super Mario Bros.",
+   "niche": 8,
+   "aliases": [
+    "Super Mario Brothers",
+    "SMB",
+    "Mario Bros 1985"
+   ]
+  },
+  {
+   "name": "Fortnite",
+   "niche": 10,
+   "aliases": [
+    "Fortnite Battle Royale"
+   ]
+  },
+  {
+   "name": "Tetris",
+   "niche": 13,
+   "aliases": []
+  },
+  {
+   "name": "Grand Theft Auto V",
+   "niche": 14,
+   "aliases": [
+    "GTA V",
+    "GTA 5",
+    "Grand Theft Auto 5"
+   ]
+  },
+  {
+   "name": "Pac-Man",
+   "niche": 16,
+   "aliases": [
+    "Puck Man"
+   ]
+  },
+  {
+   "name": "Call of Duty",
+   "niche": 17,
+   "aliases": [
+    "COD",
+    "CoD 1"
+   ]
+  },
+  {
+   "name": "Roblox",
+   "niche": 22,
+   "aliases": []
+  },
+  {
+   "name": "The Legend of Zelda",
+   "niche": 23,
+   "aliases": [
+    "Zelda",
+    "Zelda 1"
+   ]
+  },
+  {
+   "name": "Sonic the Hedgehog",
+   "niche": 24,
+   "aliases": [
+    "Sonic",
+    "Sonic 1"
+   ]
+  },
+  {
+   "name": "Among Us",
+   "niche": 26,
+   "aliases": []
+  },
+  {
+   "name": "League of Legends",
+   "niche": 27,
+   "aliases": [
+    "LoL",
+    "League"
+   ]
+  },
+  {
+   "name": "Overwatch",
+   "niche": 28,
+   "aliases": [
+    "OW"
+   ]
+  },
+  {
+   "name": "Mario Kart 8",
+   "niche": 29,
+   "aliases": [
+    "MK8"
+   ]
+  },
+  {
+   "name": "Pong",
+   "niche": 29,
+   "aliases": []
+  },
+  {
+   "name": "The Sims",
+   "niche": 30,
+   "aliases": [
+    "The Sims 1"
+   ]
+  },
+  {
+   "name": "Red Dead Redemption 2",
+   "niche": 30,
+   "aliases": [
+    "RDR2",
+    "Red Dead 2"
+   ]
+  },
+  {
+   "name": "Halo: Combat Evolved",
+   "niche": 31,
+   "aliases": [
+    "Halo",
+    "Halo 1",
+    "Halo CE"
+   ]
+  },
+  {
+   "name": "The Elder Scrolls V: Skyrim",
+   "niche": 31,
+   "aliases": [
+    "Skyrim",
+    "TES V"
+   ]
+  },
+  {
+   "name": "Elden Ring",
+   "niche": 33,
+   "aliases": []
+  },
+  {
+   "name": "Valorant",
+   "niche": 34,
+   "aliases": []
+  },
+  {
+   "name": "Counter-Strike",
+   "niche": 34,
+   "aliases": [
+    "CS",
+    "Counter Strike 1.6"
+   ]
+  },
+  {
+   "name": "Super Smash Bros. Ultimate",
+   "niche": 36,
+   "aliases": [
+    "Smash Ultimate",
+    "SSBU"
+   ]
+  },
+  {
+   "name": "Rocket League",
+   "niche": 37,
+   "aliases": []
+  },
+  {
+   "name": "Donkey Kong",
+   "niche": 37,
+   "aliases": []
+  },
+  {
+   "name": "The Witcher 3: Wild Hunt",
+   "niche": 38,
+   "aliases": [
+    "Witcher 3",
+    "TW3"
+   ]
+  },
+  {
+   "name": "The Last of Us",
+   "niche": 38,
+   "aliases": [
+    "TLOU"
+   ]
+  },
+  {
+   "name": "Space Invaders",
+   "niche": 39,
+   "aliases": []
+  },
+  {
+   "name": "God of War",
+   "niche": 39,
+   "aliases": [
+    "GoW"
+   ]
+  },
+  {
+   "name": "Cyberpunk 2077",
+   "niche": 41,
+   "aliases": [
+    "Cyberpunk"
+   ]
+  },
+  {
+   "name": "Crash Bandicoot",
+   "niche": 42,
+   "aliases": []
+  },
+  {
+   "name": "Terraria",
+   "niche": 43,
+   "aliases": []
+  },
+  {
+   "name": "Final Fantasy VII",
+   "niche": 43,
+   "aliases": [
+    "FF7",
+    "FFVII",
+    "Final Fantasy 7"
+   ]
+  },
+  {
+   "name": "Stardew Valley",
+   "niche": 44,
+   "aliases": [
+    "Stardew"
+   ]
+  },
+  {
+   "name": "Half-Life",
+   "niche": 45,
+   "aliases": [
+    "HL1"
+   ]
+  },
+  {
+   "name": "Dark Souls",
+   "niche": 45,
+   "aliases": [
+    "DS1"
+   ]
+  },
+  {
+   "name": "Portal 2",
+   "niche": 46,
+   "aliases": []
+  },
+  {
+   "name": "Fallout: New Vegas",
+   "niche": 46,
+   "aliases": [
+    "FNV",
+    "New Vegas"
+   ]
+  },
+  {
+   "name": "Metal Gear Solid",
+   "niche": 47,
+   "aliases": [
+    "MGS"
+   ]
+  },
+  {
+   "name": "Undertale",
+   "niche": 49,
+   "aliases": []
+  },
+  {
+   "name": "BioShock",
+   "niche": 49,
+   "aliases": []
+  },
+  {
+   "name": "Frogger",
+   "niche": 50,
+   "aliases": []
+  },
+  {
+   "name": "Hollow Knight",
+   "niche": 50,
+   "aliases": []
+  },
+  {
+   "name": "GoldenEye 007",
+   "niche": 51,
+   "aliases": [
+    "GoldenEye"
+   ]
+  },
+  {
+   "name": "Asteroids",
+   "niche": 53,
+   "aliases": []
+  },
+  {
+   "name": "Mass Effect 2",
+   "niche": 54,
+   "aliases": [
+    "ME2"
+   ]
+  },
+  {
+   "name": "Galaga",
+   "niche": 55,
+   "aliases": []
+  },
+  {
+   "name": "Shadow of the Colossus",
+   "niche": 60,
+   "aliases": [
+    "SotC"
+   ]
+  },
+  {
+   "name": "Celeste",
+   "niche": 61,
+   "aliases": []
+  },
+  {
+   "name": "Chrono Trigger",
+   "niche": 61,
+   "aliases": []
+  },
+  {
+   "name": "Myst",
+   "niche": 61,
+   "aliases": []
+  },
+  {
+   "name": "Disco Elysium",
+   "niche": 63,
+   "aliases": []
+  },
+  {
+   "name": "EarthBound",
+   "niche": 63,
+   "aliases": [
+    "Mother 2"
+   ]
+  },
+  {
+   "name": "Deus Ex",
+   "niche": 65,
+   "aliases": []
+  },
+  {
+   "name": "Dig Dug",
+   "niche": 65,
+   "aliases": []
+  },
+  {
+   "name": "Outer Wilds",
+   "niche": 66,
+   "aliases": []
+  },
+  {
+   "name": "Q*bert",
+   "niche": 66,
+   "aliases": []
+  },
+  {
+   "name": "Spelunky",
+   "niche": 66,
+   "aliases": []
+  },
+  {
+   "name": "Katamari Damacy",
+   "niche": 67,
+   "aliases": []
+  },
+  {
+   "name": "Psychonauts",
+   "niche": 68,
+   "aliases": []
+  },
+  {
+   "name": "Dwarf Fortress",
+   "niche": 68,
+   "aliases": []
+  },
+  {
+   "name": "Okami",
+   "niche": 69,
+   "aliases": []
+  },
+  {
+   "name": "Jet Set Radio",
+   "niche": 70,
+   "aliases": [
+    "Jet Grind Radio"
+   ]
+  },
+  {
+   "name": "Zork",
+   "niche": 70,
+   "aliases": [
+    "Zork I"
+   ]
+  },
+  {
+   "name": "Return of the Obra Dinn",
+   "niche": 71,
+   "aliases": [
+    "Obra Dinn"
+   ]
+  },
+  {
+   "name": "System Shock 2",
+   "niche": 72,
+   "aliases": [
+    "SS2"
+   ]
+  },
+  {
+   "name": "Ico",
+   "niche": 72,
+   "aliases": []
+  },
+  {
+   "name": "Grim Fandango",
+   "niche": 72,
+   "aliases": []
+  },
+  {
+   "name": "Beyond Good & Evil",
+   "niche": 72,
+   "aliases": [
+    "BG&E"
+   ]
+  },
+  {
+   "name": "Psychonauts 2",
+   "niche": 73,
+   "aliases": []
+  },
+  {
+   "name": "Spacewar!",
+   "niche": 73,
+   "aliases": []
+  },
+  {
+   "name": "Nethack",
+   "niche": 74,
+   "aliases": []
+  },
+  {
+   "name": "Cave Story",
+   "niche": 75,
+   "aliases": [
+    "Doukutsu Monogatari"
+   ]
+  },
+  {
+   "name": "Planescape: Torment",
+   "niche": 76,
+   "aliases": []
+  },
+  {
+   "name": "Rhythm Heaven",
+   "niche": 76,
+   "aliases": [
+    "Rhythm Paradise"
+   ]
+  },
+  {
+   "name": "Deadly Premonition",
+   "niche": 77,
+   "aliases": [
+    "Red Seeds Profile"
+   ]
+  },
+  {
+   "name": "Gunstar Heroes",
+   "niche": 79,
+   "aliases": []
+  },
+  {
+   "name": "Skies of Arcadia",
+   "niche": 80,
+   "aliases": [
+    "Eternal Arcadia"
+   ]
+  },
+  {
+   "name": "Elite",
+   "niche": 80,
+   "aliases": [
+    "Elite 1984"
+   ]
+  },
+  {
+   "name": "Rez",
+   "niche": 81,
+   "aliases": []
+  },
+  {
+   "name": "Killer7",
+   "niche": 82,
+   "aliases": []
+  },
+  {
+   "name": "Ristar",
+   "niche": 82,
+   "aliases": []
+  },
+  {
+   "name": "Pathologic",
+   "niche": 82,
+   "aliases": [
+    "Mor. Utopia"
+   ]
+  },
+  {
+   "name": "Yume Nikki",
+   "niche": 82,
+   "aliases": []
+  },
+  {
+   "name": "Tennis for Two",
+   "niche": 82,
+   "aliases": []
+  },
+  {
+   "name": "La-Mulana",
+   "niche": 85,
+   "aliases": []
+  },
+  {
+   "name": "Terranigma",
+   "niche": 86,
+   "aliases": []
+  },
+  {
+   "name": "Panzer Dragoon Saga",
+   "niche": 86,
+   "aliases": [
+    "Azel"
+   ]
+  },
+  {
+   "name": "E.V.O.: Search for Eden",
+   "niche": 87,
+   "aliases": []
+  },
+  {
+   "name": "The Last Express",
+   "niche": 88,
+   "aliases": []
+  },
+  {
+   "name": "M.U.L.E.",
+   "niche": 89,
+   "aliases": []
+  },
+  {
+   "name": "Mischief Makers",
+   "niche": 89,
+   "aliases": [
+    "Yuke Yuke Trouble Makers"
+   ]
+  },
+  {
+   "name": "Cubivore",
+   "niche": 91,
+   "aliases": [
+    "Doubutsu Banchou"
+   ]
+  },
+  {
+   "name": "Umihara Kawase",
+   "niche": 91,
+   "aliases": []
+  },
+  {
+   "name": "Boku no Natsuyasumi",
+   "niche": 92,
+   "aliases": [
+    "My Summer Vacation"
+   ]
+  },
+  {
+   "name": "Moon: Remix RPG Adventure",
+   "niche": 92,
+   "aliases": [
+    "Moon RPG"
+   ]
+  },
+  {
+   "name": "Captain Blood",
+   "niche": 93,
+   "aliases": [
+    "L'Arche du Captain Blood"
+   ]
+  },
+  {
+   "name": "The Sentinel",
+   "niche": 93,
+   "aliases": [
+    "The Sentry"
+   ]
+  },
+  {
+   "name": "Trip World",
+   "niche": 94,
+   "aliases": []
+  },
+  {
+   "name": "Segagaga",
+   "niche": 95,
+   "aliases": [
+    "SGGG"
+   ]
+  }
+ ]
+}

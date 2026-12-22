@@ -1,0 +1,576 @@
+{
+ "prompt": "Name a car brand",
+ "model": "sonnet",
+ "complete_set": false,
+ "answers": [
+  {
+   "name": "Toyota",
+   "niche": 2,
+   "aliases": []
+  },
+  {
+   "name": "Ford",
+   "niche": 4,
+   "aliases": [
+    "Ford Motor Company"
+   ]
+  },
+  {
+   "name": "Honda",
+   "niche": 10,
+   "aliases": []
+  },
+  {
+   "name": "BMW",
+   "niche": 11,
+   "aliases": [
+    "Bayerische Motoren Werke",
+    "Beemer",
+    "Bimmer"
+   ]
+  },
+  {
+   "name": "Mercedes-Benz",
+   "niche": 12,
+   "aliases": [
+    "Mercedes",
+    "Benz",
+    "Merc"
+   ]
+  },
+  {
+   "name": "Audi",
+   "niche": 15,
+   "aliases": []
+  },
+  {
+   "name": "Chevrolet",
+   "niche": 16,
+   "aliases": [
+    "Chevy"
+   ]
+  },
+  {
+   "name": "Volkswagen",
+   "niche": 18,
+   "aliases": [
+    "VW"
+   ]
+  },
+  {
+   "name": "Tesla",
+   "niche": 18,
+   "aliases": [
+    "Tesla Motors"
+   ]
+  },
+  {
+   "name": "Nissan",
+   "niche": 19,
+   "aliases": []
+  },
+  {
+   "name": "Ferrari",
+   "niche": 20,
+   "aliases": []
+  },
+  {
+   "name": "Porsche",
+   "niche": 22,
+   "aliases": []
+  },
+  {
+   "name": "Hyundai",
+   "niche": 23,
+   "aliases": []
+  },
+  {
+   "name": "Kia",
+   "niche": 24,
+   "aliases": [
+    "Kia Motors"
+   ]
+  },
+  {
+   "name": "Lamborghini",
+   "niche": 24,
+   "aliases": [
+    "Lambo"
+   ]
+  },
+  {
+   "name": "Jeep",
+   "niche": 27,
+   "aliases": []
+  },
+  {
+   "name": "Mazda",
+   "niche": 28,
+   "aliases": []
+  },
+  {
+   "name": "Lexus",
+   "niche": 30,
+   "aliases": []
+  },
+  {
+   "name": "Subaru",
+   "niche": 31,
+   "aliases": []
+  },
+  {
+   "name": "Volvo",
+   "niche": 31,
+   "aliases": []
+  },
+  {
+   "name": "Dodge",
+   "niche": 32,
+   "aliases": []
+  },
+  {
+   "name": "Jaguar",
+   "niche": 33,
+   "aliases": [
+    "Jag"
+   ]
+  },
+  {
+   "name": "Land Rover",
+   "niche": 34,
+   "aliases": []
+  },
+  {
+   "name": "Fiat",
+   "niche": 35,
+   "aliases": []
+  },
+  {
+   "name": "Peugeot",
+   "niche": 36,
+   "aliases": []
+  },
+  {
+   "name": "Renault",
+   "niche": 37,
+   "aliases": []
+  },
+  {
+   "name": "Bugatti",
+   "niche": 37,
+   "aliases": []
+  },
+  {
+   "name": "Mitsubishi",
+   "niche": 38,
+   "aliases": [
+    "Mitsubishi Motors"
+   ]
+  },
+  {
+   "name": "Cadillac",
+   "niche": 38,
+   "aliases": [
+    "Caddy"
+   ]
+  },
+  {
+   "name": "Rolls-Royce",
+   "niche": 38,
+   "aliases": [
+    "Rolls"
+   ]
+  },
+  {
+   "name": "Bentley",
+   "niche": 39,
+   "aliases": []
+  },
+  {
+   "name": "Aston Martin",
+   "niche": 40,
+   "aliases": [
+    "Aston"
+   ]
+  },
+  {
+   "name": "Suzuki",
+   "niche": 41,
+   "aliases": []
+  },
+  {
+   "name": "McLaren",
+   "niche": 42,
+   "aliases": []
+  },
+  {
+   "name": "Maserati",
+   "niche": 43,
+   "aliases": []
+  },
+  {
+   "name": "Mini",
+   "niche": 43,
+   "aliases": [
+    "Mini Cooper"
+   ]
+  },
+  {
+   "name": "Chrysler",
+   "niche": 44,
+   "aliases": []
+  },
+  {
+   "name": "GMC",
+   "niche": 44,
+   "aliases": []
+  },
+  {
+   "name": "Citroën",
+   "niche": 45,
+   "aliases": []
+  },
+  {
+   "name": "Acura",
+   "niche": 46,
+   "aliases": []
+  },
+  {
+   "name": "Buick",
+   "niche": 47,
+   "aliases": []
+  },
+  {
+   "name": "Alfa Romeo",
+   "niche": 47,
+   "aliases": [
+    "Alfa"
+   ]
+  },
+  {
+   "name": "DeLorean",
+   "niche": 47,
+   "aliases": [
+    "DMC",
+    "DeLorean Motor Company"
+   ]
+  },
+  {
+   "name": "Infiniti",
+   "niche": 49,
+   "aliases": []
+  },
+  {
+   "name": "Škoda",
+   "niche": 49,
+   "aliases": []
+  },
+  {
+   "name": "Lincoln",
+   "niche": 50,
+   "aliases": []
+  },
+  {
+   "name": "BYD",
+   "niche": 50,
+   "aliases": [
+    "Build Your Dreams"
+   ]
+  },
+  {
+   "name": "Opel",
+   "niche": 51,
+   "aliases": []
+  },
+  {
+   "name": "Hummer",
+   "niche": 51,
+   "aliases": []
+  },
+  {
+   "name": "SEAT",
+   "niche": 52,
+   "aliases": []
+  },
+  {
+   "name": "Vauxhall",
+   "niche": 52,
+   "aliases": []
+  },
+  {
+   "name": "Pontiac",
+   "niche": 53,
+   "aliases": []
+  },
+  {
+   "name": "Lotus",
+   "niche": 54,
+   "aliases": []
+  },
+  {
+   "name": "Dacia",
+   "niche": 55,
+   "aliases": []
+  },
+  {
+   "name": "Rivian",
+   "niche": 55,
+   "aliases": []
+  },
+  {
+   "name": "Smart",
+   "niche": 56,
+   "aliases": []
+  },
+  {
+   "name": "Genesis",
+   "niche": 57,
+   "aliases": []
+  },
+  {
+   "name": "MG",
+   "niche": 57,
+   "aliases": [
+    "MG Motor",
+    "Morris Garages"
+   ]
+  },
+  {
+   "name": "Saab",
+   "niche": 58,
+   "aliases": []
+  },
+  {
+   "name": "Koenigsegg",
+   "niche": 60,
+   "aliases": []
+  },
+  {
+   "name": "Isuzu",
+   "niche": 60,
+   "aliases": []
+  },
+  {
+   "name": "Lucid",
+   "niche": 61,
+   "aliases": [
+    "Lucid Motors"
+   ]
+  },
+  {
+   "name": "Polestar",
+   "niche": 61,
+   "aliases": []
+  },
+  {
+   "name": "Oldsmobile",
+   "niche": 61,
+   "aliases": [
+    "Olds"
+   ]
+  },
+  {
+   "name": "Maybach",
+   "niche": 61,
+   "aliases": []
+  },
+  {
+   "name": "Pagani",
+   "niche": 62,
+   "aliases": []
+  },
+  {
+   "name": "Mercury",
+   "niche": 66,
+   "aliases": []
+  },
+  {
+   "name": "Geely",
+   "niche": 67,
+   "aliases": []
+  },
+  {
+   "name": "Lada",
+   "niche": 67,
+   "aliases": [
+    "VAZ"
+   ]
+  },
+  {
+   "name": "Mahindra",
+   "niche": 68,
+   "aliases": []
+  },
+  {
+   "name": "Cupra",
+   "niche": 68,
+   "aliases": []
+  },
+  {
+   "name": "Rover",
+   "niche": 68,
+   "aliases": []
+  },
+  {
+   "name": "Holden",
+   "niche": 69,
+   "aliases": []
+  },
+  {
+   "name": "Nio",
+   "niche": 70,
+   "aliases": []
+  },
+  {
+   "name": "Alpine",
+   "niche": 70,
+   "aliases": []
+  },
+  {
+   "name": "Rimac",
+   "niche": 71,
+   "aliases": []
+  },
+  {
+   "name": "Chery",
+   "niche": 72,
+   "aliases": []
+  },
+  {
+   "name": "Abarth",
+   "niche": 72,
+   "aliases": []
+  },
+  {
+   "name": "Triumph",
+   "niche": 72,
+   "aliases": []
+  },
+  {
+   "name": "Studebaker",
+   "niche": 73,
+   "aliases": []
+  },
+  {
+   "name": "VinFast",
+   "niche": 74,
+   "aliases": []
+  },
+  {
+   "name": "SsangYong",
+   "niche": 75,
+   "aliases": [
+    "KG Mobility",
+    "KGM"
+   ]
+  },
+  {
+   "name": "TVR",
+   "niche": 76,
+   "aliases": []
+  },
+  {
+   "name": "Great Wall",
+   "niche": 76,
+   "aliases": [
+    "GWM",
+    "Great Wall Motor"
+   ]
+  },
+  {
+   "name": "Proton",
+   "niche": 76,
+   "aliases": []
+  },
+  {
+   "name": "Xpeng",
+   "niche": 76,
+   "aliases": [
+    "Xiaopeng"
+   ]
+  },
+  {
+   "name": "Trabant",
+   "niche": 77,
+   "aliases": []
+  },
+  {
+   "name": "Caterham",
+   "niche": 79,
+   "aliases": []
+  },
+  {
+   "name": "Packard",
+   "niche": 80,
+   "aliases": []
+  },
+  {
+   "name": "Perodua",
+   "niche": 82,
+   "aliases": []
+  },
+  {
+   "name": "Ariel",
+   "niche": 82,
+   "aliases": []
+  },
+  {
+   "name": "Spyker",
+   "niche": 84,
+   "aliases": []
+  },
+  {
+   "name": "Tatra",
+   "niche": 86,
+   "aliases": []
+  },
+  {
+   "name": "Noble",
+   "niche": 87,
+   "aliases": []
+  },
+  {
+   "name": "Zastava",
+   "niche": 87,
+   "aliases": [
+    "Yugo"
+   ]
+  },
+  {
+   "name": "Wiesmann",
+   "niche": 88,
+   "aliases": []
+  },
+  {
+   "name": "Hispano-Suiza",
+   "niche": 90,
+   "aliases": []
+  },
+  {
+   "name": "Gumpert",
+   "niche": 91,
+   "aliases": [
+    "Apollo"
+   ]
+  },
+  {
+   "name": "Donkervoort",
+   "niche": 92,
+   "aliases": []
+  },
+  {
+   "name": "Bristol",
+   "niche": 92,
+   "aliases": [
+    "Bristol Cars"
+   ]
+  },
+  {
+   "name": "Facel Vega",
+   "niche": 95,
+   "aliases": [
+    "Facel"
+   ]
+  }
+ ]
+}

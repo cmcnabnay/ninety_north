@@ -1,0 +1,625 @@
+{
+ "prompt": "Name a programming language",
+ "model": "sonnet",
+ "complete_set": false,
+ "answers": [
+  {
+   "name": "Python",
+   "niche": 2,
+   "aliases": [
+    "Python 3",
+    "CPython"
+   ]
+  },
+  {
+   "name": "Java",
+   "niche": 7,
+   "aliases": []
+  },
+  {
+   "name": "JavaScript",
+   "niche": 9,
+   "aliases": [
+    "JS",
+    "ECMAScript"
+   ]
+  },
+  {
+   "name": "C++",
+   "niche": 11,
+   "aliases": [
+    "CPP",
+    "C plus plus"
+   ]
+  },
+  {
+   "name": "Ruby",
+   "niche": 23,
+   "aliases": []
+  },
+  {
+   "name": "PHP",
+   "niche": 24,
+   "aliases": [
+    "Hypertext Preprocessor"
+   ]
+  },
+  {
+   "name": "Swift",
+   "niche": 27,
+   "aliases": []
+  },
+  {
+   "name": "HTML",
+   "niche": 30,
+   "aliases": [
+    "HyperText Markup Language",
+    "HTML5"
+   ]
+  },
+  {
+   "name": "Go",
+   "niche": 30,
+   "aliases": [
+    "Golang"
+   ]
+  },
+  {
+   "name": "Rust",
+   "niche": 31,
+   "aliases": [
+    "rustlang"
+   ]
+  },
+  {
+   "name": "SQL",
+   "niche": 32,
+   "aliases": [
+    "Structured Query Language"
+   ]
+  },
+  {
+   "name": "TypeScript",
+   "niche": 33,
+   "aliases": [
+    "TS"
+   ]
+  },
+  {
+   "name": "Kotlin",
+   "niche": 37,
+   "aliases": []
+  },
+  {
+   "name": "R",
+   "niche": 39,
+   "aliases": [
+    "R language",
+    "GNU R"
+   ]
+  },
+  {
+   "name": "Perl",
+   "niche": 42,
+   "aliases": []
+  },
+  {
+   "name": "Visual Basic",
+   "niche": 42,
+   "aliases": [
+    "VB",
+    "VB.NET",
+    "Visual Basic .NET"
+   ]
+  },
+  {
+   "name": "Scratch",
+   "niche": 44,
+   "aliases": [
+    "MIT Scratch"
+   ]
+  },
+  {
+   "name": "MATLAB",
+   "niche": 45,
+   "aliases": []
+  },
+  {
+   "name": "Assembly",
+   "niche": 46,
+   "aliases": [
+    "Assembly language",
+    "ASM",
+    "Assembler"
+   ]
+  },
+  {
+   "name": "Scala",
+   "niche": 48,
+   "aliases": []
+  },
+  {
+   "name": "BASIC",
+   "niche": 48,
+   "aliases": []
+  },
+  {
+   "name": "Objective-C",
+   "niche": 49,
+   "aliases": [
+    "ObjC"
+   ]
+  },
+  {
+   "name": "Lua",
+   "niche": 49,
+   "aliases": []
+  },
+  {
+   "name": "Haskell",
+   "niche": 51,
+   "aliases": []
+  },
+  {
+   "name": "Dart",
+   "niche": 52,
+   "aliases": []
+  },
+  {
+   "name": "COBOL",
+   "niche": 52,
+   "aliases": [
+    "Common Business-Oriented Language"
+   ]
+  },
+  {
+   "name": "Fortran",
+   "niche": 53,
+   "aliases": []
+  },
+  {
+   "name": "Pascal",
+   "niche": 54,
+   "aliases": []
+  },
+  {
+   "name": "Bash",
+   "niche": 55,
+   "aliases": [
+    "Bourne Again Shell",
+    "shell script"
+   ]
+  },
+  {
+   "name": "Julia",
+   "niche": 59,
+   "aliases": [
+    "JuliaLang"
+   ]
+  },
+  {
+   "name": "Lisp",
+   "niche": 60,
+   "aliases": []
+  },
+  {
+   "name": "PowerShell",
+   "niche": 60,
+   "aliases": [
+    "pwsh"
+   ]
+  },
+  {
+   "name": "Elixir",
+   "niche": 63,
+   "aliases": []
+  },
+  {
+   "name": "Clojure",
+   "niche": 64,
+   "aliases": []
+  },
+  {
+   "name": "F#",
+   "niche": 64,
+   "aliases": [
+    "F sharp"
+   ]
+  },
+  {
+   "name": "Erlang",
+   "niche": 65,
+   "aliases": []
+  },
+  {
+   "name": "VBA",
+   "niche": 65,
+   "aliases": [
+    "Visual Basic for Applications"
+   ]
+  },
+  {
+   "name": "Groovy",
+   "niche": 66,
+   "aliases": [
+    "Apache Groovy"
+   ]
+  },
+  {
+   "name": "Prolog",
+   "niche": 66,
+   "aliases": []
+  },
+  {
+   "name": "Delphi",
+   "niche": 66,
+   "aliases": [
+    "Object Pascal"
+   ]
+  },
+  {
+   "name": "Ada",
+   "niche": 68,
+   "aliases": []
+  },
+  {
+   "name": "Solidity",
+   "niche": 68,
+   "aliases": []
+  },
+  {
+   "name": "Brainfuck",
+   "niche": 69,
+   "aliases": [
+    "BF",
+    "brainf***"
+   ]
+  },
+  {
+   "name": "OCaml",
+   "niche": 70,
+   "aliases": [
+    "Objective Caml"
+   ]
+  },
+  {
+   "name": "Logo",
+   "niche": 70,
+   "aliases": []
+  },
+  {
+   "name": "ActionScript",
+   "niche": 70,
+   "aliases": []
+  },
+  {
+   "name": "Scheme",
+   "niche": 71,
+   "aliases": []
+  },
+  {
+   "name": "Zig",
+   "niche": 72,
+   "aliases": [
+    "ziglang"
+   ]
+  },
+  {
+   "name": "Common Lisp",
+   "niche": 72,
+   "aliases": [
+    "ANSI Common Lisp"
+   ]
+  },
+  {
+   "name": "GDScript",
+   "niche": 72,
+   "aliases": [
+    "Godot Script"
+   ]
+  },
+  {
+   "name": "Smalltalk",
+   "niche": 73,
+   "aliases": []
+  },
+  {
+   "name": "Verilog",
+   "niche": 73,
+   "aliases": []
+  },
+  {
+   "name": "D",
+   "niche": 74,
+   "aliases": [
+    "dlang"
+   ]
+  },
+  {
+   "name": "CoffeeScript",
+   "niche": 74,
+   "aliases": []
+  },
+  {
+   "name": "VHDL",
+   "niche": 75,
+   "aliases": [
+    "VHSIC Hardware Description Language"
+   ]
+  },
+  {
+   "name": "Racket",
+   "niche": 76,
+   "aliases": [
+    "PLT Scheme"
+   ]
+  },
+  {
+   "name": "LOLCODE",
+   "niche": 76,
+   "aliases": []
+  },
+  {
+   "name": "Nim",
+   "niche": 77,
+   "aliases": [
+    "Nimrod"
+   ]
+  },
+  {
+   "name": "Crystal",
+   "niche": 77,
+   "aliases": []
+  },
+  {
+   "name": "Apex",
+   "niche": 77,
+   "aliases": [
+    "Salesforce Apex"
+   ]
+  },
+  {
+   "name": "ALGOL",
+   "niche": 77,
+   "aliases": [
+    "ALGOL 60",
+    "ALGOL 68"
+   ]
+  },
+  {
+   "name": "Elm",
+   "niche": 78,
+   "aliases": []
+  },
+  {
+   "name": "ABAP",
+   "niche": 78,
+   "aliases": [
+    "SAP ABAP"
+   ]
+  },
+  {
+   "name": "Tcl",
+   "niche": 79,
+   "aliases": [
+    "Tool Command Language",
+    "Tcl/Tk"
+   ]
+  },
+  {
+   "name": "APL",
+   "niche": 79,
+   "aliases": [
+    "A Programming Language"
+   ]
+  },
+  {
+   "name": "Forth",
+   "niche": 80,
+   "aliases": []
+  },
+  {
+   "name": "Mojo",
+   "niche": 80,
+   "aliases": []
+  },
+  {
+   "name": "Hack",
+   "niche": 81,
+   "aliases": [
+    "Hacklang"
+   ]
+  },
+  {
+   "name": "Carbon",
+   "niche": 82,
+   "aliases": [
+    "Carbon Language"
+   ]
+  },
+  {
+   "name": "Haxe",
+   "niche": 83,
+   "aliases": []
+  },
+  {
+   "name": "Raku",
+   "niche": 83,
+   "aliases": [
+    "Perl 6"
+   ]
+  },
+  {
+   "name": "PL/I",
+   "niche": 83,
+   "aliases": [
+    "PL1",
+    "Programming Language One"
+   ]
+  },
+  {
+   "name": "ML",
+   "niche": 83,
+   "aliases": [
+    "Meta Language"
+   ]
+  },
+  {
+   "name": "Whitespace",
+   "niche": 83,
+   "aliases": []
+  },
+  {
+   "name": "Simula",
+   "niche": 84,
+   "aliases": [
+    "Simula 67"
+   ]
+  },
+  {
+   "name": "Gleam",
+   "niche": 85,
+   "aliases": []
+  },
+  {
+   "name": "V",
+   "niche": 85,
+   "aliases": [
+    "Vlang"
+   ]
+  },
+  {
+   "name": "Standard ML",
+   "niche": 87,
+   "aliases": [
+    "SML"
+   ]
+  },
+  {
+   "name": "REXX",
+   "niche": 87,
+   "aliases": [
+    "Restructured Extended Executor"
+   ]
+  },
+  {
+   "name": "ReScript",
+   "niche": 88,
+   "aliases": []
+  },
+  {
+   "name": "Idris",
+   "niche": 88,
+   "aliases": []
+  },
+  {
+   "name": "Odin",
+   "niche": 88,
+   "aliases": [
+    "Odinlang"
+   ]
+  },
+  {
+   "name": "MUMPS",
+   "niche": 88,
+   "aliases": []
+  },
+  {
+   "name": "SNOBOL",
+   "niche": 89,
+   "aliases": [
+    "SNOBOL4"
+   ]
+  },
+  {
+   "name": "Agda",
+   "niche": 89,
+   "aliases": []
+  },
+  {
+   "name": "J",
+   "niche": 89,
+   "aliases": [
+    "J language"
+   ]
+  },
+  {
+   "name": "Piet",
+   "niche": 89,
+   "aliases": []
+  },
+  {
+   "name": "Chapel",
+   "niche": 89,
+   "aliases": []
+  },
+  {
+   "name": "Oberon",
+   "niche": 90,
+   "aliases": []
+  },
+  {
+   "name": "INTERCAL",
+   "niche": 90,
+   "aliases": []
+  },
+  {
+   "name": "Befunge",
+   "niche": 90,
+   "aliases": [
+    "Befunge-93"
+   ]
+  },
+  {
+   "name": "Ballerina",
+   "niche": 90,
+   "aliases": []
+  },
+  {
+   "name": "Q",
+   "niche": 91,
+   "aliases": [
+    "kdb+/q"
+   ]
+  },
+  {
+   "name": "Miranda",
+   "niche": 92,
+   "aliases": []
+  },
+  {
+   "name": "K",
+   "niche": 92,
+   "aliases": []
+  },
+  {
+   "name": "Io",
+   "niche": 92,
+   "aliases": []
+  },
+  {
+   "name": "Pony",
+   "niche": 92,
+   "aliases": [
+    "Ponylang"
+   ]
+  },
+  {
+   "name": "REBOL",
+   "niche": 92,
+   "aliases": []
+  },
+  {
+   "name": "Factor",
+   "niche": 93,
+   "aliases": []
+  },
+  {
+   "name": "Red",
+   "niche": 93,
+   "aliases": [
+    "Red-lang"
+   ]
+  }
+ ]
+}

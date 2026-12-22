@@ -1,0 +1,695 @@
+{
+ "prompt": "Name a rocket",
+ "model": "sonnet",
+ "complete_set": false,
+ "answers": [
+  {
+   "name": "Saturn V",
+   "niche": 2,
+   "aliases": [
+    "Saturn 5",
+    "Saturn Five"
+   ]
+  },
+  {
+   "name": "Falcon 9",
+   "niche": 8,
+   "aliases": [
+    "SpaceX Falcon 9",
+    "F9"
+   ]
+  },
+  {
+   "name": "Starship",
+   "niche": 14,
+   "aliases": [
+    "SpaceX Starship",
+    "BFR",
+    "Big Falcon Rocket"
+   ]
+  },
+  {
+   "name": "Falcon Heavy",
+   "niche": 20,
+   "aliases": [
+    "SpaceX Falcon Heavy",
+    "FH"
+   ]
+  },
+  {
+   "name": "Soyuz",
+   "niche": 24,
+   "aliases": [
+    "Soyuz rocket",
+    "Soyuz-2"
+   ]
+  },
+  {
+   "name": "Space Launch System",
+   "niche": 30,
+   "aliases": [
+    "SLS",
+    "Artemis rocket"
+   ]
+  },
+  {
+   "name": "V-2",
+   "niche": 30,
+   "aliases": [
+    "A-4",
+    "Aggregat 4",
+    "Vergeltungswaffe 2"
+   ]
+  },
+  {
+   "name": "Ariane 5",
+   "niche": 32,
+   "aliases": [
+    "Ariane V"
+   ]
+  },
+  {
+   "name": "Atlas V",
+   "niche": 38,
+   "aliases": [
+    "Atlas 5"
+   ]
+  },
+  {
+   "name": "New Shepard",
+   "niche": 38,
+   "aliases": [
+    "Blue Origin New Shepard"
+   ]
+  },
+  {
+   "name": "New Glenn",
+   "niche": 42,
+   "aliases": [
+    "Blue Origin New Glenn"
+   ]
+  },
+  {
+   "name": "Falcon 1",
+   "niche": 44,
+   "aliases": [
+    "SpaceX Falcon 1"
+   ]
+  },
+  {
+   "name": "Delta IV Heavy",
+   "niche": 45,
+   "aliases": [
+    "Delta 4 Heavy",
+    "D4H"
+   ]
+  },
+  {
+   "name": "Ariane 6",
+   "niche": 47,
+   "aliases": [
+    "Ariane VI"
+   ]
+  },
+  {
+   "name": "Proton",
+   "niche": 47,
+   "aliases": [
+    "Proton-M",
+    "UR-500"
+   ]
+  },
+  {
+   "name": "Vostok",
+   "niche": 49,
+   "aliases": [
+    "Vostok-K"
+   ]
+  },
+  {
+   "name": "Electron",
+   "niche": 50,
+   "aliases": [
+    "Rocket Lab Electron"
+   ]
+  },
+  {
+   "name": "Mercury-Redstone",
+   "niche": 52,
+   "aliases": [
+    "Redstone MRLV"
+   ]
+  },
+  {
+   "name": "N1",
+   "niche": 52,
+   "aliases": [
+    "N1-L3"
+   ]
+  },
+  {
+   "name": "Long March 5",
+   "niche": 52,
+   "aliases": [
+    "Chang Zheng 5",
+    "CZ-5",
+    "LM-5"
+   ]
+  },
+  {
+   "name": "Vulcan Centaur",
+   "niche": 54,
+   "aliases": [
+    "Vulcan",
+    "ULA Vulcan"
+   ]
+  },
+  {
+   "name": "Redstone",
+   "niche": 54,
+   "aliases": [
+    "PGM-11 Redstone"
+   ]
+  },
+  {
+   "name": "Titan II",
+   "niche": 55,
+   "aliases": [
+    "Titan II GLV",
+    "Gemini-Titan"
+   ]
+  },
+  {
+   "name": "Saturn IB",
+   "niche": 57,
+   "aliases": [
+    "Saturn 1B"
+   ]
+  },
+  {
+   "name": "Delta II",
+   "niche": 57,
+   "aliases": [
+    "Delta 2"
+   ]
+  },
+  {
+   "name": "Antares",
+   "niche": 57,
+   "aliases": [
+    "Taurus II"
+   ]
+  },
+  {
+   "name": "PSLV",
+   "niche": 57,
+   "aliases": [
+    "Polar Satellite Launch Vehicle"
+   ]
+  },
+  {
+   "name": "Ariane 4",
+   "niche": 58,
+   "aliases": [
+    "Ariane IV"
+   ]
+  },
+  {
+   "name": "Energia",
+   "niche": 58,
+   "aliases": [
+    "Energiya"
+   ]
+  },
+  {
+   "name": "Saturn I",
+   "niche": 60,
+   "aliases": [
+    "Saturn 1"
+   ]
+  },
+  {
+   "name": "Pegasus",
+   "niche": 60,
+   "aliases": [
+    "Pegasus XL"
+   ]
+  },
+  {
+   "name": "Ares I",
+   "niche": 60,
+   "aliases": [
+    "Ares 1"
+   ]
+  },
+  {
+   "name": "Vega",
+   "niche": 60,
+   "aliases": [
+    "Vega C"
+   ]
+  },
+  {
+   "name": "R-7 Semyorka",
+   "niche": 61,
+   "aliases": [
+    "R-7",
+    "Semyorka",
+    "SS-6 Sapwood"
+   ]
+  },
+  {
+   "name": "Titan IV",
+   "niche": 62,
+   "aliases": [
+    "Titan 4"
+   ]
+  },
+  {
+   "name": "Long March 2F",
+   "niche": 62,
+   "aliases": [
+    "CZ-2F",
+    "Chang Zheng 2F"
+   ]
+  },
+  {
+   "name": "LVM3",
+   "niche": 62,
+   "aliases": [
+    "GSLV Mk III",
+    "Bahubali"
+   ]
+  },
+  {
+   "name": "Ariane 1",
+   "niche": 64,
+   "aliases": []
+  },
+  {
+   "name": "Angara",
+   "niche": 64,
+   "aliases": [
+    "Angara A5"
+   ]
+  },
+  {
+   "name": "GSLV",
+   "niche": 64,
+   "aliases": [
+    "Geosynchronous Satellite Launch Vehicle"
+   ]
+  },
+  {
+   "name": "Vanguard",
+   "niche": 65,
+   "aliases": [
+    "Vanguard TV3"
+   ]
+  },
+  {
+   "name": "Ares V",
+   "niche": 65,
+   "aliases": [
+    "Ares 5"
+   ]
+  },
+  {
+   "name": "Voskhod",
+   "niche": 65,
+   "aliases": []
+  },
+  {
+   "name": "Zenit",
+   "niche": 65,
+   "aliases": [
+    "Zenit-2",
+    "Zenit-3SL"
+   ]
+  },
+  {
+   "name": "H-IIA",
+   "niche": 65,
+   "aliases": [
+    "H2A"
+   ]
+  },
+  {
+   "name": "Neutron",
+   "niche": 66,
+   "aliases": [
+    "Rocket Lab Neutron"
+   ]
+  },
+  {
+   "name": "Jupiter-C",
+   "niche": 68,
+   "aliases": [
+    "Juno 1 Jupiter-C"
+   ]
+  },
+  {
+   "name": "H3",
+   "niche": 68,
+   "aliases": [
+    "H3 rocket"
+   ]
+  },
+  {
+   "name": "Long March 7",
+   "niche": 69,
+   "aliases": [
+    "CZ-7"
+   ]
+  },
+  {
+   "name": "Atlas-Agena",
+   "niche": 70,
+   "aliases": []
+  },
+  {
+   "name": "Titan IIIC",
+   "niche": 72,
+   "aliases": [
+    "Titan 3C"
+   ]
+  },
+  {
+   "name": "Thor-Delta",
+   "niche": 72,
+   "aliases": []
+  },
+  {
+   "name": "Scout",
+   "niche": 72,
+   "aliases": [
+    "SLV Scout"
+   ]
+  },
+  {
+   "name": "Nuri",
+   "niche": 72,
+   "aliases": [
+    "KSLV-II"
+   ]
+  },
+  {
+   "name": "LauncherOne",
+   "niche": 72,
+   "aliases": [
+    "Virgin Orbit LauncherOne"
+   ]
+  },
+  {
+   "name": "Delta III",
+   "niche": 73,
+   "aliases": [
+    "Delta 3"
+   ]
+  },
+  {
+   "name": "Minotaur IV",
+   "niche": 73,
+   "aliases": [
+    "Minotaur 4"
+   ]
+  },
+  {
+   "name": "Molniya",
+   "niche": 73,
+   "aliases": [
+    "Molniya-M"
+   ]
+  },
+  {
+   "name": "Terran 1",
+   "niche": 73,
+   "aliases": [
+    "Relativity Terran 1"
+   ]
+  },
+  {
+   "name": "Long March 9",
+   "niche": 74,
+   "aliases": [
+    "CZ-9"
+   ]
+  },
+  {
+   "name": "Dnepr",
+   "niche": 76,
+   "aliases": [
+    "Dnepr-1"
+   ]
+  },
+  {
+   "name": "Unha-3",
+   "niche": 76,
+   "aliases": [
+    "Unha"
+   ]
+  },
+  {
+   "name": "Nova",
+   "niche": 78,
+   "aliases": [
+    "Nova rocket"
+   ]
+  },
+  {
+   "name": "Kosmos-3M",
+   "niche": 78,
+   "aliases": [
+    "Cosmos-3M"
+   ]
+  },
+  {
+   "name": "Tsyklon",
+   "niche": 78,
+   "aliases": [
+    "Cyclone",
+    "Tsiklon"
+   ]
+  },
+  {
+   "name": "Zhuque-2",
+   "niche": 78,
+   "aliases": [
+    "ZQ-2",
+    "Suzaku-2"
+   ]
+  },
+  {
+   "name": "Black Arrow",
+   "niche": 78,
+   "aliases": []
+  },
+  {
+   "name": "Rokot",
+   "niche": 79,
+   "aliases": [
+    "Rockot"
+   ]
+  },
+  {
+   "name": "SSLV",
+   "niche": 79,
+   "aliases": [
+    "Small Satellite Launch Vehicle"
+   ]
+  },
+  {
+   "name": "Black Brant",
+   "niche": 79,
+   "aliases": []
+  },
+  {
+   "name": "Astra Rocket 3",
+   "niche": 79,
+   "aliases": [
+    "Rocket 3.3",
+    "Astra Rocket 3.3"
+   ]
+  },
+  {
+   "name": "Shavit",
+   "niche": 80,
+   "aliases": [
+    "Shavit 2"
+   ]
+  },
+  {
+   "name": "Skylark",
+   "niche": 80,
+   "aliases": []
+  },
+  {
+   "name": "Viking",
+   "niche": 80,
+   "aliases": [
+    "Viking sounding rocket"
+   ]
+  },
+  {
+   "name": "Spectrum",
+   "niche": 80,
+   "aliases": [
+    "Isar Spectrum"
+   ]
+  },
+  {
+   "name": "Safir",
+   "niche": 81,
+   "aliases": []
+  },
+  {
+   "name": "Aerobee",
+   "niche": 81,
+   "aliases": []
+  },
+  {
+   "name": "Diamant",
+   "niche": 82,
+   "aliases": [
+    "Diamant A"
+   ]
+  },
+  {
+   "name": "Black Knight",
+   "niche": 82,
+   "aliases": []
+  },
+  {
+   "name": "Athena I",
+   "niche": 83,
+   "aliases": [
+    "Lockheed Athena I"
+   ]
+  },
+  {
+   "name": "Kuaizhou",
+   "niche": 83,
+   "aliases": [
+    "KZ-1A"
+   ]
+  },
+  {
+   "name": "Naro-1",
+   "niche": 83,
+   "aliases": [
+    "KSLV-I"
+   ]
+  },
+  {
+   "name": "Europa",
+   "niche": 83,
+   "aliases": [
+    "Europa rocket",
+    "ELDO Europa"
+   ]
+  },
+  {
+   "name": "Tianlong-2",
+   "niche": 85,
+   "aliases": [
+    "TL-2"
+   ]
+  },
+  {
+   "name": "WAC Corporal",
+   "niche": 85,
+   "aliases": []
+  },
+  {
+   "name": "Gravity-1",
+   "niche": 86,
+   "aliases": [
+    "Yinli-1"
+   ]
+  },
+  {
+   "name": "Start-1",
+   "niche": 87,
+   "aliases": []
+  },
+  {
+   "name": "Hyperbola-1",
+   "niche": 87,
+   "aliases": [
+    "SQX-1"
+   ]
+  },
+  {
+   "name": "Kinetica 1",
+   "niche": 87,
+   "aliases": [
+    "Lijian-1"
+   ]
+  },
+  {
+   "name": "Nike-Apache",
+   "niche": 87,
+   "aliases": []
+  },
+  {
+   "name": "Strela",
+   "niche": 88,
+   "aliases": []
+  },
+  {
+   "name": "Volna",
+   "niche": 89,
+   "aliases": []
+  },
+  {
+   "name": "Lambda 4S",
+   "niche": 89,
+   "aliases": [
+    "L-4S"
+   ]
+  },
+  {
+   "name": "VLS-1",
+   "niche": 89,
+   "aliases": [
+    "VLS"
+   ]
+  },
+  {
+   "name": "Conestoga",
+   "niche": 91,
+   "aliases": [
+    "Conestoga 1620"
+   ]
+  },
+  {
+   "name": "Shtil'",
+   "niche": 91,
+   "aliases": [
+    "Shtil-1"
+   ]
+  },
+  {
+   "name": "SS-520",
+   "niche": 91,
+   "aliases": []
+  },
+  {
+   "name": "Véronique",
+   "niche": 91,
+   "aliases": []
+  },
+  {
+   "name": "Terrier-Malemute",
+   "niche": 93,
+   "aliases": []
+  },
+  {
+   "name": "Rehbar-I",
+   "niche": 94,
+   "aliases": [
+    "Rehbar"
+   ]
+  }
+ ]
+}

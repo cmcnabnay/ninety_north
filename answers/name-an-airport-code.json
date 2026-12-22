@@ -1,0 +1,782 @@
+{
+ "prompt": "Name an airport code",
+ "model": "sonnet",
+ "complete_set": false,
+ "answers": [
+  {
+   "name": "LAX",
+   "niche": 1,
+   "aliases": [
+    "Los Angeles International"
+   ]
+  },
+  {
+   "name": "JFK",
+   "niche": 5,
+   "aliases": [
+    "John F. Kennedy International",
+    "Kennedy Airport",
+    "KJFK"
+   ]
+  },
+  {
+   "name": "LHR",
+   "niche": 12,
+   "aliases": [
+    "London Heathrow",
+    "Heathrow",
+    "EGLL"
+   ]
+  },
+  {
+   "name": "ORD",
+   "niche": 15,
+   "aliases": [
+    "Chicago O'Hare",
+    "O'Hare",
+    "KORD"
+   ]
+  },
+  {
+   "name": "ATL",
+   "niche": 18,
+   "aliases": [
+    "Hartsfield-Jackson Atlanta",
+    "KATL"
+   ]
+  },
+  {
+   "name": "SFO",
+   "niche": 20,
+   "aliases": [
+    "San Francisco International",
+    "KSFO"
+   ]
+  },
+  {
+   "name": "DFW",
+   "niche": 22,
+   "aliases": [
+    "Dallas/Fort Worth International",
+    "KDFW"
+   ]
+  },
+  {
+   "name": "CDG",
+   "niche": 23,
+   "aliases": [
+    "Paris Charles de Gaulle",
+    "Charles de Gaulle",
+    "Roissy",
+    "LFPG"
+   ]
+  },
+  {
+   "name": "LGA",
+   "niche": 25,
+   "aliases": [
+    "LaGuardia",
+    "KLGA"
+   ]
+  },
+  {
+   "name": "MIA",
+   "niche": 26,
+   "aliases": [
+    "Miami International",
+    "KMIA"
+   ]
+  },
+  {
+   "name": "DXB",
+   "niche": 28,
+   "aliases": [
+    "Dubai International",
+    "OMDB"
+   ]
+  },
+  {
+   "name": "DEN",
+   "niche": 28,
+   "aliases": [
+    "Denver International",
+    "KDEN"
+   ]
+  },
+  {
+   "name": "BOS",
+   "niche": 28,
+   "aliases": [
+    "Boston Logan",
+    "Logan International",
+    "KBOS"
+   ]
+  },
+  {
+   "name": "LAS",
+   "niche": 30,
+   "aliases": [
+    "Harry Reid International",
+    "McCarran",
+    "KLAS"
+   ]
+  },
+  {
+   "name": "SEA",
+   "niche": 30,
+   "aliases": [
+    "Seattle-Tacoma",
+    "Sea-Tac",
+    "KSEA"
+   ]
+  },
+  {
+   "name": "EWR",
+   "niche": 32,
+   "aliases": [
+    "Newark Liberty",
+    "Newark",
+    "KEWR"
+   ]
+  },
+  {
+   "name": "MCO",
+   "niche": 35,
+   "aliases": [
+    "Orlando International",
+    "KMCO"
+   ]
+  },
+  {
+   "name": "LGW",
+   "niche": 35,
+   "aliases": [
+    "London Gatwick",
+    "Gatwick",
+    "EGKK"
+   ]
+  },
+  {
+   "name": "PHX",
+   "niche": 35,
+   "aliases": [
+    "Phoenix Sky Harbor",
+    "Sky Harbor"
+   ]
+  },
+  {
+   "name": "HND",
+   "niche": 36,
+   "aliases": [
+    "Tokyo Haneda",
+    "Haneda",
+    "RJTT"
+   ]
+  },
+  {
+   "name": "YYZ",
+   "niche": 36,
+   "aliases": [
+    "Toronto Pearson",
+    "Pearson",
+    "CYYZ"
+   ]
+  },
+  {
+   "name": "AMS",
+   "niche": 38,
+   "aliases": [
+    "Amsterdam Schiphol",
+    "Schiphol",
+    "EHAM"
+   ]
+  },
+  {
+   "name": "SYD",
+   "niche": 38,
+   "aliases": [
+    "Sydney Kingsford Smith",
+    "YSSY"
+   ]
+  },
+  {
+   "name": "FRA",
+   "niche": 40,
+   "aliases": [
+    "Frankfurt Airport",
+    "EDDF"
+   ]
+  },
+  {
+   "name": "SIN",
+   "niche": 40,
+   "aliases": [
+    "Singapore Changi",
+    "Changi",
+    "WSSS"
+   ]
+  },
+  {
+   "name": "HKG",
+   "niche": 40,
+   "aliases": [
+    "Hong Kong International",
+    "Chek Lap Kok",
+    "VHHH"
+   ]
+  },
+  {
+   "name": "IAD",
+   "niche": 40,
+   "aliases": [
+    "Washington Dulles",
+    "Dulles",
+    "KIAD"
+   ]
+  },
+  {
+   "name": "NRT",
+   "niche": 41,
+   "aliases": [
+    "Tokyo Narita",
+    "Narita",
+    "RJAA"
+   ]
+  },
+  {
+   "name": "DCA",
+   "niche": 43,
+   "aliases": [
+    "Reagan National",
+    "Ronald Reagan Washington National",
+    "KDCA"
+   ]
+  },
+  {
+   "name": "PHL",
+   "niche": 43,
+   "aliases": [
+    "Philadelphia International"
+   ]
+  },
+  {
+   "name": "IAH",
+   "niche": 44,
+   "aliases": [
+    "George Bush Intercontinental",
+    "Houston Intercontinental"
+   ]
+  },
+  {
+   "name": "SAN",
+   "niche": 44,
+   "aliases": [
+    "San Diego International",
+    "Lindbergh Field"
+   ]
+  },
+  {
+   "name": "MSP",
+   "niche": 46,
+   "aliases": [
+    "Minneapolis-Saint Paul International"
+   ]
+  },
+  {
+   "name": "DTW",
+   "niche": 46,
+   "aliases": [
+    "Detroit Metro",
+    "Detroit Metropolitan Wayne County"
+   ]
+  },
+  {
+   "name": "CLT",
+   "niche": 47,
+   "aliases": [
+    "Charlotte Douglas"
+   ]
+  },
+  {
+   "name": "MAD",
+   "niche": 48,
+   "aliases": [
+    "Madrid Barajas",
+    "Barajas"
+   ]
+  },
+  {
+   "name": "DUB",
+   "niche": 48,
+   "aliases": [
+    "Dublin Airport"
+   ]
+  },
+  {
+   "name": "FCO",
+   "niche": 49,
+   "aliases": [
+    "Rome Fiumicino",
+    "Fiumicino",
+    "Leonardo da Vinci"
+   ]
+  },
+  {
+   "name": "MDW",
+   "niche": 50,
+   "aliases": [
+    "Chicago Midway",
+    "Midway"
+   ]
+  },
+  {
+   "name": "BCN",
+   "niche": 50,
+   "aliases": [
+    "Barcelona El Prat"
+   ]
+  },
+  {
+   "name": "DOH",
+   "niche": 50,
+   "aliases": [
+    "Hamad International",
+    "Doha"
+   ]
+  },
+  {
+   "name": "YVR",
+   "niche": 50,
+   "aliases": [
+    "Vancouver International"
+   ]
+  },
+  {
+   "name": "BWI",
+   "niche": 50,
+   "aliases": [
+    "Baltimore/Washington International"
+   ]
+  },
+  {
+   "name": "ICN",
+   "niche": 52,
+   "aliases": [
+    "Seoul Incheon",
+    "Incheon"
+   ]
+  },
+  {
+   "name": "STN",
+   "niche": 52,
+   "aliases": [
+    "London Stansted",
+    "Stansted"
+   ]
+  },
+  {
+   "name": "HNL",
+   "niche": 52,
+   "aliases": [
+    "Honolulu",
+    "Daniel K. Inouye International"
+   ]
+  },
+  {
+   "name": "PEK",
+   "niche": 56,
+   "aliases": [
+    "Beijing Capital"
+   ]
+  },
+  {
+   "name": "MSY",
+   "niche": 57,
+   "aliases": [
+    "Louis Armstrong New Orleans"
+   ]
+  },
+  {
+   "name": "FLL",
+   "niche": 57,
+   "aliases": [
+    "Fort Lauderdale-Hollywood"
+   ]
+  },
+  {
+   "name": "MEX",
+   "niche": 57,
+   "aliases": [
+    "Mexico City International",
+    "Benito Juárez"
+   ]
+  },
+  {
+   "name": "BKK",
+   "niche": 57,
+   "aliases": [
+    "Suvarnabhumi",
+    "Bangkok Suvarnabhumi"
+   ]
+  },
+  {
+   "name": "ZRH",
+   "niche": 58,
+   "aliases": [
+    "Zurich Airport",
+    "Kloten"
+   ]
+  },
+  {
+   "name": "DEL",
+   "niche": 58,
+   "aliases": [
+    "Indira Gandhi International"
+   ]
+  },
+  {
+   "name": "LTN",
+   "niche": 59,
+   "aliases": [
+    "London Luton",
+    "Luton"
+   ]
+  },
+  {
+   "name": "YUL",
+   "niche": 60,
+   "aliases": [
+    "Montréal-Trudeau",
+    "Dorval"
+   ]
+  },
+  {
+   "name": "CUN",
+   "niche": 60,
+   "aliases": [
+    "Cancún International"
+   ]
+  },
+  {
+   "name": "OAK",
+   "niche": 60,
+   "aliases": [
+    "Oakland International"
+   ]
+  },
+  {
+   "name": "AKL",
+   "niche": 62,
+   "aliases": [
+    "Auckland Airport"
+   ]
+  },
+  {
+   "name": "EDI",
+   "niche": 62,
+   "aliases": [
+    "Edinburgh Airport"
+   ]
+  },
+  {
+   "name": "BOM",
+   "niche": 62,
+   "aliases": [
+    "Mumbai Chhatrapati Shivaji"
+   ]
+  },
+  {
+   "name": "VIE",
+   "niche": 63,
+   "aliases": [
+    "Vienna International",
+    "Schwechat"
+   ]
+  },
+  {
+   "name": "CPH",
+   "niche": 63,
+   "aliases": [
+    "Copenhagen Kastrup",
+    "Kastrup"
+   ]
+  },
+  {
+   "name": "GRU",
+   "niche": 65,
+   "aliases": [
+    "São Paulo Guarulhos",
+    "Guarulhos"
+   ]
+  },
+  {
+   "name": "JNB",
+   "niche": 65,
+   "aliases": [
+    "O. R. Tambo International"
+   ]
+  },
+  {
+   "name": "LIS",
+   "niche": 65,
+   "aliases": [
+    "Lisbon Humberto Delgado"
+   ]
+  },
+  {
+   "name": "PVG",
+   "niche": 66,
+   "aliases": [
+    "Shanghai Pudong",
+    "Pudong"
+   ]
+  },
+  {
+   "name": "AUH",
+   "niche": 66,
+   "aliases": [
+    "Abu Dhabi Zayed International"
+   ]
+  },
+  {
+   "name": "ANC",
+   "niche": 68,
+   "aliases": [
+    "Ted Stevens Anchorage"
+   ]
+  },
+  {
+   "name": "BUR",
+   "niche": 68,
+   "aliases": [
+    "Hollywood Burbank",
+    "Bob Hope Airport"
+   ]
+  },
+  {
+   "name": "HEL",
+   "niche": 68,
+   "aliases": [
+    "Helsinki-Vantaa"
+   ]
+  },
+  {
+   "name": "ARN",
+   "niche": 70,
+   "aliases": [
+    "Stockholm Arlanda",
+    "Arlanda"
+   ]
+  },
+  {
+   "name": "KEF",
+   "niche": 70,
+   "aliases": [
+    "Keflavík International",
+    "Reykjavík Keflavík"
+   ]
+  },
+  {
+   "name": "YYC",
+   "niche": 70,
+   "aliases": [
+    "Calgary International"
+   ]
+  },
+  {
+   "name": "KUL",
+   "niche": 70,
+   "aliases": [
+    "Kuala Lumpur International"
+   ]
+  },
+  {
+   "name": "TLV",
+   "niche": 70,
+   "aliases": [
+    "Ben Gurion Airport"
+   ]
+  },
+  {
+   "name": "CVG",
+   "niche": 71,
+   "aliases": [
+    "Cincinnati/Northern Kentucky"
+   ]
+  },
+  {
+   "name": "MCI",
+   "niche": 72,
+   "aliases": [
+    "Kansas City International"
+   ]
+  },
+  {
+   "name": "EZE",
+   "niche": 72,
+   "aliases": [
+    "Buenos Aires Ezeiza",
+    "Ministro Pistarini"
+   ]
+  },
+  {
+   "name": "CPT",
+   "niche": 72,
+   "aliases": [
+    "Cape Town International"
+   ]
+  },
+  {
+   "name": "LCY",
+   "niche": 72,
+   "aliases": [
+    "London City Airport"
+   ]
+  },
+  {
+   "name": "KIX",
+   "niche": 73,
+   "aliases": [
+    "Osaka Kansai",
+    "Kansai International"
+   ]
+  },
+  {
+   "name": "SXM",
+   "niche": 75,
+   "aliases": [
+    "Princess Juliana International"
+   ]
+  },
+  {
+   "name": "YOW",
+   "niche": 76,
+   "aliases": [
+    "Ottawa Macdonald-Cartier"
+   ]
+  },
+  {
+   "name": "OGG",
+   "niche": 76,
+   "aliases": [
+    "Kahului Airport"
+   ]
+  },
+  {
+   "name": "NBO",
+   "niche": 77,
+   "aliases": [
+    "Jomo Kenyatta International"
+   ]
+  },
+  {
+   "name": "GIG",
+   "niche": 77,
+   "aliases": [
+    "Rio de Janeiro Galeão",
+    "Galeão"
+   ]
+  },
+  {
+   "name": "SUX",
+   "niche": 78,
+   "aliases": [
+    "Sioux Gateway Airport"
+   ]
+  },
+  {
+   "name": "YHZ",
+   "niche": 80,
+   "aliases": [
+    "Halifax Stanfield"
+   ]
+  },
+  {
+   "name": "SDF",
+   "niche": 80,
+   "aliases": [
+    "Louisville Muhammad Ali International"
+   ]
+  },
+  {
+   "name": "FAT",
+   "niche": 80,
+   "aliases": [
+    "Fresno Yosemite International"
+   ]
+  },
+  {
+   "name": "GEG",
+   "niche": 82,
+   "aliases": [
+    "Spokane International"
+   ]
+  },
+  {
+   "name": "LBA",
+   "niche": 83,
+   "aliases": [
+    "Leeds Bradford"
+   ]
+  },
+  {
+   "name": "TBS",
+   "niche": 87,
+   "aliases": [
+    "Tbilisi International"
+   ]
+  },
+  {
+   "name": "PPT",
+   "niche": 89,
+   "aliases": [
+    "Faa'a International",
+    "Papeete"
+   ]
+  },
+  {
+   "name": "ULN",
+   "niche": 90,
+   "aliases": [
+    "Ulaanbaatar Airport"
+   ]
+  },
+  {
+   "name": "LUA",
+   "niche": 91,
+   "aliases": [
+    "Lukla Airport",
+    "Tenzing-Hillary Airport"
+   ]
+  },
+  {
+   "name": "PBH",
+   "niche": 93,
+   "aliases": [
+    "Paro International"
+   ]
+  },
+  {
+   "name": "LYR",
+   "niche": 93,
+   "aliases": [
+    "Svalbard Airport",
+    "Longyearbyen"
+   ]
+  },
+  {
+   "name": "HLE",
+   "niche": 95,
+   "aliases": [
+    "Saint Helena Airport"
+   ]
+  },
+  {
+   "name": "WRY",
+   "niche": 98,
+   "aliases": [
+    "Westray Airport"
+   ]
+  }
+ ]
+}

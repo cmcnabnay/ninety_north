@@ -1,0 +1,681 @@
+{
+ "prompt": "Name an author",
+ "model": "sonnet",
+ "complete_set": false,
+ "answers": [
+  {
+   "name": "William Shakespeare",
+   "niche": 3,
+   "aliases": [
+    "Shakespeare",
+    "The Bard"
+   ]
+  },
+  {
+   "name": "J.K. Rowling",
+   "niche": 5,
+   "aliases": [
+    "Joanne Rowling",
+    "Robert Galbraith",
+    "Rowling"
+   ]
+  },
+  {
+   "name": "Stephen King",
+   "niche": 8,
+   "aliases": [
+    "Richard Bachman",
+    "King"
+   ]
+  },
+  {
+   "name": "Charles Dickens",
+   "niche": 13,
+   "aliases": [
+    "Dickens",
+    "Boz"
+   ]
+  },
+  {
+   "name": "Roald Dahl",
+   "niche": 17,
+   "aliases": [
+    "Dahl"
+   ]
+  },
+  {
+   "name": "Jane Austen",
+   "niche": 17,
+   "aliases": [
+    "Austen"
+   ]
+  },
+  {
+   "name": "J.R.R. Tolkien",
+   "niche": 19,
+   "aliases": [
+    "Tolkien",
+    "John Ronald Reuel Tolkien"
+   ]
+  },
+  {
+   "name": "Mark Twain",
+   "niche": 20,
+   "aliases": [
+    "Samuel Clemens",
+    "Samuel Langhorne Clemens",
+    "Twain"
+   ]
+  },
+  {
+   "name": "George Orwell",
+   "niche": 21,
+   "aliases": [
+    "Orwell",
+    "Eric Blair",
+    "Eric Arthur Blair"
+   ]
+  },
+  {
+   "name": "Dr. Seuss",
+   "niche": 22,
+   "aliases": [
+    "Theodor Geisel",
+    "Theodor Seuss Geisel",
+    "Doctor Seuss"
+   ]
+  },
+  {
+   "name": "Agatha Christie",
+   "niche": 23,
+   "aliases": [
+    "Christie",
+    "Mary Westmacott"
+   ]
+  },
+  {
+   "name": "Ernest Hemingway",
+   "niche": 25,
+   "aliases": [
+    "Hemingway"
+   ]
+  },
+  {
+   "name": "George R.R. Martin",
+   "niche": 27,
+   "aliases": [
+    "GRRM"
+   ]
+  },
+  {
+   "name": "C.S. Lewis",
+   "niche": 30,
+   "aliases": [
+    "Clive Staples Lewis"
+   ]
+  },
+  {
+   "name": "F. Scott Fitzgerald",
+   "niche": 31,
+   "aliases": [
+    "Fitzgerald",
+    "Scott Fitzgerald"
+   ]
+  },
+  {
+   "name": "James Patterson",
+   "niche": 32,
+   "aliases": []
+  },
+  {
+   "name": "Dan Brown",
+   "niche": 33,
+   "aliases": []
+  },
+  {
+   "name": "Harper Lee",
+   "niche": 34,
+   "aliases": [
+    "Nelle Harper Lee"
+   ]
+  },
+  {
+   "name": "Edgar Allan Poe",
+   "niche": 34,
+   "aliases": [
+    "Poe"
+   ]
+  },
+  {
+   "name": "John Green",
+   "niche": 35,
+   "aliases": []
+  },
+  {
+   "name": "Leo Tolstoy",
+   "niche": 35,
+   "aliases": [
+    "Tolstoy",
+    "Lev Tolstoy"
+   ]
+  },
+  {
+   "name": "Suzanne Collins",
+   "niche": 36,
+   "aliases": []
+  },
+  {
+   "name": "Enid Blyton",
+   "niche": 38,
+   "aliases": [
+    "Blyton"
+   ]
+  },
+  {
+   "name": "Rick Riordan",
+   "niche": 39,
+   "aliases": []
+  },
+  {
+   "name": "Arthur Conan Doyle",
+   "niche": 39,
+   "aliases": [
+    "Conan Doyle",
+    "Sir Arthur Conan Doyle"
+   ]
+  },
+  {
+   "name": "Stephenie Meyer",
+   "niche": 40,
+   "aliases": [
+    "Stephanie Meyer"
+   ]
+  },
+  {
+   "name": "John Steinbeck",
+   "niche": 40,
+   "aliases": [
+    "Steinbeck"
+   ]
+  },
+  {
+   "name": "Colleen Hoover",
+   "niche": 40,
+   "aliases": [
+    "CoHo"
+   ]
+  },
+  {
+   "name": "Oscar Wilde",
+   "niche": 41,
+   "aliases": [
+    "Wilde"
+   ]
+  },
+  {
+   "name": "Fyodor Dostoevsky",
+   "niche": 42,
+   "aliases": [
+    "Dostoevsky",
+    "Dostoyevsky",
+    "Fedor Dostoevsky"
+   ]
+  },
+  {
+   "name": "Mary Shelley",
+   "niche": 43,
+   "aliases": [
+    "Mary Wollstonecraft Shelley"
+   ]
+  },
+  {
+   "name": "Charlotte Brontë",
+   "niche": 44,
+   "aliases": [
+    "Currer Bell"
+   ]
+  },
+  {
+   "name": "John Grisham",
+   "niche": 46,
+   "aliases": [
+    "Grisham"
+   ]
+  },
+  {
+   "name": "Homer",
+   "niche": 47,
+   "aliases": []
+  },
+  {
+   "name": "Toni Morrison",
+   "niche": 48,
+   "aliases": [
+    "Morrison",
+    "Chloe Wofford"
+   ]
+  },
+  {
+   "name": "Jules Verne",
+   "niche": 49,
+   "aliases": [
+    "Verne"
+   ]
+  },
+  {
+   "name": "H.G. Wells",
+   "niche": 49,
+   "aliases": [
+    "Herbert George Wells"
+   ]
+  },
+  {
+   "name": "Neil Gaiman",
+   "niche": 49,
+   "aliases": [
+    "Gaiman"
+   ]
+  },
+  {
+   "name": "Margaret Atwood",
+   "niche": 50,
+   "aliases": [
+    "Atwood"
+   ]
+  },
+  {
+   "name": "Victor Hugo",
+   "niche": 50,
+   "aliases": [
+    "Hugo"
+   ]
+  },
+  {
+   "name": "Terry Pratchett",
+   "niche": 51,
+   "aliases": [
+    "Pratchett"
+   ]
+  },
+  {
+   "name": "Isaac Asimov",
+   "niche": 52,
+   "aliases": [
+    "Asimov"
+   ]
+  },
+  {
+   "name": "James Joyce",
+   "niche": 52,
+   "aliases": [
+    "Joyce"
+   ]
+  },
+  {
+   "name": "Kurt Vonnegut",
+   "niche": 53,
+   "aliases": [
+    "Vonnegut"
+   ]
+  },
+  {
+   "name": "Aldous Huxley",
+   "niche": 54,
+   "aliases": [
+    "Huxley"
+   ]
+  },
+  {
+   "name": "Haruki Murakami",
+   "niche": 55,
+   "aliases": [
+    "Murakami"
+   ]
+  },
+  {
+   "name": "Gabriel García Márquez",
+   "niche": 55,
+   "aliases": [
+    "Marquez",
+    "Gabo"
+   ]
+  },
+  {
+   "name": "Frank Herbert",
+   "niche": 56,
+   "aliases": []
+  },
+  {
+   "name": "Albert Camus",
+   "niche": 57,
+   "aliases": [
+    "Camus"
+   ]
+  },
+  {
+   "name": "Alexandre Dumas",
+   "niche": 57,
+   "aliases": [
+    "Dumas"
+   ]
+  },
+  {
+   "name": "Cormac McCarthy",
+   "niche": 59,
+   "aliases": []
+  },
+  {
+   "name": "Kazuo Ishiguro",
+   "niche": 61,
+   "aliases": [
+    "Ishiguro"
+   ]
+  },
+  {
+   "name": "Vladimir Nabokov",
+   "niche": 61,
+   "aliases": [
+    "Nabokov"
+   ]
+  },
+  {
+   "name": "Philip K. Dick",
+   "niche": 61,
+   "aliases": [
+    "PKD",
+    "Philip Dick"
+   ]
+  },
+  {
+   "name": "Ursula K. Le Guin",
+   "niche": 63,
+   "aliases": [
+    "Ursula Le Guin",
+    "Le Guin"
+   ]
+  },
+  {
+   "name": "Chinua Achebe",
+   "niche": 63,
+   "aliases": [
+    "Achebe"
+   ]
+  },
+  {
+   "name": "Donna Tartt",
+   "niche": 64,
+   "aliases": [
+    "Tartt"
+   ]
+  },
+  {
+   "name": "Shirley Jackson",
+   "niche": 64,
+   "aliases": []
+  },
+  {
+   "name": "Zadie Smith",
+   "niche": 66,
+   "aliases": []
+  },
+  {
+   "name": "P.G. Wodehouse",
+   "niche": 66,
+   "aliases": [
+    "Wodehouse"
+   ]
+  },
+  {
+   "name": "Jorge Luis Borges",
+   "niche": 67,
+   "aliases": [
+    "Borges"
+   ]
+  },
+  {
+   "name": "Umberto Eco",
+   "niche": 67,
+   "aliases": [
+    "Eco"
+   ]
+  },
+  {
+   "name": "Italo Calvino",
+   "niche": 69,
+   "aliases": [
+    "Calvino"
+   ]
+  },
+  {
+   "name": "Thomas Pynchon",
+   "niche": 69,
+   "aliases": [
+    "Pynchon"
+   ]
+  },
+  {
+   "name": "Don DeLillo",
+   "niche": 70,
+   "aliases": [
+    "DeLillo"
+   ]
+  },
+  {
+   "name": "Mikhail Bulgakov",
+   "niche": 72,
+   "aliases": [
+    "Bulgakov"
+   ]
+  },
+  {
+   "name": "Yukio Mishima",
+   "niche": 72,
+   "aliases": [
+    "Mishima"
+   ]
+  },
+  {
+   "name": "Stanisław Lem",
+   "niche": 72,
+   "aliases": [
+    "Stanislaw Lem",
+    "Lem"
+   ]
+  },
+  {
+   "name": "Iris Murdoch",
+   "niche": 73,
+   "aliases": []
+  },
+  {
+   "name": "José Saramago",
+   "niche": 74,
+   "aliases": [
+    "Saramago"
+   ]
+  },
+  {
+   "name": "Muriel Spark",
+   "niche": 74,
+   "aliases": []
+  },
+  {
+   "name": "Roberto Bolaño",
+   "niche": 76,
+   "aliases": [
+    "Bolaño"
+   ]
+  },
+  {
+   "name": "Olga Tokarczuk",
+   "niche": 76,
+   "aliases": [
+    "Tokarczuk"
+   ]
+  },
+  {
+   "name": "Fernando Pessoa",
+   "niche": 77,
+   "aliases": [
+    "Pessoa"
+   ]
+  },
+  {
+   "name": "Clarice Lispector",
+   "niche": 79,
+   "aliases": [
+    "Lispector"
+   ]
+  },
+  {
+   "name": "László Krasznahorkai",
+   "niche": 79,
+   "aliases": [
+    "Krasznahorkai"
+   ]
+  },
+  {
+   "name": "Machado de Assis",
+   "niche": 80,
+   "aliases": [
+    "Joaquim Maria Machado de Assis"
+   ]
+  },
+  {
+   "name": "Robert Musil",
+   "niche": 80,
+   "aliases": [
+    "Musil"
+   ]
+  },
+  {
+   "name": "W.G. Sebald",
+   "niche": 81,
+   "aliases": [
+    "Sebald"
+   ]
+  },
+  {
+   "name": "Gene Wolfe",
+   "niche": 81,
+   "aliases": []
+  },
+  {
+   "name": "Mervyn Peake",
+   "niche": 82,
+   "aliases": []
+  },
+  {
+   "name": "Juan Rulfo",
+   "niche": 82,
+   "aliases": [
+    "Rulfo"
+   ]
+  },
+  {
+   "name": "Flann O'Brien",
+   "niche": 83,
+   "aliases": [
+    "Brian O'Nolan",
+    "Myles na gCopaleen"
+   ]
+  },
+  {
+   "name": "Djuna Barnes",
+   "niche": 84,
+   "aliases": []
+  },
+  {
+   "name": "Robert Walser",
+   "niche": 87,
+   "aliases": []
+  },
+  {
+   "name": "Bruno Schulz",
+   "niche": 87,
+   "aliases": []
+  },
+  {
+   "name": "John Crowley",
+   "niche": 87,
+   "aliases": []
+  },
+  {
+   "name": "Amos Tutuola",
+   "niche": 87,
+   "aliases": [
+    "Tutuola"
+   ]
+  },
+  {
+   "name": "Gerald Murnane",
+   "niche": 89,
+   "aliases": [
+    "Murnane"
+   ]
+  },
+  {
+   "name": "Sadegh Hedayat",
+   "niche": 90,
+   "aliases": [
+    "Hedayat"
+   ]
+  },
+  {
+   "name": "Anna Kavan",
+   "niche": 91,
+   "aliases": [
+    "Helen Ferguson"
+   ]
+  },
+  {
+   "name": "Andrei Platonov",
+   "niche": 91,
+   "aliases": [
+    "Platonov"
+   ]
+  },
+  {
+   "name": "B.S. Johnson",
+   "niche": 92,
+   "aliases": []
+  },
+  {
+   "name": "Arno Schmidt",
+   "niche": 92,
+   "aliases": []
+  },
+  {
+   "name": "Dezső Kosztolányi",
+   "niche": 93,
+   "aliases": []
+  },
+  {
+   "name": "Ann Quin",
+   "niche": 95,
+   "aliases": []
+  },
+  {
+   "name": "Macedonio Fernández",
+   "niche": 95,
+   "aliases": []
+  },
+  {
+   "name": "Marguerite Young",
+   "niche": 96,
+   "aliases": []
+  },
+  {
+   "name": "Stefan Grabiński",
+   "niche": 97,
+   "aliases": []
+  },
+  {
+   "name": "Sigizmund Krzhizhanovsky",
+   "niche": 97,
+   "aliases": [
+    "Krzhizhanovsky"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,720 @@
+{
+ "prompt": "Name a tech CEO",
+ "model": "sonnet",
+ "complete_set": false,
+ "answers": [
+  {
+   "name": "Elon Musk",
+   "niche": 2,
+   "aliases": [
+    "Musk",
+    "Elon"
+   ]
+  },
+  {
+   "name": "Mark Zuckerberg",
+   "niche": 6,
+   "aliases": [
+    "Zuckerberg",
+    "Zuck"
+   ]
+  },
+  {
+   "name": "Tim Cook",
+   "niche": 10,
+   "aliases": [
+    "Timothy Cook",
+    "Cook"
+   ]
+  },
+  {
+   "name": "Jeff Bezos",
+   "niche": 12,
+   "aliases": [
+    "Bezos"
+   ]
+  },
+  {
+   "name": "Bill Gates",
+   "niche": 14,
+   "aliases": [
+    "Gates",
+    "William Gates"
+   ]
+  },
+  {
+   "name": "Steve Jobs",
+   "niche": 15,
+   "aliases": [
+    "Jobs",
+    "Steven Jobs"
+   ]
+  },
+  {
+   "name": "Sundar Pichai",
+   "niche": 18,
+   "aliases": [
+    "Pichai"
+   ]
+  },
+  {
+   "name": "Sam Altman",
+   "niche": 21,
+   "aliases": [
+    "Altman",
+    "Samuel Altman"
+   ]
+  },
+  {
+   "name": "Satya Nadella",
+   "niche": 22,
+   "aliases": [
+    "Nadella"
+   ]
+  },
+  {
+   "name": "Jensen Huang",
+   "niche": 26,
+   "aliases": [
+    "Jen-Hsun Huang",
+    "Huang"
+   ]
+  },
+  {
+   "name": "Jack Dorsey",
+   "niche": 33,
+   "aliases": [
+    "Dorsey"
+   ]
+  },
+  {
+   "name": "Larry Page",
+   "niche": 35,
+   "aliases": [
+    "Lawrence Page"
+   ]
+  },
+  {
+   "name": "Larry Ellison",
+   "niche": 39,
+   "aliases": [
+    "Ellison",
+    "Lawrence Ellison"
+   ]
+  },
+  {
+   "name": "Andy Jassy",
+   "niche": 40,
+   "aliases": [
+    "Jassy",
+    "Andrew Jassy"
+   ]
+  },
+  {
+   "name": "Steve Ballmer",
+   "niche": 43,
+   "aliases": [
+    "Ballmer"
+   ]
+  },
+  {
+   "name": "Sergey Brin",
+   "niche": 44,
+   "aliases": [
+    "Brin"
+   ]
+  },
+  {
+   "name": "Michael Dell",
+   "niche": 45,
+   "aliases": [
+    "Dell"
+   ]
+  },
+  {
+   "name": "Lisa Su",
+   "niche": 46,
+   "aliases": [
+    "Dr. Lisa Su"
+   ]
+  },
+  {
+   "name": "Dario Amodei",
+   "niche": 48,
+   "aliases": [
+    "Amodei"
+   ]
+  },
+  {
+   "name": "Susan Wojcicki",
+   "niche": 49,
+   "aliases": [
+    "Wojcicki"
+   ]
+  },
+  {
+   "name": "Jack Ma",
+   "niche": 50,
+   "aliases": [
+    "Ma Yun"
+   ]
+  },
+  {
+   "name": "Reed Hastings",
+   "niche": 52,
+   "aliases": [
+    "Hastings"
+   ]
+  },
+  {
+   "name": "Evan Spiegel",
+   "niche": 52,
+   "aliases": [
+    "Spiegel"
+   ]
+  },
+  {
+   "name": "Gabe Newell",
+   "niche": 54,
+   "aliases": [
+    "Gaben",
+    "Newell"
+   ]
+  },
+  {
+   "name": "Linda Yaccarino",
+   "niche": 55,
+   "aliases": [
+    "Yaccarino"
+   ]
+  },
+  {
+   "name": "Travis Kalanick",
+   "niche": 55,
+   "aliases": [
+    "Kalanick"
+   ]
+  },
+  {
+   "name": "Marissa Mayer",
+   "niche": 55,
+   "aliases": [
+    "Mayer"
+   ]
+  },
+  {
+   "name": "John Ternus",
+   "niche": 55,
+   "aliases": [
+    "Ternus"
+   ]
+  },
+  {
+   "name": "Eric Schmidt",
+   "niche": 56,
+   "aliases": [
+    "Schmidt"
+   ]
+  },
+  {
+   "name": "Brian Chesky",
+   "niche": 57,
+   "aliases": [
+    "Chesky"
+   ]
+  },
+  {
+   "name": "Shou Zi Chew",
+   "niche": 57,
+   "aliases": [
+    "Shou Chew",
+    "Chew Shou Zi"
+   ]
+  },
+  {
+   "name": "Marc Benioff",
+   "niche": 57,
+   "aliases": [
+    "Benioff"
+   ]
+  },
+  {
+   "name": "Demis Hassabis",
+   "niche": 57,
+   "aliases": [
+    "Hassabis"
+   ]
+  },
+  {
+   "name": "Dara Khosrowshahi",
+   "niche": 58,
+   "aliases": [
+    "Khosrowshahi",
+    "Dara"
+   ]
+  },
+  {
+   "name": "Daniel Ek",
+   "niche": 58,
+   "aliases": [
+    "Ek"
+   ]
+  },
+  {
+   "name": "Pat Gelsinger",
+   "niche": 58,
+   "aliases": [
+    "Patrick Gelsinger",
+    "Gelsinger"
+   ]
+  },
+  {
+   "name": "Parag Agrawal",
+   "niche": 60,
+   "aliases": [
+    "Agrawal"
+   ]
+  },
+  {
+   "name": "Carly Fiorina",
+   "niche": 60,
+   "aliases": [
+    "Fiorina"
+   ]
+  },
+  {
+   "name": "Meg Whitman",
+   "niche": 60,
+   "aliases": [
+    "Whitman",
+    "Margaret Whitman"
+   ]
+  },
+  {
+   "name": "Alex Karp",
+   "niche": 61,
+   "aliases": [
+    "Alexander Karp",
+    "Karp"
+   ]
+  },
+  {
+   "name": "Mira Murati",
+   "niche": 62,
+   "aliases": [
+    "Murati"
+   ]
+  },
+  {
+   "name": "Tim Sweeney",
+   "niche": 63,
+   "aliases": [
+    "Sweeney"
+   ]
+  },
+  {
+   "name": "Pavel Durov",
+   "niche": 63,
+   "aliases": [
+    "Durov"
+   ]
+  },
+  {
+   "name": "Arvind Krishna",
+   "niche": 64,
+   "aliases": [
+    "Krishna"
+   ]
+  },
+  {
+   "name": "Neal Mohan",
+   "niche": 65,
+   "aliases": [
+    "Mohan"
+   ]
+  },
+  {
+   "name": "Changpeng Zhao",
+   "niche": 65,
+   "aliases": [
+    "CZ"
+   ]
+  },
+  {
+   "name": "Shantanu Narayen",
+   "niche": 66,
+   "aliases": [
+    "Narayen"
+   ]
+  },
+  {
+   "name": "Kevin Systrom",
+   "niche": 66,
+   "aliases": [
+    "Systrom"
+   ]
+  },
+  {
+   "name": "Ginni Rometty",
+   "niche": 66,
+   "aliases": [
+    "Virginia Rometty",
+    "Rometty"
+   ]
+  },
+  {
+   "name": "Brian Armstrong",
+   "niche": 66,
+   "aliases": [
+    "Armstrong"
+   ]
+  },
+  {
+   "name": "Steve Huffman",
+   "niche": 67,
+   "aliases": [
+    "Huffman",
+    "spez"
+   ]
+  },
+  {
+   "name": "Mustafa Suleyman",
+   "niche": 68,
+   "aliases": [
+    "Suleyman"
+   ]
+  },
+  {
+   "name": "Lip-Bu Tan",
+   "niche": 68,
+   "aliases": []
+  },
+  {
+   "name": "Adam Mosseri",
+   "niche": 68,
+   "aliases": [
+    "Mosseri"
+   ]
+  },
+  {
+   "name": "Eric Yuan",
+   "niche": 68,
+   "aliases": [
+    "Eric S. Yuan"
+   ]
+  },
+  {
+   "name": "Bobby Kotick",
+   "niche": 68,
+   "aliases": [
+    "Kotick",
+    "Robert Kotick"
+   ]
+  },
+  {
+   "name": "Satoru Iwata",
+   "niche": 68,
+   "aliases": [
+    "Iwata"
+   ]
+  },
+  {
+   "name": "Safra Catz",
+   "niche": 69,
+   "aliases": [
+    "Catz"
+   ]
+  },
+  {
+   "name": "Andy Grove",
+   "niche": 69,
+   "aliases": [
+    "Andrew Grove",
+    "Grove"
+   ]
+  },
+  {
+   "name": "Morris Chang",
+   "niche": 70,
+   "aliases": [
+    "Chang Chung-mou"
+   ]
+  },
+  {
+   "name": "Whitney Wolfe Herd",
+   "niche": 70,
+   "aliases": [
+    "Whitney Wolfe"
+   ]
+  },
+  {
+   "name": "Masayoshi Son",
+   "niche": 70,
+   "aliases": [
+    "Masa Son"
+   ]
+  },
+  {
+   "name": "Chuck Robbins",
+   "niche": 71,
+   "aliases": [
+    "Robbins"
+   ]
+  },
+  {
+   "name": "Patrick Collison",
+   "niche": 71,
+   "aliases": [
+    "Collison"
+   ]
+  },
+  {
+   "name": "Jan Koum",
+   "niche": 72,
+   "aliases": [
+    "Koum"
+   ]
+  },
+  {
+   "name": "Cristiano Amon",
+   "niche": 72,
+   "aliases": [
+    "Amon"
+   ]
+  },
+  {
+   "name": "Hock Tan",
+   "niche": 72,
+   "aliases": [
+    "Hock E. Tan"
+   ]
+  },
+  {
+   "name": "Tobias Lütke",
+   "niche": 72,
+   "aliases": [
+    "Tobi Lutke"
+   ]
+  },
+  {
+   "name": "Vlad Tenev",
+   "niche": 72,
+   "aliases": [
+    "Vladimir Tenev",
+    "Tenev"
+   ]
+  },
+  {
+   "name": "George Kurtz",
+   "niche": 73,
+   "aliases": [
+    "Kurtz"
+   ]
+  },
+  {
+   "name": "David Baszucki",
+   "niche": 73,
+   "aliases": [
+    "Baszucki",
+    "builderman"
+   ]
+  },
+  {
+   "name": "John Chambers",
+   "niche": 74,
+   "aliases": [
+    "Chambers"
+   ]
+  },
+  {
+   "name": "Pony Ma",
+   "niche": 74,
+   "aliases": [
+    "Ma Huateng"
+   ]
+  },
+  {
+   "name": "Matthew Prince",
+   "niche": 76,
+   "aliases": [
+    "Prince"
+   ]
+  },
+  {
+   "name": "Stewart Butterfield",
+   "niche": 76,
+   "aliases": [
+    "Butterfield"
+   ]
+  },
+  {
+   "name": "Zhang Yiming",
+   "niche": 76,
+   "aliases": [
+    "Yiming Zhang"
+   ]
+  },
+  {
+   "name": "Aravind Srinivas",
+   "niche": 76,
+   "aliases": [
+    "Srinivas"
+   ]
+  },
+  {
+   "name": "Jason Citron",
+   "niche": 77,
+   "aliases": [
+    "Citron"
+   ]
+  },
+  {
+   "name": "Sanjay Mehrotra",
+   "niche": 78,
+   "aliases": [
+    "Mehrotra"
+   ]
+  },
+  {
+   "name": "Enrique Lores",
+   "niche": 78,
+   "aliases": [
+    "Lores"
+   ]
+  },
+  {
+   "name": "Frank Slootman",
+   "niche": 78,
+   "aliases": [
+    "Slootman"
+   ]
+  },
+  {
+   "name": "Antonio Neri",
+   "niche": 79,
+   "aliases": [
+    "Neri"
+   ]
+  },
+  {
+   "name": "Aaron Levie",
+   "niche": 79,
+   "aliases": [
+    "Levie"
+   ]
+  },
+  {
+   "name": "Tony Xu",
+   "niche": 79,
+   "aliases": [
+    "Xu"
+   ]
+  },
+  {
+   "name": "Robin Li",
+   "niche": 79,
+   "aliases": [
+    "Li Yanhong"
+   ]
+  },
+  {
+   "name": "Shuntaro Furukawa",
+   "niche": 79,
+   "aliases": [
+    "Furukawa"
+   ]
+  },
+  {
+   "name": "Christian Klein",
+   "niche": 80,
+   "aliases": [
+    "Klein"
+   ]
+  },
+  {
+   "name": "Ali Ghodsi",
+   "niche": 80,
+   "aliases": [
+    "Ghodsi"
+   ]
+  },
+  {
+   "name": "Strauss Zelnick",
+   "niche": 80,
+   "aliases": [
+    "Zelnick"
+   ]
+  },
+  {
+   "name": "Sridhar Ramaswamy",
+   "niche": 81,
+   "aliases": [
+    "Ramaswamy"
+   ]
+  },
+  {
+   "name": "Bob Swan",
+   "niche": 82,
+   "aliases": [
+    "Robert Swan"
+   ]
+  },
+  {
+   "name": "Aneel Bhusri",
+   "niche": 82,
+   "aliases": [
+    "Bhusri"
+   ]
+  },
+  {
+   "name": "Rene Haas",
+   "niche": 82,
+   "aliases": []
+  },
+  {
+   "name": "Arthur Mensch",
+   "niche": 82,
+   "aliases": [
+    "Mensch"
+   ]
+  },
+  {
+   "name": "Andrew Wilson",
+   "niche": 83,
+   "aliases": []
+  },
+  {
+   "name": "Kenichiro Yoshida",
+   "niche": 87,
+   "aliases": [
+    "Yoshida"
+   ]
+  },
+  {
+   "name": "Eddie Wu",
+   "niche": 90,
+   "aliases": [
+    "Wu Yongming"
+   ]
+  },
+  {
+   "name": "Christophe Fouquet",
+   "niche": 90,
+   "aliases": [
+    "Fouquet"
+   ]
+  },
+  {
+   "name": "Börje Ekholm",
+   "niche": 91,
+   "aliases": []
+  },
+  {
+   "name": "Liang Rubo",
+   "niche": 93,
+   "aliases": [
+    "Rubo Liang"
+   ]
+  }
+ ]
+}

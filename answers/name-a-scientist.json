@@ -1,0 +1,719 @@
+{
+ "prompt": "Name a scientist",
+ "model": "sonnet",
+ "complete_set": false,
+ "answers": [
+  {
+   "name": "Albert Einstein",
+   "niche": 1,
+   "aliases": [
+    "Einstein"
+   ]
+  },
+  {
+   "name": "Isaac Newton",
+   "niche": 8,
+   "aliases": [
+    "Newton",
+    "Sir Isaac Newton"
+   ]
+  },
+  {
+   "name": "Marie Curie",
+   "niche": 11,
+   "aliases": [
+    "Madame Curie",
+    "Maria Sklodowska-Curie",
+    "Marie Sklodowska Curie"
+   ]
+  },
+  {
+   "name": "Stephen Hawking",
+   "niche": 14,
+   "aliases": [
+    "Hawking"
+   ]
+  },
+  {
+   "name": "Charles Darwin",
+   "niche": 15,
+   "aliases": [
+    "Darwin"
+   ]
+  },
+  {
+   "name": "Galileo Galilei",
+   "niche": 17,
+   "aliases": [
+    "Galileo"
+   ]
+  },
+  {
+   "name": "Nikola Tesla",
+   "niche": 21,
+   "aliases": [
+    "Tesla"
+   ]
+  },
+  {
+   "name": "Thomas Edison",
+   "niche": 29,
+   "aliases": [
+    "Edison",
+    "Thomas Alva Edison"
+   ]
+  },
+  {
+   "name": "Neil deGrasse Tyson",
+   "niche": 29,
+   "aliases": [
+    "Neil Tyson",
+    "NdGT"
+   ]
+  },
+  {
+   "name": "Louis Pasteur",
+   "niche": 31,
+   "aliases": [
+    "Pasteur"
+   ]
+  },
+  {
+   "name": "Bill Nye",
+   "niche": 32,
+   "aliases": [
+    "Bill Nye the Science Guy"
+   ]
+  },
+  {
+   "name": "J. Robert Oppenheimer",
+   "niche": 32,
+   "aliases": [
+    "Oppenheimer",
+    "Robert Oppenheimer"
+   ]
+  },
+  {
+   "name": "Nicolaus Copernicus",
+   "niche": 33,
+   "aliases": [
+    "Copernicus"
+   ]
+  },
+  {
+   "name": "Rosalind Franklin",
+   "niche": 35,
+   "aliases": [
+    "Franklin, Rosalind"
+   ]
+  },
+  {
+   "name": "Gregor Mendel",
+   "niche": 36,
+   "aliases": [
+    "Mendel"
+   ]
+  },
+  {
+   "name": "Carl Sagan",
+   "niche": 38,
+   "aliases": [
+    "Sagan"
+   ]
+  },
+  {
+   "name": "Niels Bohr",
+   "niche": 39,
+   "aliases": [
+    "Bohr"
+   ]
+  },
+  {
+   "name": "Jane Goodall",
+   "niche": 40,
+   "aliases": [
+    "Goodall",
+    "Dame Jane Goodall"
+   ]
+  },
+  {
+   "name": "Aristotle",
+   "niche": 43,
+   "aliases": []
+  },
+  {
+   "name": "Archimedes",
+   "niche": 43,
+   "aliases": [
+    "Archimedes of Syracuse"
+   ]
+  },
+  {
+   "name": "Alexander Fleming",
+   "niche": 44,
+   "aliases": [
+    "Fleming",
+    "Sir Alexander Fleming"
+   ]
+  },
+  {
+   "name": "Michael Faraday",
+   "niche": 46,
+   "aliases": [
+    "Faraday"
+   ]
+  },
+  {
+   "name": "Richard Feynman",
+   "niche": 46,
+   "aliases": [
+    "Feynman"
+   ]
+  },
+  {
+   "name": "Alan Turing",
+   "niche": 47,
+   "aliases": [
+    "Turing"
+   ]
+  },
+  {
+   "name": "James Watson",
+   "niche": 49,
+   "aliases": [
+    "James D. Watson"
+   ]
+  },
+  {
+   "name": "Erwin Schrödinger",
+   "niche": 49,
+   "aliases": [
+    "Schrodinger",
+    "Schroedinger"
+   ]
+  },
+  {
+   "name": "Francis Crick",
+   "niche": 50,
+   "aliases": [
+    "Crick"
+   ]
+  },
+  {
+   "name": "Ada Lovelace",
+   "niche": 50,
+   "aliases": [
+    "Lovelace",
+    "Countess of Lovelace"
+   ]
+  },
+  {
+   "name": "Max Planck",
+   "niche": 50,
+   "aliases": [
+    "Planck"
+   ]
+  },
+  {
+   "name": "Benjamin Franklin",
+   "niche": 50,
+   "aliases": [
+    "Ben Franklin"
+   ]
+  },
+  {
+   "name": "Ernest Rutherford",
+   "niche": 51,
+   "aliases": [
+    "Rutherford",
+    "Lord Rutherford"
+   ]
+  },
+  {
+   "name": "Johannes Kepler",
+   "niche": 52,
+   "aliases": [
+    "Kepler"
+   ]
+  },
+  {
+   "name": "Werner Heisenberg",
+   "niche": 53,
+   "aliases": [
+    "Heisenberg"
+   ]
+  },
+  {
+   "name": "Edwin Hubble",
+   "niche": 53,
+   "aliases": [
+    "Hubble"
+   ]
+  },
+  {
+   "name": "George Washington Carver",
+   "niche": 53,
+   "aliases": [
+    "Carver"
+   ]
+  },
+  {
+   "name": "James Clerk Maxwell",
+   "niche": 54,
+   "aliases": [
+    "Maxwell",
+    "Clerk Maxwell"
+   ]
+  },
+  {
+   "name": "Sigmund Freud",
+   "niche": 55,
+   "aliases": [
+    "Freud"
+   ]
+  },
+  {
+   "name": "Enrico Fermi",
+   "niche": 56,
+   "aliases": [
+    "Fermi"
+   ]
+  },
+  {
+   "name": "Antoine Lavoisier",
+   "niche": 57,
+   "aliases": [
+    "Lavoisier"
+   ]
+  },
+  {
+   "name": "Michio Kaku",
+   "niche": 57,
+   "aliases": [
+    "Kaku"
+   ]
+  },
+  {
+   "name": "Carl Linnaeus",
+   "niche": 58,
+   "aliases": [
+    "Linnaeus",
+    "Carl von Linné"
+   ]
+  },
+  {
+   "name": "Brian Cox",
+   "niche": 58,
+   "aliases": [
+    "Professor Brian Cox"
+   ]
+  },
+  {
+   "name": "Robert Hooke",
+   "niche": 59,
+   "aliases": [
+    "Hooke"
+   ]
+  },
+  {
+   "name": "John Dalton",
+   "niche": 59,
+   "aliases": [
+    "Dalton"
+   ]
+  },
+  {
+   "name": "Edward Jenner",
+   "niche": 59,
+   "aliases": [
+    "Jenner"
+   ]
+  },
+  {
+   "name": "Katherine Johnson",
+   "niche": 60,
+   "aliases": []
+  },
+  {
+   "name": "Rachel Carson",
+   "niche": 60,
+   "aliases": [
+    "Carson"
+   ]
+  },
+  {
+   "name": "J. J. Thomson",
+   "niche": 61,
+   "aliases": [
+    "Joseph John Thomson"
+   ]
+  },
+  {
+   "name": "Jonas Salk",
+   "niche": 61,
+   "aliases": [
+    "Salk"
+   ]
+  },
+  {
+   "name": "Blaise Pascal",
+   "niche": 62,
+   "aliases": [
+    "Pascal"
+   ]
+  },
+  {
+   "name": "Robert Boyle",
+   "niche": 63,
+   "aliases": [
+    "Boyle"
+   ]
+  },
+  {
+   "name": "Alessandro Volta",
+   "niche": 64,
+   "aliases": [
+    "Volta"
+   ]
+  },
+  {
+   "name": "Linus Pauling",
+   "niche": 65,
+   "aliases": [
+    "Pauling"
+   ]
+  },
+  {
+   "name": "Tycho Brahe",
+   "niche": 65,
+   "aliases": [
+    "Tycho"
+   ]
+  },
+  {
+   "name": "Antonie van Leeuwenhoek",
+   "niche": 67,
+   "aliases": [
+    "Leeuwenhoek",
+    "Anton van Leeuwenhoek"
+   ]
+  },
+  {
+   "name": "André-Marie Ampère",
+   "niche": 68,
+   "aliases": [
+    "Ampere"
+   ]
+  },
+  {
+   "name": "Paul Dirac",
+   "niche": 68,
+   "aliases": [
+    "Dirac"
+   ]
+  },
+  {
+   "name": "Robert Koch",
+   "niche": 68,
+   "aliases": [
+    "Koch"
+   ]
+  },
+  {
+   "name": "Amedeo Avogadro",
+   "niche": 68,
+   "aliases": [
+    "Avogadro"
+   ]
+  },
+  {
+   "name": "Lise Meitner",
+   "niche": 69,
+   "aliases": [
+    "Meitner"
+   ]
+  },
+  {
+   "name": "Joseph Lister",
+   "niche": 69,
+   "aliases": [
+    "Lister",
+    "Lord Lister"
+   ]
+  },
+  {
+   "name": "Hedy Lamarr",
+   "niche": 69,
+   "aliases": [
+    "Lamarr"
+   ]
+  },
+  {
+   "name": "Alfred Wegener",
+   "niche": 70,
+   "aliases": [
+    "Wegener"
+   ]
+  },
+  {
+   "name": "Alfred Russel Wallace",
+   "niche": 70,
+   "aliases": [
+    "Wallace"
+   ]
+  },
+  {
+   "name": "Srinivasa Ramanujan",
+   "niche": 70,
+   "aliases": [
+    "Ramanujan"
+   ]
+  },
+  {
+   "name": "C. V. Raman",
+   "niche": 71,
+   "aliases": [
+    "Chandrasekhara Venkata Raman",
+    "Raman"
+   ]
+  },
+  {
+   "name": "Christiaan Huygens",
+   "niche": 72,
+   "aliases": [
+    "Huygens"
+   ]
+  },
+  {
+   "name": "Alexander von Humboldt",
+   "niche": 72,
+   "aliases": [
+    "Humboldt"
+   ]
+  },
+  {
+   "name": "Vera Rubin",
+   "niche": 72,
+   "aliases": [
+    "Rubin"
+   ]
+  },
+  {
+   "name": "William Harvey",
+   "niche": 72,
+   "aliases": []
+  },
+  {
+   "name": "Joseph Priestley",
+   "niche": 72,
+   "aliases": [
+    "Priestley"
+   ]
+  },
+  {
+   "name": "Wolfgang Pauli",
+   "niche": 72,
+   "aliases": [
+    "Pauli"
+   ]
+  },
+  {
+   "name": "Ludwig Boltzmann",
+   "niche": 76,
+   "aliases": [
+    "Boltzmann"
+   ]
+  },
+  {
+   "name": "Emmy Noether",
+   "niche": 76,
+   "aliases": [
+    "Noether"
+   ]
+  },
+  {
+   "name": "Fritz Haber",
+   "niche": 76,
+   "aliases": [
+    "Haber"
+   ]
+  },
+  {
+   "name": "Norman Borlaug",
+   "niche": 76,
+   "aliases": [
+    "Borlaug"
+   ]
+  },
+  {
+   "name": "Ibn al-Haytham",
+   "niche": 77,
+   "aliases": [
+    "Alhazen"
+   ]
+  },
+  {
+   "name": "Jocelyn Bell Burnell",
+   "niche": 77,
+   "aliases": [
+    "Jocelyn Bell"
+   ]
+  },
+  {
+   "name": "Ignaz Semmelweis",
+   "niche": 77,
+   "aliases": [
+    "Semmelweis"
+   ]
+  },
+  {
+   "name": "Caroline Herschel",
+   "niche": 78,
+   "aliases": []
+  },
+  {
+   "name": "Georges Lemaître",
+   "niche": 79,
+   "aliases": [
+    "Lemaitre"
+   ]
+  },
+  {
+   "name": "Charles Lyell",
+   "niche": 80,
+   "aliases": [
+    "Lyell"
+   ]
+  },
+  {
+   "name": "Subrahmanyan Chandrasekhar",
+   "niche": 80,
+   "aliases": [
+    "Chandrasekhar",
+    "Chandra"
+   ]
+  },
+  {
+   "name": "James Hutton",
+   "niche": 81,
+   "aliases": [
+    "Hutton"
+   ]
+  },
+  {
+   "name": "Satyendra Nath Bose",
+   "niche": 81,
+   "aliases": [
+    "S. N. Bose"
+   ]
+  },
+  {
+   "name": "Abdus Salam",
+   "niche": 83,
+   "aliases": [
+    "Salam"
+   ]
+  },
+  {
+   "name": "Cecilia Payne-Gaposchkin",
+   "niche": 83,
+   "aliases": [
+    "Cecilia Payne"
+   ]
+  },
+  {
+   "name": "Santiago Ramón y Cajal",
+   "niche": 83,
+   "aliases": [
+    "Cajal",
+    "Ramon y Cajal"
+   ]
+  },
+  {
+   "name": "Lynn Margulis",
+   "niche": 84,
+   "aliases": [
+    "Margulis"
+   ]
+  },
+  {
+   "name": "Henrietta Leavitt",
+   "niche": 84,
+   "aliases": [
+    "Henrietta Swan Leavitt"
+   ]
+  },
+  {
+   "name": "Frederick Sanger",
+   "niche": 84,
+   "aliases": [
+    "Fred Sanger",
+    "Sanger"
+   ]
+  },
+  {
+   "name": "Josiah Willard Gibbs",
+   "niche": 85,
+   "aliases": [
+    "J. Willard Gibbs",
+    "Gibbs"
+   ]
+  },
+  {
+   "name": "Tu Youyou",
+   "niche": 86,
+   "aliases": [
+    "Youyou Tu"
+   ]
+  },
+  {
+   "name": "Percy Julian",
+   "niche": 86,
+   "aliases": [
+    "Percy Lavon Julian"
+   ]
+  },
+  {
+   "name": "Rita Levi-Montalcini",
+   "niche": 87,
+   "aliases": [
+    "Levi-Montalcini"
+   ]
+  },
+  {
+   "name": "Nettie Stevens",
+   "niche": 89,
+   "aliases": [
+    "Nettie Maria Stevens"
+   ]
+  },
+  {
+   "name": "Inge Lehmann",
+   "niche": 90,
+   "aliases": [
+    "Lehmann"
+   ]
+  },
+  {
+   "name": "Eunice Newton Foote",
+   "niche": 93,
+   "aliases": [
+    "Eunice Foote"
+   ]
+  },
+  {
+   "name": "Emil du Bois-Reymond",
+   "niche": 96,
+   "aliases": [
+    "du Bois-Reymond"
+   ]
+  },
+  {
+   "name": "Agnes Pockels",
+   "niche": 97,
+   "aliases": [
+    "Pockels"
+   ]
+  }
+ ]
+}

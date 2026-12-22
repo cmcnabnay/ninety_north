@@ -1,0 +1,726 @@
+{
+ "prompt": "Name a mathematical symbol",
+ "model": "sonnet",
+ "complete_set": false,
+ "answers": [
+  {
+   "name": "Plus sign",
+   "niche": 2,
+   "aliases": [
+    "plus",
+    "addition sign"
+   ]
+  },
+  {
+   "name": "Equals sign",
+   "niche": 9,
+   "aliases": [
+    "equals",
+    "equal sign"
+   ]
+  },
+  {
+   "name": "Minus sign",
+   "niche": 10,
+   "aliases": [
+    "minus",
+    "subtraction sign"
+   ]
+  },
+  {
+   "name": "Pi",
+   "niche": 11,
+   "aliases": []
+  },
+  {
+   "name": "Multiplication sign",
+   "niche": 12,
+   "aliases": [
+    "times",
+    "multiply",
+    "times sign"
+   ]
+  },
+  {
+   "name": "Division sign",
+   "niche": 13,
+   "aliases": [
+    "obelus",
+    "divide"
+   ]
+  },
+  {
+   "name": "Square root",
+   "niche": 20,
+   "aliases": [
+    "radical sign",
+    "surd",
+    "root symbol"
+   ]
+  },
+  {
+   "name": "Infinity",
+   "niche": 22,
+   "aliases": [
+    "lemniscate",
+    "infinity sign"
+   ]
+  },
+  {
+   "name": "Greater-than sign",
+   "niche": 23,
+   "aliases": [
+    "greater than"
+   ]
+  },
+  {
+   "name": "Percent sign",
+   "niche": 24,
+   "aliases": [
+    "percent",
+    "percentage"
+   ]
+  },
+  {
+   "name": "Less-than sign",
+   "niche": 25,
+   "aliases": [
+    "less than"
+   ]
+  },
+  {
+   "name": "Not-equal sign",
+   "niche": 33,
+   "aliases": [
+    "not equal to",
+    "does not equal"
+   ]
+  },
+  {
+   "name": "Summation",
+   "niche": 34,
+   "aliases": [
+    "sigma",
+    "sum",
+    "sigma notation"
+   ]
+  },
+  {
+   "name": "Integral sign",
+   "niche": 35,
+   "aliases": [
+    "integral"
+   ]
+  },
+  {
+   "name": "Approximately equal sign",
+   "niche": 36,
+   "aliases": [
+    "approximately",
+    "almost equal to"
+   ]
+  },
+  {
+   "name": "Plus-minus sign",
+   "niche": 36,
+   "aliases": [
+    "plus or minus"
+   ]
+  },
+  {
+   "name": "e (Euler's number)",
+   "niche": 36,
+   "aliases": [
+    "e",
+    "Euler's number"
+   ]
+  },
+  {
+   "name": "Less-than-or-equal sign",
+   "niche": 37,
+   "aliases": [
+    "less than or equal to"
+   ]
+  },
+  {
+   "name": "Greater-than-or-equal sign",
+   "niche": 37,
+   "aliases": [
+    "greater than or equal to"
+   ]
+  },
+  {
+   "name": "Parentheses",
+   "niche": 38,
+   "aliases": [
+    "brackets",
+    "round brackets"
+   ]
+  },
+  {
+   "name": "Delta",
+   "niche": 38,
+   "aliases": [
+    "increment"
+   ]
+  },
+  {
+   "name": "Decimal point",
+   "niche": 40,
+   "aliases": [
+    "decimal separator",
+    "decimal"
+   ]
+  },
+  {
+   "name": "Theta",
+   "niche": 40,
+   "aliases": []
+  },
+  {
+   "name": "Degree symbol",
+   "niche": 42,
+   "aliases": [
+    "degrees"
+   ]
+  },
+  {
+   "name": "Factorial",
+   "niche": 43,
+   "aliases": [
+    "exclamation mark"
+   ]
+  },
+  {
+   "name": "Asterisk",
+   "niche": 45,
+   "aliases": [
+    "star"
+   ]
+  },
+  {
+   "name": "Square brackets",
+   "niche": 46,
+   "aliases": []
+  },
+  {
+   "name": "Curly braces",
+   "niche": 46,
+   "aliases": [
+    "braces",
+    "curly brackets",
+    "set braces"
+   ]
+  },
+  {
+   "name": "Imaginary unit",
+   "niche": 46,
+   "aliases": [
+    "i",
+    "iota"
+   ]
+  },
+  {
+   "name": "Angle symbol",
+   "niche": 47,
+   "aliases": [
+    "angle"
+   ]
+  },
+  {
+   "name": "Dot operator",
+   "niche": 47,
+   "aliases": [
+    "multiplication dot",
+    "dot product"
+   ]
+  },
+  {
+   "name": "Fraction bar",
+   "niche": 48,
+   "aliases": [
+    "vinculum",
+    "fraction line"
+   ]
+  },
+  {
+   "name": "Solidus",
+   "niche": 48,
+   "aliases": [
+    "slash",
+    "forward slash",
+    "division slash"
+   ]
+  },
+  {
+   "name": "Absolute value bars",
+   "niche": 49,
+   "aliases": [
+    "absolute value",
+    "modulus"
+   ]
+  },
+  {
+   "name": "Ratio colon",
+   "niche": 50,
+   "aliases": [
+    "colon",
+    "ratio sign"
+   ]
+  },
+  {
+   "name": "Union",
+   "niche": 50,
+   "aliases": [
+    "cup"
+   ]
+  },
+  {
+   "name": "Therefore sign",
+   "niche": 51,
+   "aliases": [
+    "therefore"
+   ]
+  },
+  {
+   "name": "Caret",
+   "niche": 52,
+   "aliases": [
+    "exponent sign",
+    "hat"
+   ]
+  },
+  {
+   "name": "Phi",
+   "niche": 52,
+   "aliases": [
+    "golden ratio"
+   ]
+  },
+  {
+   "name": "Intersection",
+   "niche": 52,
+   "aliases": [
+    "cap"
+   ]
+  },
+  {
+   "name": "Perpendicular symbol",
+   "niche": 53,
+   "aliases": [
+    "perpendicular",
+    "up tack"
+   ]
+  },
+  {
+   "name": "Tilde",
+   "niche": 53,
+   "aliases": [
+    "similar to",
+    "twiddle"
+   ]
+  },
+  {
+   "name": "Parallel symbol",
+   "niche": 54,
+   "aliases": [
+    "parallel"
+   ]
+  },
+  {
+   "name": "Mu",
+   "niche": 56,
+   "aliases": []
+  },
+  {
+   "name": "Product symbol",
+   "niche": 56,
+   "aliases": [
+    "capital pi",
+    "product notation"
+   ]
+  },
+  {
+   "name": "Empty set",
+   "niche": 56,
+   "aliases": [
+    "null set"
+   ]
+  },
+  {
+   "name": "Epsilon",
+   "niche": 57,
+   "aliases": []
+  },
+  {
+   "name": "Proportionality sign",
+   "niche": 57,
+   "aliases": [
+    "proportional to"
+   ]
+  },
+  {
+   "name": "Ellipsis",
+   "niche": 58,
+   "aliases": [
+    "dot dot dot"
+   ]
+  },
+  {
+   "name": "Partial derivative",
+   "niche": 58,
+   "aliases": [
+    "partial",
+    "del curly d"
+   ]
+  },
+  {
+   "name": "Congruence sign",
+   "niche": 58,
+   "aliases": [
+    "congruent"
+   ]
+  },
+  {
+   "name": "Right arrow",
+   "niche": 59,
+   "aliases": [
+    "arrow",
+    "tends to"
+   ]
+  },
+  {
+   "name": "Tau",
+   "niche": 60,
+   "aliases": []
+  },
+  {
+   "name": "Implication arrow",
+   "niche": 60,
+   "aliases": [
+    "implies"
+   ]
+  },
+  {
+   "name": "Identical to",
+   "niche": 60,
+   "aliases": [
+    "triple bar",
+    "congruence modulo"
+   ]
+  },
+  {
+   "name": "For all",
+   "niche": 61,
+   "aliases": [
+    "universal quantifier"
+   ]
+  },
+  {
+   "name": "Prime",
+   "niche": 62,
+   "aliases": [
+    "prime mark"
+   ]
+  },
+  {
+   "name": "There exists",
+   "niche": 62,
+   "aliases": [
+    "existential quantifier"
+   ]
+  },
+  {
+   "name": "Superset",
+   "niche": 65,
+   "aliases": []
+  },
+  {
+   "name": "Nabla",
+   "niche": 66,
+   "aliases": [
+    "del",
+    "gradient operator"
+   ]
+  },
+  {
+   "name": "If and only if arrow",
+   "niche": 66,
+   "aliases": [
+    "iff",
+    "biconditional"
+   ]
+  },
+  {
+   "name": "Not an element of",
+   "niche": 67,
+   "aliases": [
+    "not in"
+   ]
+  },
+  {
+   "name": "Subset or equal",
+   "niche": 67,
+   "aliases": []
+  },
+  {
+   "name": "Because sign",
+   "niche": 67,
+   "aliases": [
+    "because"
+   ]
+  },
+  {
+   "name": "Logical and",
+   "niche": 68,
+   "aliases": [
+    "wedge",
+    "conjunction"
+   ]
+  },
+  {
+   "name": "Negation sign",
+   "niche": 68,
+   "aliases": [
+    "not sign"
+   ]
+  },
+  {
+   "name": "Aleph",
+   "niche": 68,
+   "aliases": [
+    "aleph null"
+   ]
+  },
+  {
+   "name": "Logical or",
+   "niche": 70,
+   "aliases": [
+    "vee",
+    "disjunction"
+   ]
+  },
+  {
+   "name": "Angle brackets",
+   "niche": 70,
+   "aliases": [
+    "chevrons",
+    "inner product brackets"
+   ]
+  },
+  {
+   "name": "Floor brackets",
+   "niche": 71,
+   "aliases": [
+    "floor function"
+   ]
+  },
+  {
+   "name": "Blackboard bold R",
+   "niche": 71,
+   "aliases": [
+    "ℝ",
+    "real numbers symbol"
+   ]
+  },
+  {
+   "name": "Much-less-than sign",
+   "niche": 72,
+   "aliases": [
+    "much less than"
+   ]
+  },
+  {
+   "name": "Much-greater-than sign",
+   "niche": 72,
+   "aliases": [
+    "much greater than"
+   ]
+  },
+  {
+   "name": "Ceiling brackets",
+   "niche": 72,
+   "aliases": [
+    "ceiling function"
+   ]
+  },
+  {
+   "name": "Per mille",
+   "niche": 72,
+   "aliases": [
+    "per thousand"
+   ]
+  },
+  {
+   "name": "Contour integral",
+   "niche": 73,
+   "aliases": [
+    "closed integral",
+    "line integral sign"
+   ]
+  },
+  {
+   "name": "Minus-plus sign",
+   "niche": 74,
+   "aliases": [
+    "minus or plus"
+   ]
+  },
+  {
+   "name": "Exclusive or",
+   "niche": 76,
+   "aliases": [
+    "XOR",
+    "circled plus",
+    "direct sum"
+   ]
+  },
+  {
+   "name": "Blackboard bold C",
+   "niche": 76,
+   "aliases": [
+    "ℂ",
+    "complex numbers symbol"
+   ]
+  },
+  {
+   "name": "Laplacian",
+   "niche": 76,
+   "aliases": [
+    "∆²",
+    "Laplace operator"
+   ]
+  },
+  {
+   "name": "There does not exist",
+   "niche": 77,
+   "aliases": []
+  },
+  {
+   "name": "Divides",
+   "niche": 77,
+   "aliases": [
+    "divisibility bar"
+   ]
+  },
+  {
+   "name": "Maps to",
+   "niche": 78,
+   "aliases": []
+  },
+  {
+   "name": "Symmetric difference",
+   "niche": 78,
+   "aliases": []
+  },
+  {
+   "name": "Tensor product",
+   "niche": 79,
+   "aliases": [
+    "circled times"
+   ]
+  },
+  {
+   "name": "Set difference",
+   "niche": 79,
+   "aliases": [
+    "set minus",
+    "backslash"
+   ]
+  },
+  {
+   "name": "Convolution",
+   "niche": 80,
+   "aliases": [
+    "convolution asterisk"
+   ]
+  },
+  {
+   "name": "Tombstone",
+   "niche": 82,
+   "aliases": [
+    "Halmos",
+    "QED symbol",
+    "end of proof"
+   ]
+  },
+  {
+   "name": "Turnstile",
+   "niche": 83,
+   "aliases": [
+    "right tack",
+    "proves"
+   ]
+  },
+  {
+   "name": "Dagger",
+   "niche": 85,
+   "aliases": [
+    "Hermitian adjoint"
+   ]
+  },
+  {
+   "name": "Disjoint union",
+   "niche": 85,
+   "aliases": [
+    "coproduct"
+   ]
+  },
+  {
+   "name": "Double turnstile",
+   "niche": 86,
+   "aliases": [
+    "models",
+    "entails"
+   ]
+  },
+  {
+   "name": "Normal subgroup",
+   "niche": 87,
+   "aliases": []
+  },
+  {
+   "name": "Beth",
+   "niche": 90,
+   "aliases": []
+  },
+  {
+   "name": "Per ten thousand",
+   "niche": 90,
+   "aliases": [
+    "basis point sign",
+    "permyriad"
+   ]
+  },
+  {
+   "name": "Semidirect product",
+   "niche": 91,
+   "aliases": []
+  },
+  {
+   "name": "Precedes",
+   "niche": 91,
+   "aliases": []
+  },
+  {
+   "name": "D'Alembertian",
+   "niche": 92,
+   "aliases": [
+    "box operator",
+    "wave operator"
+   ]
+  },
+  {
+   "name": "Weierstrass p",
+   "niche": 93,
+   "aliases": [
+    "Weierstrass elliptic function symbol"
+   ]
+  },
+  {
+   "name": "Wreath product",
+   "niche": 95,
+   "aliases": []
+  }
+ ]
+}

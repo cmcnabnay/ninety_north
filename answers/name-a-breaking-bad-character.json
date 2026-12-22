@@ -1,0 +1,686 @@
+{
+ "prompt": "Name a Breaking Bad character",
+ "model": "sonnet",
+ "complete_set": false,
+ "answers": [
+  {
+   "name": "Walter White",
+   "niche": 1,
+   "aliases": [
+    "Walt",
+    "Heisenberg",
+    "Mr. White",
+    "Walter Hartwell White"
+   ]
+  },
+  {
+   "name": "Jesse Pinkman",
+   "niche": 5,
+   "aliases": [
+    "Jesse",
+    "Pinkman",
+    "Cap'n Cook"
+   ]
+  },
+  {
+   "name": "Skyler White",
+   "niche": 12,
+   "aliases": [
+    "Skyler",
+    "Skylar White"
+   ]
+  },
+  {
+   "name": "Saul Goodman",
+   "niche": 13,
+   "aliases": [
+    "Saul",
+    "Jimmy McGill",
+    "James McGill"
+   ]
+  },
+  {
+   "name": "Hank Schrader",
+   "niche": 14,
+   "aliases": [
+    "Hank",
+    "ASAC Schrader"
+   ]
+  },
+  {
+   "name": "Gustavo Fring",
+   "niche": 15,
+   "aliases": [
+    "Gus Fring",
+    "Gus",
+    "The Chicken Man"
+   ]
+  },
+  {
+   "name": "Mike Ehrmantraut",
+   "niche": 20,
+   "aliases": [
+    "Mike",
+    "Michael Ehrmantraut"
+   ]
+  },
+  {
+   "name": "Walter White Jr.",
+   "niche": 23,
+   "aliases": [
+    "Walt Jr.",
+    "Flynn",
+    "Walter Jr."
+   ]
+  },
+  {
+   "name": "Marie Schrader",
+   "niche": 26,
+   "aliases": [
+    "Marie"
+   ]
+  },
+  {
+   "name": "Hector Salamanca",
+   "niche": 32,
+   "aliases": [
+    "Hector",
+    "Tio Salamanca",
+    "Tio"
+   ]
+  },
+  {
+   "name": "Tuco Salamanca",
+   "niche": 32,
+   "aliases": [
+    "Tuco"
+   ]
+  },
+  {
+   "name": "Todd Alquist",
+   "niche": 38,
+   "aliases": [
+    "Todd",
+    "Meth Damon",
+    "Landry"
+   ]
+  },
+  {
+   "name": "Jane Margolis",
+   "niche": 40,
+   "aliases": [
+    "Jane",
+    "Apology Girl"
+   ]
+  },
+  {
+   "name": "Holly White",
+   "niche": 44,
+   "aliases": [
+    "Holly"
+   ]
+  },
+  {
+   "name": "Gale Boetticher",
+   "niche": 46,
+   "aliases": [
+    "Gale"
+   ]
+  },
+  {
+   "name": "Badger",
+   "niche": 47,
+   "aliases": [
+    "Brandon Mayhew"
+   ]
+  },
+  {
+   "name": "Skinny Pete",
+   "niche": 48,
+   "aliases": [
+    "Pete"
+   ]
+  },
+  {
+   "name": "Lydia Rodarte-Quayle",
+   "niche": 50,
+   "aliases": [
+    "Lydia"
+   ]
+  },
+  {
+   "name": "Krazy-8",
+   "niche": 52,
+   "aliases": [
+    "Domingo Molina",
+    "Crazy 8"
+   ]
+  },
+  {
+   "name": "Huell Babineaux",
+   "niche": 52,
+   "aliases": [
+    "Huell"
+   ]
+  },
+  {
+   "name": "Ted Beneke",
+   "niche": 52,
+   "aliases": [
+    "Ted"
+   ]
+  },
+  {
+   "name": "Steven Gomez",
+   "niche": 53,
+   "aliases": [
+    "Gomie",
+    "Steve Gomez",
+    "Agent Gomez"
+   ]
+  },
+  {
+   "name": "Jack Welker",
+   "niche": 54,
+   "aliases": [
+    "Uncle Jack"
+   ]
+  },
+  {
+   "name": "Andrea Cantillo",
+   "niche": 55,
+   "aliases": [
+    "Andrea"
+   ]
+  },
+  {
+   "name": "Brock Cantillo",
+   "niche": 55,
+   "aliases": [
+    "Brock"
+   ]
+  },
+  {
+   "name": "Combo",
+   "niche": 56,
+   "aliases": [
+    "Christian Ortega"
+   ]
+  },
+  {
+   "name": "Lalo Salamanca",
+   "niche": 58,
+   "aliases": [
+    "Lalo",
+    "Eduardo Salamanca"
+   ]
+  },
+  {
+   "name": "Leonel Salamanca",
+   "niche": 60,
+   "aliases": [
+    "Leonel"
+   ]
+  },
+  {
+   "name": "Marco Salamanca",
+   "niche": 60,
+   "aliases": [
+    "Marco"
+   ]
+  },
+  {
+   "name": "Gretchen Schwartz",
+   "niche": 60,
+   "aliases": [
+    "Gretchen"
+   ]
+  },
+  {
+   "name": "Don Eladio Vuente",
+   "niche": 61,
+   "aliases": [
+    "Don Eladio",
+    "Eladio"
+   ]
+  },
+  {
+   "name": "Elliott Schwartz",
+   "niche": 62,
+   "aliases": [
+    "Elliott",
+    "Elliot Schwartz"
+   ]
+  },
+  {
+   "name": "Victor",
+   "niche": 62,
+   "aliases": []
+  },
+  {
+   "name": "Emilio Koyama",
+   "niche": 63,
+   "aliases": [
+    "Emilio"
+   ]
+  },
+  {
+   "name": "Ed Galbraith",
+   "niche": 65,
+   "aliases": [
+    "The Disappearer",
+    "Ed the Vacuum Repairman",
+    "Best Quality Vacuum guy"
+   ]
+  },
+  {
+   "name": "Wendy",
+   "niche": 66,
+   "aliases": [
+    "Wendy the meth addict"
+   ]
+  },
+  {
+   "name": "Drew Sharp",
+   "niche": 67,
+   "aliases": [
+    "Dirt Bike Kid"
+   ]
+  },
+  {
+   "name": "Donald Margolis",
+   "niche": 67,
+   "aliases": [
+    "Donald",
+    "Jane's dad"
+   ]
+  },
+  {
+   "name": "Francesca Liddy",
+   "niche": 68,
+   "aliases": [
+    "Francesca"
+   ]
+  },
+  {
+   "name": "Bogdan Wolynetz",
+   "niche": 68,
+   "aliases": [
+    "Bogdan"
+   ]
+  },
+  {
+   "name": "Old Joe",
+   "niche": 68,
+   "aliases": [
+    "Joe"
+   ]
+  },
+  {
+   "name": "Juan Bolsa",
+   "niche": 68,
+   "aliases": [
+    "Bolsa"
+   ]
+  },
+  {
+   "name": "Kaylee Ehrmantraut",
+   "niche": 68,
+   "aliases": [
+    "Kaylee"
+   ]
+  },
+  {
+   "name": "Spooge",
+   "niche": 70,
+   "aliases": []
+  },
+  {
+   "name": "Tyrus Kitt",
+   "niche": 72,
+   "aliases": [
+    "Tyrus"
+   ]
+  },
+  {
+   "name": "Mrs. Pinkman",
+   "niche": 72,
+   "aliases": [
+    "Jesse's mom"
+   ]
+  },
+  {
+   "name": "Tomas Cantillo",
+   "niche": 72,
+   "aliases": [
+    "Tomas"
+   ]
+  },
+  {
+   "name": "Tortuga",
+   "niche": 72,
+   "aliases": []
+  },
+  {
+   "name": "Gonzo",
+   "niche": 73,
+   "aliases": []
+  },
+  {
+   "name": "Ken Wins",
+   "niche": 73,
+   "aliases": [
+    "Ken",
+    "KEN WINS guy"
+   ]
+  },
+  {
+   "name": "Adam Pinkman",
+   "niche": 73,
+   "aliases": [
+    "Jake Pinkman",
+    "Jake"
+   ]
+  },
+  {
+   "name": "Mr. Pinkman",
+   "niche": 73,
+   "aliases": [
+    "Jesse's dad",
+    "Adam Pinkman Sr."
+   ]
+  },
+  {
+   "name": "Kuby",
+   "niche": 73,
+   "aliases": [
+    "Patrick Kuby"
+   ]
+  },
+  {
+   "name": "Declan",
+   "niche": 74,
+   "aliases": []
+  },
+  {
+   "name": "Clovis",
+   "niche": 75,
+   "aliases": []
+  },
+  {
+   "name": "Carmen Molina",
+   "niche": 76,
+   "aliases": [
+    "Carmen",
+    "Assistant Principal Carmen"
+   ]
+  },
+  {
+   "name": "Kenny",
+   "niche": 76,
+   "aliases": []
+  },
+  {
+   "name": "No-Doze",
+   "niche": 76,
+   "aliases": []
+  },
+  {
+   "name": "Peter Schuler",
+   "niche": 76,
+   "aliases": [
+    "Schuler"
+   ]
+  },
+  {
+   "name": "Dr. Delcavoli",
+   "niche": 78,
+   "aliases": [
+    "Delcavoli"
+   ]
+  },
+  {
+   "name": "Hugo Archilleya",
+   "niche": 80,
+   "aliases": [
+    "Hugo",
+    "Hugo the janitor"
+   ]
+  },
+  {
+   "name": "Duane Chow",
+   "niche": 80,
+   "aliases": [
+    "Chow"
+   ]
+  },
+  {
+   "name": "Spooge's Lady",
+   "niche": 82,
+   "aliases": []
+  },
+  {
+   "name": "George Merkert",
+   "niche": 82,
+   "aliases": [
+    "Merkert",
+    "SAC Merkert"
+   ]
+  },
+  {
+   "name": "Lawson",
+   "niche": 82,
+   "aliases": [
+    "Jim Beaver gun dealer"
+   ]
+  },
+  {
+   "name": "Dan Wachsberger",
+   "niche": 83,
+   "aliases": [
+    "Wachsberger",
+    "Dan"
+   ]
+  },
+  {
+   "name": "Pamela",
+   "niche": 84,
+   "aliases": [
+    "Pam"
+   ]
+  },
+  {
+   "name": "Dennis Markowski",
+   "niche": 84,
+   "aliases": [
+    "Dennis"
+   ]
+  },
+  {
+   "name": "Jimmy In-'N-Out",
+   "niche": 84,
+   "aliases": [
+    "Jimmy In and Out",
+    "In-N-Out"
+   ]
+  },
+  {
+   "name": "Carol",
+   "niche": 85,
+   "aliases": [
+    "Carol the neighbor"
+   ]
+  },
+  {
+   "name": "Ron Forenall",
+   "niche": 85,
+   "aliases": [
+    "Ron"
+   ]
+  },
+  {
+   "name": "Gaff",
+   "niche": 86,
+   "aliases": []
+  },
+  {
+   "name": "Tim Roberts",
+   "niche": 86,
+   "aliases": [
+    "Detective Roberts",
+    "Tim"
+   ]
+  },
+  {
+   "name": "Stacey Ehrmantraut",
+   "niche": 86,
+   "aliases": [
+    "Stacey"
+   ]
+  },
+  {
+   "name": "Ximenez Lecerda",
+   "niche": 86,
+   "aliases": [
+    "Gonzalo's cousin Ximenez"
+   ]
+  },
+  {
+   "name": "Dave Clark",
+   "niche": 88,
+   "aliases": [
+    "Dave"
+   ]
+  },
+  {
+   "name": "Charlie Rose",
+   "niche": 88,
+   "aliases": []
+  },
+  {
+   "name": "Ginny",
+   "niche": 89,
+   "aliases": [
+    "Aunt Ginny"
+   ]
+  },
+  {
+   "name": "Louis Corbett",
+   "niche": 89,
+   "aliases": [
+    "Louis"
+   ]
+  },
+  {
+   "name": "Frankie",
+   "niche": 90,
+   "aliases": []
+  },
+  {
+   "name": "Chris Mara",
+   "niche": 92,
+   "aliases": []
+  },
+  {
+   "name": "Matt",
+   "niche": 93,
+   "aliases": []
+  },
+  {
+   "name": "Group Leader",
+   "niche": 93,
+   "aliases": [
+    "Support Group Leader"
+   ]
+  },
+  {
+   "name": "Austin Ramey",
+   "niche": 93,
+   "aliases": []
+  },
+  {
+   "name": "Herr Herzog",
+   "niche": 94,
+   "aliases": [
+    "Herzog"
+   ]
+  },
+  {
+   "name": "Lester",
+   "niche": 94,
+   "aliases": []
+  },
+  {
+   "name": "Fat Stan",
+   "niche": 94,
+   "aliases": []
+  },
+  {
+   "name": "Barry Goodman",
+   "niche": 95,
+   "aliases": []
+  },
+  {
+   "name": "Sketchy",
+   "niche": 95,
+   "aliases": []
+  },
+  {
+   "name": "Anita",
+   "niche": 96,
+   "aliases": []
+  },
+  {
+   "name": "Gomez's wife Blanca",
+   "niche": 99,
+   "aliases": [
+    "Blanca Gomez"
+   ]
+  },
+  {
+   "name": "Marion Alquist",
+   "niche": 99,
+   "aliases": []
+  },
+  {
+   "name": "Mrs. Peyketewa",
+   "niche": 99,
+   "aliases": []
+  },
+  {
+   "name": "Max Arciniega",
+   "niche": 100,
+   "aliases": []
+  },
+  {
+   "name": "Skyler's divorce lawyer Pamela's colleague Sobchak",
+   "niche": 100,
+   "aliases": []
+  },
+  {
+   "name": "Gray Matter receptionist Farley",
+   "niche": 100,
+   "aliases": []
+  },
+  {
+   "name": "Rival dealer Gaz",
+   "niche": 100,
+   "aliases": []
+  },
+  {
+   "name": "Saul's bodyguard A-Train",
+   "niche": 100,
+   "aliases": []
+  },
+  {
+   "name": "Skyler's sister's therapist Dave",
+   "niche": 100,
+   "aliases": []
+  },
+  {
+   "name": "Sobbing hitman Jaguar",
+   "niche": 100,
+   "aliases": []
+  }
+ ]
+}

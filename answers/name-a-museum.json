@@ -1,0 +1,800 @@
+{
+ "prompt": "Name a museum",
+ "model": "deepseek-v4.1-flash-free",
+ "complete_set": false,
+ "answers": [
+  {
+   "name": "Louvre Museum",
+   "niche": 3,
+   "aliases": [
+    "Louvre",
+    "Musée du Louvre"
+   ]
+  },
+  {
+   "name": "British Museum",
+   "niche": 11,
+   "aliases": [
+    "British Museum London"
+   ]
+  },
+  {
+   "name": "Metropolitan Museum of Art",
+   "niche": 12,
+   "aliases": [
+    "The Met",
+    "Met Museum",
+    "Metropolitan Museum"
+   ]
+  },
+  {
+   "name": "National Gallery",
+   "niche": 13,
+   "aliases": [
+    "National Gallery London"
+   ]
+  },
+  {
+   "name": "Smithsonian National Air and Space Museum",
+   "niche": 14,
+   "aliases": [
+    "National Air and Space Museum",
+    "Air and Space Museum",
+    "NASM"
+   ]
+  },
+  {
+   "name": "Museum of Modern Art",
+   "niche": 15,
+   "aliases": [
+    "MoMA",
+    "MOMA New York"
+   ]
+  },
+  {
+   "name": "Natural History Museum",
+   "niche": 16,
+   "aliases": [
+    "Natural History Museum London",
+    "NHM London"
+   ]
+  },
+  {
+   "name": "National Museum of Natural History",
+   "niche": 16,
+   "aliases": [
+    "NMNH",
+    "Smithsonian Natural History Museum"
+   ]
+  },
+  {
+   "name": "Vatican Museums",
+   "niche": 17,
+   "aliases": [
+    "Vatican Museum",
+    "Musei Vaticani"
+   ]
+  },
+  {
+   "name": "Uffizi Gallery",
+   "niche": 18,
+   "aliases": [
+    "Uffizi",
+    "Galleria degli Uffizi"
+   ]
+  },
+  {
+   "name": "Prado Museum",
+   "niche": 19,
+   "aliases": [
+    "Museo del Prado",
+    "The Prado"
+   ]
+  },
+  {
+   "name": "Hermitage Museum",
+   "niche": 21,
+   "aliases": [
+    "State Hermitage Museum",
+    "The Hermitage"
+   ]
+  },
+  {
+   "name": "Musée d'Orsay",
+   "niche": 22,
+   "aliases": [
+    "Orsay Museum",
+    "d'Orsay"
+   ]
+  },
+  {
+   "name": "Tate Modern",
+   "niche": 23,
+   "aliases": [
+    "Tate Modern London",
+    "Tate Modern Gallery"
+   ]
+  },
+  {
+   "name": "Rijksmuseum",
+   "niche": 24,
+   "aliases": [
+    "Rijksmuseum Amsterdam",
+    "Ryksmuseum"
+   ]
+  },
+  {
+   "name": "Solomon R. Guggenheim Museum",
+   "niche": 25,
+   "aliases": [
+    "Guggenheim",
+    "Guggenheim Museum",
+    "Guggenheim New York"
+   ]
+  },
+  {
+   "name": "Van Gogh Museum",
+   "niche": 26,
+   "aliases": [
+    "Van Gogh Museum Amsterdam"
+   ]
+  },
+  {
+   "name": "American Museum of Natural History",
+   "niche": 27,
+   "aliases": [
+    "AMNH",
+    "Natural History Museum New York"
+   ]
+  },
+  {
+   "name": "Art Institute of Chicago",
+   "niche": 28,
+   "aliases": [
+    "Art Institute",
+    "AIC Chicago"
+   ]
+  },
+  {
+   "name": "National Gallery of Art",
+   "niche": 29,
+   "aliases": [
+    "NGA Washington",
+    "National Gallery of Art Washington",
+    "National Gallery Washington"
+   ]
+  },
+  {
+   "name": "Smithsonian National Museum of American History",
+   "niche": 30,
+   "aliases": [
+    "National Museum of American History",
+    "NMAH"
+   ]
+  },
+  {
+   "name": "Pergamon Museum",
+   "niche": 31,
+   "aliases": [
+    "Pergamon Museum Berlin"
+   ]
+  },
+  {
+   "name": "Acropolis Museum",
+   "niche": 32,
+   "aliases": [
+    "Acropolis Museum Athens"
+   ]
+  },
+  {
+   "name": "Getty Center",
+   "niche": 33,
+   "aliases": [
+    "J. Paul Getty Museum",
+    "The Getty",
+    "Getty Museum",
+    "Getty Center Los Angeles"
+   ]
+  },
+  {
+   "name": "Egyptian Museum",
+   "niche": 33,
+   "aliases": [
+    "Egyptian Museum Cairo",
+    "Museum of Egyptian Antiquities",
+    "Cairo Museum"
+   ]
+  },
+  {
+   "name": "Centre Pompidou",
+   "niche": 34,
+   "aliases": [
+    "Pompidou Centre",
+    "Pompidou Center",
+    "Beaubourg",
+    "Centre Georges Pompidou"
+   ]
+  },
+  {
+   "name": "National Museum of Anthropology",
+   "niche": 35,
+   "aliases": [
+    "Museo Nacional de Antropología",
+    "National Museum of Anthropology Mexico City"
+   ]
+  },
+  {
+   "name": "Field Museum",
+   "niche": 36,
+   "aliases": [
+    "Field Museum of Natural History"
+   ]
+  },
+  {
+   "name": "Museum of Fine Arts, Boston",
+   "niche": 37,
+   "aliases": [
+    "MFA Boston",
+    "Boston MFA"
+   ]
+  },
+  {
+   "name": "Science Museum",
+   "niche": 38,
+   "aliases": [
+    "Science Museum London"
+   ]
+  },
+  {
+   "name": "Guggenheim Museum Bilbao",
+   "niche": 39,
+   "aliases": [
+    "Guggenheim Bilbao",
+    "Bilbao Guggenheim",
+    "Museo Guggenheim Bilbao"
+   ]
+  },
+  {
+   "name": "Vasa Museum",
+   "niche": 40,
+   "aliases": [
+    "Vasamuseet",
+    "Vasa Museum Stockholm"
+   ]
+  },
+  {
+   "name": "Museo Reina Sofía",
+   "niche": 41,
+   "aliases": [
+    "Reina Sofia",
+    "Museo Nacional Centro de Arte Reina Sofía",
+    "Reina Sofía Museum"
+   ]
+  },
+  {
+   "name": "Musée de l'Orangerie",
+   "niche": 42,
+   "aliases": [
+    "Orangerie Museum",
+    "L'Orangerie"
+   ]
+  },
+  {
+   "name": "Musée Rodin",
+   "niche": 43,
+   "aliases": [
+    "Rodin Museum Paris",
+    "Musée Rodin Paris"
+   ]
+  },
+  {
+   "name": "Musée Picasso",
+   "niche": 44,
+   "aliases": [
+    "Picasso Museum Paris",
+    "Musée National Picasso-Paris"
+   ]
+  },
+  {
+   "name": "Whitney Museum of American Art",
+   "niche": 45,
+   "aliases": [
+    "Whitney Museum",
+    "The Whitney"
+   ]
+  },
+  {
+   "name": "Frick Collection",
+   "niche": 46,
+   "aliases": [
+    "The Frick",
+    "Frick Museum"
+   ]
+  },
+  {
+   "name": "Isabella Stewart Gardner Museum",
+   "niche": 47,
+   "aliases": [
+    "Gardner Museum",
+    "The Gardner",
+    "Isabella Stewart Gardner"
+   ]
+  },
+  {
+   "name": "Barnes Foundation",
+   "niche": 48,
+   "aliases": [
+    "The Barnes",
+    "Barnes Museum"
+   ]
+  },
+  {
+   "name": "Philadelphia Museum of Art",
+   "niche": 49,
+   "aliases": [
+    "Philadelphia Museum",
+    "PMA Philadelphia"
+   ]
+  },
+  {
+   "name": "Museum of the Moving Image",
+   "niche": 50,
+   "aliases": [
+    "MoMI",
+    "Moving Image Museum"
+   ]
+  },
+  {
+   "name": "Cleveland Museum of Art",
+   "niche": 51,
+   "aliases": [
+    "CMA Cleveland",
+    "Cleveland Museum"
+   ]
+  },
+  {
+   "name": "Detroit Institute of Arts",
+   "niche": 52,
+   "aliases": [
+    "DIA Detroit",
+    "Detroit Institute of Art"
+   ]
+  },
+  {
+   "name": "Nelson-Atkins Museum of Art",
+   "niche": 53,
+   "aliases": [
+    "Nelson Atkins"
+   ]
+  },
+  {
+   "name": "Smithsonian American Art Museum",
+   "niche": 54,
+   "aliases": [
+    "SAAM",
+    "American Art Museum"
+   ]
+  },
+  {
+   "name": "National Portrait Gallery",
+   "niche": 55,
+   "aliases": [
+    "National Portrait Gallery London",
+    "NPG London"
+   ]
+  },
+  {
+   "name": "Museum of Old and New Art",
+   "niche": 55,
+   "aliases": [
+    "MONA",
+    "MONA Hobart",
+    "Museum of Old and New Art Hobart"
+   ]
+  },
+  {
+   "name": "Hirshhorn Museum and Sculpture Garden",
+   "niche": 56,
+   "aliases": [
+    "Hirshhorn Museum",
+    "Hirshhorn"
+   ]
+  },
+  {
+   "name": "Menil Collection",
+   "niche": 57,
+   "aliases": [
+    "Menil"
+   ]
+  },
+  {
+   "name": "Phillips Collection",
+   "niche": 58,
+   "aliases": [
+    "Phillips Museum"
+   ]
+  },
+  {
+   "name": "Morgan Library & Museum",
+   "niche": 59,
+   "aliases": [
+    "Morgan Library",
+    "Pierpont Morgan Library",
+    "The Morgan"
+   ]
+  },
+  {
+   "name": "Neue Galerie New York",
+   "niche": 60,
+   "aliases": [
+    "Neue Galerie",
+    "Neue Galerie Museum for German and Austrian Art"
+   ]
+  },
+  {
+   "name": "Musée de Cluny",
+   "niche": 60,
+   "aliases": [
+    "Cluny Museum",
+    "Musée national du Moyen Âge"
+   ]
+  },
+  {
+   "name": "Kunsthistorisches Museum",
+   "niche": 61,
+   "aliases": [
+    "Kunsthistorisches Museum Vienna",
+    "Museum of Art History Vienna",
+    "KHM Vienna"
+   ]
+  },
+  {
+   "name": "Belvedere Museum",
+   "niche": 62,
+   "aliases": [
+    "Belvedere",
+    "Österreichische Galerie Belvedere"
+   ]
+  },
+  {
+   "name": "Albertina",
+   "niche": 63,
+   "aliases": [
+    "Albertina Museum",
+    "Albertina Vienna"
+   ]
+  },
+  {
+   "name": "Mauritshuis",
+   "niche": 64,
+   "aliases": [
+    "Mauritshuis Museum",
+    "Royal Picture Gallery Mauritshuis"
+   ]
+  },
+  {
+   "name": "Musée Marmottan Monet",
+   "niche": 64,
+   "aliases": [
+    "Marmottan Museum",
+    "Marmottan Monet Museum"
+   ]
+  },
+  {
+   "name": "Frans Hals Museum",
+   "niche": 65,
+   "aliases": [
+    "Frans Hals Museum Haarlem"
+   ]
+  },
+  {
+   "name": "Crystal Bridges Museum of American Art",
+   "niche": 65,
+   "aliases": [
+    "Crystal Bridges"
+   ]
+  },
+  {
+   "name": "Rembrandt House Museum",
+   "niche": 66,
+   "aliases": [
+    "Museum Het Rembrandthuis",
+    "Rembrandthuis",
+    "Rembrandt House"
+   ]
+  },
+  {
+   "name": "Nationalmuseum",
+   "niche": 66,
+   "aliases": [
+    "Nationalmuseum Stockholm"
+   ]
+  },
+  {
+   "name": "Kröller-Müller Museum",
+   "niche": 67,
+   "aliases": []
+  },
+  {
+   "name": "Museum Boijmans Van Beuningen",
+   "niche": 68,
+   "aliases": [
+    "Boijmans Van Beuningen",
+    "Boijmans"
+   ]
+  },
+  {
+   "name": "Teylers Museum",
+   "niche": 69,
+   "aliases": [
+    "Teyler Museum",
+    "Teylers"
+   ]
+  },
+  {
+   "name": "Milwaukee Art Museum",
+   "niche": 69,
+   "aliases": [
+    "Milwaukee Art Museum Milwaukee"
+   ]
+  },
+  {
+   "name": "Neue Pinakothek",
+   "niche": 70,
+   "aliases": [
+    "New Pinakothek",
+    "Neue Pinakothek Munich"
+   ]
+  },
+  {
+   "name": "Alte Pinakothek",
+   "niche": 71,
+   "aliases": [
+    "Old Pinakothek",
+    "Alte Pinakothek Munich"
+   ]
+  },
+  {
+   "name": "Royal Ontario Museum",
+   "niche": 72,
+   "aliases": [
+    "ROM",
+    "ROM Toronto",
+    "Royal Ontario Museum Toronto"
+   ]
+  },
+  {
+   "name": "Art Gallery of Ontario",
+   "niche": 73,
+   "aliases": [
+    "AGO",
+    "AGO Toronto",
+    "Art Gallery of Ontario Toronto"
+   ]
+  },
+  {
+   "name": "Peabody Essex Museum",
+   "niche": 73,
+   "aliases": [
+    "PEM",
+    "Peabody Essex"
+   ]
+  },
+  {
+   "name": "National Gallery of Canada",
+   "niche": 74,
+   "aliases": [
+    "National Gallery of Canada Ottawa",
+    "NGC Ottawa"
+   ]
+  },
+  {
+   "name": "Museo Soumaya",
+   "niche": 75,
+   "aliases": [
+    "Museo Soumaya Carlos Slim",
+    "Soumaya Museum"
+   ]
+  },
+  {
+   "name": "MALBA",
+   "niche": 76,
+   "aliases": [
+    "Museo de Arte Latinoamericano de Buenos Aires",
+    "MALBA Buenos Aires"
+   ]
+  },
+  {
+   "name": "Pinacoteca de São Paulo",
+   "niche": 77,
+   "aliases": [
+    "Pinacoteca do Estado",
+    "Pinacoteca Sao Paulo"
+   ]
+  },
+  {
+   "name": "Museum of Jurassic Technology",
+   "niche": 78,
+   "aliases": [
+    "MJT",
+    "Jurassic Technology Museum"
+   ]
+  },
+  {
+   "name": "Museum of Broken Relationships",
+   "niche": 79,
+   "aliases": [
+    "Broken Relationships Museum",
+    "Museum of Broken Relationships Zagreb"
+   ]
+  },
+  {
+   "name": "Mütter Museum",
+   "niche": 80,
+   "aliases": [
+    "Mutter Museum Philadelphia"
+   ]
+  },
+  {
+   "name": "International Spy Museum",
+   "niche": 81,
+   "aliases": [
+    "Spy Museum",
+    "International Spy Museum Washington"
+   ]
+  },
+  {
+   "name": "City Museum",
+   "niche": 82,
+   "aliases": [
+    "City Museum St. Louis",
+    "City Museum Saint Louis",
+    "St. Louis City Museum"
+   ]
+  },
+  {
+   "name": "American Visionary Art Museum",
+   "niche": 83,
+   "aliases": [
+    "AVAM",
+    "Visionary Art Museum",
+    "American Visionary Art Museum Baltimore"
+   ]
+  },
+  {
+   "name": "Museum of Bad Art",
+   "niche": 84,
+   "aliases": [
+    "MOBA"
+   ]
+  },
+  {
+   "name": "Shelburne Museum",
+   "niche": 84,
+   "aliases": [
+    "Shelburne Museum Vermont"
+   ]
+  },
+  {
+   "name": "Musée Mécanique",
+   "niche": 85,
+   "aliases": [
+    "Musee Mechanique San Francisco",
+    "Musée Mécanique San Francisco"
+   ]
+  },
+  {
+   "name": "House on the Rock",
+   "niche": 86,
+   "aliases": [
+    "House on the Rock Wisconsin"
+   ]
+  },
+  {
+   "name": "Barnum Museum",
+   "niche": 87,
+   "aliases": [
+    "Barnum Museum Bridgeport"
+   ]
+  },
+  {
+   "name": "Sir John Soane's Museum",
+   "niche": 88,
+   "aliases": [
+    "Soane Museum",
+    "Sir John Soane Museum"
+   ]
+  },
+  {
+   "name": "Pitt Rivers Museum",
+   "niche": 89,
+   "aliases": [
+    "Pitt Rivers",
+    "Pitt Rivers Museum Oxford"
+   ]
+  },
+  {
+   "name": "Horniman Museum",
+   "niche": 90,
+   "aliases": [
+    "Horniman Museum and Gardens",
+    "Horniman"
+   ]
+  },
+  {
+   "name": "Grant Museum of Zoology",
+   "niche": 91,
+   "aliases": [
+    "Grant Museum",
+    "Grant Museum of Zoology London"
+   ]
+  },
+  {
+   "name": "Petrie Museum of Egyptian Archaeology",
+   "niche": 92,
+   "aliases": [
+    "Petrie Museum",
+    "Petrie Museum London"
+   ]
+  },
+  {
+   "name": "Museum of Witchcraft and Magic",
+   "niche": 93,
+   "aliases": [
+    "Museum of Witchcraft",
+    "Museum of Witchcraft and Magic Boscastle"
+   ]
+  },
+  {
+   "name": "Hunterian Museum",
+   "niche": 94,
+   "aliases": [
+    "Hunterian Museum London",
+    "Hunterian Museum Royal College of Surgeons"
+   ]
+  },
+  {
+   "name": "Dennis Severs' House",
+   "niche": 95,
+   "aliases": [
+    "Dennis Severs' House London"
+   ]
+  },
+  {
+   "name": "Viktor Wynd Museum of Curiosities",
+   "niche": 96,
+   "aliases": [
+    "Viktor Wynd Museum",
+    "Viktor Wynd's Museum of Curiosities"
+   ]
+  },
+  {
+   "name": "Museum of Brands",
+   "niche": 97,
+   "aliases": [
+    "Museum of Brands, Packaging and Advertising",
+    "Museum of Brands London"
+   ]
+  },
+  {
+   "name": "Fan Museum",
+   "niche": 98,
+   "aliases": [
+    "Fan Museum Greenwich"
+   ]
+  },
+  {
+   "name": "Clockmakers' Museum",
+   "niche": 99,
+   "aliases": []
+  },
+  {
+   "name": "Museum of Portable Sound",
+   "niche": 100,
+   "aliases": [
+    "MoPS",
+    "Museum of Portable Sound London"
+   ]
+  }
+ ]
+}

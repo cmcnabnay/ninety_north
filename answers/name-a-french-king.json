@@ -1,0 +1,692 @@
+{
+ "prompt": "Name a French king",
+ "model": "sonnet",
+ "complete_set": true,
+ "answers": [
+  {
+   "name": "Louis XIV",
+   "niche": 3,
+   "aliases": [
+    "Louis the Great",
+    "The Sun King",
+    "Le Roi Soleil",
+    "Louis 14",
+    "Louis Quatorze"
+   ]
+  },
+  {
+   "name": "Louis XVI",
+   "niche": 11,
+   "aliases": [
+    "Louis 16",
+    "Louis Seize",
+    "Louis Capet",
+    "Louis-Auguste"
+   ]
+  },
+  {
+   "name": "Louis XV",
+   "niche": 21,
+   "aliases": [
+    "Louis 15",
+    "Louis the Beloved",
+    "Louis Quinze"
+   ]
+  },
+  {
+   "name": "Charlemagne",
+   "niche": 22,
+   "aliases": [
+    "Charles the Great",
+    "Charles I the Great",
+    "Carolus Magnus",
+    "Karl der Grosse"
+   ]
+  },
+  {
+   "name": "Louis XIII",
+   "niche": 27,
+   "aliases": [
+    "Louis 13",
+    "Louis the Just",
+    "Louis Treize"
+   ]
+  },
+  {
+   "name": "Henry IV",
+   "niche": 30,
+   "aliases": [
+    "Henri IV",
+    "Henry of Navarre",
+    "Henry the Great",
+    "Good King Henry",
+    "Henry 4"
+   ]
+  },
+  {
+   "name": "Francis I",
+   "niche": 32,
+   "aliases": [
+    "François I",
+    "François Ier",
+    "Francis 1"
+   ]
+  },
+  {
+   "name": "Louis IX",
+   "niche": 35,
+   "aliases": [
+    "Saint Louis",
+    "St Louis",
+    "Louis 9"
+   ]
+  },
+  {
+   "name": "Napoleon-era Louis XVIII",
+   "niche": 38,
+   "aliases": [
+    "Louis XVIII",
+    "Louis 18",
+    "Louis the Desired"
+   ]
+  },
+  {
+   "name": "Louis-Philippe I",
+   "niche": 43,
+   "aliases": [
+    "Louis Philippe",
+    "The Citizen King",
+    "King of the French Louis-Philippe"
+   ]
+  },
+  {
+   "name": "Clovis I",
+   "niche": 43,
+   "aliases": [
+    "Clovis",
+    "Chlodwig",
+    "Clovis the Great"
+   ]
+  },
+  {
+   "name": "Philip IV",
+   "niche": 45,
+   "aliases": [
+    "Philip the Fair",
+    "Philippe le Bel",
+    "Philippe IV",
+    "Philip 4"
+   ]
+  },
+  {
+   "name": "Charles X",
+   "niche": 46,
+   "aliases": [
+    "Charles 10",
+    "Comte d'Artois"
+   ]
+  },
+  {
+   "name": "Philip II Augustus",
+   "niche": 46,
+   "aliases": [
+    "Philip Augustus",
+    "Philippe Auguste",
+    "Philippe II",
+    "Philip II"
+   ]
+  },
+  {
+   "name": "Charles VII",
+   "niche": 47,
+   "aliases": [
+    "Charles 7",
+    "Charles the Victorious",
+    "Charles the Well-Served"
+   ]
+  },
+  {
+   "name": "Louis XI",
+   "niche": 48,
+   "aliases": [
+    "Louis 11",
+    "Louis the Prudent",
+    "The Universal Spider"
+   ]
+  },
+  {
+   "name": "Henry II",
+   "niche": 48,
+   "aliases": [
+    "Henri II",
+    "Henry 2"
+   ]
+  },
+  {
+   "name": "Louis XII",
+   "niche": 50,
+   "aliases": [
+    "Louis 12",
+    "Father of the People"
+   ]
+  },
+  {
+   "name": "Hugh Capet",
+   "niche": 50,
+   "aliases": [
+    "Hugues Capet",
+    "Hugo Capet"
+   ]
+  },
+  {
+   "name": "Henry III",
+   "niche": 52,
+   "aliases": [
+    "Henri III",
+    "Henry 3"
+   ]
+  },
+  {
+   "name": "Pepin the Short",
+   "niche": 52,
+   "aliases": [
+    "Pepin III",
+    "Pippin the Short",
+    "Pépin le Bref",
+    "Pepin the Younger"
+   ]
+  },
+  {
+   "name": "Charles IX",
+   "niche": 54,
+   "aliases": [
+    "Charles 9"
+   ]
+  },
+  {
+   "name": "Charles VI",
+   "niche": 54,
+   "aliases": [
+    "Charles the Mad",
+    "Charles the Beloved",
+    "Charles 6"
+   ]
+  },
+  {
+   "name": "Charles V",
+   "niche": 56,
+   "aliases": [
+    "Charles the Wise",
+    "Charles 5"
+   ]
+  },
+  {
+   "name": "Francis II",
+   "niche": 57,
+   "aliases": [
+    "François II",
+    "Francis 2"
+   ]
+  },
+  {
+   "name": "Charles VIII",
+   "niche": 60,
+   "aliases": [
+    "Charles 8",
+    "Charles the Affable"
+   ]
+  },
+  {
+   "name": "John II",
+   "niche": 61,
+   "aliases": [
+    "John the Good",
+    "Jean II",
+    "Jean le Bon"
+   ]
+  },
+  {
+   "name": "Louis VII",
+   "niche": 61,
+   "aliases": [
+    "Louis the Young",
+    "Louis 7"
+   ]
+  },
+  {
+   "name": "Philip VI",
+   "niche": 62,
+   "aliases": [
+    "Philip of Valois",
+    "Philippe VI",
+    "Philip the Fortunate"
+   ]
+  },
+  {
+   "name": "Charles the Bald",
+   "niche": 63,
+   "aliases": [
+    "Charles II",
+    "Charles le Chauve"
+   ]
+  },
+  {
+   "name": "Louis the Pious",
+   "niche": 64,
+   "aliases": [
+    "Louis I",
+    "Louis the Debonair",
+    "Louis le Pieux"
+   ]
+  },
+  {
+   "name": "Louis VI",
+   "niche": 65,
+   "aliases": [
+    "Louis the Fat",
+    "Louis 6"
+   ]
+  },
+  {
+   "name": "Philip III",
+   "niche": 65,
+   "aliases": [
+    "Philip the Bold",
+    "Philippe III"
+   ]
+  },
+  {
+   "name": "Louis X",
+   "niche": 65,
+   "aliases": [
+    "Louis the Quarreller",
+    "Louis the Stubborn",
+    "Louis le Hutin",
+    "Louis 10"
+   ]
+  },
+  {
+   "name": "Louis VIII",
+   "niche": 66,
+   "aliases": [
+    "Louis the Lion",
+    "Louis 8"
+   ]
+  },
+  {
+   "name": "Philip I",
+   "niche": 66,
+   "aliases": [
+    "Philippe I",
+    "Philip the Amorous"
+   ]
+  },
+  {
+   "name": "Charles the Simple",
+   "niche": 67,
+   "aliases": [
+    "Charles III",
+    "Charles le Simple"
+   ]
+  },
+  {
+   "name": "Charles IV",
+   "niche": 68,
+   "aliases": [
+    "Charles the Fair",
+    "Charles le Bel"
+   ]
+  },
+  {
+   "name": "Philip V",
+   "niche": 68,
+   "aliases": [
+    "Philip the Tall",
+    "Philippe V",
+    "Philippe le Long"
+   ]
+  },
+  {
+   "name": "Henry I",
+   "niche": 68,
+   "aliases": [
+    "Henri I",
+    "Henry 1"
+   ]
+  },
+  {
+   "name": "Robert II",
+   "niche": 69,
+   "aliases": [
+    "Robert the Pious"
+   ]
+  },
+  {
+   "name": "Dagobert I",
+   "niche": 69,
+   "aliases": [
+    "Dagobert",
+    "Good King Dagobert"
+   ]
+  },
+  {
+   "name": "Charles the Fat",
+   "niche": 73,
+   "aliases": [
+    "Charles le Gros"
+   ]
+  },
+  {
+   "name": "John I",
+   "niche": 75,
+   "aliases": [
+    "John the Posthumous",
+    "Jean I"
+   ]
+  },
+  {
+   "name": "Louis the Stammerer",
+   "niche": 76,
+   "aliases": [
+    "Louis II",
+    "Louis le Bègue"
+   ]
+  },
+  {
+   "name": "Odo",
+   "niche": 76,
+   "aliases": [
+    "Eudes",
+    "Odo of Paris"
+   ]
+  },
+  {
+   "name": "Louis IV",
+   "niche": 76,
+   "aliases": [
+    "Louis d'Outremer",
+    "Louis from Overseas",
+    "Louis 4"
+   ]
+  },
+  {
+   "name": "Louis V",
+   "niche": 77,
+   "aliases": [
+    "Louis the Do-Nothing",
+    "Louis le Fainéant",
+    "Louis 5"
+   ]
+  },
+  {
+   "name": "Robert I",
+   "niche": 78,
+   "aliases": [
+    "Robert I of France"
+   ]
+  },
+  {
+   "name": "Childeric I",
+   "niche": 78,
+   "aliases": []
+  },
+  {
+   "name": "Lothair",
+   "niche": 79,
+   "aliases": [
+    "Lothaire",
+    "Lothair of France"
+   ]
+  },
+  {
+   "name": "Louis III",
+   "niche": 79,
+   "aliases": [
+    "Louis 3"
+   ]
+  },
+  {
+   "name": "Chlothar I",
+   "niche": 79,
+   "aliases": [
+    "Clotaire I",
+    "Lothar I the Old"
+   ]
+  },
+  {
+   "name": "Childeric III",
+   "niche": 80,
+   "aliases": []
+  },
+  {
+   "name": "Chilperic I",
+   "niche": 80,
+   "aliases": []
+  },
+  {
+   "name": "Carloman I",
+   "niche": 81,
+   "aliases": []
+  },
+  {
+   "name": "Childebert I",
+   "niche": 81,
+   "aliases": []
+  },
+  {
+   "name": "Sigebert I",
+   "niche": 82,
+   "aliases": [
+    "Sigibert I"
+   ]
+  },
+  {
+   "name": "Chlothar II",
+   "niche": 83,
+   "aliases": [
+    "Clotaire II"
+   ]
+  },
+  {
+   "name": "Rudolph",
+   "niche": 84,
+   "aliases": [
+    "Raoul",
+    "Rudolf of Burgundy",
+    "Radulf"
+   ]
+  },
+  {
+   "name": "Carloman II",
+   "niche": 84,
+   "aliases": []
+  },
+  {
+   "name": "Guntram",
+   "niche": 84,
+   "aliases": [
+    "Gontran",
+    "Gunthram"
+   ]
+  },
+  {
+   "name": "Theuderic I",
+   "niche": 85,
+   "aliases": [
+    "Thierry I"
+   ]
+  },
+  {
+   "name": "Clovis II",
+   "niche": 85,
+   "aliases": []
+  },
+  {
+   "name": "Dagobert II",
+   "niche": 85,
+   "aliases": [
+    "Saint Dagobert"
+   ]
+  },
+  {
+   "name": "Chlodomer",
+   "niche": 86,
+   "aliases": [
+    "Clodomir"
+   ]
+  },
+  {
+   "name": "Charibert I",
+   "niche": 87,
+   "aliases": [
+    "Caribert I"
+   ]
+  },
+  {
+   "name": "Theudebert I",
+   "niche": 87,
+   "aliases": [
+    "Thibert I"
+   ]
+  },
+  {
+   "name": "Childebert II",
+   "niche": 87,
+   "aliases": []
+  },
+  {
+   "name": "Childeric II",
+   "niche": 87,
+   "aliases": []
+  },
+  {
+   "name": "Theuderic II",
+   "niche": 89,
+   "aliases": [
+    "Thierry II"
+   ]
+  },
+  {
+   "name": "Dagobert III",
+   "niche": 89,
+   "aliases": []
+  },
+  {
+   "name": "Theudebert II",
+   "niche": 90,
+   "aliases": [
+    "Thibert II"
+   ]
+  },
+  {
+   "name": "Sigebert III",
+   "niche": 90,
+   "aliases": [
+    "Sigibert III",
+    "Saint Sigebert"
+   ]
+  },
+  {
+   "name": "Chlothar III",
+   "niche": 90,
+   "aliases": [
+    "Clotaire III"
+   ]
+  },
+  {
+   "name": "Theuderic III",
+   "niche": 90,
+   "aliases": [
+    "Thierry III"
+   ]
+  },
+  {
+   "name": "Chilperic II",
+   "niche": 91,
+   "aliases": [
+    "Daniel"
+   ]
+  },
+  {
+   "name": "Theudebald",
+   "niche": 92,
+   "aliases": [
+    "Theodebald",
+    "Thibaud"
+   ]
+  },
+  {
+   "name": "Sigebert II",
+   "niche": 92,
+   "aliases": [
+    "Sigibert II"
+   ]
+  },
+  {
+   "name": "Charibert II",
+   "niche": 92,
+   "aliases": [
+    "Caribert II"
+   ]
+  },
+  {
+   "name": "Clovis IV",
+   "niche": 92,
+   "aliases": [
+    "Clovis III"
+   ]
+  },
+  {
+   "name": "Childebert III",
+   "niche": 92,
+   "aliases": [
+    "Childebert the Just"
+   ]
+  },
+  {
+   "name": "Theuderic IV",
+   "niche": 93,
+   "aliases": [
+    "Thierry IV"
+   ]
+  },
+  {
+   "name": "Chlodio",
+   "niche": 93,
+   "aliases": [
+    "Clodion",
+    "Chlodion the Long-Haired"
+   ]
+  },
+  {
+   "name": "Chlothar IV",
+   "niche": 95,
+   "aliases": [
+    "Clotaire IV"
+   ]
+  },
+  {
+   "name": "Hugh Magnus",
+   "niche": 95,
+   "aliases": [
+    "Hugh the Great, son of Robert II",
+    "Hugues le Grand, co-king"
+   ]
+  },
+  {
+   "name": "Philip the Young",
+   "niche": 95,
+   "aliases": [
+    "Philip of France, son of Louis VI",
+    "Philippe le Jeune"
+   ]
+  },
+  {
+   "name": "Childebert the Adopted",
+   "niche": 97,
+   "aliases": [
+    "Childebertus Adoptivus"
+   ]
+  }
+ ]
+}

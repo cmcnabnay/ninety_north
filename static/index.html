@@ -1,0 +1,519 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gift Reveal</title>
+<script src="https://cdn.jsdelivr.net/npm/d3@7"></script>
+<script src="https://cdn.jsdelivr.net/npm/topojson-client@3"></script>
+<style>
+  :root {
+    --ocean: #0c2233; --land: #e6dcc4; --land-edge: #b3a586; --land-hover: #f6e7b8;
+    --ink: #1b1a17; --muted: #6f6a5e; --card: #fbf7ee; --line: #e3dccb;
+    --gold: #e0b341; --gold-ink: #8a6a12; --red: #c4392f; --ice: #cfe6f2;
+    --serif: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+    --sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+    --mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; height: 100%; overflow: hidden; background: var(--ocean); }
+  body { font: 16px/1.5 var(--sans); color: var(--ink); }
+
+  /* ---------- the world: map + everything pinned to a latitude ---------- */
+  #world { position: fixed; left: 0; top: 0; width: 100%; will-change: transform;
+           cursor: grab; touch-action: none; user-select: none; }
+  #world.dragging { cursor: grabbing; }
+  #map { display: block; }
+  .ocean-bg { fill: var(--ocean); }
+  .country { fill: var(--land); stroke: var(--land-edge); stroke-width: .6; transition: fill .15s; }
+  .country:hover { fill: var(--land-hover); }
+  .graticule { fill: none; stroke: rgba(255,255,255,.07); stroke-width: 1; }
+  .parallel { stroke: rgba(255,255,255,.22); stroke-width: 1; stroke-dasharray: 2 6; }
+  .parallel.equator { stroke: rgba(255,255,255,.45); stroke-dasharray: none; }
+  .parallel.pole { stroke: var(--gold); stroke-width: 3; stroke-dasharray: none; }
+  .lat-label { fill: rgba(255,255,255,.45); font: 11px var(--mono); }
+  .line-label { fill: rgba(255,255,255,.6); font: 600 11px var(--sans); letter-spacing: 1.5px; text-transform: uppercase; }
+  .band-label { fill: rgba(207,230,242,.35); font: 700 13px var(--sans); letter-spacing: 3px; text-transform: uppercase; }
+  .pole-label { fill: var(--gold); font: italic 600 18px var(--serif); }
+
+  #trail { position: absolute; left: 50%; width: 0; border-left: 2px dotted rgba(224,179,65,.7); pointer-events: none; }
+  #here { position: absolute; left: 0; right: 0; height: 0; border-top: 2px solid rgba(224,179,65,.9); pointer-events: none; }
+
+  /* the isolated answers, left behind on the map */
+  .chip { position: absolute; white-space: nowrap; pointer-events: none;
+          padding: 6px 12px; border-radius: 999px; background: var(--card); color: var(--ink);
+          font: 600 14px var(--sans); box-shadow: 0 6px 18px rgba(0,0,0,.35);
+          transition: left .65s cubic-bezier(.2,.8,.2,1), top .65s cubic-bezier(.2,.8,.2,1), transform .65s; }
+  .chip b { color: var(--gold-ink); margin-left: 8px; font-family: var(--mono); }
+  .chip.invalid { background: #f6dcd8; text-decoration: line-through; text-decoration-color: var(--red); }
+  .chip.invalid b { color: var(--red); display: inline-block; }
+
+  /* ---------- the climbing box ---------- */
+  #box { position: absolute; left: 50%; width: min(440px, calc(100vw - 28px));
+         transform: translate(-50%, calc(-100% - 14px)); cursor: auto; user-select: text;
+         background: var(--card); border-radius: 16px; padding: 24px 24px 20px;
+         box-shadow: 0 24px 60px rgba(0,0,0,.45); }
+  #box::after { content: ""; position: absolute; left: 50%; bottom: -8px; width: 16px; height: 16px;
+                background: var(--card); transform: translateX(-50%) rotate(45deg); border-radius: 2px; }
+  #box.below { transform: translate(-50%, 14px); }                 /* near the top: hang under the line */
+  #box.below::after { bottom: auto; top: -8px; }
+  #box h1 { margin: 0 0 4px; font: 600 30px/1.15 var(--serif); }
+  #box h2 { margin: 0 0 6px; font: 600 24px/1.2 var(--serif); }
+  .sub { color: var(--muted); margin: 0 0 18px; }
+  .kicker { font: 600 12px var(--sans); letter-spacing: 1.5px; text-transform: uppercase; color: var(--muted);
+            display: flex; justify-content: space-between; margin-bottom: 6px; }
+  .prompt { font: 600 26px/1.2 var(--serif); margin: 2px 0 14px; }
+  select, input[type=text] { width: 100%; padding: 12px 14px; font: inherit; border: 1px solid var(--line);
+                             border-radius: 10px; background: #fff; }
+  input[type=text]:focus, select:focus { outline: 2px solid var(--gold); border-color: transparent; }
+  button { margin-top: 14px; width: 100%; padding: 13px; font: 600 16px/1 var(--sans); color: #fff;
+           background: var(--ocean); border: 0; border-radius: 10px; cursor: pointer; }
+  button.gold { background: var(--gold); color: var(--ink); }
+  button:disabled { opacity: .55; cursor: wait; }
+  .cardtop { display: flex; align-items: center; gap: 14px; margin-bottom: 14px; }
+  .meter { flex: 1; height: 8px; border-radius: 4px; background: var(--line); overflow: hidden; }
+  .clock { font: 700 20px/1 var(--mono); color: var(--ink); min-width: 56px; text-align: right; }
+  .clock.low { color: var(--red); }
+  .clock.stopped { opacity: .55; }
+  .meter i { display: block; height: 100%; background: var(--gold); transition: width .4s; }
+  .verdict { display: flex; gap: 14px; align-items: baseline; margin-top: 4px; }
+  .verdict .pts { font: 700 34px/1 var(--mono); color: var(--gold-ink); white-space: nowrap; }
+  .verdict.invalid .pts { color: var(--red); }
+  .verdict .comment { color: var(--muted); }
+  ol.rules { padding-left: 20px; margin: 0 0 6px; }
+  ol.rules li { margin-bottom: 5px; }
+  table.ladder, table.recap { width: 100%; border-collapse: collapse; font-size: 13px; margin-top: 10px; }
+  table.ladder td, table.recap td { padding: 5px 4px; border-bottom: 1px solid var(--line); }
+  table.ladder td:first-child { font-family: var(--mono); color: var(--muted); width: 92px; }
+  table.recap td:last-child { text-align: right; font: 600 13px var(--mono); }
+  .big { font: 700 46px/1 var(--mono); margin: 6px 0 2px; }
+  .giftbox { border: 2px dashed var(--gold); border-radius: 12px; padding: 14px 16px; margin-top: 12px; background: #fff; }
+  .giftbox h3 { margin: 0 0 4px; font: 600 12px var(--sans); text-transform: uppercase; letter-spacing: 1.5px; color: var(--muted); }
+  .giftbox p { margin: 0; font: 20px/1.35 var(--serif); white-space: pre-wrap; }
+  .error { color: var(--red); font-size: 14px; margin-top: 10px; }
+
+  /* ---------- HUD ---------- */
+  .hud { position: fixed; top: 14px; padding: 8px 14px; border-radius: 10px; color: #fff;
+         background: rgba(12,34,51,.75); backdrop-filter: blur(6px); font: 13px var(--sans); pointer-events: none; }
+  .hud .v { font: 700 20px var(--mono); display: block; }
+  #hud-lat { left: 14px; }
+  #hud-climb { right: 14px; text-align: right; }
+  #attempt-v, #left-v { display: block; }
+  #home { position: fixed; left: 50%; bottom: 40px; transform: translateX(-50%); width: auto; margin: 0;
+          padding: 10px 18px; background: var(--gold); color: var(--ink); border-radius: 999px;
+          box-shadow: 0 8px 24px rgba(0,0,0,.4); display: none; z-index: 4; }
+  #home.top { bottom: auto; top: 84px; }
+  #tip { position: fixed; pointer-events: none; padding: 4px 9px; border-radius: 6px; background: var(--ink);
+         color: #fff; font: 12px var(--sans); display: none; z-index: 5; }
+  #hint { position: fixed; bottom: 12px; left: 50%; transform: translateX(-50%); color: rgba(255,255,255,.55);
+          font: 12px var(--sans); pointer-events: none; white-space: nowrap; }
+</style>
+</head>
+<body>
+<div id="world">
+  <svg id="map"></svg>
+  <div id="trail"></div>
+  <div id="here"></div>
+  <div id="box"></div>
+</div>
+<div class="hud" id="hud-lat"><span class="v" id="lat-v">90.0°S</span><span id="tier-v">Pack Ice</span></div>
+<div class="hud" id="hud-climb"><span class="v" id="climb-v">0° / 180°</span><span id="attempt-v"></span><span id="left-v">5 answers left</span></div>
+<button id="home">Back to your box</button>
+<div id="tip"></div>
+<div id="hint">Drag the map to look around · hover a country for its name</div>
+
+<script>
+/* ================= config & state ================= */
+const MAP_URL = "https://cdn.jsdelivr.net/npm/world-atlas@2/countries-110m.json";
+// Where you end up if you don't make it: bands of degrees climbed (= how far north you got).
+const TIERS = [
+  { max: 59.9,  name: "Pack Ice",     blurb: "Still frozen in at the bottom of the world." },
+  { max: 107.9, name: "Doldrums",     blurb: "Drifting through the tropics with everyone else." },
+  { max: 149.9, name: "Westerlies",   blurb: "Well past the equator and picking up speed." },
+  { max: 179.9, name: "Tundra",       blurb: "Above the treeline. The pole was in sight." },
+  { max: 180,   name: "Ninety North", blurb: "Flag planted on the North Pole." },
+];
+const S = { cfg: { rounds: 5, goal_deg: 180, max_answer_deg: 72, niche_exponent: 1,
+                   niche_exponents: [1, 0.8, 0.6, 0.4, 0.2], max_answer: 80, prompt_seconds: 30 },
+            name: "", runId: "", prompts: [], round: 0, answers: [], climbed: 0, reveal: null,
+            busy: false, timer: 0, deadline: 0, prompt: "", attempt: 0 };
+
+const $ = (id) => document.getElementById(id);
+const world = $("world"), box = $("box"), svg = d3.select("#map");
+const clamp = (v, a, b) => Math.max(a, Math.min(b, v));
+const ease = (t) => t < .5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2;
+const tierOf = (deg) => TIERS.find((t) => deg <= t.max) || TIERS[TIERS.length - 1];
+const latOf = (deg) => -90 + clamp(deg, 0, 180);
+const fmtLat = (lat) => `${Math.abs(lat).toFixed(1)}°${lat < -0.05 ? "S" : lat > 0.05 ? "N" : ""}`;
+const fmtDeg = (d) => `${(+d).toFixed(d % 1 ? 1 : 0)}°`;
+const fmtTime = (s) => `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).padStart(2, "0")}`;
+const degOf = (niche) => niche > 0
+  ? S.cfg.max_answer_deg * Math.pow(Math.min(100, niche) / 100, S.cfg.niche_exponent) : 0;
+
+/* ================= geometry ================= */
+let vw, vh, Hm;                      // viewport, map height pole to pole (= the whole world layer)
+let lon0 = -65;                      // map centre longitude (start under the Americas)
+let boxLat = -90, camLat = -90;      // where the box is, where the camera is looking
+let nudge = 0;                       // extra vertical px from the player dragging the map
+const yOf = (lat) => (90 - lat) / 180 * Hm;
+const baseTy = () => vh * 0.68 - yOf(camLat);
+const proj = d3.geoEquirectangular(), geoPath = d3.geoPath(proj);
+let countries = [];
+
+const gOcean = svg.append("rect").attr("class", "ocean-bg");
+const gGrat = svg.append("path").attr("class", "graticule");
+const gLand = svg.append("g");
+const gLines = svg.append("g");
+
+function layout() {
+  vw = innerWidth; vh = innerHeight;
+  Hm = Math.max(vh * 3, 2100);       // ~60° of latitude per screen
+  world.style.height = Hm + "px";
+  svg.attr("width", vw).attr("height", Hm);
+  gOcean.attr("width", vw).attr("height", Hm);
+  proj.scale(Hm / Math.PI).translate([vw / 2, Hm / 2]);
+  drawLand(); drawLines(); placeChips(); frame();
+}
+
+function drawLand() {
+  proj.rotate([-lon0, 0]);
+  gGrat.attr("d", geoPath(d3.geoGraticule().step([30, 10])()));
+  gLand.selectAll("path").data(countries).join((enter) => enter.append("path").attr("class", "country")
+      .on("pointermove", (e, d) => { if (!drag) showTip(e, d.properties.name); })
+      .on("pointerleave", hideTip))
+    .attr("d", geoPath);
+}
+
+function drawLines() {
+  gLines.selectAll("*").remove();
+  const line = (lat, cls, label) => {
+    gLines.append("line").attr("class", "parallel " + cls).attr("x1", 0).attr("x2", vw)
+      .attr("y1", yOf(lat)).attr("y2", yOf(lat));
+    if (label) gLines.append("text").attr("class", "line-label").attr("x", vw - 14)
+      .attr("y", yOf(lat) - 7).attr("text-anchor", "end").text(label);
+  };
+  for (let lat = -80; lat <= 80; lat += 10)
+    gLines.append("text").attr("class", "lat-label").attr("x", 12).attr("y", yOf(lat) - 5)
+      .text(lat ? `${Math.abs(lat)}°${lat < 0 ? "S" : "N"}` : "0°");
+  line(0, "equator", "Equator");
+  line(-66.56, "", "Antarctic Circle"); line(66.56, "", "Arctic Circle");
+  line(-23.44, "", "Tropic of Capricorn"); line(23.44, "", "Tropic of Cancer");
+  line(89.85, "pole");
+  let lo = 0;  // where-you-landed tiers down the left side, centred in their band
+  for (const t of TIERS.slice(0, -1)) {
+    gLines.append("text").attr("class", "band-label").attr("x", 64)
+      .attr("y", yOf(latOf((lo + t.max) / 2))).text(t.name);
+    lo = t.max;
+  }
+  gLines.append("text").attr("class", "pole-label").attr("x", vw - 14).attr("y", 166)
+    .attr("text-anchor", "end").text("North Pole · 90°N · your gift");
+  gLines.append("text").attr("class", "pole-label").attr("x", vw - 14).attr("y", Hm - 14)
+    .attr("text-anchor", "end").text("South Pole · 90°S · start");
+}
+
+/* camera + everything that follows latitude; the camera never shows past either pole */
+function frame() {
+  const ty = clamp(baseTy() + nudge, vh - Hm, 0);
+  scrollTo(0, 0);   // focus() must never scroll the page itself
+  world.style.transform = `translate3d(0, ${ty}px, 0)`;
+  const y = yOf(boxLat);
+  box.style.top = y + "px";
+  box.classList.toggle("below", y + ty - box.offsetHeight - 14 < 8);
+  $("here").style.top = y + "px";
+  $("trail").style.top = y + "px";
+  $("trail").style.height = (Hm - y) + "px";
+  const r = box.getBoundingClientRect(), off = r.bottom < 0 || r.top > vh;
+  $("home").style.display = off ? "block" : "none";
+  $("home").classList.toggle("top", r.bottom < 0);
+  $("home").textContent = r.bottom < 0 ? "↑ Back to your box" : "↓ Back to your box";
+  $("lat-v").textContent = fmtLat(boxLat);
+  $("tier-v").textContent = tierOf(boxLat + 90).name;
+}
+
+/* box climbs first, the camera follows a beat later */
+function travel(toLat, ms = 1900) {
+  return new Promise((done) => {
+    const b0 = boxLat, c0 = camLat, n0 = nudge, t0 = performance.now(), lag = 400;
+    const step = (t) => {
+      const e = t - t0;
+      boxLat = b0 + (toLat - b0) * ease(clamp(e / ms, 0, 1));
+      const pc = ease(clamp((e - lag) / ms, 0, 1));
+      camLat = c0 + (toLat - c0) * pc; nudge = n0 * (1 - pc);
+      frame();
+      e < ms + lag ? requestAnimationFrame(step) : done();
+    };
+    requestAnimationFrame(step);
+  });
+}
+
+/* ================= map interaction ================= */
+let drag = null, raf = 0;
+const clampNudge = (n) => clamp(n, vh - Hm - baseTy(), -baseTy());
+world.addEventListener("pointerdown", (e) => {
+  if (e.target.closest("#box")) return;
+  nudge = clampNudge(nudge);
+  drag = { x: e.clientX, y: e.clientY, lon: lon0, nudge };
+  world.classList.add("dragging"); world.setPointerCapture(e.pointerId); hideTip();
+});
+world.addEventListener("pointermove", (e) => {
+  if (!drag) return;
+  lon0 = drag.lon - (e.clientX - drag.x) / (2 * Hm) * 360;
+  nudge = clampNudge(drag.nudge + (e.clientY - drag.y));
+  if (!raf) raf = requestAnimationFrame(() => { raf = 0; drawLand(); frame(); });
+});
+const endDrag = () => { drag = null; world.classList.remove("dragging"); };
+world.addEventListener("pointerup", endDrag);
+world.addEventListener("pointercancel", endDrag);
+addEventListener("wheel", (e) => {
+  if (e.target.closest && e.target.closest("#box")) return;
+  nudge = clampNudge(nudge - e.deltaY); frame();
+}, { passive: true });
+function showTip(e, name) { const t = $("tip"); t.textContent = name; t.style.display = "block";
+  t.style.left = e.clientX + 12 + "px"; t.style.top = e.clientY + 12 + "px"; }
+function hideTip() { $("tip").style.display = "none"; }
+addEventListener("resize", layout);
+$("home").onclick = () => {   // glide the camera back to the box
+  const n0 = nudge, t0 = performance.now();
+  const step = (t) => { const k = ease(clamp((t - t0) / 600, 0, 1)); nudge = n0 * (1 - k); frame();
+                        if (k < 1) requestAnimationFrame(step); };
+  nudge = clampNudge(nudge); requestAnimationFrame(step);
+};
+
+/* ================= isolated answers ================= */
+const chips = [];   // {el, lat, i}
+function placeChips() {
+  const bw = box.offsetWidth || 440, wide = vw >= bw + 2 * 200;
+  for (const c of chips) {
+    const left = c.i % 2 === 0;
+    if (wide) {   // beside the box, just above the line where the answer was given
+      c.el.style.left = (left ? vw / 2 - bw / 2 - 18 : vw / 2 + bw / 2 + 18) + "px";
+      c.el.style.top = yOf(c.lat) - 40 + "px";
+      c.el.style.transform = left ? "translateX(-100%)" : "none";
+    } else {      // narrow screens: just under the line, staggered
+      c.el.style.left = vw / 2 + (left ? -80 : 80) + "px";
+      c.el.style.top = Math.min(yOf(c.lat) + 10, Hm - 44) + "px";
+      c.el.style.transform = "translateX(-50%)";
+    }
+  }
+}
+function isolate(answer, v, lat) {
+  const input = $("answer"), r = input.getBoundingClientRect(), w = world.getBoundingClientRect();
+  const el = document.createElement("div");
+  el.className = "chip" + (v.valid ? "" : " invalid");
+  el.append(answer);
+  const b = document.createElement("b"); b.textContent = v.valid ? `+${fmtDeg(v.degrees)}` : v.expired ? "⏱ 0°" : "✗ 0°"; el.append(b);
+  el.style.left = r.left - w.left + 4 + "px"; el.style.top = r.top - w.top + 4 + "px";
+  el.style.transform = "scale(1.08)";
+  world.insertBefore(el, box);
+  input.value = ""; input.style.visibility = "hidden";
+  chips.push({ el, lat, i: chips.length });
+  requestAnimationFrame(() => requestAnimationFrame(placeChips));
+  return new Promise((res) => setTimeout(res, 700));
+}
+function clearChips() { chips.splice(0).forEach((c) => c.el.remove()); }
+
+/* ================= timer & HUD ================= */
+/* the clock on the prompt card: restarts for each prompt, freezes when the answer is submitted */
+/* the countdown on the prompt card. The server owns the deadline; at zero the prompt expires. */
+function startCountdown(remaining) {
+  stopTimer(); S.deadline = performance.now() + remaining * 1000;
+  const c = $("clock"); if (c) c.classList.remove("stopped");
+  const tick = () => {
+    const left = Math.max(0, (S.deadline - performance.now()) / 1000);
+    const c = $("clock"); if (c) { c.textContent = fmtTime(Math.ceil(left)); c.classList.toggle("low", left <= 10); }
+    if (left <= 0) { stopTimer(); submit(true); }
+  };
+  tick(); S.timer = setInterval(tick, 200);
+}
+function stopTimer() {
+  clearInterval(S.timer); S.timer = 0;
+  const c = $("clock"); if (c) c.classList.add("stopped");
+}
+function hudClimb() {
+  $("climb-v").textContent = `${fmtDeg(S.climbed)} / ${fmtDeg(S.cfg.goal_deg)}`;
+  $("attempt-v").textContent = S.attempt ? `Attempt ${S.attempt}` : "";
+  const left = S.cfg.rounds - S.answers.length;
+  $("left-v").textContent = `${left} answer${left === 1 ? "" : "s"} left`;
+}
+
+/* ================= API ================= */
+async function api(path, body) {
+  const res = await fetch(path, body === undefined ? {} : {
+    method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) });
+  const data = await res.json().catch(() => ({}));
+  if (!res.ok) throw new Error(data.detail || `Request failed (${res.status})`);
+  return data;
+}
+const err = (msg) => { const e = $("error"); if (e) e.textContent = msg || ""; };
+
+/* ================= box screens ================= */
+const h = (html) => { box.innerHTML = html + '<div class="error" id="error"></div>'; frame(); };
+const meter = () => `<div class="meter"><i style="width:${S.climbed / S.cfg.goal_deg * 100}%"></i></div>`;
+
+function screenName(names) {
+  h(`<h1>Ninety North</h1>
+     <p class="sub">Your gift is waiting at the North Pole. Name niche things to climb there.</p>
+     <select id="name"><option value="">Choose your name…</option></select>
+     <button id="go">Continue</button>`);
+  for (const n of names) $("name").add(new Option(n, n));
+  if (S.name) $("name").value = S.name;
+  $("go").onclick = async () => {
+    S.name = $("name").value;
+    if (!S.name) return err("Pick your name first.");
+    try {
+      const lv = await api(`/api/level?name=${encodeURIComponent(S.name)}`);
+      S.attempt = lv.attempt;
+      S.cfg.niche_exponent = lv.exponent;
+    } catch (e) { return err(e.message); }
+    screenRules();
+  };
+}
+
+function screenRules() {
+  const c = S.cfg, maxPer = c.max_answer_deg;
+  h(`<h2>How to climb</h2>
+     <p class="sub">Attempt ${S.attempt}</p>
+     <ol class="rules">
+       <li>You start at the South Pole. The North Pole is <b>${fmtDeg(c.goal_deg)}</b> of latitude away.</li>
+       <li>Each round gives you a category. Name <b>one</b> thing that fits.</li>
+       <li>An AI judge rates how obscure (but correct) it is, and you climb up to <b>${fmtDeg(maxPer)}</b> per answer.</li>
+       <li>Reach the pole within <b>${c.rounds}</b> answers and your gift is revealed on the spot.</li>
+       <li>Each prompt expires after <b>${c.prompt_seconds} seconds</b>. If the clock runs out, that round scores <b>0°</b>.</li>
+     </ol>
+     <table class="ladder" id="ladder"></table>
+     <button id="go" class="gold">Start at the South Pole</button>`);
+  for (const [label, niche] of [["Obvious", 10], ["Common", 25], ["Decent", 40], ["Deep cut", 70], ["Absurd", 100]]) {
+    const row = $("ladder").insertRow();
+    row.insertCell().textContent = `+${fmtDeg(degOf(niche))}`;
+    row.insertCell().textContent = `${label} answer (judged ${niche}/100)`;
+  }
+  $("go").onclick = startRun;
+}
+
+async function startRun() {
+  err("");
+  try {
+    const r = await api("/api/challenge/start", { name: S.name });
+    clearChips();
+    if (boxLat > -89.9) { box.style.visibility = "hidden"; await travel(-90, 1400); box.style.visibility = ""; }
+    S.cfg.niche_exponent = r.exponent; S.attempt = r.attempt;
+    Object.assign(S, { runId: r.run_id, round: 0, answers: [], climbed: 0, reveal: null });
+    hudClimb(); screenRound();
+  } catch (e) { err(e.message); }
+}
+
+async function screenRound() {
+  const togo = S.cfg.goal_deg - S.climbed;
+  h(`<div class="cardtop">${meter()}<span class="clock" id="clock">${fmtTime(S.cfg.prompt_seconds)}</span></div>
+     <div class="kicker"><span>Answer ${S.round + 1} of ${S.cfg.rounds}</span><span id="k-togo">${fmtDeg(togo)} to the pole</span></div>
+     <div class="prompt" id="prompt">…</div>
+     <input type="text" id="answer" autocomplete="off" spellcheck="false" placeholder="Your most niche answer" disabled>
+     <div id="verdict"></div>
+     <button id="go" disabled>Submit</button>`);
+  try {
+    const r = await api(`/api/challenge/${S.runId}/round/${S.round}/open`, {});
+    S.prompt = r.prompt;
+    $("prompt").textContent = r.prompt;
+    $("answer").maxLength = S.cfg.max_answer;
+    $("answer").disabled = false; $("go").disabled = false;
+    $("answer").focus({ preventScroll: true });
+    $("go").onclick = () => submit();
+    $("answer").addEventListener("keydown", (e) => { if (e.key === "Enter") submit(); });
+    startCountdown(r.remaining);
+  } catch (e) { err(e.message); }
+}
+
+async function submit(timedOut = false) {
+  if (S.busy) return;
+  const input = $("answer"), go = $("go");
+  const answer = input.value.trim();
+  if (!timedOut && !answer) return err("Type an answer first.");
+  S.busy = true; err(""); stopTimer();
+  go.disabled = true; input.disabled = true;
+  go.textContent = timedOut ? "Time's up!" : "The judge is thinking…";
+  try {
+    const v = await api(`/api/challenge/${S.runId}/answer`, { round: S.round, answer, timed_out: timedOut });
+    const fromLat = boxLat, label = answer || "No answer";
+    S.answers.push({ prompt: S.prompt, ...v, answer: label }); S.climbed = v.climbed;
+    go.textContent = v.expired ? "Time's up: 0°" : v.valid ? `+${fmtDeg(v.degrees)} north` : "Not valid: 0°";
+    await isolate(label, v, fromLat);                        // the answer lifts out of the box
+    const vd = $("verdict"); vd.className = "verdict" + (v.valid ? "" : " invalid");
+    vd.innerHTML = '<span class="pts"></span><span class="comment"></span>';
+    vd.firstChild.textContent = v.valid ? `+${fmtDeg(v.degrees)}` : "0°";
+    vd.lastChild.textContent = v.comment;
+    $("answer").remove(); frame();
+    await travel(latOf(S.climbed));                          // then the box climbs north
+    hudClimb();
+    box.querySelector(".meter i").style.width = `${S.climbed / S.cfg.goal_deg * 100}%`;
+    $("k-togo").textContent = `${fmtDeg(S.cfg.goal_deg - S.climbed)} to the pole`;
+    if (v.done && S.climbed >= S.cfg.goal_deg) { S.busy = false; return finish(); }   // made it: reveal now
+    go.disabled = false;
+    go.textContent = v.done ? "See where you landed" : "Next category";
+    go.onclick = v.done ? finish : next; go.focus({ preventScroll: true });
+  } catch (e) {
+    S.busy = false;
+    if (timedOut) { setTimeout(() => submit(true), 1000); return; }   // the buzzer always gets through
+    err(e.message); go.disabled = false; go.textContent = "Submit"; input.disabled = false;
+    startCountdown(Math.max(0, (S.deadline - performance.now()) / 1000));
+  } finally { S.busy = false; }
+}
+
+function next() { S.round += 1; screenRound(); }
+
+async function finish() {
+  try {
+    const r = await api(`/api/challenge/${S.runId}/result`);
+    if (r.passed) { S.reveal = r.reveal; return screenReveal(r); }
+    const t = tierOf(r.climbed);
+    h(`<div class="kicker"><span>Out of answers at</span><span>${fmtLat(latOf(r.climbed))}</span></div>
+       <h2>${t.name}</h2>
+       <p class="sub" style="margin:0">${t.blurb}</p>
+       <div class="big">${fmtDeg(r.climbed)}<span style="font-size:16px;color:var(--muted)"> of ${fmtDeg(r.goal_deg)}</span></div>
+       <table class="recap" id="recap"></table>
+       <p class="sub" style="margin:12px 0 0">${fmtDeg(r.goal_deg - r.climbed)} short of the pole.</p>
+       <button id="go">Try again with new categories</button>`);
+    recap();
+    $("go").onclick = startRun;
+  } catch (e) { err(e.message); }
+}
+
+function recap() {
+  for (const a of S.answers) {
+    const row = $("recap").insertRow();
+    row.insertCell().textContent = a.prompt;
+    row.insertCell().textContent = a.answer;
+    row.insertCell().textContent = fmtTime(a.secs);
+    row.insertCell().textContent = a.valid ? `+${fmtDeg(a.degrees)}` : a.expired ? "⏱ 0°" : "✗ 0°";
+  }
+}
+
+function screenReveal(r) {
+  h(`<div class="kicker"><span>North Pole · ${r.answers_used} answer${r.answers_used === 1 ? "" : "s"}</span><span>${fmtLat(90)}</span></div>
+     <h2 id="for"></h2>
+     <div class="giftbox"><h3>Your gift</h3><p id="gift"></p></div>
+     <div class="giftbox"><h3>Why it's yours</h3><p id="why"></p></div>`);
+  $("for").textContent = `For ${S.name}`;
+  $("gift").textContent = S.reveal.gift;
+  $("why").textContent = S.reveal.reasoning;
+}
+
+/* ================= boot ================= */
+(async function init() {
+  layout();
+  // keep the card on the right side of the latitude line when its height changes (e.g. recap rows)
+  new ResizeObserver(() => frame()).observe(box);
+  let names = [];
+  try {
+    const [n, cfg] = await Promise.all([api("/api/names"), api("/api/config")]);
+    names = n; S.cfg = cfg; drawLines(); hudClimb();
+  } catch (e) { console.error(e); }
+  screenName(names);
+  try {
+    const topo = await (await fetch(MAP_URL)).json();
+    countries = topojson.feature(topo, topo.objects.countries).features;
+    drawLand();
+  } catch (e) { console.warn("Map data failed to load; continuing with the grid only.", e); }
+})();
+</script>
+</body>
+</html>

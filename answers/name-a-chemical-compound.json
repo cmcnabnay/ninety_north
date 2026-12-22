@@ -1,0 +1,768 @@
+{
+ "prompt": "Name a chemical compound",
+ "model": "sonnet",
+ "complete_set": false,
+ "answers": [
+  {
+   "name": "Water",
+   "niche": 1,
+   "aliases": [
+    "H2O",
+    "dihydrogen monoxide"
+   ]
+  },
+  {
+   "name": "Carbon dioxide",
+   "niche": 8,
+   "aliases": [
+    "CO2"
+   ]
+  },
+  {
+   "name": "Sodium chloride",
+   "niche": 9,
+   "aliases": [
+    "NaCl",
+    "table salt",
+    "salt"
+   ]
+  },
+  {
+   "name": "Glucose",
+   "niche": 17,
+   "aliases": [
+    "C6H12O6",
+    "dextrose",
+    "blood sugar"
+   ]
+  },
+  {
+   "name": "Methane",
+   "niche": 18,
+   "aliases": [
+    "CH4"
+   ]
+  },
+  {
+   "name": "Carbon monoxide",
+   "niche": 22,
+   "aliases": [
+    "CO"
+   ]
+  },
+  {
+   "name": "Ammonia",
+   "niche": 23,
+   "aliases": [
+    "NH3"
+   ]
+  },
+  {
+   "name": "Hydrochloric acid",
+   "niche": 24,
+   "aliases": [
+    "HCl",
+    "hydrogen chloride",
+    "muriatic acid"
+   ]
+  },
+  {
+   "name": "Sulfuric acid",
+   "niche": 25,
+   "aliases": [
+    "H2SO4",
+    "sulphuric acid",
+    "oil of vitriol"
+   ]
+  },
+  {
+   "name": "Ethanol",
+   "niche": 26,
+   "aliases": [
+    "ethyl alcohol",
+    "alcohol",
+    "C2H5OH",
+    "grain alcohol"
+   ]
+  },
+  {
+   "name": "Hydrogen peroxide",
+   "niche": 28,
+   "aliases": [
+    "H2O2"
+   ]
+  },
+  {
+   "name": "Sodium bicarbonate",
+   "niche": 30,
+   "aliases": [
+    "baking soda",
+    "NaHCO3",
+    "sodium hydrogen carbonate",
+    "bicarbonate of soda"
+   ]
+  },
+  {
+   "name": "Sucrose",
+   "niche": 31,
+   "aliases": [
+    "table sugar",
+    "sugar",
+    "C12H22O11"
+   ]
+  },
+  {
+   "name": "Sodium hydroxide",
+   "niche": 32,
+   "aliases": [
+    "NaOH",
+    "lye",
+    "caustic soda"
+   ]
+  },
+  {
+   "name": "Calcium carbonate",
+   "niche": 35,
+   "aliases": [
+    "CaCO3",
+    "chalk",
+    "limestone"
+   ]
+  },
+  {
+   "name": "Propane",
+   "niche": 36,
+   "aliases": [
+    "C3H8"
+   ]
+  },
+  {
+   "name": "Nitrous oxide",
+   "niche": 39,
+   "aliases": [
+    "N2O",
+    "laughing gas",
+    "dinitrogen monoxide"
+   ]
+  },
+  {
+   "name": "Acetic acid",
+   "niche": 39,
+   "aliases": [
+    "ethanoic acid",
+    "CH3COOH"
+   ]
+  },
+  {
+   "name": "Caffeine",
+   "niche": 41,
+   "aliases": [
+    "1,3,7-trimethylxanthine"
+   ]
+  },
+  {
+   "name": "Nitric acid",
+   "niche": 42,
+   "aliases": [
+    "HNO3",
+    "aqua fortis"
+   ]
+  },
+  {
+   "name": "Butane",
+   "niche": 43,
+   "aliases": [
+    "C4H10"
+   ]
+  },
+  {
+   "name": "Sulfur dioxide",
+   "niche": 45,
+   "aliases": [
+    "SO2",
+    "sulphur dioxide"
+   ]
+  },
+  {
+   "name": "Silicon dioxide",
+   "niche": 45,
+   "aliases": [
+    "silica",
+    "SiO2",
+    "quartz"
+   ]
+  },
+  {
+   "name": "Benzene",
+   "niche": 46,
+   "aliases": [
+    "C6H6"
+   ]
+  },
+  {
+   "name": "Methanol",
+   "niche": 46,
+   "aliases": [
+    "methyl alcohol",
+    "wood alcohol",
+    "CH3OH"
+   ]
+  },
+  {
+   "name": "Acetone",
+   "niche": 47,
+   "aliases": [
+    "propanone",
+    "dimethyl ketone"
+   ]
+  },
+  {
+   "name": "Nitrogen dioxide",
+   "niche": 48,
+   "aliases": [
+    "NO2"
+   ]
+  },
+  {
+   "name": "Fructose",
+   "niche": 49,
+   "aliases": [
+    "fruit sugar",
+    "levulose"
+   ]
+  },
+  {
+   "name": "Iron(III) oxide",
+   "niche": 50,
+   "aliases": [
+    "rust",
+    "ferric oxide",
+    "Fe2O3"
+   ]
+  },
+  {
+   "name": "Potassium chloride",
+   "niche": 50,
+   "aliases": [
+    "KCl"
+   ]
+  },
+  {
+   "name": "Aspirin",
+   "niche": 51,
+   "aliases": [
+    "acetylsalicylic acid",
+    "ASA"
+   ]
+  },
+  {
+   "name": "Octane",
+   "niche": 52,
+   "aliases": [
+    "C8H18",
+    "n-octane"
+   ]
+  },
+  {
+   "name": "Citric acid",
+   "niche": 52,
+   "aliases": []
+  },
+  {
+   "name": "Ethylene",
+   "niche": 54,
+   "aliases": [
+    "ethene",
+    "C2H4"
+   ]
+  },
+  {
+   "name": "Hydrogen sulfide",
+   "niche": 54,
+   "aliases": [
+    "H2S",
+    "hydrogen sulphide",
+    "sewer gas"
+   ]
+  },
+  {
+   "name": "Trinitrotoluene",
+   "niche": 54,
+   "aliases": [
+    "TNT",
+    "2,4,6-trinitrotoluene"
+   ]
+  },
+  {
+   "name": "Ethane",
+   "niche": 54,
+   "aliases": [
+    "C2H6"
+   ]
+  },
+  {
+   "name": "Formaldehyde",
+   "niche": 54,
+   "aliases": [
+    "methanal",
+    "CH2O"
+   ]
+  },
+  {
+   "name": "Acetylene",
+   "niche": 55,
+   "aliases": [
+    "ethyne",
+    "C2H2"
+   ]
+  },
+  {
+   "name": "Calcium oxide",
+   "niche": 57,
+   "aliases": [
+    "quicklime",
+    "CaO",
+    "lime"
+   ]
+  },
+  {
+   "name": "Potassium cyanide",
+   "niche": 57,
+   "aliases": [
+    "KCN"
+   ]
+  },
+  {
+   "name": "Isopropyl alcohol",
+   "niche": 57,
+   "aliases": [
+    "isopropanol",
+    "2-propanol",
+    "rubbing alcohol",
+    "IPA"
+   ]
+  },
+  {
+   "name": "Copper(II) sulfate",
+   "niche": 58,
+   "aliases": [
+    "copper sulfate",
+    "CuSO4",
+    "blue vitriol"
+   ]
+  },
+  {
+   "name": "Nicotine",
+   "niche": 58,
+   "aliases": []
+  },
+  {
+   "name": "Ascorbic acid",
+   "niche": 58,
+   "aliases": [
+    "vitamin C"
+   ]
+  },
+  {
+   "name": "Monosodium glutamate",
+   "niche": 58,
+   "aliases": [
+    "MSG",
+    "sodium glutamate"
+   ]
+  },
+  {
+   "name": "Paracetamol",
+   "niche": 58,
+   "aliases": [
+    "acetaminophen",
+    "APAP"
+   ]
+  },
+  {
+   "name": "Potassium nitrate",
+   "niche": 59,
+   "aliases": [
+    "saltpeter",
+    "saltpetre",
+    "KNO3",
+    "niter"
+   ]
+  },
+  {
+   "name": "Ammonium nitrate",
+   "niche": 59,
+   "aliases": [
+    "NH4NO3"
+   ]
+  },
+  {
+   "name": "Adenosine triphosphate",
+   "niche": 60,
+   "aliases": [
+    "ATP"
+   ]
+  },
+  {
+   "name": "Dopamine",
+   "niche": 60,
+   "aliases": []
+  },
+  {
+   "name": "Chloroform",
+   "niche": 60,
+   "aliases": [
+    "trichloromethane",
+    "CHCl3"
+   ]
+  },
+  {
+   "name": "Nitroglycerin",
+   "niche": 60,
+   "aliases": [
+    "glyceryl trinitrate",
+    "nitroglycerine"
+   ]
+  },
+  {
+   "name": "Ibuprofen",
+   "niche": 60,
+   "aliases": []
+  },
+  {
+   "name": "Magnesium sulfate",
+   "niche": 61,
+   "aliases": [
+    "Epsom salt",
+    "MgSO4"
+   ]
+  },
+  {
+   "name": "Sodium fluoride",
+   "niche": 61,
+   "aliases": [
+    "NaF"
+   ]
+  },
+  {
+   "name": "Adrenaline",
+   "niche": 61,
+   "aliases": [
+    "epinephrine"
+   ]
+  },
+  {
+   "name": "Urea",
+   "niche": 62,
+   "aliases": [
+    "carbamide"
+   ]
+  },
+  {
+   "name": "Phosphoric acid",
+   "niche": 62,
+   "aliases": [
+    "H3PO4"
+   ]
+  },
+  {
+   "name": "Serotonin",
+   "niche": 62,
+   "aliases": [
+    "5-hydroxytryptamine",
+    "5-HT"
+   ]
+  },
+  {
+   "name": "Glycerol",
+   "niche": 64,
+   "aliases": [
+    "glycerin",
+    "glycerine"
+   ]
+  },
+  {
+   "name": "Titanium dioxide",
+   "niche": 64,
+   "aliases": [
+    "TiO2",
+    "titania"
+   ]
+  },
+  {
+   "name": "Capsaicin",
+   "niche": 64,
+   "aliases": []
+  },
+  {
+   "name": "Ethylene glycol",
+   "niche": 65,
+   "aliases": [
+    "antifreeze",
+    "ethane-1,2-diol"
+   ]
+  },
+  {
+   "name": "Tetrahydrocannabinol",
+   "niche": 65,
+   "aliases": [
+    "THC"
+   ]
+  },
+  {
+   "name": "Dichlorodiphenyltrichloroethane",
+   "niche": 65,
+   "aliases": [
+    "DDT"
+   ]
+  },
+  {
+   "name": "Silver nitrate",
+   "niche": 67,
+   "aliases": [
+    "AgNO3",
+    "lunar caustic"
+   ]
+  },
+  {
+   "name": "Ozone",
+   "niche": 68,
+   "aliases": [
+    "trioxygen"
+   ]
+  },
+  {
+   "name": "Phenol",
+   "niche": 68,
+   "aliases": [
+    "carbolic acid"
+   ]
+  },
+  {
+   "name": "Potassium permanganate",
+   "niche": 68,
+   "aliases": [
+    "KMnO4",
+    "Condy's crystals"
+   ]
+  },
+  {
+   "name": "Chlorophyll a",
+   "niche": 68,
+   "aliases": [
+    "chlorophyll"
+   ]
+  },
+  {
+   "name": "Sulfur hexafluoride",
+   "niche": 70,
+   "aliases": [
+    "SF6",
+    "sulphur hexafluoride"
+   ]
+  },
+  {
+   "name": "Naphthalene",
+   "niche": 70,
+   "aliases": [
+    "C10H8"
+   ]
+  },
+  {
+   "name": "Penicillin G",
+   "niche": 70,
+   "aliases": [
+    "benzylpenicillin"
+   ]
+  },
+  {
+   "name": "Diethyl ether",
+   "niche": 70,
+   "aliases": [
+    "ether",
+    "ethoxyethane"
+   ]
+  },
+  {
+   "name": "Polytetrafluoroethylene",
+   "niche": 70,
+   "aliases": [
+    "PTFE",
+    "Teflon"
+   ]
+  },
+  {
+   "name": "Uranium hexafluoride",
+   "niche": 74,
+   "aliases": [
+    "UF6",
+    "hex"
+   ]
+  },
+  {
+   "name": "Dimethyl sulfoxide",
+   "niche": 76,
+   "aliases": [
+    "DMSO"
+   ]
+  },
+  {
+   "name": "Sodium azide",
+   "niche": 77,
+   "aliases": [
+    "NaN3"
+   ]
+  },
+  {
+   "name": "Theobromine",
+   "niche": 78,
+   "aliases": []
+  },
+  {
+   "name": "Buckminsterfullerene",
+   "niche": 78,
+   "aliases": [
+    "C60",
+    "buckyball"
+   ]
+  },
+  {
+   "name": "Tetrodotoxin",
+   "niche": 79,
+   "aliases": [
+    "TTX"
+   ]
+  },
+  {
+   "name": "Fluoroantimonic acid",
+   "niche": 79,
+   "aliases": [
+    "HSbF6"
+   ]
+  },
+  {
+   "name": "Cisplatin",
+   "niche": 80,
+   "aliases": [
+    "cis-diamminedichloroplatinum(II)"
+   ]
+  },
+  {
+   "name": "Dimethylmercury",
+   "niche": 80,
+   "aliases": [
+    "(CH3)2Hg"
+   ]
+  },
+  {
+   "name": "Cadaverine",
+   "niche": 80,
+   "aliases": [
+    "1,5-diaminopentane",
+    "pentamethylenediamine"
+   ]
+  },
+  {
+   "name": "Denatonium benzoate",
+   "niche": 82,
+   "aliases": [
+    "Bitrex",
+    "denatonium"
+   ]
+  },
+  {
+   "name": "Chlorine trifluoride",
+   "niche": 83,
+   "aliases": [
+    "ClF3"
+   ]
+  },
+  {
+   "name": "Geosmin",
+   "niche": 83,
+   "aliases": []
+  },
+  {
+   "name": "Ferrocene",
+   "niche": 84,
+   "aliases": [
+    "bis(cyclopentadienyl)iron"
+   ]
+  },
+  {
+   "name": "Thioacetone",
+   "niche": 89,
+   "aliases": [
+    "propane-2-thione"
+   ]
+  },
+  {
+   "name": "Cubane",
+   "niche": 89,
+   "aliases": [
+    "C8H8 cubane"
+   ]
+  },
+  {
+   "name": "Dioxygen difluoride",
+   "niche": 89,
+   "aliases": [
+    "FOOF",
+    "O2F2"
+   ]
+  },
+  {
+   "name": "Wilkinson's catalyst",
+   "niche": 90,
+   "aliases": [
+    "chloridotris(triphenylphosphine)rhodium(I)",
+    "RhCl(PPh3)3"
+   ]
+  },
+  {
+   "name": "Azidoazide azide",
+   "niche": 91,
+   "aliases": [
+    "C2N14",
+    "1-diazidocarbamoyl-5-azidotetrazole"
+   ]
+  },
+  {
+   "name": "Octanitrocubane",
+   "niche": 92,
+   "aliases": [
+    "ONC"
+   ]
+  },
+  {
+   "name": "Zeise's salt",
+   "niche": 92,
+   "aliases": [
+    "potassium trichloro(ethylene)platinate(II)"
+   ]
+  },
+  {
+   "name": "Hexanitrohexaazaisowurtzitane",
+   "niche": 93,
+   "aliases": [
+    "CL-20",
+    "HNIW"
+   ]
+  },
+  {
+   "name": "Triskaidecane",
+   "niche": 94,
+   "aliases": [
+    "tridecane",
+    "C13H28"
+   ]
+  },
+  {
+   "name": "Selenophenol",
+   "niche": 95,
+   "aliases": [
+    "benzeneselenol"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,852 @@
+{
+ "prompt": "Name an energy drink",
+ "model": "deepseek-v4.1-flash-free",
+ "complete_set": false,
+ "answers": [
+  {
+   "name": "Red Bull",
+   "niche": 1,
+   "aliases": [
+    "Red Bull Energy Drink"
+   ]
+  },
+  {
+   "name": "Monster Energy",
+   "niche": 2,
+   "aliases": [
+    "Monster",
+    "Monster Original",
+    "Original Monster",
+    "Monster Energy Original",
+    "Monster Green"
+   ]
+  },
+  {
+   "name": "Rockstar Energy",
+   "niche": 3,
+   "aliases": [
+    "Rockstar",
+    "Rockstar Energy Drink",
+    "Rockstar Original"
+   ]
+  },
+  {
+   "name": "Celsius",
+   "niche": 4,
+   "aliases": [
+    "Celsius Energy",
+    "Celsius Energy Drink"
+   ]
+  },
+  {
+   "name": "Bang Energy",
+   "niche": 5,
+   "aliases": [
+    "Bang",
+    "Bang Energy Drink"
+   ]
+  },
+  {
+   "name": "Reign Energy",
+   "niche": 6,
+   "aliases": [
+    "Reign",
+    "Reign Total Body Fuel",
+    "Reign Energy Drink"
+   ]
+  },
+  {
+   "name": "Ghost Energy",
+   "niche": 7,
+   "aliases": [
+    "Ghost",
+    "Ghost Energy Drink"
+   ]
+  },
+  {
+   "name": "C4 Energy",
+   "niche": 8,
+   "aliases": [
+    "C4",
+    "C4 Energy Drink"
+   ]
+  },
+  {
+   "name": "Alani Nu Energy",
+   "niche": 9,
+   "aliases": [
+    "Alani Nu",
+    "Alani Nu Energy Drink",
+    "Alani"
+   ]
+  },
+  {
+   "name": "Prime Energy",
+   "niche": 10,
+   "aliases": [
+    "Prime Energy Drink",
+    "Prime"
+   ]
+  },
+  {
+   "name": "NOS Energy Drink",
+   "niche": 11,
+   "aliases": [
+    "NOS",
+    "NOS Energy",
+    "NOS Original"
+   ]
+  },
+  {
+   "name": "Full Throttle",
+   "niche": 12,
+   "aliases": [
+    "Full Throttle Energy Drink",
+    "Full Throttle Energy",
+    "Full Throttle Original"
+   ]
+  },
+  {
+   "name": "Amp Energy",
+   "niche": 13,
+   "aliases": [
+    "Amp",
+    "AMP Energy Drink",
+    "Mountain Dew Amp",
+    "Amp Energy Original"
+   ]
+  },
+  {
+   "name": "Venom Energy",
+   "niche": 14,
+   "aliases": [
+    "Venom",
+    "Venom Energy Drink",
+    "Venom Original"
+   ]
+  },
+  {
+   "name": "Java Monster",
+   "niche": 15,
+   "aliases": [
+    "Monster Java",
+    "Java Monster Energy",
+    "Monster Energy Java"
+   ]
+  },
+  {
+   "name": "Monster Energy Zero Ultra",
+   "niche": 16,
+   "aliases": [
+    "Monster Ultra",
+    "Monster Zero Ultra",
+    "White Monster",
+    "Ultra Zero",
+    "Monster Energy Ultra Zero"
+   ]
+  },
+  {
+   "name": "Red Bull Sugarfree",
+   "niche": 17,
+   "aliases": [
+    "Sugarfree Red Bull",
+    "Red Bull SF"
+   ]
+  },
+  {
+   "name": "Monster Energy Mango Loco",
+   "niche": 18,
+   "aliases": [
+    "Monster Mango Loco",
+    "Mango Loco",
+    "Monster Energy Mango Loco Juice"
+   ]
+  },
+  {
+   "name": "Rockstar Punched",
+   "niche": 19,
+   "aliases": [
+    "Rockstar Punched Fruit Punch",
+    "Rockstar Fruit Punch"
+   ]
+  },
+  {
+   "name": "Red Bull Zero",
+   "niche": 20,
+   "aliases": [
+    "Red Bull Zero Sugar",
+    "Red Bull Zero Calorie"
+   ]
+  },
+  {
+   "name": "Monster Energy Pipeline Punch",
+   "niche": 21,
+   "aliases": [
+    "Monster Pipeline Punch",
+    "Pipeline Punch",
+    "Monster Energy Pipeline Punch Juice"
+   ]
+  },
+  {
+   "name": "Burn Energy Drink",
+   "niche": 22,
+   "aliases": [
+    "Burn",
+    "Burn Energy",
+    "Burn Original"
+   ]
+  },
+  {
+   "name": "Relentless Energy Drink",
+   "niche": 23,
+   "aliases": [
+    "Relentless",
+    "Relentless Energy",
+    "Relentless Original"
+   ]
+  },
+  {
+   "name": "Sting Energy Drink",
+   "niche": 24,
+   "aliases": [
+    "Sting",
+    "Sting Energy",
+    "Sting Original"
+   ]
+  },
+  {
+   "name": "V Energy",
+   "niche": 25,
+   "aliases": [
+    "V",
+    "V Energy Drink",
+    "V Original"
+   ]
+  },
+  {
+   "name": "Mother Energy Drink",
+   "niche": 26,
+   "aliases": [
+    "Mother",
+    "Mother Energy",
+    "Mother Original"
+   ]
+  },
+  {
+   "name": "Hell Energy Drink",
+   "niche": 27,
+   "aliases": [
+    "Hell",
+    "Hell Energy",
+    "Hell Original"
+   ]
+  },
+  {
+   "name": "Red Eye Energy Drink",
+   "niche": 28,
+   "aliases": [
+    "Red Eye",
+    "Red Eye Energy",
+    "Red Eye Original"
+   ]
+  },
+  {
+   "name": "Shark Energy Drink",
+   "niche": 29,
+   "aliases": [
+    "Shark",
+    "Shark Energy",
+    "Shark Original"
+   ]
+  },
+  {
+   "name": "Carabao Energy Drink",
+   "niche": 30,
+   "aliases": [
+    "Carabao",
+    "Carabao Daeng",
+    "Carabao Energy"
+   ]
+  },
+  {
+   "name": "Lipovitan D",
+   "niche": 31,
+   "aliases": [
+    "Lipovitan",
+    "Lipovitan D Energy Drink",
+    "Lipovitan D Drink"
+   ]
+  },
+  {
+   "name": "Xyience Xenergy",
+   "niche": 32,
+   "aliases": [
+    "Xenergy",
+    "Xyience",
+    "Xenergy Energy Drink"
+   ]
+  },
+  {
+   "name": "Guru Energy Drink",
+   "niche": 33,
+   "aliases": [
+    "Guru",
+    "Guru Energy",
+    "Guru Organic Energy"
+   ]
+  },
+  {
+   "name": "Beaver Buzz",
+   "niche": 34,
+   "aliases": [
+    "Beaver Buzz Energy",
+    "Beaver Buzz Energy Drink"
+   ]
+  },
+  {
+   "name": "XS Energy Drink",
+   "niche": 35,
+   "aliases": [
+    "XS Energy",
+    "XS",
+    "XS Energy Drink Original"
+   ]
+  },
+  {
+   "name": "Rip It Energy Fuel",
+   "niche": 36,
+   "aliases": [
+    "Rip It",
+    "Rip It Energy",
+    "Rip It Energy Drink"
+   ]
+  },
+  {
+   "name": "Redline Energy Drink",
+   "niche": 37,
+   "aliases": [
+    "Redline",
+    "Redline Energy"
+   ]
+  },
+  {
+   "name": "Hype Energy Drink",
+   "niche": 38,
+   "aliases": [
+    "Hype Energy",
+    "Hype",
+    "Hype Energy Original"
+   ]
+  },
+  {
+   "name": "28 Black",
+   "niche": 39,
+   "aliases": [
+    "28 Black Energy Drink",
+    "28 Black Energy",
+    "Twenty Eight Black"
+   ]
+  },
+  {
+   "name": "Bullit Energy Drink",
+   "niche": 40,
+   "aliases": [
+    "Bullit",
+    "Bullit Energy",
+    "Bullit Original"
+   ]
+  },
+  {
+   "name": "Dark Dog Energy Drink",
+   "niche": 41,
+   "aliases": [
+    "Dark Dog",
+    "Dark Dog Energy",
+    "Dark Dog Original"
+   ]
+  },
+  {
+   "name": "Adrenaline Rush",
+   "niche": 42,
+   "aliases": [
+    "SoBe Adrenaline Rush",
+    "Adrenaline Rush Energy Drink",
+    "SoBe Adrenaline Rush Energy"
+   ]
+  },
+  {
+   "name": "Tab Energy",
+   "niche": 43,
+   "aliases": [
+    "Tab Energy Drink"
+   ]
+  },
+  {
+   "name": "Coca-Cola Energy",
+   "niche": 44,
+   "aliases": [
+    "Coke Energy",
+    "Coca-Cola Energy Drink"
+   ]
+  },
+  {
+   "name": "Irn-Bru 32",
+   "niche": 45,
+   "aliases": [
+    "Irn-Bru 32 Energy Drink"
+   ]
+  },
+  {
+   "name": "Lost Energy Drink",
+   "niche": 46,
+   "aliases": [
+    "Lost Energy",
+    "Lost"
+   ]
+  },
+  {
+   "name": "Whoop Ass Energy Drink",
+   "niche": 47,
+   "aliases": [
+    "Whoop Ass",
+    "Whoop Ass Energy"
+   ]
+  },
+  {
+   "name": "Wired Energy Drink",
+   "niche": 48,
+   "aliases": [
+    "Wired",
+    "Wired Energy"
+   ]
+  },
+  {
+   "name": "Cocaine Energy Drink",
+   "niche": 49,
+   "aliases": [
+    "Cocaine",
+    "Cocaine Energy"
+   ]
+  },
+  {
+   "name": "Pussy Energy Drink",
+   "niche": 50,
+   "aliases": [
+    "Pussy",
+    "Pussy Energy"
+   ]
+  },
+  {
+   "name": "Mad Croc Energy",
+   "niche": 51,
+   "aliases": [
+    "Mad Croc",
+    "Mad Croc Energy Drink",
+    "Mad Croc Original"
+   ]
+  },
+  {
+   "name": "Cult Energy Drink",
+   "niche": 52,
+   "aliases": [
+    "Cult",
+    "Cult Energy",
+    "Cult Original"
+   ]
+  },
+  {
+   "name": "Tornado Energy",
+   "niche": 53,
+   "aliases": [
+    "Tornado",
+    "Tornado Energy Drink"
+   ]
+  },
+  {
+   "name": "Power Horse",
+   "niche": 54,
+   "aliases": [
+    "Power Horse Energy Drink",
+    "Power Horse Energy"
+   ]
+  },
+  {
+   "name": "Red Devil Energy Drink",
+   "niche": 55,
+   "aliases": [
+    "Red Devil",
+    "Red Devil Energy",
+    "Red Devil Original"
+   ]
+  },
+  {
+   "name": "Pit Bull Energy Drink",
+   "niche": 56,
+   "aliases": [
+    "Pit Bull",
+    "Pitbull Energy"
+   ]
+  },
+  {
+   "name": "Bomb Energy Drink",
+   "niche": 57,
+   "aliases": [
+    "Bomb Energy",
+    "Bomb"
+   ]
+  },
+  {
+   "name": "Effect Energy Drink",
+   "niche": 58,
+   "aliases": [
+    "Effect",
+    "Effect Energy",
+    "Effect Original"
+   ]
+  },
+  {
+   "name": "Rich Energy",
+   "niche": 59,
+   "aliases": [
+    "Rich Energy Drink",
+    "Rich Energy Original"
+   ]
+  },
+  {
+   "name": "Kill Cliff Ignite",
+   "niche": 60,
+   "aliases": [
+    "Kill Cliff",
+    "Kill Cliff Energy",
+    "Ignite Energy Drink"
+   ]
+  },
+  {
+   "name": "UPTIME Energy",
+   "niche": 61,
+   "aliases": [
+    "Uptime",
+    "Uptime Energy Drink",
+    "Uptime Energy Original"
+   ]
+  },
+  {
+   "name": "NOCCO",
+   "niche": 62,
+   "aliases": [
+    "NOCCO Energy",
+    "NOCCO Energy Drink"
+   ]
+  },
+  {
+   "name": "Tenzing",
+   "niche": 63,
+   "aliases": [
+    "Tenzing Energy",
+    "Tenzing Energy Drink"
+   ]
+  },
+  {
+   "name": "Runa Clean Energy",
+   "niche": 64,
+   "aliases": [
+    "Runa",
+    "Runa Energy",
+    "Runa Clean Energy Drink",
+    "Runa Guayusa"
+   ]
+  },
+  {
+   "name": "Mati Energy",
+   "niche": 65,
+   "aliases": [
+    "Mati",
+    "Mati Energy Drink"
+   ]
+  },
+  {
+   "name": "Hiball Energy",
+   "niche": 66,
+   "aliases": [
+    "Hiball",
+    "Hiball Energy Drink"
+   ]
+  },
+  {
+   "name": "Ryse Fuel",
+   "niche": 67,
+   "aliases": [
+    "Ryse Fuel Energy",
+    "Ryse Fuel Energy Drink",
+    "Ryse Energy"
+   ]
+  },
+  {
+   "name": "G Fuel",
+   "niche": 68,
+   "aliases": [
+    "G Fuel Energy",
+    "G Fuel Energy Formula",
+    "G Fuel Energy Drink"
+   ]
+  },
+  {
+   "name": "Rowdy Energy",
+   "niche": 69,
+   "aliases": [
+    "Rowdy",
+    "Rowdy Energy Drink"
+   ]
+  },
+  {
+   "name": "ZOA Energy",
+   "niche": 70,
+   "aliases": [
+    "ZOA",
+    "ZOA Energy Drink"
+   ]
+  },
+  {
+   "name": "Bloom Sparkling Energy",
+   "niche": 71,
+   "aliases": [
+    "Bloom Energy",
+    "Bloom Sparkling Energy Drink",
+    "Bloom Nutrition Energy"
+   ]
+  },
+  {
+   "name": "Battery Energy Drink",
+   "niche": 72,
+   "aliases": [
+    "Battery",
+    "Battery Energy"
+   ]
+  },
+  {
+   "name": "Lucky Energy",
+   "niche": 73,
+   "aliases": [
+    "Lucky",
+    "Lucky Energy Drink"
+   ]
+  },
+  {
+   "name": "Riot Energy",
+   "niche": 74,
+   "aliases": [
+    "Riot",
+    "Riot Energy Drink"
+   ]
+  },
+  {
+   "name": "Bucked Up Energy",
+   "niche": 75,
+   "aliases": [
+    "Bucked Up",
+    "Bucked Up Energy Drink"
+   ]
+  },
+  {
+   "name": "Juvee",
+   "niche": 76,
+   "aliases": [
+    "Juvee Energy",
+    "Juvee Energy Drink"
+   ]
+  },
+  {
+   "name": "Gorilla Energy",
+   "niche": 77,
+   "aliases": [
+    "Gorilla",
+    "Gorilla Energy Drink"
+   ]
+  },
+  {
+   "name": "Semtex Energy Drink",
+   "niche": 78,
+   "aliases": [
+    "Semtex",
+    "Semtex Energy"
+   ]
+  },
+  {
+   "name": "Red Rooster",
+   "niche": 79,
+   "aliases": [
+    "Red Rooster Energy",
+    "Red Rooster Energy Drink"
+   ]
+  },
+  {
+   "name": "Boost Energy Drink",
+   "niche": 80,
+   "aliases": [
+    "Boost",
+    "Boost Energy",
+    "Boost Drinks"
+   ]
+  },
+  {
+   "name": "Tiger Energy Drink",
+   "niche": 81,
+   "aliases": [
+    "Tiger",
+    "Tiger Energy"
+   ]
+  },
+  {
+   "name": "Bawls Guarana",
+   "niche": 82,
+   "aliases": [
+    "Bawls",
+    "Bawls Energy Drink",
+    "Bawls Guarana Energy"
+   ]
+  },
+  {
+   "name": "Club-Mate",
+   "niche": 83,
+   "aliases": [
+    "Club-Mate Energy Drink"
+   ]
+  },
+  {
+   "name": "Von Dutch Energy Drink",
+   "niche": 84,
+   "aliases": [
+    "Von Dutch",
+    "Von Dutch Energy"
+   ]
+  },
+  {
+   "name": "Speed Energy Drink",
+   "niche": 85,
+   "aliases": [
+    "Speed Energy",
+    "Speed"
+   ]
+  },
+  {
+   "name": "Street King",
+   "niche": 86,
+   "aliases": [
+    "Street King Energy",
+    "Street King Energy Drink"
+   ]
+  },
+  {
+   "name": "Crunk Energy Drink",
+   "niche": 87,
+   "aliases": [
+    "Crunk",
+    "Crunk Energy"
+   ]
+  },
+  {
+   "name": "Kore Energy Drink",
+   "niche": 88,
+   "aliases": [
+    "Kore",
+    "Kore Energy"
+   ]
+  },
+  {
+   "name": "Nae Danger",
+   "niche": 89,
+   "aliases": [
+    "Nae Danger Energy",
+    "Nae Danger Energy Drink"
+   ]
+  },
+  {
+   "name": "Reload Energy Drink",
+   "niche": 90,
+   "aliases": [
+    "Reload",
+    "Reload Energy"
+   ]
+  },
+  {
+   "name": "Revo Energy Drink",
+   "niche": 91,
+   "aliases": [
+    "Revo",
+    "Revo Energy"
+   ]
+  },
+  {
+   "name": "Demon Energy",
+   "niche": 92,
+   "aliases": [
+    "Demon",
+    "Demon Energy Drink"
+   ]
+  },
+  {
+   "name": "M-150",
+   "niche": 93,
+   "aliases": [
+    "M-150 Energy Drink",
+    "M-150 Energy"
+   ]
+  },
+  {
+   "name": "Bacchus-F",
+   "niche": 94,
+   "aliases": [
+    "Bacchus",
+    "Bacchus F Energy Drink"
+   ]
+  },
+  {
+   "name": "Man-new",
+   "niche": 95,
+   "aliases": [
+    "Man-new Energy Drink",
+    "Mannew Energy"
+   ]
+  },
+  {
+   "name": "Oronamin C",
+   "niche": 96,
+   "aliases": [
+    "Oronamin",
+    "Oronamin C Energy Drink"
+   ]
+  },
+  {
+   "name": "Pimp Juice",
+   "niche": 97,
+   "aliases": [
+    "Pimp Juice Energy",
+    "Pimp Juice Energy Drink"
+   ]
+  },
+  {
+   "name": "Ntense",
+   "niche": 98,
+   "aliases": [
+    "Ntense Energy",
+    "Ntense Energy Drink"
+   ]
+  },
+  {
+   "name": "NRG Energy Drink",
+   "niche": 99,
+   "aliases": [
+    "NRG",
+    "NRG Energy"
+   ]
+  },
+  {
+   "name": "EJ-10",
+   "niche": 100,
+   "aliases": [
+    "EJ-10 Energy Drink",
+    "Jordan EJ-10"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,729 @@
+{
+ "prompt": "Name a revolution",
+ "model": "sonnet",
+ "complete_set": false,
+ "answers": [
+  {
+   "name": "French Revolution",
+   "niche": 1,
+   "aliases": [
+    "Revolution of 1789",
+    "Révolution française",
+    "Great French Revolution"
+   ]
+  },
+  {
+   "name": "American Revolution",
+   "niche": 5,
+   "aliases": [
+    "American Revolutionary War",
+    "US Revolution",
+    "American War of Independence",
+    "Revolution of 1776"
+   ]
+  },
+  {
+   "name": "Industrial Revolution",
+   "niche": 10,
+   "aliases": [
+    "First Industrial Revolution"
+   ]
+  },
+  {
+   "name": "Russian Revolution",
+   "niche": 11,
+   "aliases": [
+    "Russian Revolution of 1917"
+   ]
+  },
+  {
+   "name": "Cuban Revolution",
+   "niche": 23,
+   "aliases": [
+    "Revolución cubana"
+   ]
+  },
+  {
+   "name": "Mexican Revolution",
+   "niche": 27,
+   "aliases": [
+    "Revolución mexicana"
+   ]
+  },
+  {
+   "name": "Iranian Revolution",
+   "niche": 28,
+   "aliases": [
+    "Islamic Revolution",
+    "1979 Revolution"
+   ]
+  },
+  {
+   "name": "Haitian Revolution",
+   "niche": 30,
+   "aliases": [
+    "Saint-Domingue Revolution",
+    "Haitian Slave Revolt"
+   ]
+  },
+  {
+   "name": "Chinese Communist Revolution",
+   "niche": 30,
+   "aliases": [
+    "Chinese Revolution of 1949",
+    "1949 Revolution",
+    "Communist Revolution in China"
+   ]
+  },
+  {
+   "name": "October Revolution",
+   "niche": 30,
+   "aliases": [
+    "Bolshevik Revolution",
+    "November Revolution of 1917",
+    "Red October"
+   ]
+  },
+  {
+   "name": "Glorious Revolution",
+   "niche": 32,
+   "aliases": [
+    "Revolution of 1688",
+    "Bloodless Revolution"
+   ]
+  },
+  {
+   "name": "Agricultural Revolution",
+   "niche": 32,
+   "aliases": [
+    "Neolithic Revolution",
+    "First Agricultural Revolution"
+   ]
+  },
+  {
+   "name": "Scientific Revolution",
+   "niche": 35,
+   "aliases": [
+    "Copernican Revolution"
+   ]
+  },
+  {
+   "name": "Cultural Revolution",
+   "niche": 35,
+   "aliases": [
+    "Great Proletarian Cultural Revolution",
+    "Chinese Cultural Revolution"
+   ]
+  },
+  {
+   "name": "Sexual Revolution",
+   "niche": 40,
+   "aliases": [
+    "Sexual Liberation"
+   ]
+  },
+  {
+   "name": "Digital Revolution",
+   "niche": 42,
+   "aliases": [
+    "Information Revolution",
+    "Third Industrial Revolution",
+    "Computer Revolution"
+   ]
+  },
+  {
+   "name": "February Revolution",
+   "niche": 46,
+   "aliases": [
+    "Russian February Revolution",
+    "March Revolution of 1917"
+   ]
+  },
+  {
+   "name": "Egyptian Revolution of 2011",
+   "niche": 46,
+   "aliases": [
+    "25 January Revolution",
+    "Lotus Revolution"
+   ]
+  },
+  {
+   "name": "Green Revolution",
+   "niche": 47,
+   "aliases": [
+    "Third Agricultural Revolution"
+   ]
+  },
+  {
+   "name": "Revolutions of 1848",
+   "niche": 47,
+   "aliases": [
+    "Spring of Nations",
+    "Springtime of the Peoples"
+   ]
+  },
+  {
+   "name": "Velvet Revolution",
+   "niche": 49,
+   "aliases": [
+    "Gentle Revolution",
+    "Sametová revoluce"
+   ]
+  },
+  {
+   "name": "Arab Spring",
+   "niche": 50,
+   "aliases": [
+    "Arab Revolutions"
+   ]
+  },
+  {
+   "name": "Hungarian Revolution of 1956",
+   "niche": 50,
+   "aliases": [
+    "Hungarian Uprising"
+   ]
+  },
+  {
+   "name": "Texas Revolution",
+   "niche": 50,
+   "aliases": [
+    "Texas War of Independence"
+   ]
+  },
+  {
+   "name": "Orange Revolution",
+   "niche": 52,
+   "aliases": [
+    "Ukrainian Orange Revolution"
+   ]
+  },
+  {
+   "name": "Romanian Revolution",
+   "niche": 54,
+   "aliases": [
+    "Romanian Revolution of 1989"
+   ]
+  },
+  {
+   "name": "July Revolution",
+   "niche": 55,
+   "aliases": [
+    "French Revolution of 1830",
+    "Trois Glorieuses",
+    "Second French Revolution"
+   ]
+  },
+  {
+   "name": "English Revolution",
+   "niche": 55,
+   "aliases": [
+    "Puritan Revolution"
+   ]
+  },
+  {
+   "name": "Euromaidan",
+   "niche": 55,
+   "aliases": [
+    "Revolution of Dignity",
+    "Maidan Revolution",
+    "Ukrainian Revolution of 2014"
+   ]
+  },
+  {
+   "name": "Russian Revolution of 1905",
+   "niche": 55,
+   "aliases": [
+    "1905 Revolution"
+   ]
+  },
+  {
+   "name": "Libyan Revolution",
+   "niche": 55,
+   "aliases": [
+    "17 February Revolution",
+    "Libyan Revolution of 2011"
+   ]
+  },
+  {
+   "name": "Syrian Revolution",
+   "niche": 55,
+   "aliases": [
+    "Syrian Revolution of 2011"
+   ]
+  },
+  {
+   "name": "Tunisian Revolution",
+   "niche": 56,
+   "aliases": [
+    "Jasmine Revolution"
+   ]
+  },
+  {
+   "name": "Carnation Revolution",
+   "niche": 57,
+   "aliases": [
+    "Portuguese Revolution",
+    "25 April Revolution",
+    "Revolução dos Cravos"
+   ]
+  },
+  {
+   "name": "French Revolution of 1848",
+   "niche": 60,
+   "aliases": [
+    "February Revolution of 1848"
+   ]
+  },
+  {
+   "name": "Umbrella Revolution",
+   "niche": 60,
+   "aliases": [
+    "Umbrella Movement"
+   ]
+  },
+  {
+   "name": "People Power Revolution",
+   "niche": 60,
+   "aliases": [
+    "EDSA Revolution",
+    "Yellow Revolution"
+   ]
+  },
+  {
+   "name": "Xinhai Revolution",
+   "niche": 61,
+   "aliases": [
+    "Chinese Revolution of 1911",
+    "1911 Revolution"
+   ]
+  },
+  {
+   "name": "Greek Revolution",
+   "niche": 61,
+   "aliases": [
+    "Greek War of Independence",
+    "Revolution of 1821"
+   ]
+  },
+  {
+   "name": "Bolivarian Revolution",
+   "niche": 61,
+   "aliases": [
+    "Chavista Revolution"
+   ]
+  },
+  {
+   "name": "Nicaraguan Revolution",
+   "niche": 62,
+   "aliases": [
+    "Sandinista Revolution"
+   ]
+  },
+  {
+   "name": "German Revolution of 1918–1919",
+   "niche": 62,
+   "aliases": [
+    "November Revolution",
+    "German Revolution"
+   ]
+  },
+  {
+   "name": "Rose Revolution",
+   "niche": 64,
+   "aliases": [
+    "Georgian Rose Revolution"
+   ]
+  },
+  {
+   "name": "Philippine Revolution",
+   "niche": 65,
+   "aliases": [
+    "Philippine Revolution of 1896"
+   ]
+  },
+  {
+   "name": "Egyptian Revolution of 1952",
+   "niche": 66,
+   "aliases": [
+    "23 July Revolution",
+    "Free Officers Revolution"
+   ]
+  },
+  {
+   "name": "Paris Commune",
+   "niche": 66,
+   "aliases": [
+    "Commune Revolution of 1871"
+   ]
+  },
+  {
+   "name": "Belgian Revolution",
+   "niche": 67,
+   "aliases": [
+    "Belgian Revolution of 1830"
+   ]
+  },
+  {
+   "name": "Singing Revolution",
+   "niche": 68,
+   "aliases": [
+    "Baltic Singing Revolution"
+   ]
+  },
+  {
+   "name": "Young Turk Revolution",
+   "niche": 69,
+   "aliases": [
+    "1908 Ottoman Revolution"
+   ]
+  },
+  {
+   "name": "Cedar Revolution",
+   "niche": 70,
+   "aliases": [
+    "Lebanese Independence Intifada"
+   ]
+  },
+  {
+   "name": "Saffron Revolution",
+   "niche": 70,
+   "aliases": [
+    "Myanmar 2007 protests"
+   ]
+  },
+  {
+   "name": "Yemeni Revolution",
+   "niche": 70,
+   "aliases": [
+    "Yemeni Revolution of 2011"
+   ]
+  },
+  {
+   "name": "Sudanese Revolution",
+   "niche": 70,
+   "aliases": [
+    "December Revolution",
+    "Sudanese Revolution of 2018"
+   ]
+  },
+  {
+   "name": "Hungarian Revolution of 1848",
+   "niche": 70,
+   "aliases": [
+    "1848 Hungarian War of Independence"
+   ]
+  },
+  {
+   "name": "Iranian Constitutional Revolution",
+   "niche": 71,
+   "aliases": [
+    "Persian Constitutional Revolution"
+   ]
+  },
+  {
+   "name": "May Revolution",
+   "niche": 72,
+   "aliases": [
+    "Revolución de Mayo",
+    "Argentine Revolution of 1810"
+   ]
+  },
+  {
+   "name": "Spanish Revolution of 1936",
+   "niche": 72,
+   "aliases": [
+    "Spanish Revolution"
+   ]
+  },
+  {
+   "name": "Quiet Revolution",
+   "niche": 72,
+   "aliases": [
+    "Révolution tranquille"
+   ]
+  },
+  {
+   "name": "Tulip Revolution",
+   "niche": 73,
+   "aliases": [
+    "First Kyrgyz Revolution"
+   ]
+  },
+  {
+   "name": "Serbian Revolution",
+   "niche": 73,
+   "aliases": []
+  },
+  {
+   "name": "Bulldozer Revolution",
+   "niche": 73,
+   "aliases": [
+    "5 October Revolution",
+    "Overthrow of Milošević"
+   ]
+  },
+  {
+   "name": "White Revolution",
+   "niche": 73,
+   "aliases": [
+    "Shah's White Revolution"
+   ]
+  },
+  {
+   "name": "Armenian Velvet Revolution",
+   "niche": 75,
+   "aliases": [
+    "2018 Armenian Revolution"
+   ]
+  },
+  {
+   "name": "Egyptian Revolution of 1919",
+   "niche": 76,
+   "aliases": [
+    "1919 Revolution"
+   ]
+  },
+  {
+   "name": "Ethiopian Revolution",
+   "niche": 76,
+   "aliases": [
+    "Ethiopian Revolution of 1974"
+   ]
+  },
+  {
+   "name": "Quantum Revolution",
+   "niche": 76,
+   "aliases": []
+  },
+  {
+   "name": "Iraqi 14 July Revolution",
+   "niche": 77,
+   "aliases": [
+    "1958 Iraqi Revolution"
+   ]
+  },
+  {
+   "name": "Commercial Revolution",
+   "niche": 78,
+   "aliases": []
+  },
+  {
+   "name": "Bolivian National Revolution",
+   "niche": 79,
+   "aliases": [
+    "Bolivian Revolution of 1952"
+   ]
+  },
+  {
+   "name": "Guatemalan Revolution",
+   "niche": 79,
+   "aliases": [
+    "October Revolution of 1944"
+   ]
+  },
+  {
+   "name": "Zanzibar Revolution",
+   "niche": 80,
+   "aliases": []
+  },
+  {
+   "name": "August Revolution",
+   "niche": 80,
+   "aliases": [
+    "Vietnamese Revolution of 1945"
+   ]
+  },
+  {
+   "name": "Candlelight Revolution",
+   "niche": 80,
+   "aliases": [
+    "Candlelight Protests"
+   ]
+  },
+  {
+   "name": "Saur Revolution",
+   "niche": 81,
+   "aliases": [
+    "April Revolution of Afghanistan"
+   ]
+  },
+  {
+   "name": "Argentine Revolution",
+   "niche": 82,
+   "aliases": [
+    "Revolución Argentina"
+   ]
+  },
+  {
+   "name": "Brazilian Revolution of 1930",
+   "niche": 82,
+   "aliases": [
+    "Revolução de 1930"
+   ]
+  },
+  {
+   "name": "5 October 1910 Revolution",
+   "niche": 82,
+   "aliases": [
+    "Portuguese Republican Revolution"
+   ]
+  },
+  {
+   "name": "April Revolution",
+   "niche": 82,
+   "aliases": [
+    "4.19 Revolution",
+    "South Korean April 19 Revolution"
+   ]
+  },
+  {
+   "name": "Siamese Revolution of 1932",
+   "niche": 82,
+   "aliases": [
+    "Thai Revolution of 1932"
+   ]
+  },
+  {
+   "name": "Consumer Revolution",
+   "niche": 82,
+   "aliases": []
+  },
+  {
+   "name": "Glorious Revolution of 1868",
+   "niche": 83,
+   "aliases": [
+    "La Gloriosa",
+    "Spanish Revolution of 1868"
+   ]
+  },
+  {
+   "name": "Mongolian Revolution of 1990",
+   "niche": 86,
+   "aliases": [
+    "Mongolian Democratic Revolution"
+   ]
+  },
+  {
+   "name": "Burkinabè Revolution",
+   "niche": 86,
+   "aliases": [
+    "Sankara Revolution"
+   ]
+  },
+  {
+   "name": "Chemical Revolution",
+   "niche": 86,
+   "aliases": []
+  },
+  {
+   "name": "Brabant Revolution",
+   "niche": 87,
+   "aliases": [
+    "Brabantine Revolution"
+   ]
+  },
+  {
+   "name": "September 1868 Lares Revolt",
+   "niche": 87,
+   "aliases": [
+    "Grito de Lares"
+   ]
+  },
+  {
+   "name": "Liberating Revolution",
+   "niche": 88,
+   "aliases": [
+    "Revolución Libertadora"
+   ]
+  },
+  {
+   "name": "Snow Revolution",
+   "niche": 88,
+   "aliases": [
+    "2011 Russian protests"
+   ]
+  },
+  {
+   "name": "Kitchenware Revolution",
+   "niche": 88,
+   "aliases": [
+    "Pots and Pans Revolution",
+    "Icelandic Revolution"
+   ]
+  },
+  {
+   "name": "Federalist Revolution",
+   "niche": 89,
+   "aliases": [
+    "Revolução Federalista"
+   ]
+  },
+  {
+   "name": "Corsican Revolution",
+   "niche": 89,
+   "aliases": []
+  },
+  {
+   "name": "Military Revolution",
+   "niche": 89,
+   "aliases": [
+    "Early Modern Military Revolution"
+   ]
+  },
+  {
+   "name": "Liège Revolution",
+   "niche": 90,
+   "aliases": [
+    "Happy Revolution"
+   ]
+  },
+  {
+   "name": "Wallachian Revolution of 1848",
+   "niche": 91,
+   "aliases": []
+  },
+  {
+   "name": "Price Revolution",
+   "niche": 91,
+   "aliases": [
+    "Spanish Price Revolution"
+   ]
+  },
+  {
+   "name": "Bloodless Revolution of Hawaii",
+   "niche": 92,
+   "aliases": [
+    "Hawaiian Revolution of 1893",
+    "Overthrow of the Hawaiian Kingdom"
+   ]
+  },
+  {
+   "name": "Nepalese Revolution of 1951",
+   "niche": 93,
+   "aliases": []
+  },
+  {
+   "name": "Geneva Revolution of 1782",
+   "niche": 94,
+   "aliases": [
+    "Genevan Revolution"
+   ]
+  },
+  {
+   "name": "Surinamese Sergeants' Coup Revolution",
+   "niche": 95,
+   "aliases": [
+    "Sergeants' Coup"
+   ]
+  },
+  {
+   "name": "Three Glorious Days (Congo)",
+   "niche": 95,
+   "aliases": [
+    "Congolese Revolution of 1963",
+    "Trois Glorieuses of Brazzaville"
+   ]
+  }
+ ]
+}

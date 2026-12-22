@@ -1,0 +1,811 @@
+{
+ "prompt": "Name a college football team",
+ "model": "sonnet",
+ "complete_set": false,
+ "answers": [
+  {
+   "name": "Alabama Crimson Tide",
+   "niche": 2,
+   "aliases": [
+    "Alabama",
+    "Bama",
+    "Crimson Tide",
+    "Roll Tide"
+   ]
+  },
+  {
+   "name": "Ohio State Buckeyes",
+   "niche": 8,
+   "aliases": [
+    "Ohio State",
+    "OSU Buckeyes",
+    "Buckeyes",
+    "The Ohio State University"
+   ]
+  },
+  {
+   "name": "Michigan Wolverines",
+   "niche": 10,
+   "aliases": [
+    "Michigan",
+    "Wolverines",
+    "UMich"
+   ]
+  },
+  {
+   "name": "Notre Dame Fighting Irish",
+   "niche": 11,
+   "aliases": [
+    "Notre Dame",
+    "Fighting Irish"
+   ]
+  },
+  {
+   "name": "Georgia Bulldogs",
+   "niche": 13,
+   "aliases": [
+    "Georgia",
+    "UGA",
+    "Dawgs"
+   ]
+  },
+  {
+   "name": "Texas Longhorns",
+   "niche": 15,
+   "aliases": [
+    "Texas",
+    "Longhorns",
+    "UT Austin"
+   ]
+  },
+  {
+   "name": "Clemson Tigers",
+   "niche": 18,
+   "aliases": [
+    "Clemson"
+   ]
+  },
+  {
+   "name": "LSU Tigers",
+   "niche": 19,
+   "aliases": [
+    "LSU",
+    "Louisiana State"
+   ]
+  },
+  {
+   "name": "USC Trojans",
+   "niche": 20,
+   "aliases": [
+    "Southern California",
+    "Southern Cal",
+    "Trojans"
+   ]
+  },
+  {
+   "name": "Oklahoma Sooners",
+   "niche": 21,
+   "aliases": [
+    "Oklahoma",
+    "Sooners",
+    "OU"
+   ]
+  },
+  {
+   "name": "Florida Gators",
+   "niche": 22,
+   "aliases": [
+    "Florida",
+    "Gators",
+    "UF"
+   ]
+  },
+  {
+   "name": "Oregon Ducks",
+   "niche": 23,
+   "aliases": [
+    "Oregon",
+    "Ducks"
+   ]
+  },
+  {
+   "name": "Penn State Nittany Lions",
+   "niche": 23,
+   "aliases": [
+    "Penn State",
+    "Nittany Lions",
+    "PSU"
+   ]
+  },
+  {
+   "name": "Florida State Seminoles",
+   "niche": 26,
+   "aliases": [
+    "Florida State",
+    "FSU",
+    "Seminoles",
+    "Noles"
+   ]
+  },
+  {
+   "name": "Auburn Tigers",
+   "niche": 27,
+   "aliases": [
+    "Auburn"
+   ]
+  },
+  {
+   "name": "Tennessee Volunteers",
+   "niche": 27,
+   "aliases": [
+    "Tennessee",
+    "Vols",
+    "Volunteers"
+   ]
+  },
+  {
+   "name": "Texas A&M Aggies",
+   "niche": 29,
+   "aliases": [
+    "Texas A&M",
+    "TAMU",
+    "A&M"
+   ]
+  },
+  {
+   "name": "Miami Hurricanes",
+   "niche": 30,
+   "aliases": [
+    "Miami (FL)",
+    "The U",
+    "Hurricanes"
+   ]
+  },
+  {
+   "name": "Nebraska Cornhuskers",
+   "niche": 33,
+   "aliases": [
+    "Nebraska",
+    "Cornhuskers",
+    "Huskers"
+   ]
+  },
+  {
+   "name": "Wisconsin Badgers",
+   "niche": 34,
+   "aliases": [
+    "Wisconsin",
+    "Badgers"
+   ]
+  },
+  {
+   "name": "UCLA Bruins",
+   "niche": 35,
+   "aliases": [
+    "UCLA",
+    "Bruins"
+   ]
+  },
+  {
+   "name": "Indiana Hoosiers",
+   "niche": 35,
+   "aliases": [
+    "Indiana",
+    "Hoosiers"
+   ]
+  },
+  {
+   "name": "Michigan State Spartans",
+   "niche": 36,
+   "aliases": [
+    "Michigan State",
+    "MSU Spartans"
+   ]
+  },
+  {
+   "name": "Washington Huskies",
+   "niche": 38,
+   "aliases": [
+    "Washington",
+    "UW Huskies"
+   ]
+  },
+  {
+   "name": "Ole Miss Rebels",
+   "niche": 38,
+   "aliases": [
+    "Ole Miss",
+    "Mississippi Rebels"
+   ]
+  },
+  {
+   "name": "Iowa Hawkeyes",
+   "niche": 39,
+   "aliases": [
+    "Iowa",
+    "Hawkeyes"
+   ]
+  },
+  {
+   "name": "Colorado Buffaloes",
+   "niche": 39,
+   "aliases": [
+    "Colorado",
+    "Buffs",
+    "CU Buffs"
+   ]
+  },
+  {
+   "name": "Stanford Cardinal",
+   "niche": 41,
+   "aliases": [
+    "Stanford"
+   ]
+  },
+  {
+   "name": "Kentucky Wildcats",
+   "niche": 43,
+   "aliases": [
+    "Kentucky",
+    "UK Wildcats"
+   ]
+  },
+  {
+   "name": "South Carolina Gamecocks",
+   "niche": 43,
+   "aliases": [
+    "South Carolina",
+    "Gamecocks"
+   ]
+  },
+  {
+   "name": "Arkansas Razorbacks",
+   "niche": 43,
+   "aliases": [
+    "Arkansas",
+    "Razorbacks",
+    "Hogs"
+   ]
+  },
+  {
+   "name": "TCU Horned Frogs",
+   "niche": 45,
+   "aliases": [
+    "TCU",
+    "Texas Christian",
+    "Horned Frogs"
+   ]
+  },
+  {
+   "name": "Virginia Tech Hokies",
+   "niche": 45,
+   "aliases": [
+    "Virginia Tech",
+    "Hokies",
+    "VT"
+   ]
+  },
+  {
+   "name": "Oklahoma State Cowboys",
+   "niche": 46,
+   "aliases": [
+    "Oklahoma State",
+    "Ok State"
+   ]
+  },
+  {
+   "name": "North Carolina Tar Heels",
+   "niche": 46,
+   "aliases": [
+    "North Carolina",
+    "UNC",
+    "Tar Heels"
+   ]
+  },
+  {
+   "name": "Texas Tech Red Raiders",
+   "niche": 46,
+   "aliases": [
+    "Texas Tech",
+    "Red Raiders"
+   ]
+  },
+  {
+   "name": "Army Black Knights",
+   "niche": 47,
+   "aliases": [
+    "Army",
+    "West Point"
+   ]
+  },
+  {
+   "name": "Navy Midshipmen",
+   "niche": 47,
+   "aliases": [
+    "Navy",
+    "Midshipmen",
+    "Naval Academy"
+   ]
+  },
+  {
+   "name": "Boise State Broncos",
+   "niche": 47,
+   "aliases": [
+    "Boise State",
+    "Boise"
+   ]
+  },
+  {
+   "name": "Missouri Tigers",
+   "niche": 48,
+   "aliases": [
+    "Missouri",
+    "Mizzou"
+   ]
+  },
+  {
+   "name": "West Virginia Mountaineers",
+   "niche": 48,
+   "aliases": [
+    "West Virginia",
+    "WVU"
+   ]
+  },
+  {
+   "name": "Utah Utes",
+   "niche": 49,
+   "aliases": [
+    "Utah",
+    "Utes"
+   ]
+  },
+  {
+   "name": "BYU Cougars",
+   "niche": 49,
+   "aliases": [
+    "BYU",
+    "Brigham Young"
+   ]
+  },
+  {
+   "name": "Baylor Bears",
+   "niche": 50,
+   "aliases": [
+    "Baylor"
+   ]
+  },
+  {
+   "name": "Arizona State Sun Devils",
+   "niche": 50,
+   "aliases": [
+    "Arizona State",
+    "ASU Sun Devils",
+    "Sun Devils"
+   ]
+  },
+  {
+   "name": "Louisville Cardinals",
+   "niche": 51,
+   "aliases": [
+    "Louisville"
+   ]
+  },
+  {
+   "name": "Minnesota Golden Gophers",
+   "niche": 51,
+   "aliases": [
+    "Minnesota",
+    "Gophers"
+   ]
+  },
+  {
+   "name": "Mississippi State Bulldogs",
+   "niche": 52,
+   "aliases": [
+    "Mississippi State"
+   ]
+  },
+  {
+   "name": "Purdue Boilermakers",
+   "niche": 52,
+   "aliases": [
+    "Purdue",
+    "Boilermakers"
+   ]
+  },
+  {
+   "name": "Vanderbilt Commodores",
+   "niche": 52,
+   "aliases": [
+    "Vanderbilt",
+    "Vandy"
+   ]
+  },
+  {
+   "name": "Kansas State Wildcats",
+   "niche": 53,
+   "aliases": [
+    "Kansas State",
+    "K-State"
+   ]
+  },
+  {
+   "name": "Pittsburgh Panthers",
+   "niche": 53,
+   "aliases": [
+    "Pittsburgh",
+    "Pitt"
+   ]
+  },
+  {
+   "name": "Georgia Tech Yellow Jackets",
+   "niche": 53,
+   "aliases": [
+    "Georgia Tech",
+    "Yellow Jackets"
+   ]
+  },
+  {
+   "name": "Virginia Cavaliers",
+   "niche": 55,
+   "aliases": [
+    "Virginia",
+    "UVA"
+   ]
+  },
+  {
+   "name": "Duke Blue Devils",
+   "niche": 55,
+   "aliases": [
+    "Duke",
+    "Blue Devils"
+   ]
+  },
+  {
+   "name": "NC State Wolfpack",
+   "niche": 56,
+   "aliases": [
+    "NC State",
+    "North Carolina State"
+   ]
+  },
+  {
+   "name": "SMU Mustangs",
+   "niche": 56,
+   "aliases": [
+    "SMU",
+    "Southern Methodist"
+   ]
+  },
+  {
+   "name": "UCF Knights",
+   "niche": 56,
+   "aliases": [
+    "UCF",
+    "Central Florida"
+   ]
+  },
+  {
+   "name": "Boston College Eagles",
+   "niche": 57,
+   "aliases": [
+    "Boston College",
+    "BC Eagles"
+   ]
+  },
+  {
+   "name": "Maryland Terrapins",
+   "niche": 57,
+   "aliases": [
+    "Maryland",
+    "Terps"
+   ]
+  },
+  {
+   "name": "Northwestern Wildcats",
+   "niche": 58,
+   "aliases": [
+    "Northwestern"
+   ]
+  },
+  {
+   "name": "Cincinnati Bearcats",
+   "niche": 59,
+   "aliases": [
+    "Cincinnati",
+    "Bearcats"
+   ]
+  },
+  {
+   "name": "Washington State Cougars",
+   "niche": 59,
+   "aliases": [
+    "Washington State",
+    "Wazzu"
+   ]
+  },
+  {
+   "name": "Houston Cougars",
+   "niche": 60,
+   "aliases": [
+    "Houston"
+   ]
+  },
+  {
+   "name": "Oregon State Beavers",
+   "niche": 60,
+   "aliases": [
+    "Oregon State",
+    "Beavers"
+   ]
+  },
+  {
+   "name": "Air Force Falcons",
+   "niche": 60,
+   "aliases": [
+    "Air Force",
+    "USAFA"
+   ]
+  },
+  {
+   "name": "Harvard Crimson",
+   "niche": 60,
+   "aliases": [
+    "Harvard"
+   ]
+  },
+  {
+   "name": "Rutgers Scarlet Knights",
+   "niche": 61,
+   "aliases": [
+    "Rutgers",
+    "Scarlet Knights"
+   ]
+  },
+  {
+   "name": "Wake Forest Demon Deacons",
+   "niche": 62,
+   "aliases": [
+    "Wake Forest",
+    "Demon Deacons"
+   ]
+  },
+  {
+   "name": "Appalachian State Mountaineers",
+   "niche": 63,
+   "aliases": [
+    "Appalachian State",
+    "App State"
+   ]
+  },
+  {
+   "name": "Tulane Green Wave",
+   "niche": 63,
+   "aliases": [
+    "Tulane",
+    "Green Wave"
+   ]
+  },
+  {
+   "name": "Memphis Tigers",
+   "niche": 64,
+   "aliases": [
+    "Memphis"
+   ]
+  },
+  {
+   "name": "James Madison Dukes",
+   "niche": 64,
+   "aliases": [
+    "James Madison",
+    "JMU"
+   ]
+  },
+  {
+   "name": "Yale Bulldogs",
+   "niche": 64,
+   "aliases": [
+    "Yale"
+   ]
+  },
+  {
+   "name": "San Diego State Aztecs",
+   "niche": 65,
+   "aliases": [
+    "San Diego State",
+    "SDSU Aztecs"
+   ]
+  },
+  {
+   "name": "North Dakota State Bison",
+   "niche": 65,
+   "aliases": [
+    "North Dakota State",
+    "NDSU"
+   ]
+  },
+  {
+   "name": "Marshall Thundering Herd",
+   "niche": 66,
+   "aliases": [
+    "Marshall",
+    "Thundering Herd"
+   ]
+  },
+  {
+   "name": "Fresno State Bulldogs",
+   "niche": 68,
+   "aliases": [
+    "Fresno State"
+   ]
+  },
+  {
+   "name": "Princeton Tigers",
+   "niche": 68,
+   "aliases": [
+    "Princeton"
+   ]
+  },
+  {
+   "name": "Coastal Carolina Chanticleers",
+   "niche": 69,
+   "aliases": [
+    "Coastal Carolina",
+    "Chanticleers"
+   ]
+  },
+  {
+   "name": "Liberty Flames",
+   "niche": 70,
+   "aliases": [
+    "Liberty"
+   ]
+  },
+  {
+   "name": "Jackson State Tigers",
+   "niche": 71,
+   "aliases": [
+    "Jackson State"
+   ]
+  },
+  {
+   "name": "Western Michigan Broncos",
+   "niche": 73,
+   "aliases": [
+    "Western Michigan",
+    "WMU"
+   ]
+  },
+  {
+   "name": "Grambling State Tigers",
+   "niche": 73,
+   "aliases": [
+    "Grambling State",
+    "Grambling"
+   ]
+  },
+  {
+   "name": "Toledo Rockets",
+   "niche": 74,
+   "aliases": [
+    "Toledo"
+   ]
+  },
+  {
+   "name": "South Dakota State Jackrabbits",
+   "niche": 74,
+   "aliases": [
+    "South Dakota State",
+    "Jackrabbits"
+   ]
+  },
+  {
+   "name": "Montana Grizzlies",
+   "niche": 75,
+   "aliases": [
+    "Montana",
+    "Griz"
+   ]
+  },
+  {
+   "name": "Akron Zips",
+   "niche": 76,
+   "aliases": [
+    "Akron",
+    "Zips"
+   ]
+  },
+  {
+   "name": "Delaware Fightin' Blue Hens",
+   "niche": 77,
+   "aliases": [
+    "Delaware",
+    "Blue Hens"
+   ]
+  },
+  {
+   "name": "Villanova Wildcats",
+   "niche": 78,
+   "aliases": [
+    "Villanova"
+   ]
+  },
+  {
+   "name": "Florida A&M Rattlers",
+   "niche": 79,
+   "aliases": [
+    "Florida A&M",
+    "FAMU"
+   ]
+  },
+  {
+   "name": "Youngstown State Penguins",
+   "niche": 84,
+   "aliases": [
+    "Youngstown State"
+   ]
+  },
+  {
+   "name": "Mount Union Purple Raiders",
+   "niche": 86,
+   "aliases": [
+    "Mount Union",
+    "Mount Union Raiders"
+   ]
+  },
+  {
+   "name": "Ferris State Bulldogs",
+   "niche": 87,
+   "aliases": [
+    "Ferris State"
+   ]
+  },
+  {
+   "name": "Valdosta State Blazers",
+   "niche": 89,
+   "aliases": [
+    "Valdosta State"
+   ]
+  },
+  {
+   "name": "Carlisle Indians",
+   "niche": 89,
+   "aliases": [
+    "Carlisle",
+    "Carlisle Indian School"
+   ]
+  },
+  {
+   "name": "Northwest Missouri State Bearcats",
+   "niche": 90,
+   "aliases": [
+    "Northwest Missouri State",
+    "Northwest Missouri"
+   ]
+  },
+  {
+   "name": "Wisconsin–Whitewater Warhawks",
+   "niche": 91,
+   "aliases": [
+    "Wisconsin-Whitewater",
+    "UW-Whitewater"
+   ]
+  },
+  {
+   "name": "North Central Cardinals",
+   "niche": 92,
+   "aliases": [
+    "North Central College",
+    "North Central (IL)"
+   ]
+  },
+  {
+   "name": "St. John's Johnnies",
+   "niche": 93,
+   "aliases": [
+    "Saint John's (MN)",
+    "Johnnies"
+   ]
+  }
+ ]
+}

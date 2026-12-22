@@ -1,0 +1,615 @@
+{
+ "prompt": "Name a streaming service",
+ "model": "sonnet",
+ "complete_set": false,
+ "answers": [
+  {
+   "name": "Netflix",
+   "niche": 1,
+   "aliases": []
+  },
+  {
+   "name": "Disney+",
+   "niche": 11,
+   "aliases": [
+    "Disney Plus"
+   ]
+  },
+  {
+   "name": "Hulu",
+   "niche": 12,
+   "aliases": []
+  },
+  {
+   "name": "Amazon Prime Video",
+   "niche": 13,
+   "aliases": [
+    "Prime Video",
+    "Amazon Prime",
+    "Prime"
+   ]
+  },
+  {
+   "name": "Max",
+   "niche": 17,
+   "aliases": [
+    "HBO Max",
+    "HBO",
+    "HBO Go",
+    "HBO Now"
+   ]
+  },
+  {
+   "name": "Spotify",
+   "niche": 18,
+   "aliases": []
+  },
+  {
+   "name": "Apple TV+",
+   "niche": 22,
+   "aliases": [
+    "Apple TV Plus"
+   ]
+  },
+  {
+   "name": "YouTube",
+   "niche": 23,
+   "aliases": [
+    "YT"
+   ]
+  },
+  {
+   "name": "Paramount+",
+   "niche": 24,
+   "aliases": [
+    "Paramount Plus",
+    "CBS All Access"
+   ]
+  },
+  {
+   "name": "Peacock",
+   "niche": 26,
+   "aliases": [
+    "Peacock TV"
+   ]
+  },
+  {
+   "name": "Apple Music",
+   "niche": 32,
+   "aliases": []
+  },
+  {
+   "name": "Twitch",
+   "niche": 35,
+   "aliases": [
+    "Twitch.tv"
+   ]
+  },
+  {
+   "name": "Crunchyroll",
+   "niche": 35,
+   "aliases": []
+  },
+  {
+   "name": "Tubi",
+   "niche": 39,
+   "aliases": [
+    "Tubi TV"
+   ]
+  },
+  {
+   "name": "YouTube TV",
+   "niche": 40,
+   "aliases": []
+  },
+  {
+   "name": "Discovery+",
+   "niche": 41,
+   "aliases": [
+    "Discovery Plus"
+   ]
+  },
+  {
+   "name": "ESPN+",
+   "niche": 41,
+   "aliases": [
+    "ESPN Plus"
+   ]
+  },
+  {
+   "name": "Pluto TV",
+   "niche": 43,
+   "aliases": [
+    "Pluto"
+   ]
+  },
+  {
+   "name": "Amazon Music",
+   "niche": 43,
+   "aliases": [
+    "Prime Music",
+    "Amazon Music Unlimited"
+   ]
+  },
+  {
+   "name": "Starz",
+   "niche": 44,
+   "aliases": [
+    "Starz Play"
+   ]
+  },
+  {
+   "name": "Pandora",
+   "niche": 44,
+   "aliases": [
+    "Pandora Radio"
+   ]
+  },
+  {
+   "name": "SoundCloud",
+   "niche": 45,
+   "aliases": []
+  },
+  {
+   "name": "YouTube Music",
+   "niche": 46,
+   "aliases": [
+    "YT Music"
+   ]
+  },
+  {
+   "name": "Showtime",
+   "niche": 47,
+   "aliases": [
+    "SHO"
+   ]
+  },
+  {
+   "name": "BBC iPlayer",
+   "niche": 48,
+   "aliases": [
+    "iPlayer"
+   ]
+  },
+  {
+   "name": "Tidal",
+   "niche": 49,
+   "aliases": []
+  },
+  {
+   "name": "Sling TV",
+   "niche": 51,
+   "aliases": [
+    "Sling"
+   ]
+  },
+  {
+   "name": "Deezer",
+   "niche": 54,
+   "aliases": []
+  },
+  {
+   "name": "The Roku Channel",
+   "niche": 54,
+   "aliases": [
+    "Roku"
+   ]
+  },
+  {
+   "name": "AMC+",
+   "niche": 56,
+   "aliases": [
+    "AMC Plus"
+   ]
+  },
+  {
+   "name": "Fubo",
+   "niche": 57,
+   "aliases": [
+    "FuboTV"
+   ]
+  },
+  {
+   "name": "Funimation",
+   "niche": 57,
+   "aliases": []
+  },
+  {
+   "name": "Kick",
+   "niche": 58,
+   "aliases": [
+    "Kick.com"
+   ]
+  },
+  {
+   "name": "Plex",
+   "niche": 58,
+   "aliases": []
+  },
+  {
+   "name": "Crave",
+   "niche": 59,
+   "aliases": [
+    "CraveTV"
+   ]
+  },
+  {
+   "name": "Vudu",
+   "niche": 60,
+   "aliases": [
+    "Fandango at Home"
+   ]
+  },
+  {
+   "name": "Freevee",
+   "niche": 60,
+   "aliases": [
+    "Amazon Freevee",
+    "IMDb TV",
+    "IMDb Freedive"
+   ]
+  },
+  {
+   "name": "Vimeo",
+   "niche": 60,
+   "aliases": []
+  },
+  {
+   "name": "ITVX",
+   "niche": 60,
+   "aliases": [
+    "ITV Hub"
+   ]
+  },
+  {
+   "name": "Hotstar",
+   "niche": 60,
+   "aliases": [
+    "Disney+ Hotstar",
+    "JioHotstar",
+    "JioCinema"
+   ]
+  },
+  {
+   "name": "iHeartRadio",
+   "niche": 60,
+   "aliases": [
+    "iHeart"
+   ]
+  },
+  {
+   "name": "DAZN",
+   "niche": 61,
+   "aliases": []
+  },
+  {
+   "name": "Channel 4",
+   "niche": 62,
+   "aliases": [
+    "All 4",
+    "4oD"
+   ]
+  },
+  {
+   "name": "Sky Go",
+   "niche": 62,
+   "aliases": []
+  },
+  {
+   "name": "SiriusXM",
+   "niche": 62,
+   "aliases": [
+    "Sirius",
+    "XM"
+   ]
+  },
+  {
+   "name": "Rumble",
+   "niche": 66,
+   "aliases": []
+  },
+  {
+   "name": "Criterion Channel",
+   "niche": 67,
+   "aliases": [
+    "Criterion"
+   ]
+  },
+  {
+   "name": "Philo",
+   "niche": 67,
+   "aliases": []
+  },
+  {
+   "name": "Stan",
+   "niche": 67,
+   "aliases": []
+  },
+  {
+   "name": "MUBI",
+   "niche": 68,
+   "aliases": []
+  },
+  {
+   "name": "Kanopy",
+   "niche": 68,
+   "aliases": []
+  },
+  {
+   "name": "Bilibili",
+   "niche": 68,
+   "aliases": []
+  },
+  {
+   "name": "Bandcamp",
+   "niche": 68,
+   "aliases": []
+  },
+  {
+   "name": "WWE Network",
+   "niche": 68,
+   "aliases": []
+  },
+  {
+   "name": "BET+",
+   "niche": 68,
+   "aliases": [
+    "BET Plus"
+   ]
+  },
+  {
+   "name": "CuriosityStream",
+   "niche": 70,
+   "aliases": []
+  },
+  {
+   "name": "Acorn TV",
+   "niche": 70,
+   "aliases": [
+    "Acorn"
+   ]
+  },
+  {
+   "name": "Hallmark+",
+   "niche": 70,
+   "aliases": [
+    "Hallmark Movies Now",
+    "Hallmark Plus"
+   ]
+  },
+  {
+   "name": "Hoopla",
+   "niche": 71,
+   "aliases": []
+  },
+  {
+   "name": "Xumo Play",
+   "niche": 72,
+   "aliases": [
+    "Xumo"
+   ]
+  },
+  {
+   "name": "Viki",
+   "niche": 72,
+   "aliases": [
+    "Rakuten Viki"
+   ]
+  },
+  {
+   "name": "PBS Passport",
+   "niche": 72,
+   "aliases": [
+    "PBS",
+    "PBS app"
+   ]
+  },
+  {
+   "name": "iQIYI",
+   "niche": 73,
+   "aliases": [
+    "iQ"
+   ]
+  },
+  {
+   "name": "Dropout",
+   "niche": 73,
+   "aliases": [
+    "Dropout TV",
+    "CollegeHumor"
+   ]
+  },
+  {
+   "name": "ViX",
+   "niche": 73,
+   "aliases": []
+  },
+  {
+   "name": "Youku",
+   "niche": 75,
+   "aliases": []
+  },
+  {
+   "name": "Qobuz",
+   "niche": 75,
+   "aliases": []
+  },
+  {
+   "name": "ZEE5",
+   "niche": 75,
+   "aliases": []
+  },
+  {
+   "name": "Audiomack",
+   "niche": 76,
+   "aliases": []
+  },
+  {
+   "name": "Nebula",
+   "niche": 76,
+   "aliases": []
+  },
+  {
+   "name": "SkyShowtime",
+   "niche": 76,
+   "aliases": []
+  },
+  {
+   "name": "Viaplay",
+   "niche": 76,
+   "aliases": []
+  },
+  {
+   "name": "Binge",
+   "niche": 76,
+   "aliases": []
+  },
+  {
+   "name": "JioSaavn",
+   "niche": 77,
+   "aliases": [
+    "Saavn"
+   ]
+  },
+  {
+   "name": "SonyLIV",
+   "niche": 77,
+   "aliases": []
+  },
+  {
+   "name": "Niconico",
+   "niche": 80,
+   "aliases": [
+    "Nico Nico Douga"
+   ]
+  },
+  {
+   "name": "Gaana",
+   "niche": 80,
+   "aliases": []
+  },
+  {
+   "name": "QQ Music",
+   "niche": 80,
+   "aliases": []
+  },
+  {
+   "name": "Showmax",
+   "niche": 80,
+   "aliases": []
+  },
+  {
+   "name": "Viu",
+   "niche": 81,
+   "aliases": []
+  },
+  {
+   "name": "Anghami",
+   "niche": 82,
+   "aliases": []
+  },
+  {
+   "name": "Melon",
+   "niche": 82,
+   "aliases": []
+  },
+  {
+   "name": "Yandex Music",
+   "niche": 82,
+   "aliases": []
+  },
+  {
+   "name": "Globoplay",
+   "niche": 82,
+   "aliases": []
+  },
+  {
+   "name": "Shahid",
+   "niche": 83,
+   "aliases": []
+  },
+  {
+   "name": "Boomplay",
+   "niche": 84,
+   "aliases": []
+  },
+  {
+   "name": "KKBOX",
+   "niche": 84,
+   "aliases": []
+  },
+  {
+   "name": "Sundance Now",
+   "niche": 84,
+   "aliases": []
+  },
+  {
+   "name": "TVING",
+   "niche": 85,
+   "aliases": []
+  },
+  {
+   "name": "U-NEXT",
+   "niche": 86,
+   "aliases": []
+  },
+  {
+   "name": "Wavve",
+   "niche": 86,
+   "aliases": []
+  },
+  {
+   "name": "Videoland",
+   "niche": 86,
+   "aliases": []
+  },
+  {
+   "name": "Gaia",
+   "niche": 87,
+   "aliases": []
+  },
+  {
+   "name": "Nugs.net",
+   "niche": 89,
+   "aliases": [
+    "nugs"
+   ]
+  },
+  {
+   "name": "Fandor",
+   "niche": 89,
+   "aliases": []
+  },
+  {
+   "name": "Idagio",
+   "niche": 90,
+   "aliases": []
+  },
+  {
+   "name": "ARROW",
+   "niche": 90,
+   "aliases": [
+    "Arrow Player"
+   ]
+  },
+  {
+   "name": "Topic",
+   "niche": 93,
+   "aliases": []
+  },
+  {
+   "name": "Night Flight Plus",
+   "niche": 95,
+   "aliases": [
+    "Night Flight"
+   ]
+  },
+  {
+   "name": "OVID.tv",
+   "niche": 96,
+   "aliases": [
+    "OVID"
+   ]
+  }
+ ]
+}

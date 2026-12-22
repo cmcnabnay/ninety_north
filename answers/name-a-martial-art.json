@@ -1,0 +1,708 @@
+{
+ "prompt": "Name a martial art",
+ "model": "sonnet",
+ "complete_set": false,
+ "answers": [
+  {
+   "name": "Karate",
+   "niche": 2,
+   "aliases": [
+    "Karate-do"
+   ]
+  },
+  {
+   "name": "Kung Fu",
+   "niche": 10,
+   "aliases": [
+    "Gongfu",
+    "Gung Fu",
+    "Chinese Kung Fu",
+    "Wushu"
+   ]
+  },
+  {
+   "name": "Judo",
+   "niche": 11,
+   "aliases": [
+    "Kodokan Judo"
+   ]
+  },
+  {
+   "name": "Taekwondo",
+   "niche": 12,
+   "aliases": [
+    "TKD"
+   ]
+  },
+  {
+   "name": "Jiu-Jitsu",
+   "niche": 16,
+   "aliases": [
+    "Jujutsu",
+    "Jujitsu",
+    "Japanese Jiu-Jitsu"
+   ]
+  },
+  {
+   "name": "Muay Thai",
+   "niche": 23,
+   "aliases": [
+    "Thai Boxing"
+   ]
+  },
+  {
+   "name": "Boxing",
+   "niche": 26,
+   "aliases": [
+    "Western Boxing",
+    "Pugilism"
+   ]
+  },
+  {
+   "name": "Brazilian Jiu-Jitsu",
+   "niche": 27,
+   "aliases": [
+    "BJJ",
+    "Gracie Jiu-Jitsu"
+   ]
+  },
+  {
+   "name": "Aikido",
+   "niche": 28,
+   "aliases": []
+  },
+  {
+   "name": "Krav Maga",
+   "niche": 29,
+   "aliases": []
+  },
+  {
+   "name": "Kickboxing",
+   "niche": 30,
+   "aliases": []
+  },
+  {
+   "name": "Wrestling",
+   "niche": 36,
+   "aliases": [
+    "Freestyle Wrestling",
+    "Amateur Wrestling"
+   ]
+  },
+  {
+   "name": "Capoeira",
+   "niche": 36,
+   "aliases": []
+  },
+  {
+   "name": "Tai Chi",
+   "niche": 36,
+   "aliases": [
+    "Taijiquan",
+    "T'ai Chi Ch'uan"
+   ]
+  },
+  {
+   "name": "Mixed Martial Arts",
+   "niche": 37,
+   "aliases": [
+    "MMA",
+    "Cage Fighting"
+   ]
+  },
+  {
+   "name": "Kendo",
+   "niche": 41,
+   "aliases": []
+  },
+  {
+   "name": "Sumo",
+   "niche": 44,
+   "aliases": [
+    "Sumo Wrestling"
+   ]
+  },
+  {
+   "name": "Ninjutsu",
+   "niche": 44,
+   "aliases": [
+    "Ninjitsu"
+   ]
+  },
+  {
+   "name": "Shaolin Kung Fu",
+   "niche": 47,
+   "aliases": [
+    "Shaolin Quan",
+    "Shaolin"
+   ]
+  },
+  {
+   "name": "Wing Chun",
+   "niche": 49,
+   "aliases": [
+    "Wing Tsun",
+    "Ving Tsun",
+    "Yong Chun"
+   ]
+  },
+  {
+   "name": "Fencing",
+   "niche": 50,
+   "aliases": []
+  },
+  {
+   "name": "Jeet Kune Do",
+   "niche": 53,
+   "aliases": [
+    "JKD"
+   ]
+  },
+  {
+   "name": "Greco-Roman Wrestling",
+   "niche": 54,
+   "aliases": [
+    "Greco-Roman"
+   ]
+  },
+  {
+   "name": "Kenpo",
+   "niche": 55,
+   "aliases": [
+    "Kempo",
+    "American Kenpo"
+   ]
+  },
+  {
+   "name": "Sambo",
+   "niche": 57,
+   "aliases": [
+    "Sombo"
+   ]
+  },
+  {
+   "name": "Hapkido",
+   "niche": 58,
+   "aliases": []
+  },
+  {
+   "name": "Silat",
+   "niche": 61,
+   "aliases": [
+    "Pencak Silat"
+   ]
+  },
+  {
+   "name": "Escrima",
+   "niche": 62,
+   "aliases": [
+    "Eskrima",
+    "Arnis",
+    "Kali",
+    "Filipino Martial Arts"
+   ]
+  },
+  {
+   "name": "Shotokan",
+   "niche": 62,
+   "aliases": [
+    "Shotokan Karate"
+   ]
+  },
+  {
+   "name": "Drunken Boxing",
+   "niche": 62,
+   "aliases": [
+    "Zui Quan",
+    "Drunken Fist"
+   ]
+  },
+  {
+   "name": "Kenjutsu",
+   "niche": 63,
+   "aliases": []
+  },
+  {
+   "name": "Kyudo",
+   "niche": 63,
+   "aliases": [
+    "Japanese Archery"
+   ]
+  },
+  {
+   "name": "Iaido",
+   "niche": 64,
+   "aliases": []
+  },
+  {
+   "name": "Tang Soo Do",
+   "niche": 65,
+   "aliases": []
+  },
+  {
+   "name": "Praying Mantis Kung Fu",
+   "niche": 66,
+   "aliases": [
+    "Tanglangquan",
+    "Mantis Style"
+   ]
+  },
+  {
+   "name": "Savate",
+   "niche": 67,
+   "aliases": [
+    "Boxe Française",
+    "French Boxing",
+    "French Kickboxing"
+   ]
+  },
+  {
+   "name": "Kyokushin",
+   "niche": 67,
+   "aliases": [
+    "Kyokushinkai",
+    "Kyokushin Karate"
+   ]
+  },
+  {
+   "name": "Pankration",
+   "niche": 67,
+   "aliases": [
+    "Pankratium"
+   ]
+  },
+  {
+   "name": "Catch Wrestling",
+   "niche": 68,
+   "aliases": [
+    "Catch-as-catch-can"
+   ]
+  },
+  {
+   "name": "Wushu Sanda",
+   "niche": 68,
+   "aliases": [
+    "Sanda",
+    "Sanshou",
+    "Chinese Kickboxing"
+   ]
+  },
+  {
+   "name": "Systema",
+   "niche": 70,
+   "aliases": [
+    "Russian Systema"
+   ]
+  },
+  {
+   "name": "Goju-ryu",
+   "niche": 70,
+   "aliases": [
+    "Goju",
+    "Goju-ryu Karate"
+   ]
+  },
+  {
+   "name": "Kalaripayattu",
+   "niche": 72,
+   "aliases": [
+    "Kalari",
+    "Kalarippayattu"
+   ]
+  },
+  {
+   "name": "White Crane Kung Fu",
+   "niche": 72,
+   "aliases": [
+    "Fujian White Crane",
+    "Bai He Quan"
+   ]
+  },
+  {
+   "name": "Mongolian Wrestling",
+   "niche": 73,
+   "aliases": [
+    "Bökh"
+   ]
+  },
+  {
+   "name": "Historical European Martial Arts",
+   "niche": 73,
+   "aliases": [
+    "HEMA"
+   ]
+  },
+  {
+   "name": "Kobudo",
+   "niche": 74,
+   "aliases": [
+    "Okinawan Kobudo"
+   ]
+  },
+  {
+   "name": "Baguazhang",
+   "niche": 75,
+   "aliases": [
+    "Bagua",
+    "Pa Kua Chang"
+   ]
+  },
+  {
+   "name": "Hung Gar",
+   "niche": 75,
+   "aliases": [
+    "Hung Ga",
+    "Hung Kuen"
+   ]
+  },
+  {
+   "name": "Wado-ryu",
+   "niche": 75,
+   "aliases": [
+    "Wado",
+    "Wado Kai"
+   ]
+  },
+  {
+   "name": "Naginatajutsu",
+   "niche": 76,
+   "aliases": [
+    "Naginata",
+    "Atarashii Naginata"
+   ]
+  },
+  {
+   "name": "Muay Boran",
+   "niche": 76,
+   "aliases": []
+  },
+  {
+   "name": "Xingyiquan",
+   "niche": 78,
+   "aliases": [
+    "Xing Yi",
+    "Hsing I"
+   ]
+  },
+  {
+   "name": "Shito-ryu",
+   "niche": 78,
+   "aliases": []
+  },
+  {
+   "name": "Battojutsu",
+   "niche": 78,
+   "aliases": [
+    "Battodo"
+   ]
+  },
+  {
+   "name": "Gatka",
+   "niche": 79,
+   "aliases": []
+  },
+  {
+   "name": "Choy Li Fut",
+   "niche": 79,
+   "aliases": [
+    "Cai Li Fo"
+   ]
+  },
+  {
+   "name": "Shorinji Kempo",
+   "niche": 79,
+   "aliases": [
+    "Shorinji Kenpo"
+   ]
+  },
+  {
+   "name": "Bujinkan",
+   "niche": 79,
+   "aliases": [
+    "Budo Taijutsu"
+   ]
+  },
+  {
+   "name": "Shootfighting",
+   "niche": 79,
+   "aliases": []
+  },
+  {
+   "name": "Gumdo",
+   "niche": 79,
+   "aliases": [
+    "Kumdo",
+    "Haidong Gumdo"
+   ]
+  },
+  {
+   "name": "Krabi-Krabong",
+   "niche": 79,
+   "aliases": []
+  },
+  {
+   "name": "Yağlı Güreş",
+   "niche": 79,
+   "aliases": [
+    "Turkish Oil Wrestling",
+    "Oil Wrestling"
+   ]
+  },
+  {
+   "name": "Luta Livre",
+   "niche": 80,
+   "aliases": []
+  },
+  {
+   "name": "Bokator",
+   "niche": 80,
+   "aliases": [
+    "Kun Lbokator",
+    "L'bokator"
+   ]
+  },
+  {
+   "name": "Bajiquan",
+   "niche": 80,
+   "aliases": []
+  },
+  {
+   "name": "Silambam",
+   "niche": 80,
+   "aliases": [
+    "Silambattam"
+   ]
+  },
+  {
+   "name": "Taekkyeon",
+   "niche": 81,
+   "aliases": [
+    "Taekyon",
+    "Taekkyon"
+   ]
+  },
+  {
+   "name": "Shuai Jiao",
+   "niche": 82,
+   "aliases": [
+    "Chinese Wrestling"
+   ]
+  },
+  {
+   "name": "Jodo",
+   "niche": 82,
+   "aliases": [
+    "Jojutsu"
+   ]
+  },
+  {
+   "name": "Ssireum",
+   "niche": 82,
+   "aliases": [
+    "Korean Wrestling",
+    "Ssirum"
+   ]
+  },
+  {
+   "name": "Glima",
+   "niche": 82,
+   "aliases": [
+    "Viking Wrestling",
+    "Icelandic Wrestling"
+   ]
+  },
+  {
+   "name": "Bartitsu",
+   "niche": 82,
+   "aliases": []
+  },
+  {
+   "name": "Vovinam",
+   "niche": 83,
+   "aliases": [
+    "Viet Vo Dao"
+   ]
+  },
+  {
+   "name": "Pehlwani",
+   "niche": 83,
+   "aliases": [
+    "Kushti"
+   ]
+  },
+  {
+   "name": "Dambe",
+   "niche": 86,
+   "aliases": [
+    "Hausa Boxing"
+   ]
+  },
+  {
+   "name": "Canne de combat",
+   "niche": 86,
+   "aliases": [
+    "La Canne",
+    "French Cane Fighting"
+   ]
+  },
+  {
+   "name": "Bak Mei",
+   "niche": 87,
+   "aliases": [
+    "Pak Mei",
+    "White Eyebrow"
+   ]
+  },
+  {
+   "name": "Shoot Boxing",
+   "niche": 87,
+   "aliases": []
+  },
+  {
+   "name": "Muay Lao",
+   "niche": 87,
+   "aliases": [
+    "Lao Boxing"
+   ]
+  },
+  {
+   "name": "Schwingen",
+   "niche": 88,
+   "aliases": [
+    "Swiss Wrestling"
+   ]
+  },
+  {
+   "name": "Nguni Stick Fighting",
+   "niche": 88,
+   "aliases": [
+    "Donga",
+    "Zulu Stick Fighting"
+   ]
+  },
+  {
+   "name": "Yiquan",
+   "niche": 89,
+   "aliases": [
+    "Dachengquan",
+    "I Chuan"
+   ]
+  },
+  {
+   "name": "Laamb",
+   "niche": 89,
+   "aliases": [
+    "Senegalese Wrestling"
+   ]
+  },
+  {
+   "name": "Tahtib",
+   "niche": 89,
+   "aliases": [
+    "Egyptian Stick Fighting"
+   ]
+  },
+  {
+   "name": "Kapu Kuialua",
+   "niche": 89,
+   "aliases": [
+    "Lua",
+    "Hawaiian Lua"
+   ]
+  },
+  {
+   "name": "Thang-Ta",
+   "niche": 90,
+   "aliases": [
+    "Huyen Langlon"
+   ]
+  },
+  {
+   "name": "Jogo do Pau",
+   "niche": 90,
+   "aliases": [
+    "Portuguese Stick Fighting"
+   ]
+  },
+  {
+   "name": "Piguaquan",
+   "niche": 91,
+   "aliases": [
+    "Pigua",
+    "Axe Hitch Boxing"
+   ]
+  },
+  {
+   "name": "Yaw-Yan",
+   "niche": 91,
+   "aliases": [
+    "Sayaw ng Kamatayan"
+   ]
+  },
+  {
+   "name": "Malla-yuddha",
+   "niche": 91,
+   "aliases": []
+  },
+  {
+   "name": "Varma Kalai",
+   "niche": 91,
+   "aliases": []
+  },
+  {
+   "name": "Lucha Canaria",
+   "niche": 91,
+   "aliases": [
+    "Canarian Wrestling"
+   ]
+  },
+  {
+   "name": "Tongbeiquan",
+   "niche": 92,
+   "aliases": [
+    "Tongbei"
+   ]
+  },
+  {
+   "name": "Tegumi",
+   "niche": 93,
+   "aliases": [
+    "Okinawan Wrestling"
+   ]
+  },
+  {
+   "name": "Mardani Khel",
+   "niche": 93,
+   "aliases": []
+  },
+  {
+   "name": "Gouren",
+   "niche": 93,
+   "aliases": [
+    "Breton Wrestling"
+   ]
+  },
+  {
+   "name": "Liuhebafa",
+   "niche": 94,
+   "aliases": [
+    "Water Boxing"
+   ]
+  },
+  {
+   "name": "Northern Praying Leg (Chuojiao)",
+   "niche": 95,
+   "aliases": [
+    "Chuojiao",
+    "Poking Foot"
+   ]
+  },
+  {
+   "name": "Juego del Palo",
+   "niche": 95,
+   "aliases": [
+    "Canarian Stick Fighting"
+   ]
+  }
+ ]
+}

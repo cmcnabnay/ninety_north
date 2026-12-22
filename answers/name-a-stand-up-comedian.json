@@ -1,0 +1,597 @@
+{
+ "prompt": "Name a stand-up comedian",
+ "model": "sonnet",
+ "complete_set": false,
+ "answers": [
+  {
+   "name": "Kevin Hart",
+   "niche": 4,
+   "aliases": []
+  },
+  {
+   "name": "Dave Chappelle",
+   "niche": 7,
+   "aliases": [
+    "David Chappelle",
+    "Chappelle"
+   ]
+  },
+  {
+   "name": "Chris Rock",
+   "niche": 10,
+   "aliases": []
+  },
+  {
+   "name": "Jerry Seinfeld",
+   "niche": 11,
+   "aliases": [
+    "Seinfeld"
+   ]
+  },
+  {
+   "name": "George Carlin",
+   "niche": 14,
+   "aliases": [
+    "Carlin"
+   ]
+  },
+  {
+   "name": "Richard Pryor",
+   "niche": 18,
+   "aliases": [
+    "Pryor"
+   ]
+  },
+  {
+   "name": "Eddie Murphy",
+   "niche": 19,
+   "aliases": []
+  },
+  {
+   "name": "John Mulaney",
+   "niche": 21,
+   "aliases": [
+    "Mulaney"
+   ]
+  },
+  {
+   "name": "Bill Burr",
+   "niche": 22,
+   "aliases": [
+    "William Burr"
+   ]
+  },
+  {
+   "name": "Robin Williams",
+   "niche": 23,
+   "aliases": []
+  },
+  {
+   "name": "Ricky Gervais",
+   "niche": 24,
+   "aliases": [
+    "Gervais"
+   ]
+  },
+  {
+   "name": "Joe Rogan",
+   "niche": 27,
+   "aliases": []
+  },
+  {
+   "name": "Gabriel Iglesias",
+   "niche": 28,
+   "aliases": [
+    "Fluffy"
+   ]
+  },
+  {
+   "name": "Louis C.K.",
+   "niche": 28,
+   "aliases": [
+    "Louis Szekely"
+   ]
+  },
+  {
+   "name": "Amy Schumer",
+   "niche": 28,
+   "aliases": [
+    "Schumer"
+   ]
+  },
+  {
+   "name": "Trevor Noah",
+   "niche": 31,
+   "aliases": []
+  },
+  {
+   "name": "Jim Gaffigan",
+   "niche": 32,
+   "aliases": [
+    "Gaffigan"
+   ]
+  },
+  {
+   "name": "Jimmy Carr",
+   "niche": 32,
+   "aliases": []
+  },
+  {
+   "name": "Ali Wong",
+   "niche": 33,
+   "aliases": []
+  },
+  {
+   "name": "Bo Burnham",
+   "niche": 33,
+   "aliases": [
+    "Robert Burnham"
+   ]
+  },
+  {
+   "name": "Adam Sandler",
+   "niche": 34,
+   "aliases": [
+    "Sandman"
+   ]
+  },
+  {
+   "name": "Matt Rife",
+   "niche": 34,
+   "aliases": [
+    "Rife"
+   ]
+  },
+  {
+   "name": "Katt Williams",
+   "niche": 35,
+   "aliases": [
+    "Cat Williams"
+   ]
+  },
+  {
+   "name": "Jeff Dunham",
+   "niche": 36,
+   "aliases": []
+  },
+  {
+   "name": "Ellen DeGeneres",
+   "niche": 37,
+   "aliases": [
+    "Ellen"
+   ]
+  },
+  {
+   "name": "Nate Bargatze",
+   "niche": 37,
+   "aliases": [
+    "Bargatze"
+   ]
+  },
+  {
+   "name": "Sebastian Maniscalco",
+   "niche": 38,
+   "aliases": [
+    "Maniscalco"
+   ]
+  },
+  {
+   "name": "Billy Connolly",
+   "niche": 39,
+   "aliases": [
+    "The Big Yin"
+   ]
+  },
+  {
+   "name": "Aziz Ansari",
+   "niche": 39,
+   "aliases": []
+  },
+  {
+   "name": "Steve Harvey",
+   "niche": 40,
+   "aliases": []
+  },
+  {
+   "name": "Joan Rivers",
+   "niche": 41,
+   "aliases": []
+  },
+  {
+   "name": "Wanda Sykes",
+   "niche": 42,
+   "aliases": []
+  },
+  {
+   "name": "Steve Martin",
+   "niche": 42,
+   "aliases": []
+  },
+  {
+   "name": "Russell Peters",
+   "niche": 43,
+   "aliases": []
+  },
+  {
+   "name": "Rodney Dangerfield",
+   "niche": 43,
+   "aliases": [
+    "Dangerfield"
+   ]
+  },
+  {
+   "name": "Sarah Silverman",
+   "niche": 43,
+   "aliases": []
+  },
+  {
+   "name": "Bernie Mac",
+   "niche": 44,
+   "aliases": []
+  },
+  {
+   "name": "Michael McIntyre",
+   "niche": 46,
+   "aliases": []
+  },
+  {
+   "name": "Shane Gillis",
+   "niche": 46,
+   "aliases": [
+    "Gillis"
+   ]
+  },
+  {
+   "name": "Norm Macdonald",
+   "niche": 47,
+   "aliases": [
+    "Norm"
+   ]
+  },
+  {
+   "name": "Jeff Foxworthy",
+   "niche": 47,
+   "aliases": [
+    "Foxworthy"
+   ]
+  },
+  {
+   "name": "Theo Von",
+   "niche": 47,
+   "aliases": []
+  },
+  {
+   "name": "Eddie Izzard",
+   "niche": 49,
+   "aliases": [
+    "Suzy Izzard",
+    "Suzy Eddie Izzard"
+   ]
+  },
+  {
+   "name": "Larry the Cable Guy",
+   "niche": 49,
+   "aliases": [
+    "Dan Whitney"
+   ]
+  },
+  {
+   "name": "Iliza Shlesinger",
+   "niche": 50,
+   "aliases": [
+    "Iliza"
+   ]
+  },
+  {
+   "name": "Mitch Hedberg",
+   "niche": 50,
+   "aliases": [
+    "Hedberg"
+   ]
+  },
+  {
+   "name": "Patton Oswalt",
+   "niche": 50,
+   "aliases": [
+    "Oswalt"
+   ]
+  },
+  {
+   "name": "Hannah Gadsby",
+   "niche": 52,
+   "aliases": []
+  },
+  {
+   "name": "Bill Hicks",
+   "niche": 52,
+   "aliases": []
+  },
+  {
+   "name": "Taylor Tomlinson",
+   "niche": 52,
+   "aliases": []
+  },
+  {
+   "name": "Daniel Tosh",
+   "niche": 53,
+   "aliases": [
+    "Tosh"
+   ]
+  },
+  {
+   "name": "Lenny Bruce",
+   "niche": 55,
+   "aliases": []
+  },
+  {
+   "name": "Margaret Cho",
+   "niche": 55,
+   "aliases": []
+  },
+  {
+   "name": "Anthony Jeselnik",
+   "niche": 56,
+   "aliases": [
+    "Jeselnik"
+   ]
+  },
+  {
+   "name": "Frankie Boyle",
+   "niche": 57,
+   "aliases": []
+  },
+  {
+   "name": "Don Rickles",
+   "niche": 57,
+   "aliases": [
+    "Rickles"
+   ]
+  },
+  {
+   "name": "Mike Birbiglia",
+   "niche": 58,
+   "aliases": [
+    "Birbiglia"
+   ]
+  },
+  {
+   "name": "Dara Ó Briain",
+   "niche": 59,
+   "aliases": []
+  },
+  {
+   "name": "Demetri Martin",
+   "niche": 60,
+   "aliases": []
+  },
+  {
+   "name": "Marc Maron",
+   "niche": 60,
+   "aliases": [
+    "Maron"
+   ]
+  },
+  {
+   "name": "Andrew Dice Clay",
+   "niche": 60,
+   "aliases": [
+    "Dice Clay",
+    "Dice"
+   ]
+  },
+  {
+   "name": "Bill Bailey",
+   "niche": 60,
+   "aliases": []
+  },
+  {
+   "name": "James Acaster",
+   "niche": 61,
+   "aliases": [
+    "Acaster"
+   ]
+  },
+  {
+   "name": "Bob Newhart",
+   "niche": 61,
+   "aliases": [
+    "Newhart"
+   ]
+  },
+  {
+   "name": "Steven Wright",
+   "niche": 62,
+   "aliases": []
+  },
+  {
+   "name": "Brian Regan",
+   "niche": 62,
+   "aliases": []
+  },
+  {
+   "name": "Frank Skinner",
+   "niche": 65,
+   "aliases": []
+  },
+  {
+   "name": "Maria Bamford",
+   "niche": 67,
+   "aliases": [
+    "Bamford"
+   ]
+  },
+  {
+   "name": "Garry Shandling",
+   "niche": 67,
+   "aliases": []
+  },
+  {
+   "name": "Sean Lock",
+   "niche": 67,
+   "aliases": []
+  },
+  {
+   "name": "Stewart Lee",
+   "niche": 68,
+   "aliases": []
+  },
+  {
+   "name": "Dylan Moran",
+   "niche": 68,
+   "aliases": []
+  },
+  {
+   "name": "Doug Stanhope",
+   "niche": 69,
+   "aliases": [
+    "Stanhope"
+   ]
+  },
+  {
+   "name": "Nish Kumar",
+   "niche": 69,
+   "aliases": []
+  },
+  {
+   "name": "Sam Morril",
+   "niche": 71,
+   "aliases": []
+  },
+  {
+   "name": "Dave Attell",
+   "niche": 73,
+   "aliases": [
+    "Attell"
+   ]
+  },
+  {
+   "name": "Patrice O'Neal",
+   "niche": 73,
+   "aliases": []
+  },
+  {
+   "name": "Tim Vine",
+   "niche": 74,
+   "aliases": []
+  },
+  {
+   "name": "Colin Quinn",
+   "niche": 74,
+   "aliases": []
+  },
+  {
+   "name": "Paul F. Tompkins",
+   "niche": 75,
+   "aliases": [
+    "PFT"
+   ]
+  },
+  {
+   "name": "Dave Allen",
+   "niche": 76,
+   "aliases": []
+  },
+  {
+   "name": "Tommy Tiernan",
+   "niche": 76,
+   "aliases": []
+  },
+  {
+   "name": "Milton Jones",
+   "niche": 76,
+   "aliases": []
+  },
+  {
+   "name": "Moms Mabley",
+   "niche": 77,
+   "aliases": [
+    "Jackie Mabley"
+   ]
+  },
+  {
+   "name": "Greg Giraldo",
+   "niche": 78,
+   "aliases": [
+    "Giraldo"
+   ]
+  },
+  {
+   "name": "Maisie Adam",
+   "niche": 79,
+   "aliases": []
+  },
+  {
+   "name": "Gary Gulman",
+   "niche": 80,
+   "aliases": [
+    "Gulman"
+   ]
+  },
+  {
+   "name": "Todd Barry",
+   "niche": 81,
+   "aliases": []
+  },
+  {
+   "name": "Josie Long",
+   "niche": 82,
+   "aliases": []
+  },
+  {
+   "name": "Kyle Kinane",
+   "niche": 82,
+   "aliases": [
+    "Kinane"
+   ]
+  },
+  {
+   "name": "Mort Sahl",
+   "niche": 83,
+   "aliases": []
+  },
+  {
+   "name": "Rory Scovel",
+   "niche": 84,
+   "aliases": []
+  },
+  {
+   "name": "Daniel Kitson",
+   "niche": 86,
+   "aliases": [
+    "Kitson"
+   ]
+  },
+  {
+   "name": "Brody Stevens",
+   "niche": 87,
+   "aliases": []
+  },
+  {
+   "name": "Sean Patton",
+   "niche": 91,
+   "aliases": []
+  },
+  {
+   "name": "Tony Law",
+   "niche": 91,
+   "aliases": []
+  },
+  {
+   "name": "Jackie Kashian",
+   "niche": 92,
+   "aliases": []
+  },
+  {
+   "name": "Ted Alexandro",
+   "niche": 93,
+   "aliases": []
+  },
+  {
+   "name": "Simon Munnery",
+   "niche": 93,
+   "aliases": [
+    "Munnery"
+   ]
+  }
+ ]
+}

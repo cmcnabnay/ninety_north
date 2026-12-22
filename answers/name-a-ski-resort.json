@@ -1,0 +1,637 @@
+{
+ "prompt": "Name a ski resort",
+ "model": "sonnet",
+ "complete_set": false,
+ "answers": [
+  {
+   "name": "Aspen Snowmass",
+   "niche": 3,
+   "aliases": [
+    "Aspen",
+    "Snowmass",
+    "Aspen Mountain"
+   ]
+  },
+  {
+   "name": "Vail",
+   "niche": 7,
+   "aliases": [
+    "Vail Mountain",
+    "Vail Ski Resort"
+   ]
+  },
+  {
+   "name": "Whistler Blackcomb",
+   "niche": 12,
+   "aliases": [
+    "Whistler",
+    "Blackcomb"
+   ]
+  },
+  {
+   "name": "Breckenridge",
+   "niche": 18,
+   "aliases": [
+    "Breck"
+   ]
+  },
+  {
+   "name": "Park City",
+   "niche": 20,
+   "aliases": [
+    "Park City Mountain",
+    "PCMR",
+    "Canyons"
+   ]
+  },
+  {
+   "name": "Chamonix",
+   "niche": 21,
+   "aliases": [
+    "Chamonix-Mont-Blanc"
+   ]
+  },
+  {
+   "name": "Zermatt",
+   "niche": 24,
+   "aliases": [
+    "Zermatt Matterhorn",
+    "Matterhorn Ski Paradise"
+   ]
+  },
+  {
+   "name": "St. Moritz",
+   "niche": 26,
+   "aliases": [
+    "Saint Moritz",
+    "Sankt Moritz"
+   ]
+  },
+  {
+   "name": "Mammoth Mountain",
+   "niche": 29,
+   "aliases": [
+    "Mammoth",
+    "Mammoth Lakes"
+   ]
+  },
+  {
+   "name": "Jackson Hole",
+   "niche": 30,
+   "aliases": [
+    "Jackson Hole Mountain Resort",
+    "JHMR"
+   ]
+  },
+  {
+   "name": "Keystone",
+   "niche": 32,
+   "aliases": [
+    "Keystone Resort"
+   ]
+  },
+  {
+   "name": "Deer Valley",
+   "niche": 34,
+   "aliases": [
+    "Deer Valley Resort"
+   ]
+  },
+  {
+   "name": "Killington",
+   "niche": 35,
+   "aliases": [
+    "Killington Resort"
+   ]
+  },
+  {
+   "name": "Courchevel",
+   "niche": 35,
+   "aliases": []
+  },
+  {
+   "name": "Steamboat",
+   "niche": 36,
+   "aliases": [
+    "Steamboat Springs"
+   ]
+  },
+  {
+   "name": "Verbier",
+   "niche": 39,
+   "aliases": [
+    "4 Vallées"
+   ]
+  },
+  {
+   "name": "Big Bear",
+   "niche": 39,
+   "aliases": [
+    "Big Bear Mountain",
+    "Bear Mountain",
+    "Snow Summit"
+   ]
+  },
+  {
+   "name": "Telluride",
+   "niche": 39,
+   "aliases": []
+  },
+  {
+   "name": "Val d'Isère",
+   "niche": 40,
+   "aliases": []
+  },
+  {
+   "name": "Big Sky",
+   "niche": 40,
+   "aliases": [
+    "Big Sky Resort"
+   ]
+  },
+  {
+   "name": "Heavenly",
+   "niche": 41,
+   "aliases": [
+    "Heavenly Mountain Resort"
+   ]
+  },
+  {
+   "name": "Palisades Tahoe",
+   "niche": 42,
+   "aliases": [
+    "Squaw Valley",
+    "Alpine Meadows"
+   ]
+  },
+  {
+   "name": "Beaver Creek",
+   "niche": 42,
+   "aliases": []
+  },
+  {
+   "name": "Stowe",
+   "niche": 43,
+   "aliases": [
+    "Stowe Mountain Resort"
+   ]
+  },
+  {
+   "name": "Sun Valley",
+   "niche": 45,
+   "aliases": [
+    "Bald Mountain"
+   ]
+  },
+  {
+   "name": "Kitzbühel",
+   "niche": 45,
+   "aliases": [
+    "Kitzbuehel"
+   ]
+  },
+  {
+   "name": "Davos",
+   "niche": 46,
+   "aliases": [
+    "Davos Klosters",
+    "Parsenn"
+   ]
+  },
+  {
+   "name": "Snowbird",
+   "niche": 47,
+   "aliases": []
+  },
+  {
+   "name": "Cortina d'Ampezzo",
+   "niche": 47,
+   "aliases": [
+    "Cortina"
+   ]
+  },
+  {
+   "name": "Winter Park",
+   "niche": 49,
+   "aliases": [
+    "Mary Jane"
+   ]
+  },
+  {
+   "name": "Méribel",
+   "niche": 50,
+   "aliases": []
+  },
+  {
+   "name": "Alta",
+   "niche": 50,
+   "aliases": [
+    "Alta Ski Area"
+   ]
+  },
+  {
+   "name": "Northstar",
+   "niche": 52,
+   "aliases": [
+    "Northstar California"
+   ]
+  },
+  {
+   "name": "Niseko",
+   "niche": 52,
+   "aliases": [
+    "Niseko United",
+    "Grand Hirafu"
+   ]
+  },
+  {
+   "name": "St. Anton",
+   "niche": 52,
+   "aliases": [
+    "St. Anton am Arlberg",
+    "Saint Anton"
+   ]
+  },
+  {
+   "name": "Lake Louise",
+   "niche": 52,
+   "aliases": [
+    "Lake Louise Ski Resort"
+   ]
+  },
+  {
+   "name": "Gstaad",
+   "niche": 52,
+   "aliases": []
+  },
+  {
+   "name": "Copper Mountain",
+   "niche": 53,
+   "aliases": [
+    "Copper"
+   ]
+  },
+  {
+   "name": "Val Thorens",
+   "niche": 55,
+   "aliases": []
+  },
+  {
+   "name": "Mont Tremblant",
+   "niche": 55,
+   "aliases": [
+    "Tremblant"
+   ]
+  },
+  {
+   "name": "Arapahoe Basin",
+   "niche": 57,
+   "aliases": [
+    "A-Basin"
+   ]
+  },
+  {
+   "name": "Banff Sunshine",
+   "niche": 58,
+   "aliases": [
+    "Sunshine Village"
+   ]
+  },
+  {
+   "name": "Alpe d'Huez",
+   "niche": 58,
+   "aliases": [
+    "L'Alpe d'Huez"
+   ]
+  },
+  {
+   "name": "Garmisch-Partenkirchen",
+   "niche": 58,
+   "aliases": [
+    "Garmisch"
+   ]
+  },
+  {
+   "name": "Crested Butte",
+   "niche": 59,
+   "aliases": []
+  },
+  {
+   "name": "Tignes",
+   "niche": 60,
+   "aliases": []
+  },
+  {
+   "name": "Morzine",
+   "niche": 60,
+   "aliases": []
+  },
+  {
+   "name": "Grindelwald",
+   "niche": 60,
+   "aliases": []
+  },
+  {
+   "name": "Les Arcs",
+   "niche": 62,
+   "aliases": []
+  },
+  {
+   "name": "La Plagne",
+   "niche": 62,
+   "aliases": []
+  },
+  {
+   "name": "Lech",
+   "niche": 62,
+   "aliases": [
+    "Lech Zürs"
+   ]
+  },
+  {
+   "name": "Ischgl",
+   "niche": 62,
+   "aliases": []
+  },
+  {
+   "name": "Taos",
+   "niche": 62,
+   "aliases": [
+    "Taos Ski Valley"
+   ]
+  },
+  {
+   "name": "Avoriaz",
+   "niche": 63,
+   "aliases": []
+  },
+  {
+   "name": "Wengen",
+   "niche": 63,
+   "aliases": []
+  },
+  {
+   "name": "Sugarloaf",
+   "niche": 63,
+   "aliases": []
+  },
+  {
+   "name": "Sugarbush",
+   "niche": 67,
+   "aliases": []
+  },
+  {
+   "name": "Jay Peak",
+   "niche": 67,
+   "aliases": []
+  },
+  {
+   "name": "Laax",
+   "niche": 68,
+   "aliases": [
+    "Flims Laax",
+    "Flims"
+   ]
+  },
+  {
+   "name": "Åre",
+   "niche": 68,
+   "aliases": []
+  },
+  {
+   "name": "Whiteface",
+   "niche": 68,
+   "aliases": [
+    "Whiteface Mountain"
+   ]
+  },
+  {
+   "name": "Kirkwood",
+   "niche": 68,
+   "aliases": []
+  },
+  {
+   "name": "Brighton",
+   "niche": 68,
+   "aliases": []
+  },
+  {
+   "name": "Revelstoke",
+   "niche": 68,
+   "aliases": [
+    "RMR"
+   ]
+  },
+  {
+   "name": "Thredbo",
+   "niche": 68,
+   "aliases": []
+  },
+  {
+   "name": "Mount Bachelor",
+   "niche": 69,
+   "aliases": [
+    "Mt. Bachelor"
+   ]
+  },
+  {
+   "name": "Snowbasin",
+   "niche": 69,
+   "aliases": []
+  },
+  {
+   "name": "Solitude",
+   "niche": 70,
+   "aliases": []
+  },
+  {
+   "name": "Perisher",
+   "niche": 70,
+   "aliases": [
+    "Perisher Blue"
+   ]
+  },
+  {
+   "name": "Hakuba Happo-One",
+   "niche": 70,
+   "aliases": [
+    "Hakuba",
+    "Happo One"
+   ]
+  },
+  {
+   "name": "Kicking Horse",
+   "niche": 72,
+   "aliases": []
+  },
+  {
+   "name": "Big White",
+   "niche": 72,
+   "aliases": []
+  },
+  {
+   "name": "Portillo",
+   "niche": 73,
+   "aliases": []
+  },
+  {
+   "name": "Zakopane",
+   "niche": 73,
+   "aliases": [
+    "Kasprowy Wierch"
+   ]
+  },
+  {
+   "name": "The Remarkables",
+   "niche": 74,
+   "aliases": []
+  },
+  {
+   "name": "Bansko",
+   "niche": 74,
+   "aliases": []
+  },
+  {
+   "name": "Valle Nevado",
+   "niche": 75,
+   "aliases": []
+  },
+  {
+   "name": "Sierra Nevada",
+   "niche": 75,
+   "aliases": [
+    "Pradollano"
+   ]
+  },
+  {
+   "name": "Coronet Peak",
+   "niche": 76,
+   "aliases": []
+  },
+  {
+   "name": "Wolf Creek",
+   "niche": 76,
+   "aliases": []
+  },
+  {
+   "name": "Cardrona",
+   "niche": 77,
+   "aliases": []
+  },
+  {
+   "name": "Grand Targhee",
+   "niche": 77,
+   "aliases": [
+    "Targhee"
+   ]
+  },
+  {
+   "name": "Powder Mountain",
+   "niche": 77,
+   "aliases": [
+    "Pow Mow"
+   ]
+  },
+  {
+   "name": "Cairngorm Mountain",
+   "niche": 78,
+   "aliases": [
+    "Cairngorm"
+   ]
+  },
+  {
+   "name": "Las Leñas",
+   "niche": 79,
+   "aliases": []
+  },
+  {
+   "name": "Kranjska Gora",
+   "niche": 79,
+   "aliases": []
+  },
+  {
+   "name": "Mad River Glen",
+   "niche": 79,
+   "aliases": [
+    "MRG"
+   ]
+  },
+  {
+   "name": "Cerro Catedral",
+   "niche": 80,
+   "aliases": [
+    "Catedral Alta Patagonia"
+   ]
+  },
+  {
+   "name": "Rusutsu",
+   "niche": 80,
+   "aliases": []
+  },
+  {
+   "name": "Furano",
+   "niche": 80,
+   "aliases": []
+  },
+  {
+   "name": "Gulmarg",
+   "niche": 80,
+   "aliases": []
+  },
+  {
+   "name": "Borovets",
+   "niche": 80,
+   "aliases": []
+  },
+  {
+   "name": "Hemsedal",
+   "niche": 80,
+   "aliases": []
+  },
+  {
+   "name": "Levi",
+   "niche": 81,
+   "aliases": []
+  },
+  {
+   "name": "Baqueira-Beret",
+   "niche": 82,
+   "aliases": [
+    "Baqueira"
+   ]
+  },
+  {
+   "name": "Yongpyong",
+   "niche": 83,
+   "aliases": [
+    "Dragon Valley"
+   ]
+  },
+  {
+   "name": "Jasná",
+   "niche": 83,
+   "aliases": []
+  },
+  {
+   "name": "Silverton Mountain",
+   "niche": 85,
+   "aliases": [
+    "Silverton"
+   ]
+  },
+  {
+   "name": "Whitewater",
+   "niche": 88,
+   "aliases": [
+    "Whitewater Ski Resort"
+   ]
+  },
+  {
+   "name": "Lost Trail Powder Mountain",
+   "niche": 93,
+   "aliases": [
+    "Lost Trail"
+   ]
+  }
+ ]
+}

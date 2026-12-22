@@ -1,0 +1,697 @@
+{
+ "prompt": "Name an internet meme",
+ "model": "sonnet",
+ "complete_set": false,
+ "answers": [
+  {
+   "name": "Rickroll",
+   "niche": 4,
+   "aliases": [
+    "Rickrolling",
+    "Never Gonna Give You Up",
+    "Rick Astley"
+   ]
+  },
+  {
+   "name": "Doge",
+   "niche": 7,
+   "aliases": [
+    "Shiba Inu meme",
+    "Kabosu",
+    "Such wow"
+   ]
+  },
+  {
+   "name": "Grumpy Cat",
+   "niche": 11,
+   "aliases": [
+    "Tardar Sauce"
+   ]
+  },
+  {
+   "name": "Distracted Boyfriend",
+   "niche": 15,
+   "aliases": [
+    "Man looking at another woman",
+    "Disloyal boyfriend"
+   ]
+  },
+  {
+   "name": "Pepe the Frog",
+   "niche": 17,
+   "aliases": [
+    "Pepe",
+    "Feels Good Man",
+    "Sad Frog"
+   ]
+  },
+  {
+   "name": "Nyan Cat",
+   "niche": 19,
+   "aliases": [
+    "Pop Tart Cat"
+   ]
+  },
+  {
+   "name": "Trollface",
+   "niche": 22,
+   "aliases": [
+    "Coolface",
+    "Problem?"
+   ]
+  },
+  {
+   "name": "Skibidi Toilet",
+   "niche": 23,
+   "aliases": [
+    "Skibidi"
+   ]
+  },
+  {
+   "name": "Woman Yelling at a Cat",
+   "niche": 25,
+   "aliases": [
+    "Smudge the Cat",
+    "Smudge"
+   ]
+  },
+  {
+   "name": "Harambe",
+   "niche": 26,
+   "aliases": [
+    "Dicks out for Harambe"
+   ]
+  },
+  {
+   "name": "This Is Fine",
+   "niche": 26,
+   "aliases": [
+    "This is fine dog",
+    "Dog in burning room"
+   ]
+  },
+  {
+   "name": "Success Kid",
+   "niche": 27,
+   "aliases": [
+    "I Hate Sandcastles"
+   ]
+  },
+  {
+   "name": "Drakeposting",
+   "niche": 28,
+   "aliases": [
+    "Drake Hotline Bling",
+    "Drake meme"
+   ]
+  },
+  {
+   "name": "Bad Luck Brian",
+   "niche": 29,
+   "aliases": []
+  },
+  {
+   "name": "Harlem Shake",
+   "niche": 31,
+   "aliases": []
+  },
+  {
+   "name": "Surprised Pikachu",
+   "niche": 32,
+   "aliases": [
+    "Shocked Pikachu"
+   ]
+  },
+  {
+   "name": "LOLcats",
+   "niche": 34,
+   "aliases": [
+    "I Can Has Cheezburger",
+    "Happy Cat"
+   ]
+  },
+  {
+   "name": "Mocking SpongeBob",
+   "niche": 34,
+   "aliases": [
+    "Spongemock",
+    "SpongeBob chicken"
+   ]
+  },
+  {
+   "name": "Keyboard Cat",
+   "niche": 35,
+   "aliases": [
+    "Play him off Keyboard Cat",
+    "Fatso"
+   ]
+  },
+  {
+   "name": "Hide the Pain Harold",
+   "niche": 35,
+   "aliases": [
+    "Harold",
+    "András Arató"
+   ]
+  },
+  {
+   "name": "Gangnam Style",
+   "niche": 36,
+   "aliases": [
+    "Oppa Gangnam Style"
+   ]
+  },
+  {
+   "name": "Ice Bucket Challenge",
+   "niche": 37,
+   "aliases": [
+    "ALS Ice Bucket Challenge"
+   ]
+  },
+  {
+   "name": "Disaster Girl",
+   "niche": 37,
+   "aliases": [
+    "Zoe Roth"
+   ]
+  },
+  {
+   "name": "Planking",
+   "niche": 38,
+   "aliases": [
+    "Plank"
+   ]
+  },
+  {
+   "name": "Charlie Bit My Finger",
+   "niche": 38,
+   "aliases": [
+    "Charlie Bit Me"
+   ]
+  },
+  {
+   "name": "Wojak",
+   "niche": 39,
+   "aliases": [
+    "Feels Guy",
+    "I Know That Feel Bro"
+   ]
+  },
+  {
+   "name": "Among Us Sus",
+   "niche": 39,
+   "aliases": [
+    "Sus",
+    "Amogus"
+   ]
+  },
+  {
+   "name": "Rage Comics",
+   "niche": 40,
+   "aliases": [
+    "Rage faces",
+    "F7U12"
+   ]
+  },
+  {
+   "name": "Expanding Brain",
+   "niche": 41,
+   "aliases": [
+    "Galaxy Brain"
+   ]
+  },
+  {
+   "name": "One Does Not Simply",
+   "niche": 41,
+   "aliases": [
+    "One does not simply walk into Mordor",
+    "Boromir meme"
+   ]
+  },
+  {
+   "name": "Salt Bae",
+   "niche": 41,
+   "aliases": [
+    "Nusret Gökçe"
+   ]
+  },
+  {
+   "name": "Forever Alone",
+   "niche": 42,
+   "aliases": [
+    "Forever Alone Guy"
+   ]
+  },
+  {
+   "name": "Stonks",
+   "niche": 42,
+   "aliases": [
+    "Meme Man Stonks"
+   ]
+  },
+  {
+   "name": "First World Problems",
+   "niche": 43,
+   "aliases": [
+    "First World Problems Woman"
+   ]
+  },
+  {
+   "name": "Change My Mind",
+   "niche": 43,
+   "aliases": [
+    "Steven Crowder meme"
+   ]
+  },
+  {
+   "name": "Big Chungus",
+   "niche": 45,
+   "aliases": [
+    "Chungus"
+   ]
+  },
+  {
+   "name": "The Dress",
+   "niche": 45,
+   "aliases": [
+    "Blue and black dress",
+    "White and gold dress"
+   ]
+  },
+  {
+   "name": "Is This a Pigeon?",
+   "niche": 46,
+   "aliases": [
+    "Is this a butterfly"
+   ]
+  },
+  {
+   "name": "Ancient Aliens Guy",
+   "niche": 46,
+   "aliases": [
+    "Aliens guy",
+    "Giorgio Tsoukalos"
+   ]
+  },
+  {
+   "name": "Ugandan Knuckles",
+   "niche": 46,
+   "aliases": [
+    "Do you know the way"
+   ]
+  },
+  {
+   "name": "Dancing Baby",
+   "niche": 48,
+   "aliases": [
+    "Baby Cha-Cha",
+    "Oogachaka Baby"
+   ]
+  },
+  {
+   "name": "Philosoraptor",
+   "niche": 49,
+   "aliases": []
+  },
+  {
+   "name": "Scumbag Steve",
+   "niche": 49,
+   "aliases": []
+  },
+  {
+   "name": "Arthur's Fist",
+   "niche": 50,
+   "aliases": [
+    "Arthur Fist"
+   ]
+  },
+  {
+   "name": "Overly Attached Girlfriend",
+   "niche": 50,
+   "aliases": [
+    "Laina Morris",
+    "OAG"
+   ]
+  },
+  {
+   "name": "Crying Jordan",
+   "niche": 50,
+   "aliases": [
+    "Michael Jordan crying"
+   ]
+  },
+  {
+   "name": "Bernie Sanders Mittens",
+   "niche": 50,
+   "aliases": [
+    "Bernie sitting"
+   ]
+  },
+  {
+   "name": "Leeroy Jenkins",
+   "niche": 50,
+   "aliases": [
+    "Leroy Jenkins"
+   ]
+  },
+  {
+   "name": "Chuck Norris Facts",
+   "niche": 50,
+   "aliases": [
+    "Chuck Norris jokes"
+   ]
+  },
+  {
+   "name": "Good Guy Greg",
+   "niche": 52,
+   "aliases": [
+    "GGG"
+   ]
+  },
+  {
+   "name": "Confused Math Lady",
+   "niche": 52,
+   "aliases": [
+    "Math Lady",
+    "Nazaré Confusa"
+   ]
+  },
+  {
+   "name": "Over 9000",
+   "niche": 52,
+   "aliases": [
+    "It's over 9000"
+   ]
+  },
+  {
+   "name": "Snowclone Cash Me Outside",
+   "niche": 55,
+   "aliases": [
+    "Cash Me Ousside",
+    "Bhad Bhabie"
+   ]
+  },
+  {
+   "name": "Numa Numa",
+   "niche": 56,
+   "aliases": [
+    "Dragostea Din Tei"
+   ]
+  },
+  {
+   "name": "Peanut Butter Jelly Time",
+   "niche": 56,
+   "aliases": [
+    "Dancing Banana"
+   ]
+  },
+  {
+   "name": "Dat Boi",
+   "niche": 57,
+   "aliases": [
+    "Frog on a unicycle",
+    "O shit waddup"
+   ]
+  },
+  {
+   "name": "Double Rainbow",
+   "niche": 57,
+   "aliases": []
+  },
+  {
+   "name": "All Your Base Are Belong to Us",
+   "niche": 58,
+   "aliases": [
+    "All your base",
+    "AYBABTU"
+   ]
+  },
+  {
+   "name": "Dramatic Chipmunk",
+   "niche": 58,
+   "aliases": [
+    "Dramatic Hamster",
+    "Dramatic Prairie Dog"
+   ]
+  },
+  {
+   "name": "Star Wars Kid",
+   "niche": 59,
+   "aliases": []
+  },
+  {
+   "name": "Chocolate Rain",
+   "niche": 60,
+   "aliases": [
+    "Tay Zonday"
+   ]
+  },
+  {
+   "name": "Bed Intruder Song",
+   "niche": 60,
+   "aliases": [
+    "Antoine Dodson",
+    "Hide your kids hide your wife"
+   ]
+  },
+  {
+   "name": "David After Dentist",
+   "niche": 60,
+   "aliases": [
+    "Is this real life"
+   ]
+  },
+  {
+   "name": "Badger Badger Badger",
+   "niche": 62,
+   "aliases": [
+    "Badgers"
+   ]
+  },
+  {
+   "name": "Ermahgerd",
+   "niche": 62,
+   "aliases": [
+    "Ermahgerd Girl",
+    "Gersberms"
+   ]
+  },
+  {
+   "name": "Hamster Dance",
+   "niche": 64,
+   "aliases": [
+    "Hampster Dance"
+   ]
+  },
+  {
+   "name": "Socially Awkward Penguin",
+   "niche": 64,
+   "aliases": [
+    "Awkward Penguin"
+   ]
+  },
+  {
+   "name": "Salad Fingers",
+   "niche": 66,
+   "aliases": []
+  },
+  {
+   "name": "McKayla Is Not Impressed",
+   "niche": 67,
+   "aliases": [
+    "McKayla Maroney not impressed"
+   ]
+  },
+  {
+   "name": "O RLY?",
+   "niche": 68,
+   "aliases": [
+    "O RLY Owl"
+   ]
+  },
+  {
+   "name": "Ceiling Cat",
+   "niche": 68,
+   "aliases": []
+  },
+  {
+   "name": "Ridiculously Photogenic Guy",
+   "niche": 69,
+   "aliases": [
+    "Zeddie Little"
+   ]
+  },
+  {
+   "name": "Longcat",
+   "niche": 70,
+   "aliases": [
+    "Shiroi"
+   ]
+  },
+  {
+   "name": "Loss",
+   "niche": 70,
+   "aliases": [
+    "Loss.jpg",
+    "Ctrl+Alt+Del Loss"
+   ]
+  },
+  {
+   "name": "Moth Lamp",
+   "niche": 71,
+   "aliases": [
+    "Möth",
+    "Lamp moth"
+   ]
+  },
+  {
+   "name": "Courage Wolf",
+   "niche": 72,
+   "aliases": []
+  },
+  {
+   "name": "Trogdor",
+   "niche": 72,
+   "aliases": [
+    "Trogdor the Burninator"
+   ]
+  },
+  {
+   "name": "Llama Song",
+   "niche": 72,
+   "aliases": [
+    "Llamas with Hats"
+   ]
+  },
+  {
+   "name": "Advice Dog",
+   "niche": 73,
+   "aliases": []
+  },
+  {
+   "name": "Insanity Wolf",
+   "niche": 73,
+   "aliases": []
+  },
+  {
+   "name": "Techno Viking",
+   "niche": 75,
+   "aliases": []
+  },
+  {
+   "name": "Scumbag Brain",
+   "niche": 76,
+   "aliases": []
+  },
+  {
+   "name": "E",
+   "niche": 76,
+   "aliases": [
+    "Lord Farquaad E",
+    "Markiplier E"
+   ]
+  },
+  {
+   "name": "Shoop da Whoop",
+   "niche": 78,
+   "aliases": [
+    "Imma Firin Mah Lazer"
+   ]
+  },
+  {
+   "name": "Spiders Georg",
+   "niche": 79,
+   "aliases": []
+  },
+  {
+   "name": "Foul Bachelor Frog",
+   "niche": 80,
+   "aliases": []
+  },
+  {
+   "name": "Dolan",
+   "niche": 81,
+   "aliases": [
+    "Dolan Duck",
+    "Gooby pls"
+   ]
+  },
+  {
+   "name": "College Freshman",
+   "niche": 82,
+   "aliases": [
+    "Uber Frosh"
+   ]
+  },
+  {
+   "name": "Bone Hurting Juice",
+   "niche": 83,
+   "aliases": [
+    "Oof ouch my bones"
+   ]
+  },
+  {
+   "name": "Paranoid Parrot",
+   "niche": 84,
+   "aliases": []
+  },
+  {
+   "name": "Tron Guy",
+   "niche": 85,
+   "aliases": [
+    "Jay Maynard"
+   ]
+  },
+  {
+   "name": "Loituma Girl",
+   "niche": 86,
+   "aliases": [
+    "Leekspin",
+    "Ievan Polkka"
+   ]
+  },
+  {
+   "name": "Zombo.com",
+   "niche": 87,
+   "aliases": []
+  },
+  {
+   "name": "Raptor Jesus",
+   "niche": 87,
+   "aliases": []
+  },
+  {
+   "name": "You're the Man Now Dog",
+   "niche": 88,
+   "aliases": [
+    "YTMND"
+   ]
+  },
+  {
+   "name": "Bert Is Evil",
+   "niche": 90,
+   "aliases": []
+  },
+  {
+   "name": "Spurdo Spärde",
+   "niche": 90,
+   "aliases": [
+    "Spurdo"
+   ]
+  },
+  {
+   "name": "Gondola",
+   "niche": 92,
+   "aliases": [
+    "Spurdo Gondola"
+   ]
+  },
+  {
+   "name": "Mahir Çağrı",
+   "niche": 93,
+   "aliases": [
+    "I Kiss You"
+   ]
+  }
+ ]
+}

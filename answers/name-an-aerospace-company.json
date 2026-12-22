@@ -1,0 +1,680 @@
+{
+ "prompt": "Name an aerospace company",
+ "model": "sonnet",
+ "complete_set": false,
+ "answers": [
+  {
+   "name": "Boeing",
+   "niche": 2,
+   "aliases": [
+    "The Boeing Company"
+   ]
+  },
+  {
+   "name": "SpaceX",
+   "niche": 7,
+   "aliases": [
+    "Space Exploration Technologies"
+   ]
+  },
+  {
+   "name": "Airbus",
+   "niche": 10,
+   "aliases": [
+    "Airbus SE",
+    "EADS"
+   ]
+  },
+  {
+   "name": "Lockheed Martin",
+   "niche": 12,
+   "aliases": [
+    "Lockheed",
+    "LM",
+    "LockMart"
+   ]
+  },
+  {
+   "name": "Blue Origin",
+   "niche": 23,
+   "aliases": []
+  },
+  {
+   "name": "Northrop Grumman",
+   "niche": 24,
+   "aliases": [
+    "Northrop",
+    "NG",
+    "Grumman"
+   ]
+  },
+  {
+   "name": "Raytheon",
+   "niche": 30,
+   "aliases": [
+    "RTX",
+    "Raytheon Technologies"
+   ]
+  },
+  {
+   "name": "BAE Systems",
+   "niche": 37,
+   "aliases": [
+    "BAE",
+    "British Aerospace"
+   ]
+  },
+  {
+   "name": "Virgin Galactic",
+   "niche": 38,
+   "aliases": []
+  },
+  {
+   "name": "Rolls-Royce",
+   "niche": 41,
+   "aliases": [
+    "Rolls-Royce Holdings"
+   ]
+  },
+  {
+   "name": "General Dynamics",
+   "niche": 42,
+   "aliases": [
+    "GD"
+   ]
+  },
+  {
+   "name": "Bombardier",
+   "niche": 42,
+   "aliases": [
+    "Bombardier Aerospace"
+   ]
+  },
+  {
+   "name": "GE Aerospace",
+   "niche": 42,
+   "aliases": [
+    "General Electric",
+    "GE Aviation",
+    "GE"
+   ]
+  },
+  {
+   "name": "Rocket Lab",
+   "niche": 45,
+   "aliases": []
+  },
+  {
+   "name": "Embraer",
+   "niche": 45,
+   "aliases": []
+  },
+  {
+   "name": "Cessna",
+   "niche": 46,
+   "aliases": [
+    "Cessna Aircraft Company"
+   ]
+  },
+  {
+   "name": "McDonnell Douglas",
+   "niche": 46,
+   "aliases": []
+  },
+  {
+   "name": "Pratt & Whitney",
+   "niche": 48,
+   "aliases": [
+    "P&W"
+   ]
+  },
+  {
+   "name": "Dassault Aviation",
+   "niche": 52,
+   "aliases": [
+    "Dassault"
+   ]
+  },
+  {
+   "name": "Gulfstream Aerospace",
+   "niche": 52,
+   "aliases": [
+    "Gulfstream"
+   ]
+  },
+  {
+   "name": "Honeywell Aerospace",
+   "niche": 52,
+   "aliases": [
+    "Honeywell"
+   ]
+  },
+  {
+   "name": "United Launch Alliance",
+   "niche": 53,
+   "aliases": [
+    "ULA"
+   ]
+  },
+  {
+   "name": "Safran",
+   "niche": 55,
+   "aliases": [
+    "Snecma"
+   ]
+  },
+  {
+   "name": "Thales",
+   "niche": 55,
+   "aliases": [
+    "Thales Group"
+   ]
+  },
+  {
+   "name": "L3Harris",
+   "niche": 56,
+   "aliases": [
+    "L3Harris Technologies",
+    "Harris Corporation",
+    "L3"
+   ]
+  },
+  {
+   "name": "Saab",
+   "niche": 56,
+   "aliases": [
+    "Saab AB"
+   ]
+  },
+  {
+   "name": "Sikorsky",
+   "niche": 56,
+   "aliases": [
+    "Sikorsky Aircraft"
+   ]
+  },
+  {
+   "name": "Leonardo",
+   "niche": 59,
+   "aliases": [
+    "Leonardo S.p.A.",
+    "Finmeccanica"
+   ]
+  },
+  {
+   "name": "Arianespace",
+   "niche": 59,
+   "aliases": []
+  },
+  {
+   "name": "Piper Aircraft",
+   "niche": 60,
+   "aliases": [
+    "Piper"
+   ]
+  },
+  {
+   "name": "Sukhoi",
+   "niche": 60,
+   "aliases": []
+  },
+  {
+   "name": "Bell Textron",
+   "niche": 61,
+   "aliases": [
+    "Bell Helicopter",
+    "Bell"
+   ]
+  },
+  {
+   "name": "Virgin Orbit",
+   "niche": 61,
+   "aliases": []
+  },
+  {
+   "name": "de Havilland",
+   "niche": 61,
+   "aliases": [
+    "De Havilland Canada",
+    "de Havilland Aircraft"
+   ]
+  },
+  {
+   "name": "Antonov",
+   "niche": 61,
+   "aliases": [
+    "Antonov Company"
+   ]
+  },
+  {
+   "name": "Mitsubishi Heavy Industries",
+   "niche": 62,
+   "aliases": [
+    "MHI"
+   ]
+  },
+  {
+   "name": "Textron",
+   "niche": 62,
+   "aliases": [
+    "Textron Aviation"
+   ]
+  },
+  {
+   "name": "Beechcraft",
+   "niche": 62,
+   "aliases": [
+    "Beech Aircraft"
+   ]
+  },
+  {
+   "name": "Firefly Aerospace",
+   "niche": 63,
+   "aliases": [
+    "Firefly"
+   ]
+  },
+  {
+   "name": "Aerojet Rocketdyne",
+   "niche": 64,
+   "aliases": [
+    "Rocketdyne",
+    "Aerojet"
+   ]
+  },
+  {
+   "name": "Spirit AeroSystems",
+   "niche": 64,
+   "aliases": []
+  },
+  {
+   "name": "ArianeGroup",
+   "niche": 66,
+   "aliases": []
+  },
+  {
+   "name": "Sierra Space",
+   "niche": 66,
+   "aliases": []
+  },
+  {
+   "name": "Tupolev",
+   "niche": 66,
+   "aliases": []
+  },
+  {
+   "name": "COMAC",
+   "niche": 67,
+   "aliases": [
+    "Commercial Aircraft Corporation of China"
+   ]
+  },
+  {
+   "name": "Astra",
+   "niche": 68,
+   "aliases": [
+    "Astra Space"
+   ]
+  },
+  {
+   "name": "Scaled Composites",
+   "niche": 68,
+   "aliases": []
+  },
+  {
+   "name": "Hindustan Aeronautics Limited",
+   "niche": 68,
+   "aliases": [
+    "HAL",
+    "Hindustan Aeronautics"
+   ]
+  },
+  {
+   "name": "Israel Aerospace Industries",
+   "niche": 68,
+   "aliases": [
+    "IAI"
+   ]
+  },
+  {
+   "name": "Intuitive Machines",
+   "niche": 68,
+   "aliases": []
+  },
+  {
+   "name": "Boom Supersonic",
+   "niche": 68,
+   "aliases": [
+    "Boom",
+    "Boom Technology"
+   ]
+  },
+  {
+   "name": "Maxar Technologies",
+   "niche": 69,
+   "aliases": [
+    "Maxar"
+   ]
+  },
+  {
+   "name": "Lockheed Skunk Works",
+   "niche": 70,
+   "aliases": [
+    "Skunk Works"
+   ]
+  },
+  {
+   "name": "Kawasaki Aerospace Company",
+   "niche": 70,
+   "aliases": [
+    "Kawasaki",
+    "Kawasaki Heavy Industries"
+   ]
+  },
+  {
+   "name": "Bigelow Aerospace",
+   "niche": 70,
+   "aliases": [
+    "Bigelow"
+   ]
+  },
+  {
+   "name": "Joby Aviation",
+   "niche": 70,
+   "aliases": [
+    "Joby"
+   ]
+  },
+  {
+   "name": "Aviation Industry Corporation of China",
+   "niche": 71,
+   "aliases": [
+    "AVIC"
+   ]
+  },
+  {
+   "name": "Korea Aerospace Industries",
+   "niche": 72,
+   "aliases": [
+    "KAI"
+   ]
+  },
+  {
+   "name": "Orbital Sciences Corporation",
+   "niche": 72,
+   "aliases": [
+    "Orbital Sciences"
+   ]
+  },
+  {
+   "name": "Planet Labs",
+   "niche": 72,
+   "aliases": [
+    "Planet"
+   ]
+  },
+  {
+   "name": "Turkish Aerospace Industries",
+   "niche": 73,
+   "aliases": [
+    "TAI",
+    "TUSAŞ",
+    "Turkish Aerospace"
+   ]
+  },
+  {
+   "name": "Archer Aviation",
+   "niche": 73,
+   "aliases": [
+    "Archer"
+   ]
+  },
+  {
+   "name": "Pilatus Aircraft",
+   "niche": 73,
+   "aliases": [
+    "Pilatus"
+   ]
+  },
+  {
+   "name": "Ilyushin",
+   "niche": 73,
+   "aliases": []
+  },
+  {
+   "name": "Stratolaunch",
+   "niche": 74,
+   "aliases": [
+    "Stratolaunch Systems"
+   ]
+  },
+  {
+   "name": "Astrobotic Technology",
+   "niche": 74,
+   "aliases": [
+    "Astrobotic"
+   ]
+  },
+  {
+   "name": "Diamond Aircraft",
+   "niche": 75,
+   "aliases": [
+    "Diamond"
+   ]
+  },
+  {
+   "name": "Energia",
+   "niche": 76,
+   "aliases": [
+    "RSC Energia"
+   ]
+  },
+  {
+   "name": "GKN Aerospace",
+   "niche": 76,
+   "aliases": [
+    "GKN"
+   ]
+  },
+  {
+   "name": "AeroVironment",
+   "niche": 77,
+   "aliases": [
+    "AV"
+   ]
+  },
+  {
+   "name": "United Aircraft Corporation",
+   "niche": 77,
+   "aliases": [
+    "UAC"
+   ]
+  },
+  {
+   "name": "Redwire",
+   "niche": 78,
+   "aliases": [
+    "Redwire Space"
+   ]
+  },
+  {
+   "name": "Kratos Defense & Security Solutions",
+   "niche": 78,
+   "aliases": [
+    "Kratos"
+   ]
+  },
+  {
+   "name": "Mooney",
+   "niche": 78,
+   "aliases": [
+    "Mooney International",
+    "Mooney Aircraft"
+   ]
+  },
+  {
+   "name": "Stoke Space",
+   "niche": 79,
+   "aliases": []
+  },
+  {
+   "name": "Lilium",
+   "niche": 79,
+   "aliases": []
+  },
+  {
+   "name": "Vast",
+   "niche": 80,
+   "aliases": [
+    "Vast Space"
+   ]
+  },
+  {
+   "name": "Isar Aerospace",
+   "niche": 80,
+   "aliases": [
+    "Isar"
+   ]
+  },
+  {
+   "name": "iSpace",
+   "niche": 80,
+   "aliases": [
+    "ispace Inc."
+   ]
+  },
+  {
+   "name": "Varda Space Industries",
+   "niche": 81,
+   "aliases": [
+    "Varda"
+   ]
+  },
+  {
+   "name": "Reaction Engines",
+   "niche": 81,
+   "aliases": [
+    "Reaction Engines Limited"
+   ]
+  },
+  {
+   "name": "Masten Space Systems",
+   "niche": 82,
+   "aliases": [
+    "Masten"
+   ]
+  },
+  {
+   "name": "Impulse Space",
+   "niche": 82,
+   "aliases": []
+  },
+  {
+   "name": "TransDigm Group",
+   "niche": 82,
+   "aliases": [
+    "TransDigm"
+   ]
+  },
+  {
+   "name": "Moog Inc.",
+   "niche": 82,
+   "aliases": [
+    "Moog"
+   ]
+  },
+  {
+   "name": "ABL Space Systems",
+   "niche": 83,
+   "aliases": [
+    "ABL"
+   ]
+  },
+  {
+   "name": "Ursa Major",
+   "niche": 83,
+   "aliases": [
+    "Ursa Major Technologies"
+   ]
+  },
+  {
+   "name": "LandSpace",
+   "niche": 83,
+   "aliases": []
+  },
+  {
+   "name": "Skyrora",
+   "niche": 85,
+   "aliases": []
+  },
+  {
+   "name": "Gilmour Space Technologies",
+   "niche": 85,
+   "aliases": [
+    "Gilmour Space"
+   ]
+  },
+  {
+   "name": "Daher",
+   "niche": 85,
+   "aliases": [
+    "Socata"
+   ]
+  },
+  {
+   "name": "Rocket Factory Augsburg",
+   "niche": 86,
+   "aliases": [
+    "RFA"
+   ]
+  },
+  {
+   "name": "PLD Space",
+   "niche": 86,
+   "aliases": []
+  },
+  {
+   "name": "Copenhagen Suborbitals",
+   "niche": 86,
+   "aliases": []
+  },
+  {
+   "name": "Khrunichev",
+   "niche": 86,
+   "aliases": [
+    "Khrunichev State Research and Production Space Center"
+   ]
+  },
+  {
+   "name": "Surrey Satellite Technology",
+   "niche": 86,
+   "aliases": [
+    "SSTL"
+   ]
+  },
+  {
+   "name": "Galactic Energy",
+   "niche": 87,
+   "aliases": []
+  },
+  {
+   "name": "Agnikul Cosmos",
+   "niche": 87,
+   "aliases": [
+    "Agnikul"
+   ]
+  },
+  {
+   "name": "Yuzhmash",
+   "niche": 87,
+   "aliases": [
+    "Pivdenmash"
+   ]
+  },
+  {
+   "name": "Meggitt",
+   "niche": 87,
+   "aliases": []
+  }
+ ]
+}

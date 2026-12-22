@@ -1,0 +1,588 @@
+{
+ "prompt": "Name a Shakespeare character",
+ "model": "sonnet",
+ "complete_set": false,
+ "answers": [
+  {
+   "name": "Romeo",
+   "niche": 2,
+   "aliases": [
+    "Romeo Montague"
+   ]
+  },
+  {
+   "name": "Hamlet",
+   "niche": 5,
+   "aliases": [
+    "Prince Hamlet",
+    "Prince of Denmark"
+   ]
+  },
+  {
+   "name": "Juliet",
+   "niche": 8,
+   "aliases": [
+    "Juliet Capulet"
+   ]
+  },
+  {
+   "name": "Macbeth",
+   "niche": 11,
+   "aliases": [
+    "Thane of Glamis",
+    "Thane of Cawdor"
+   ]
+  },
+  {
+   "name": "Othello",
+   "niche": 15,
+   "aliases": [
+    "The Moor of Venice"
+   ]
+  },
+  {
+   "name": "Lady Macbeth",
+   "niche": 18,
+   "aliases": []
+  },
+  {
+   "name": "King Lear",
+   "niche": 19,
+   "aliases": [
+    "Lear"
+   ]
+  },
+  {
+   "name": "Puck",
+   "niche": 23,
+   "aliases": [
+    "Robin Goodfellow"
+   ]
+  },
+  {
+   "name": "Iago",
+   "niche": 24,
+   "aliases": []
+  },
+  {
+   "name": "Julius Caesar",
+   "niche": 24,
+   "aliases": [
+    "Caesar"
+   ]
+  },
+  {
+   "name": "Ophelia",
+   "niche": 25,
+   "aliases": []
+  },
+  {
+   "name": "Mercutio",
+   "niche": 30,
+   "aliases": []
+  },
+  {
+   "name": "Brutus",
+   "niche": 30,
+   "aliases": [
+    "Marcus Brutus"
+   ]
+  },
+  {
+   "name": "Shylock",
+   "niche": 31,
+   "aliases": []
+  },
+  {
+   "name": "Desdemona",
+   "niche": 32,
+   "aliases": []
+  },
+  {
+   "name": "Tybalt",
+   "niche": 33,
+   "aliases": []
+  },
+  {
+   "name": "Falstaff",
+   "niche": 35,
+   "aliases": [
+    "Sir John Falstaff",
+    "John Falstaff"
+   ]
+  },
+  {
+   "name": "Cleopatra",
+   "niche": 35,
+   "aliases": []
+  },
+  {
+   "name": "Prospero",
+   "niche": 36,
+   "aliases": []
+  },
+  {
+   "name": "Richard III",
+   "niche": 37,
+   "aliases": [
+    "Richard of Gloucester",
+    "King Richard III"
+   ]
+  },
+  {
+   "name": "Nick Bottom",
+   "niche": 39,
+   "aliases": [
+    "Bottom"
+   ]
+  },
+  {
+   "name": "Mark Antony",
+   "niche": 39,
+   "aliases": [
+    "Antony",
+    "Marc Antony",
+    "Marcus Antonius"
+   ]
+  },
+  {
+   "name": "Claudius",
+   "niche": 40,
+   "aliases": [
+    "King Claudius"
+   ]
+  },
+  {
+   "name": "Oberon",
+   "niche": 40,
+   "aliases": []
+  },
+  {
+   "name": "Titania",
+   "niche": 41,
+   "aliases": []
+  },
+  {
+   "name": "Banquo",
+   "niche": 44,
+   "aliases": []
+  },
+  {
+   "name": "Macduff",
+   "niche": 45,
+   "aliases": []
+  },
+  {
+   "name": "Polonius",
+   "niche": 46,
+   "aliases": []
+  },
+  {
+   "name": "Benvolio",
+   "niche": 47,
+   "aliases": []
+  },
+  {
+   "name": "Horatio",
+   "niche": 47,
+   "aliases": []
+  },
+  {
+   "name": "Caliban",
+   "niche": 48,
+   "aliases": []
+  },
+  {
+   "name": "Henry V",
+   "niche": 48,
+   "aliases": [
+    "Prince Hal",
+    "King Henry V",
+    "Hal"
+   ]
+  },
+  {
+   "name": "Portia",
+   "niche": 49,
+   "aliases": []
+  },
+  {
+   "name": "Laertes",
+   "niche": 50,
+   "aliases": []
+  },
+  {
+   "name": "Viola",
+   "niche": 50,
+   "aliases": [
+    "Cesario"
+   ]
+  },
+  {
+   "name": "Ariel",
+   "niche": 50,
+   "aliases": []
+  },
+  {
+   "name": "Cordelia",
+   "niche": 50,
+   "aliases": []
+  },
+  {
+   "name": "Beatrice",
+   "niche": 50,
+   "aliases": []
+  },
+  {
+   "name": "Gertrude",
+   "niche": 50,
+   "aliases": [
+    "Queen Gertrude"
+   ]
+  },
+  {
+   "name": "Rosalind",
+   "niche": 52,
+   "aliases": [
+    "Ganymede"
+   ]
+  },
+  {
+   "name": "Katherina",
+   "niche": 52,
+   "aliases": [
+    "Kate",
+    "Katherine Minola",
+    "Katharina"
+   ]
+  },
+  {
+   "name": "Friar Laurence",
+   "niche": 52,
+   "aliases": [
+    "Friar Lawrence"
+   ]
+  },
+  {
+   "name": "Yorick",
+   "niche": 55,
+   "aliases": []
+  },
+  {
+   "name": "Malvolio",
+   "niche": 56,
+   "aliases": []
+  },
+  {
+   "name": "Cassius",
+   "niche": 56,
+   "aliases": []
+  },
+  {
+   "name": "Miranda",
+   "niche": 56,
+   "aliases": []
+  },
+  {
+   "name": "Helena",
+   "niche": 57,
+   "aliases": []
+  },
+  {
+   "name": "Petruchio",
+   "niche": 57,
+   "aliases": []
+  },
+  {
+   "name": "Duncan",
+   "niche": 58,
+   "aliases": [
+    "King Duncan"
+   ]
+  },
+  {
+   "name": "Demetrius",
+   "niche": 59,
+   "aliases": []
+  },
+  {
+   "name": "Cassio",
+   "niche": 60,
+   "aliases": [
+    "Michael Cassio"
+   ]
+  },
+  {
+   "name": "Titus Andronicus",
+   "niche": 60,
+   "aliases": [
+    "Titus"
+   ]
+  },
+  {
+   "name": "Goneril",
+   "niche": 62,
+   "aliases": []
+  },
+  {
+   "name": "Olivia",
+   "niche": 62,
+   "aliases": []
+  },
+  {
+   "name": "Antonio",
+   "niche": 62,
+   "aliases": []
+  },
+  {
+   "name": "Emilia",
+   "niche": 63,
+   "aliases": []
+  },
+  {
+   "name": "Regan",
+   "niche": 63,
+   "aliases": []
+  },
+  {
+   "name": "Coriolanus",
+   "niche": 63,
+   "aliases": [
+    "Caius Marcius"
+   ]
+  },
+  {
+   "name": "Edmund",
+   "niche": 65,
+   "aliases": []
+  },
+  {
+   "name": "Malcolm",
+   "niche": 66,
+   "aliases": []
+  },
+  {
+   "name": "Orlando",
+   "niche": 67,
+   "aliases": []
+  },
+  {
+   "name": "Hero",
+   "niche": 67,
+   "aliases": []
+  },
+  {
+   "name": "Roderigo",
+   "niche": 68,
+   "aliases": []
+  },
+  {
+   "name": "Edgar",
+   "niche": 68,
+   "aliases": [
+    "Poor Tom"
+   ]
+  },
+  {
+   "name": "Sir Toby Belch",
+   "niche": 68,
+   "aliases": [
+    "Toby Belch"
+   ]
+  },
+  {
+   "name": "Claudio",
+   "niche": 68,
+   "aliases": []
+  },
+  {
+   "name": "Peter Quince",
+   "niche": 68,
+   "aliases": [
+    "Quince"
+   ]
+  },
+  {
+   "name": "Bassanio",
+   "niche": 69,
+   "aliases": []
+  },
+  {
+   "name": "Jaques",
+   "niche": 70,
+   "aliases": []
+  },
+  {
+   "name": "Fortinbras",
+   "niche": 70,
+   "aliases": []
+  },
+  {
+   "name": "Hotspur",
+   "niche": 70,
+   "aliases": [
+    "Henry Percy",
+    "Harry Percy"
+   ]
+  },
+  {
+   "name": "Sir Andrew Aguecheek",
+   "niche": 72,
+   "aliases": [
+    "Andrew Aguecheek"
+   ]
+  },
+  {
+   "name": "Celia",
+   "niche": 72,
+   "aliases": [
+    "Aliena"
+   ]
+  },
+  {
+   "name": "Dogberry",
+   "niche": 72,
+   "aliases": []
+  },
+  {
+   "name": "Feste",
+   "niche": 73,
+   "aliases": []
+  },
+  {
+   "name": "Don John",
+   "niche": 73,
+   "aliases": []
+  },
+  {
+   "name": "Cymbeline",
+   "niche": 73,
+   "aliases": []
+  },
+  {
+   "name": "Hermione",
+   "niche": 74,
+   "aliases": []
+  },
+  {
+   "name": "Timon",
+   "niche": 75,
+   "aliases": [
+    "Timon of Athens"
+   ]
+  },
+  {
+   "name": "Fleance",
+   "niche": 76,
+   "aliases": []
+  },
+  {
+   "name": "Lavinia",
+   "niche": 76,
+   "aliases": []
+  },
+  {
+   "name": "Leontes",
+   "niche": 76,
+   "aliases": []
+  },
+  {
+   "name": "Perdita",
+   "niche": 77,
+   "aliases": []
+  },
+  {
+   "name": "Tamora",
+   "niche": 78,
+   "aliases": []
+  },
+  {
+   "name": "Mistress Quickly",
+   "niche": 78,
+   "aliases": [
+    "Nell Quickly"
+   ]
+  },
+  {
+   "name": "Imogen",
+   "niche": 79,
+   "aliases": [
+    "Innogen"
+   ]
+  },
+  {
+   "name": "Volumnia",
+   "niche": 80,
+   "aliases": []
+  },
+  {
+   "name": "Aaron",
+   "niche": 80,
+   "aliases": [
+    "Aaron the Moor"
+   ]
+  },
+  {
+   "name": "Angelo",
+   "niche": 80,
+   "aliases": []
+  },
+  {
+   "name": "Enobarbus",
+   "niche": 81,
+   "aliases": [
+    "Domitius Enobarbus"
+   ]
+  },
+  {
+   "name": "Proteus",
+   "niche": 82,
+   "aliases": []
+  },
+  {
+   "name": "Dromio of Syracuse",
+   "niche": 82,
+   "aliases": []
+  },
+  {
+   "name": "Marina",
+   "niche": 84,
+   "aliases": []
+  },
+  {
+   "name": "Bardolph",
+   "niche": 84,
+   "aliases": []
+  },
+  {
+   "name": "Osric",
+   "niche": 84,
+   "aliases": []
+  },
+  {
+   "name": "Autolycus",
+   "niche": 85,
+   "aliases": []
+  },
+  {
+   "name": "Fluellen",
+   "niche": 85,
+   "aliases": []
+  },
+  {
+   "name": "Thersites",
+   "niche": 87,
+   "aliases": []
+  },
+  {
+   "name": "Holofernes",
+   "niche": 88,
+   "aliases": []
+  },
+  {
+   "name": "Launce",
+   "niche": 89,
+   "aliases": []
+  }
+ ]
+}

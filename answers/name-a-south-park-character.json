@@ -1,0 +1,722 @@
+{
+ "prompt": "Name a South Park character",
+ "model": "sonnet",
+ "complete_set": false,
+ "answers": [
+  {
+   "name": "Eric Cartman",
+   "niche": 1,
+   "aliases": [
+    "Cartman",
+    "Eric",
+    "Eric Theodore Cartman",
+    "The Coon"
+   ]
+  },
+  {
+   "name": "Kenny McCormick",
+   "niche": 6,
+   "aliases": [
+    "Kenny",
+    "Mysterion",
+    "Princess Kenny"
+   ]
+  },
+  {
+   "name": "Stan Marsh",
+   "niche": 8,
+   "aliases": [
+    "Stan",
+    "Stanley Marsh",
+    "Toolshed"
+   ]
+  },
+  {
+   "name": "Kyle Broflovski",
+   "niche": 9,
+   "aliases": [
+    "Kyle",
+    "Kyle Broslofski",
+    "Human Kite"
+   ]
+  },
+  {
+   "name": "Butters Stotch",
+   "niche": 17,
+   "aliases": [
+    "Butters",
+    "Leopold Stotch",
+    "Professor Chaos",
+    "Leopold Butters Stotch"
+   ]
+  },
+  {
+   "name": "Randy Marsh",
+   "niche": 19,
+   "aliases": [
+    "Randy",
+    "Lorde"
+   ]
+  },
+  {
+   "name": "Chef",
+   "niche": 24,
+   "aliases": [
+    "Jerome McElroy",
+    "Chef McElroy"
+   ]
+  },
+  {
+   "name": "Mr. Garrison",
+   "niche": 24,
+   "aliases": [
+    "Herbert Garrison",
+    "Garrison",
+    "Mrs. Garrison",
+    "President Garrison"
+   ]
+  },
+  {
+   "name": "Mr. Mackey",
+   "niche": 31,
+   "aliases": [
+    "Mackey",
+    "Mr. Mackey Jr."
+   ]
+  },
+  {
+   "name": "Towelie",
+   "niche": 32,
+   "aliases": [
+    "Towely"
+   ]
+  },
+  {
+   "name": "Timmy Burch",
+   "niche": 35,
+   "aliases": [
+    "Timmy"
+   ]
+  },
+  {
+   "name": "Wendy Testaburger",
+   "niche": 35,
+   "aliases": [
+    "Wendy"
+   ]
+  },
+  {
+   "name": "Mr. Hankey",
+   "niche": 36,
+   "aliases": [
+    "Mr. Hankey the Christmas Poo",
+    "Hankey"
+   ]
+  },
+  {
+   "name": "Jimmy Valmer",
+   "niche": 39,
+   "aliases": [
+    "Jimmy",
+    "Jimmy Vulmer",
+    "Fastpass"
+   ]
+  },
+  {
+   "name": "Ike Broflovski",
+   "niche": 41,
+   "aliases": [
+    "Ike"
+   ]
+  },
+  {
+   "name": "Tweek Tweak",
+   "niche": 42,
+   "aliases": [
+    "Tweek",
+    "Tweek Tweek",
+    "Wonder Tweek"
+   ]
+  },
+  {
+   "name": "Token Black",
+   "niche": 42,
+   "aliases": [
+    "Token",
+    "Tolkien Black",
+    "Tolkien"
+   ]
+  },
+  {
+   "name": "Craig Tucker",
+   "niche": 43,
+   "aliases": [
+    "Craig",
+    "Super Craig"
+   ]
+  },
+  {
+   "name": "Satan",
+   "niche": 45,
+   "aliases": [
+    "The Devil"
+   ]
+  },
+  {
+   "name": "Liane Cartman",
+   "niche": 45,
+   "aliases": [
+    "Liane",
+    "Cartman's mom"
+   ]
+  },
+  {
+   "name": "PC Principal",
+   "niche": 45,
+   "aliases": []
+  },
+  {
+   "name": "Sharon Marsh",
+   "niche": 46,
+   "aliases": [
+    "Sharon"
+   ]
+  },
+  {
+   "name": "Sheila Broflovski",
+   "niche": 46,
+   "aliases": [
+    "Sheila",
+    "Kyle's mom"
+   ]
+  },
+  {
+   "name": "Jesus",
+   "niche": 47,
+   "aliases": [
+    "Jesus Christ"
+   ]
+  },
+  {
+   "name": "ManBearPig",
+   "niche": 47,
+   "aliases": []
+  },
+  {
+   "name": "Big Gay Al",
+   "niche": 48,
+   "aliases": [
+    "Al"
+   ]
+  },
+  {
+   "name": "Clyde Donovan",
+   "niche": 49,
+   "aliases": [
+    "Clyde",
+    "Mosquito"
+   ]
+  },
+  {
+   "name": "Terrance",
+   "niche": 50,
+   "aliases": [
+    "Terrance Henry Stoot"
+   ]
+  },
+  {
+   "name": "Phillip",
+   "niche": 52,
+   "aliases": [
+    "Phillip Niles Argyle",
+    "Philip"
+   ]
+  },
+  {
+   "name": "Officer Barbrady",
+   "niche": 54,
+   "aliases": [
+    "Barbrady"
+   ]
+  },
+  {
+   "name": "Gerald Broflovski",
+   "niche": 54,
+   "aliases": [
+    "Gerald",
+    "Skankhunt42"
+   ]
+  },
+  {
+   "name": "Principal Victoria",
+   "niche": 55,
+   "aliases": [
+    "Victoria"
+   ]
+  },
+  {
+   "name": "Shelly Marsh",
+   "niche": 55,
+   "aliases": [
+    "Shelly",
+    "Shelley Marsh"
+   ]
+  },
+  {
+   "name": "Mr. Hat",
+   "niche": 55,
+   "aliases": []
+  },
+  {
+   "name": "Jimbo Kern",
+   "niche": 57,
+   "aliases": [
+    "Jimbo",
+    "Uncle Jimbo"
+   ]
+  },
+  {
+   "name": "Saddam Hussein",
+   "niche": 57,
+   "aliases": [
+    "Saddam"
+   ]
+  },
+  {
+   "name": "Scott Tenorman",
+   "niche": 57,
+   "aliases": [
+    "Scott"
+   ]
+  },
+  {
+   "name": "Pip Pirrip",
+   "niche": 57,
+   "aliases": [
+    "Pip",
+    "Phillip Pirrup"
+   ]
+  },
+  {
+   "name": "Bebe Stevens",
+   "niche": 58,
+   "aliases": [
+    "Bebe"
+   ]
+  },
+  {
+   "name": "Mr. Slave",
+   "niche": 58,
+   "aliases": []
+  },
+  {
+   "name": "Mayor McDaniels",
+   "niche": 58,
+   "aliases": [
+    "The Mayor"
+   ]
+  },
+  {
+   "name": "Damien Thorn",
+   "niche": 59,
+   "aliases": [
+    "Damien"
+   ]
+  },
+  {
+   "name": "Grandpa Marsh",
+   "niche": 60,
+   "aliases": [
+    "Marvin Marsh",
+    "Grampa Marsh"
+   ]
+  },
+  {
+   "name": "Santa Claus",
+   "niche": 61,
+   "aliases": [
+    "Santa"
+   ]
+  },
+  {
+   "name": "Ned Gerblansky",
+   "niche": 62,
+   "aliases": [
+    "Ned"
+   ]
+  },
+  {
+   "name": "Heidi Turner",
+   "niche": 62,
+   "aliases": [
+    "Heidi"
+   ]
+  },
+  {
+   "name": "Stuart McCormick",
+   "niche": 62,
+   "aliases": [
+    "Stuart",
+    "Kenny's dad"
+   ]
+  },
+  {
+   "name": "Starvin' Marvin",
+   "niche": 63,
+   "aliases": [
+    "Starving Marvin"
+   ]
+  },
+  {
+   "name": "Mr. Kitty",
+   "niche": 65,
+   "aliases": [
+    "Mister Kitty"
+   ]
+  },
+  {
+   "name": "Mr. Slave's Lemmiwinks",
+   "niche": 65,
+   "aliases": [
+    "Lemmiwinks",
+    "Lemmywinks"
+   ]
+  },
+  {
+   "name": "Karen McCormick",
+   "niche": 66,
+   "aliases": [
+    "Karen"
+   ]
+  },
+  {
+   "name": "Father Maxi",
+   "niche": 66,
+   "aliases": [
+    "Priest Maxi"
+   ]
+  },
+  {
+   "name": "Stephen Stotch",
+   "niche": 67,
+   "aliases": [
+    "Steven Stotch",
+    "Butters' dad"
+   ]
+  },
+  {
+   "name": "Dr. Alphonse Mephisto",
+   "niche": 67,
+   "aliases": [
+    "Mephisto",
+    "Dr. Mephisto"
+   ]
+  },
+  {
+   "name": "Ms. Choksondik",
+   "niche": 67,
+   "aliases": [
+    "Miss Chokesondick",
+    "Ms. Chokesondick"
+   ]
+  },
+  {
+   "name": "Carol McCormick",
+   "niche": 68,
+   "aliases": [
+    "Carol",
+    "Kenny's mom"
+   ]
+  },
+  {
+   "name": "Sparky",
+   "niche": 68,
+   "aliases": [
+    "Sparky the gay dog"
+   ]
+  },
+  {
+   "name": "Tuong Lu Kim",
+   "niche": 69,
+   "aliases": [
+    "City Wok Guy",
+    "Mr. Kim"
+   ]
+  },
+  {
+   "name": "Linda Stotch",
+   "niche": 70,
+   "aliases": [
+    "Butters' mom"
+   ]
+  },
+  {
+   "name": "Mrs. Crabtree",
+   "niche": 70,
+   "aliases": [
+    "Ms. Crabtree",
+    "Veronica Crabtree"
+   ]
+  },
+  {
+   "name": "Firkle",
+   "niche": 72,
+   "aliases": [
+    "Firkle Smith"
+   ]
+  },
+  {
+   "name": "Moses",
+   "niche": 72,
+   "aliases": []
+  },
+  {
+   "name": "Nichole Daniels",
+   "niche": 72,
+   "aliases": [
+    "Nichole",
+    "Nicole"
+   ]
+  },
+  {
+   "name": "Scott Malkinson",
+   "niche": 72,
+   "aliases": [
+    "Captain Diabetes"
+   ]
+  },
+  {
+   "name": "Kevin McCormick",
+   "niche": 73,
+   "aliases": []
+  },
+  {
+   "name": "Nathan",
+   "niche": 73,
+   "aliases": []
+  },
+  {
+   "name": "Scuzzlebutt",
+   "niche": 73,
+   "aliases": []
+  },
+  {
+   "name": "Henrietta Biggle",
+   "niche": 75,
+   "aliases": [
+    "Henrietta"
+   ]
+  },
+  {
+   "name": "Kevin Stoley",
+   "niche": 75,
+   "aliases": []
+  },
+  {
+   "name": "Christophe",
+   "niche": 76,
+   "aliases": [
+    "The Mole",
+    "Ze Mole"
+   ]
+  },
+  {
+   "name": "Darryl Weathers",
+   "niche": 76,
+   "aliases": [
+    "Darryl",
+    "They took our jobs guy"
+   ]
+  },
+  {
+   "name": "Gary Harrison",
+   "niche": 77,
+   "aliases": [
+    "Gary the Mormon",
+    "Mormon Gary"
+   ]
+  },
+  {
+   "name": "Richard Tweak",
+   "niche": 78,
+   "aliases": [
+    "Mr. Tweak",
+    "Tweek's dad"
+   ]
+  },
+  {
+   "name": "Michael",
+   "niche": 79,
+   "aliases": [
+    "Tall Goth"
+   ]
+  },
+  {
+   "name": "Trent Boyett",
+   "niche": 79,
+   "aliases": [
+    "Trent"
+   ]
+  },
+  {
+   "name": "Annie Knitts",
+   "niche": 80,
+   "aliases": [
+    "Annie"
+   ]
+  },
+  {
+   "name": "Gregory",
+   "niche": 80,
+   "aliases": [
+    "Gregory of Yardale"
+   ]
+  },
+  {
+   "name": "Strong Woman",
+   "niche": 80,
+   "aliases": [
+    "Vice Principal Strong Woman"
+   ]
+  },
+  {
+   "name": "Mimsy",
+   "niche": 81,
+   "aliases": []
+  },
+  {
+   "name": "Bradley Biggle",
+   "niche": 81,
+   "aliases": [
+    "Bradley",
+    "Mint-Berry Crunch"
+   ]
+  },
+  {
+   "name": "Nurse Gollum",
+   "niche": 82,
+   "aliases": [
+    "Nurse Gollem"
+   ]
+  },
+  {
+   "name": "Lola",
+   "niche": 82,
+   "aliases": []
+  },
+  {
+   "name": "Thomas",
+   "niche": 82,
+   "aliases": [
+    "Thomas with Tourette's"
+   ]
+  },
+  {
+   "name": "Ugly Bob",
+   "niche": 82,
+   "aliases": []
+  },
+  {
+   "name": "Skeeter",
+   "niche": 85,
+   "aliases": []
+  },
+  {
+   "name": "Ms. Ellen",
+   "niche": 86,
+   "aliases": [
+    "Miss Ellen"
+   ]
+  },
+  {
+   "name": "Rebecca Cotswolds",
+   "niche": 86,
+   "aliases": [
+    "Rebecca"
+   ]
+  },
+  {
+   "name": "Mr. Adler",
+   "niche": 86,
+   "aliases": [
+    "Shop teacher Adler"
+   ]
+  },
+  {
+   "name": "Francis",
+   "niche": 87,
+   "aliases": []
+  },
+  {
+   "name": "Thomas Tucker",
+   "niche": 87,
+   "aliases": [
+    "Craig's dad"
+   ]
+  },
+  {
+   "name": "Mark Cotswolds",
+   "niche": 89,
+   "aliases": [
+    "Mark"
+   ]
+  },
+  {
+   "name": "Filmore Anderson",
+   "niche": 89,
+   "aliases": [
+    "Filmore"
+   ]
+  },
+  {
+   "name": "Linda Black",
+   "niche": 90,
+   "aliases": [
+    "Token's mom"
+   ]
+  },
+  {
+   "name": "Dr. Doctor",
+   "niche": 91,
+   "aliases": [
+    "Doctor Doctor"
+   ]
+  },
+  {
+   "name": "Estella Havisham",
+   "niche": 93,
+   "aliases": [
+    "Estella"
+   ]
+  },
+  {
+   "name": "Ms. Stevenson",
+   "niche": 93,
+   "aliases": []
+  },
+  {
+   "name": "Reality",
+   "niche": 93,
+   "aliases": []
+  },
+  {
+   "name": "Junichi Takayama",
+   "niche": 94,
+   "aliases": [
+    "Takayama"
+   ]
+  },
+  {
+   "name": "Dr. Gouache",
+   "niche": 95,
+   "aliases": []
+  },
+  {
+   "name": "Mr. Slave's partner Nelly",
+   "niche": 97,
+   "aliases": [
+    "Nelly"
+   ]
+  }
+ ]
+}

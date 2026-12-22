@@ -1,0 +1,767 @@
+{
+ "prompt": "Name a historical empire",
+ "model": "sonnet",
+ "complete_set": false,
+ "answers": [
+  {
+   "name": "Roman Empire",
+   "niche": 2,
+   "aliases": [
+    "Rome",
+    "Imperial Rome",
+    "Imperium Romanum"
+   ]
+  },
+  {
+   "name": "British Empire",
+   "niche": 10,
+   "aliases": [
+    "Britain",
+    "English Empire"
+   ]
+  },
+  {
+   "name": "Ottoman Empire",
+   "niche": 13,
+   "aliases": [
+    "Ottomans",
+    "Turkish Empire"
+   ]
+  },
+  {
+   "name": "Mongol Empire",
+   "niche": 14,
+   "aliases": [
+    "Mongols",
+    "Mongolian Empire",
+    "Empire of Genghis Khan"
+   ]
+  },
+  {
+   "name": "Persian Empire",
+   "niche": 20,
+   "aliases": [
+    "Persia"
+   ]
+  },
+  {
+   "name": "Aztec Empire",
+   "niche": 22,
+   "aliases": [
+    "Aztecs",
+    "Mexica Empire",
+    "Triple Alliance"
+   ]
+  },
+  {
+   "name": "Byzantine Empire",
+   "niche": 23,
+   "aliases": [
+    "Byzantium",
+    "Eastern Roman Empire"
+   ]
+  },
+  {
+   "name": "Inca Empire",
+   "niche": 23,
+   "aliases": [
+    "Inka Empire",
+    "Incas",
+    "Tawantinsuyu"
+   ]
+  },
+  {
+   "name": "Spanish Empire",
+   "niche": 26,
+   "aliases": [
+    "Spain"
+   ]
+  },
+  {
+   "name": "Holy Roman Empire",
+   "niche": 27,
+   "aliases": [
+    "HRE"
+   ]
+  },
+  {
+   "name": "Russian Empire",
+   "niche": 32,
+   "aliases": [
+    "Tsarist Russia",
+    "Imperial Russia"
+   ]
+  },
+  {
+   "name": "French Colonial Empire",
+   "niche": 33,
+   "aliases": [
+    "French Empire",
+    "France"
+   ]
+  },
+  {
+   "name": "Macedonian Empire",
+   "niche": 34,
+   "aliases": [
+    "Empire of Alexander the Great",
+    "Macedon",
+    "Alexander's Empire"
+   ]
+  },
+  {
+   "name": "Egyptian Empire",
+   "niche": 35,
+   "aliases": [
+    "New Kingdom of Egypt",
+    "Ancient Egypt"
+   ]
+  },
+  {
+   "name": "Austro-Hungarian Empire",
+   "niche": 37,
+   "aliases": [
+    "Austria-Hungary",
+    "Dual Monarchy"
+   ]
+  },
+  {
+   "name": "Babylonian Empire",
+   "niche": 38,
+   "aliases": [
+    "Babylon",
+    "Babylonia"
+   ]
+  },
+  {
+   "name": "Maya Empire",
+   "niche": 38,
+   "aliases": [
+    "Mayan Empire",
+    "Maya civilization"
+   ]
+  },
+  {
+   "name": "Empire of Japan",
+   "niche": 39,
+   "aliases": [
+    "Japanese Empire",
+    "Imperial Japan"
+   ]
+  },
+  {
+   "name": "Achaemenid Empire",
+   "niche": 40,
+   "aliases": [
+    "First Persian Empire",
+    "Achaemenids"
+   ]
+  },
+  {
+   "name": "Portuguese Empire",
+   "niche": 40,
+   "aliases": [
+    "Portugal"
+   ]
+  },
+  {
+   "name": "Mughal Empire",
+   "niche": 41,
+   "aliases": [
+    "Mogul Empire",
+    "Moghul Empire"
+   ]
+  },
+  {
+   "name": "German Empire",
+   "niche": 42,
+   "aliases": [
+    "Imperial Germany",
+    "Second Reich",
+    "Kaiserreich"
+   ]
+  },
+  {
+   "name": "Assyrian Empire",
+   "niche": 45,
+   "aliases": [
+    "Assyria",
+    "Neo-Assyrian Empire"
+   ]
+  },
+  {
+   "name": "Han Empire",
+   "niche": 47,
+   "aliases": [
+    "Han Dynasty"
+   ]
+  },
+  {
+   "name": "Ming Empire",
+   "niche": 47,
+   "aliases": [
+    "Ming Dynasty"
+   ]
+  },
+  {
+   "name": "Dutch Empire",
+   "niche": 48,
+   "aliases": [
+    "Netherlands Colonial Empire"
+   ]
+  },
+  {
+   "name": "Qing Empire",
+   "niche": 49,
+   "aliases": [
+    "Qing Dynasty",
+    "Manchu Empire"
+   ]
+  },
+  {
+   "name": "Austrian Empire",
+   "niche": 50,
+   "aliases": [
+    "Habsburg Empire"
+   ]
+  },
+  {
+   "name": "Carthaginian Empire",
+   "niche": 50,
+   "aliases": [
+    "Carthage"
+   ]
+  },
+  {
+   "name": "Mali Empire",
+   "niche": 52,
+   "aliases": [
+    "Manden Kurufaba",
+    "Malian Empire"
+   ]
+  },
+  {
+   "name": "Zulu Empire",
+   "niche": 53,
+   "aliases": [
+    "Zulu Kingdom"
+   ]
+  },
+  {
+   "name": "Tang Empire",
+   "niche": 54,
+   "aliases": [
+    "Tang Dynasty"
+   ]
+  },
+  {
+   "name": "Italian Empire",
+   "niche": 55,
+   "aliases": [
+    "Italian Colonial Empire"
+   ]
+  },
+  {
+   "name": "Hunnic Empire",
+   "niche": 55,
+   "aliases": [
+    "Hun Empire",
+    "Empire of Attila"
+   ]
+  },
+  {
+   "name": "Maurya Empire",
+   "niche": 57,
+   "aliases": [
+    "Mauryan Empire"
+   ]
+  },
+  {
+   "name": "Abbasid Caliphate",
+   "niche": 57,
+   "aliases": [
+    "Abbasid Empire"
+   ]
+  },
+  {
+   "name": "Umayyad Caliphate",
+   "niche": 58,
+   "aliases": [
+    "Umayyad Empire",
+    "Omayyad Caliphate"
+   ]
+  },
+  {
+   "name": "Khmer Empire",
+   "niche": 58,
+   "aliases": [
+    "Angkor Empire",
+    "Angkorian Empire"
+   ]
+  },
+  {
+   "name": "Ethiopian Empire",
+   "niche": 58,
+   "aliases": [
+    "Abyssinia",
+    "Abyssinian Empire"
+   ]
+  },
+  {
+   "name": "Gupta Empire",
+   "niche": 59,
+   "aliases": [
+    "Guptas"
+   ]
+  },
+  {
+   "name": "Songhai Empire",
+   "niche": 60,
+   "aliases": [
+    "Songhay Empire"
+   ]
+  },
+  {
+   "name": "Sasanian Empire",
+   "niche": 60,
+   "aliases": [
+    "Sassanid Empire",
+    "Neo-Persian Empire"
+   ]
+  },
+  {
+   "name": "Carolingian Empire",
+   "niche": 60,
+   "aliases": [
+    "Frankish Empire",
+    "Empire of Charlemagne"
+   ]
+  },
+  {
+   "name": "Belgian Colonial Empire",
+   "niche": 60,
+   "aliases": [
+    "Belgian Empire"
+   ]
+  },
+  {
+   "name": "Swedish Empire",
+   "niche": 60,
+   "aliases": [
+    "Swedish Great Power"
+   ]
+  },
+  {
+   "name": "Parthian Empire",
+   "niche": 61,
+   "aliases": [
+    "Parthia",
+    "Arsacid Empire"
+   ]
+  },
+  {
+   "name": "Hittite Empire",
+   "niche": 61,
+   "aliases": [
+    "Hittites",
+    "Hatti"
+   ]
+  },
+  {
+   "name": "Ghana Empire",
+   "niche": 61,
+   "aliases": [
+    "Wagadou",
+    "Ancient Ghana"
+   ]
+  },
+  {
+   "name": "Seleucid Empire",
+   "niche": 63,
+   "aliases": [
+    "Seleucids"
+   ]
+  },
+  {
+   "name": "Golden Horde",
+   "niche": 63,
+   "aliases": [
+    "Kipchak Khanate",
+    "Ulus of Jochi"
+   ]
+  },
+  {
+   "name": "Benin Empire",
+   "niche": 65,
+   "aliases": [
+    "Edo Empire",
+    "Kingdom of Benin"
+   ]
+  },
+  {
+   "name": "Seljuk Empire",
+   "niche": 65,
+   "aliases": [
+    "Seljuq Empire",
+    "Great Seljuk Empire"
+   ]
+  },
+  {
+   "name": "Delhi Sultanate",
+   "niche": 65,
+   "aliases": [
+    "Sultanate of Delhi"
+   ]
+  },
+  {
+   "name": "Safavid Empire",
+   "niche": 66,
+   "aliases": [
+    "Safavid Iran"
+   ]
+  },
+  {
+   "name": "Mexican Empire",
+   "niche": 66,
+   "aliases": [
+    "First Mexican Empire",
+    "Empire of Iturbide"
+   ]
+  },
+  {
+   "name": "Timurid Empire",
+   "niche": 67,
+   "aliases": [
+    "Timurids",
+    "Empire of Tamerlane"
+   ]
+  },
+  {
+   "name": "Ashanti Empire",
+   "niche": 67,
+   "aliases": [
+    "Asante Empire"
+   ]
+  },
+  {
+   "name": "Sikh Empire",
+   "niche": 67,
+   "aliases": [
+    "Sarkar-i-Khalsa",
+    "Punjab Empire"
+   ]
+  },
+  {
+   "name": "Chola Empire",
+   "niche": 69,
+   "aliases": [
+    "Cholas",
+    "Chola Dynasty"
+   ]
+  },
+  {
+   "name": "Aksumite Empire",
+   "niche": 70,
+   "aliases": [
+    "Axum",
+    "Aksum",
+    "Kingdom of Aksum"
+   ]
+  },
+  {
+   "name": "Fatimid Caliphate",
+   "niche": 70,
+   "aliases": [
+    "Fatimid Empire"
+   ]
+  },
+  {
+   "name": "Serbian Empire",
+   "niche": 72,
+   "aliases": [
+    "Empire of Dušan"
+   ]
+  },
+  {
+   "name": "Angevin Empire",
+   "niche": 72,
+   "aliases": [
+    "Plantagenet Empire"
+   ]
+  },
+  {
+   "name": "Kushan Empire",
+   "niche": 72,
+   "aliases": [
+    "Kushans"
+   ]
+  },
+  {
+   "name": "Majapahit Empire",
+   "niche": 72,
+   "aliases": [
+    "Majapahit",
+    "Madjapahit"
+   ]
+  },
+  {
+   "name": "Tibetan Empire",
+   "niche": 72,
+   "aliases": [
+    "Tubo"
+   ]
+  },
+  {
+   "name": "Median Empire",
+   "niche": 75,
+   "aliases": [
+    "Media",
+    "Medes"
+   ]
+  },
+  {
+   "name": "Ayyubid Empire",
+   "niche": 75,
+   "aliases": [
+    "Ayyubid Sultanate",
+    "Ayyubids"
+   ]
+  },
+  {
+   "name": "Durrani Empire",
+   "niche": 75,
+   "aliases": [
+    "Afghan Empire"
+   ]
+  },
+  {
+   "name": "Oyo Empire",
+   "niche": 76,
+   "aliases": [
+    "Oyo"
+   ]
+  },
+  {
+   "name": "Vijayanagara Empire",
+   "niche": 76,
+   "aliases": [
+    "Vijayanagar Empire"
+   ]
+  },
+  {
+   "name": "Omani Empire",
+   "niche": 76,
+   "aliases": [
+    "Sultanate of Oman"
+   ]
+  },
+  {
+   "name": "Sokoto Caliphate",
+   "niche": 77,
+   "aliases": [
+    "Fulani Empire"
+   ]
+  },
+  {
+   "name": "Almoravid Empire",
+   "niche": 77,
+   "aliases": [
+    "Almoravids",
+    "Almoravid dynasty"
+   ]
+  },
+  {
+   "name": "Almohad Caliphate",
+   "niche": 77,
+   "aliases": [
+    "Almohad Empire",
+    "Almohads"
+   ]
+  },
+  {
+   "name": "Khwarazmian Empire",
+   "niche": 77,
+   "aliases": [
+    "Khwarezmian Empire",
+    "Khwarezm"
+   ]
+  },
+  {
+   "name": "Latin Empire",
+   "niche": 78,
+   "aliases": [
+    "Latin Empire of Constantinople"
+   ]
+  },
+  {
+   "name": "Kanem-Bornu Empire",
+   "niche": 78,
+   "aliases": [
+    "Bornu Empire",
+    "Kanem Empire"
+   ]
+  },
+  {
+   "name": "Empire of Nicaea",
+   "niche": 79,
+   "aliases": [
+    "Nicaean Empire"
+   ]
+  },
+  {
+   "name": "Empire of Trebizond",
+   "niche": 80,
+   "aliases": [
+    "Trapezuntine Empire"
+   ]
+  },
+  {
+   "name": "Ghaznavid Empire",
+   "niche": 80,
+   "aliases": [
+    "Ghaznavids"
+   ]
+  },
+  {
+   "name": "Xiongnu Empire",
+   "niche": 80,
+   "aliases": [
+    "Xiongnu"
+   ]
+  },
+  {
+   "name": "Mitanni",
+   "niche": 81,
+   "aliases": [
+    "Mitanni Empire",
+    "Hanigalbat"
+   ]
+  },
+  {
+   "name": "North Sea Empire",
+   "niche": 82,
+   "aliases": [
+    "Empire of Cnut",
+    "Anglo-Scandinavian Empire"
+   ]
+  },
+  {
+   "name": "Neo-Sumerian Empire",
+   "niche": 82,
+   "aliases": [
+    "Ur III",
+    "Third Dynasty of Ur"
+   ]
+  },
+  {
+   "name": "Pagan Empire",
+   "niche": 82,
+   "aliases": [
+    "Bagan Empire",
+    "Pagan Kingdom"
+   ]
+  },
+  {
+   "name": "Wari Empire",
+   "niche": 82,
+   "aliases": [
+    "Huari Empire"
+   ]
+  },
+  {
+   "name": "Samanid Empire",
+   "niche": 83,
+   "aliases": [
+    "Samanids"
+   ]
+  },
+  {
+   "name": "Göktürk Khaganate",
+   "niche": 83,
+   "aliases": [
+    "Turkic Khaganate",
+    "Göktürk Empire"
+   ]
+  },
+  {
+   "name": "Harsha's Empire",
+   "niche": 84,
+   "aliases": [
+    "Pushyabhuti Empire"
+   ]
+  },
+  {
+   "name": "Liao Empire",
+   "niche": 84,
+   "aliases": [
+    "Liao Dynasty",
+    "Khitan Empire"
+   ]
+  },
+  {
+   "name": "Comanche Empire",
+   "niche": 85,
+   "aliases": [
+    "Comancheria"
+   ]
+  },
+  {
+   "name": "Wolof Empire",
+   "niche": 86,
+   "aliases": [
+    "Jolof Empire"
+   ]
+  },
+  {
+   "name": "Pala Empire",
+   "niche": 86,
+   "aliases": [
+    "Palas"
+   ]
+  },
+  {
+   "name": "Gallic Empire",
+   "niche": 86,
+   "aliases": [
+    "Imperium Galliarum"
+   ]
+  },
+  {
+   "name": "Satavahana Empire",
+   "niche": 87,
+   "aliases": [
+    "Andhra Empire",
+    "Satavahanas"
+   ]
+  },
+  {
+   "name": "Rashtrakuta Empire",
+   "niche": 87,
+   "aliases": [
+    "Rashtrakutas"
+   ]
+  },
+  {
+   "name": "Gurjara-Pratihara Empire",
+   "niche": 89,
+   "aliases": [
+    "Pratihara Empire"
+   ]
+  },
+  {
+   "name": "Toungoo Empire",
+   "niche": 89,
+   "aliases": [
+    "Taungoo Empire"
+   ]
+  },
+  {
+   "name": "Wassoulou Empire",
+   "niche": 90,
+   "aliases": [
+    "Mandinka Empire",
+    "Samori's Empire"
+   ]
+  }
+ ]
+}

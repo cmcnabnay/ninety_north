@@ -1,0 +1,658 @@
+{
+ "prompt": "Name an equation",
+ "model": "sonnet",
+ "complete_set": false,
+ "answers": [
+  {
+   "name": "Mass–energy equivalence",
+   "niche": 3,
+   "aliases": [
+    "E=mc^2",
+    "Einstein's equation"
+   ]
+  },
+  {
+   "name": "Pythagorean theorem",
+   "niche": 9,
+   "aliases": [
+    "a^2+b^2=c^2",
+    "Pythagoras' theorem",
+    "Pythagorean equation"
+   ]
+  },
+  {
+   "name": "Quadratic equation",
+   "niche": 14,
+   "aliases": [
+    "ax^2+bx+c=0"
+   ]
+  },
+  {
+   "name": "Newton's second law",
+   "niche": 18,
+   "aliases": [
+    "F=ma"
+   ]
+  },
+  {
+   "name": "Quadratic formula",
+   "niche": 20,
+   "aliases": []
+  },
+  {
+   "name": "Linear equation",
+   "niche": 24,
+   "aliases": [
+    "y=mx+b",
+    "y=mx+c",
+    "slope-intercept form"
+   ]
+  },
+  {
+   "name": "Schrödinger equation",
+   "niche": 27,
+   "aliases": [
+    "Schrödinger's equation"
+   ]
+  },
+  {
+   "name": "Area of a circle",
+   "niche": 31,
+   "aliases": [
+    "A=πr^2",
+    "A=pi r^2"
+   ]
+  },
+  {
+   "name": "Euler's identity",
+   "niche": 32,
+   "aliases": [
+    "e^(iπ)+1=0",
+    "e^(i pi)+1=0"
+   ]
+  },
+  {
+   "name": "Ideal gas law",
+   "niche": 33,
+   "aliases": [
+    "PV=nRT",
+    "ideal gas equation"
+   ]
+  },
+  {
+   "name": "Maxwell's equations",
+   "niche": 34,
+   "aliases": [
+    "Maxwell equations"
+   ]
+  },
+  {
+   "name": "Newton's law of universal gravitation",
+   "niche": 38,
+   "aliases": [
+    "law of gravitation",
+    "F=Gm1m2/r^2"
+   ]
+  },
+  {
+   "name": "Ohm's law",
+   "niche": 38,
+   "aliases": [
+    "V=IR"
+   ]
+  },
+  {
+   "name": "Navier–Stokes equations",
+   "niche": 42,
+   "aliases": [
+    "Navier Stokes"
+   ]
+  },
+  {
+   "name": "Kinetic energy equation",
+   "niche": 43,
+   "aliases": [
+    "KE=1/2mv^2"
+   ]
+  },
+  {
+   "name": "Einstein field equations",
+   "niche": 47,
+   "aliases": [
+    "EFE",
+    "equations of general relativity"
+   ]
+  },
+  {
+   "name": "Bernoulli's equation",
+   "niche": 47,
+   "aliases": [
+    "Bernoulli's principle"
+   ]
+  },
+  {
+   "name": "Cubic equation",
+   "niche": 47,
+   "aliases": []
+  },
+  {
+   "name": "Drake equation",
+   "niche": 48,
+   "aliases": [
+    "Drake formula"
+   ]
+  },
+  {
+   "name": "Photosynthesis equation",
+   "niche": 49,
+   "aliases": [
+    "6CO2+6H2O→C6H12O6+6O2"
+   ]
+  },
+  {
+   "name": "Coulomb's law",
+   "niche": 49,
+   "aliases": []
+  },
+  {
+   "name": "Wave equation",
+   "niche": 50,
+   "aliases": []
+  },
+  {
+   "name": "Euler's formula",
+   "niche": 50,
+   "aliases": [
+    "e^(ix)=cos x+i sin x"
+   ]
+  },
+  {
+   "name": "Bayes' theorem",
+   "niche": 51,
+   "aliases": [
+    "Bayes' rule",
+    "Bayes' formula"
+   ]
+  },
+  {
+   "name": "Hooke's law",
+   "niche": 52,
+   "aliases": [
+    "F=-kx"
+   ]
+  },
+  {
+   "name": "Compound interest formula",
+   "niche": 53,
+   "aliases": [
+    "compound interest equation"
+   ]
+  },
+  {
+   "name": "Heat equation",
+   "niche": 54,
+   "aliases": [
+    "diffusion equation"
+   ]
+  },
+  {
+   "name": "Fermat's equation",
+   "niche": 55,
+   "aliases": [
+    "x^n+y^n=z^n",
+    "Fermat's Last Theorem"
+   ]
+  },
+  {
+   "name": "Planck–Einstein relation",
+   "niche": 55,
+   "aliases": [
+    "E=hf",
+    "E=hν",
+    "Planck relation"
+   ]
+  },
+  {
+   "name": "Dirac equation",
+   "niche": 56,
+   "aliases": []
+  },
+  {
+   "name": "Black–Scholes equation",
+   "niche": 59,
+   "aliases": [
+    "Black Scholes",
+    "Black-Scholes-Merton equation"
+   ]
+  },
+  {
+   "name": "Henderson–Hasselbalch equation",
+   "niche": 60,
+   "aliases": [
+    "Henderson Hasselbalch"
+   ]
+  },
+  {
+   "name": "Nernst equation",
+   "niche": 61,
+   "aliases": []
+  },
+  {
+   "name": "Arrhenius equation",
+   "niche": 61,
+   "aliases": []
+  },
+  {
+   "name": "Tsiolkovsky rocket equation",
+   "niche": 62,
+   "aliases": [
+    "rocket equation",
+    "ideal rocket equation"
+   ]
+  },
+  {
+   "name": "Lorentz force law",
+   "niche": 63,
+   "aliases": [
+    "Lorentz force equation"
+   ]
+  },
+  {
+   "name": "Laplace's equation",
+   "niche": 63,
+   "aliases": [
+    "Laplace equation"
+   ]
+  },
+  {
+   "name": "Hardy–Weinberg equation",
+   "niche": 63,
+   "aliases": [
+    "Hardy-Weinberg principle"
+   ]
+  },
+  {
+   "name": "Gibbs free energy equation",
+   "niche": 64,
+   "aliases": [
+    "ΔG=ΔH-TΔS"
+   ]
+  },
+  {
+   "name": "Michaelis–Menten equation",
+   "niche": 65,
+   "aliases": [
+    "Michaelis Menten kinetics"
+   ]
+  },
+  {
+   "name": "Fourier transform",
+   "niche": 65,
+   "aliases": []
+  },
+  {
+   "name": "Diophantine equation",
+   "niche": 65,
+   "aliases": []
+  },
+  {
+   "name": "Continuity equation",
+   "niche": 65,
+   "aliases": []
+  },
+  {
+   "name": "Euler–Lagrange equation",
+   "niche": 66,
+   "aliases": [
+    "Lagrange's equation"
+   ]
+  },
+  {
+   "name": "Logistic equation",
+   "niche": 66,
+   "aliases": [
+    "Verhulst equation"
+   ]
+  },
+  {
+   "name": "Van der Waals equation",
+   "niche": 66,
+   "aliases": [
+    "van der Waals equation of state"
+   ]
+  },
+  {
+   "name": "Boltzmann entropy formula",
+   "niche": 67,
+   "aliases": [
+    "S=k log W",
+    "Boltzmann's equation for entropy"
+   ]
+  },
+  {
+   "name": "De Broglie relation",
+   "niche": 67,
+   "aliases": [
+    "de Broglie wavelength equation"
+   ]
+  },
+  {
+   "name": "Poisson's equation",
+   "niche": 68,
+   "aliases": [
+    "Poisson equation"
+   ]
+  },
+  {
+   "name": "Stefan–Boltzmann law",
+   "niche": 68,
+   "aliases": []
+  },
+  {
+   "name": "Lotka–Volterra equations",
+   "niche": 70,
+   "aliases": [
+    "predator-prey equations"
+   ]
+  },
+  {
+   "name": "Friedmann equations",
+   "niche": 72,
+   "aliases": [
+    "Friedmann equation"
+   ]
+  },
+  {
+   "name": "Cauchy–Riemann equations",
+   "niche": 72,
+   "aliases": []
+  },
+  {
+   "name": "Clausius–Clapeyron equation",
+   "niche": 73,
+   "aliases": [
+    "Clausius Clapeyron relation"
+   ]
+  },
+  {
+   "name": "Rydberg formula",
+   "niche": 73,
+   "aliases": [
+    "Rydberg equation"
+   ]
+  },
+  {
+   "name": "Boltzmann transport equation",
+   "niche": 75,
+   "aliases": [
+    "Boltzmann equation"
+   ]
+  },
+  {
+   "name": "Klein–Gordon equation",
+   "niche": 75,
+   "aliases": []
+  },
+  {
+   "name": "Pell's equation",
+   "niche": 76,
+   "aliases": [
+    "Pell equation"
+   ]
+  },
+  {
+   "name": "Lorenz equations",
+   "niche": 76,
+   "aliases": [
+    "Lorenz system"
+   ]
+  },
+  {
+   "name": "Bellman equation",
+   "niche": 76,
+   "aliases": []
+  },
+  {
+   "name": "Euler equations of fluid dynamics",
+   "niche": 77,
+   "aliases": [
+    "Euler's fluid equations"
+   ]
+  },
+  {
+   "name": "Hamilton–Jacobi equation",
+   "niche": 78,
+   "aliases": []
+  },
+  {
+   "name": "Helmholtz equation",
+   "niche": 78,
+   "aliases": []
+  },
+  {
+   "name": "Bessel's equation",
+   "niche": 79,
+   "aliases": [
+    "Bessel differential equation"
+   ]
+  },
+  {
+   "name": "Geodesic equation",
+   "niche": 79,
+   "aliases": []
+  },
+  {
+   "name": "Hagen–Poiseuille equation",
+   "niche": 79,
+   "aliases": [
+    "Poiseuille's law"
+   ]
+  },
+  {
+   "name": "Fisher equation (economics)",
+   "niche": 79,
+   "aliases": [
+    "Fisher relation"
+   ]
+  },
+  {
+   "name": "Yang–Mills equations",
+   "niche": 80,
+   "aliases": []
+  },
+  {
+   "name": "Bernoulli differential equation",
+   "niche": 81,
+   "aliases": []
+  },
+  {
+   "name": "Van 't Hoff equation",
+   "niche": 81,
+   "aliases": []
+  },
+  {
+   "name": "Fokker–Planck equation",
+   "niche": 82,
+   "aliases": [
+    "Kolmogorov forward equation"
+   ]
+  },
+  {
+   "name": "Hodgkin–Huxley equations",
+   "niche": 82,
+   "aliases": [
+    "Hodgkin-Huxley model"
+   ]
+  },
+  {
+   "name": "Hill equation",
+   "niche": 82,
+   "aliases": []
+  },
+  {
+   "name": "Riccati equation",
+   "niche": 83,
+   "aliases": []
+  },
+  {
+   "name": "Legendre's differential equation",
+   "niche": 83,
+   "aliases": [
+    "Legendre equation"
+   ]
+  },
+  {
+   "name": "Langevin equation",
+   "niche": 83,
+   "aliases": []
+  },
+  {
+   "name": "Goldman equation",
+   "niche": 83,
+   "aliases": [
+    "Goldman-Hodgkin-Katz equation",
+    "GHK equation"
+   ]
+  },
+  {
+   "name": "Reynolds-averaged Navier–Stokes equations",
+   "niche": 86,
+   "aliases": [
+    "RANS equations"
+   ]
+  },
+  {
+   "name": "Eyring equation",
+   "niche": 86,
+   "aliases": [
+    "Eyring-Polanyi equation"
+   ]
+  },
+  {
+   "name": "Sine-Gordon equation",
+   "niche": 87,
+   "aliases": []
+  },
+  {
+   "name": "Debye–Hückel equation",
+   "niche": 87,
+   "aliases": [
+    "Debye Huckel limiting law"
+   ]
+  },
+  {
+   "name": "Telegrapher's equations",
+   "niche": 88,
+   "aliases": [
+    "telegraph equations"
+   ]
+  },
+  {
+   "name": "Slutsky equation",
+   "niche": 88,
+   "aliases": [
+    "Slutsky decomposition"
+   ]
+  },
+  {
+   "name": "Vlasov equation",
+   "niche": 89,
+   "aliases": []
+  },
+  {
+   "name": "Manning equation",
+   "niche": 89,
+   "aliases": [
+    "Manning's formula"
+   ]
+  },
+  {
+   "name": "Wheeler–DeWitt equation",
+   "niche": 89,
+   "aliases": []
+  },
+  {
+   "name": "Saha ionization equation",
+   "niche": 90,
+   "aliases": [
+    "Saha equation",
+    "Saha-Langmuir equation"
+   ]
+  },
+  {
+   "name": "Butler–Volmer equation",
+   "niche": 90,
+   "aliases": []
+  },
+  {
+   "name": "Tolman–Oppenheimer–Volkoff equation",
+   "niche": 91,
+   "aliases": [
+    "TOV equation"
+   ]
+  },
+  {
+   "name": "Lane–Emden equation",
+   "niche": 91,
+   "aliases": []
+  },
+  {
+   "name": "Gross–Pitaevskii equation",
+   "niche": 91,
+   "aliases": []
+  },
+  {
+   "name": "Lindblad equation",
+   "niche": 92,
+   "aliases": [
+    "GKSL equation",
+    "Lindbladian master equation"
+   ]
+  },
+  {
+   "name": "Raychaudhuri equation",
+   "niche": 93,
+   "aliases": []
+  },
+  {
+   "name": "Rayleigh–Plesset equation",
+   "niche": 93,
+   "aliases": []
+  },
+  {
+   "name": "Fisher–KPP equation",
+   "niche": 93,
+   "aliases": [
+    "Fisher's equation",
+    "KPP equation"
+   ]
+  },
+  {
+   "name": "Orr–Sommerfeld equation",
+   "niche": 94,
+   "aliases": []
+  },
+  {
+   "name": "Cottrell equation",
+   "niche": 94,
+   "aliases": []
+  },
+  {
+   "name": "Kardar–Parisi–Zhang equation",
+   "niche": 94,
+   "aliases": [
+    "KPZ equation"
+   ]
+  },
+  {
+   "name": "Callan–Symanzik equation",
+   "niche": 95,
+   "aliases": []
+  },
+  {
+   "name": "Breit–Wheeler cross-section formula",
+   "niche": 97,
+   "aliases": []
+  }
+ ]
+}

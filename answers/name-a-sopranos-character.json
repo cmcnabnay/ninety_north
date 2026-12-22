@@ -1,0 +1,775 @@
+{
+ "prompt": "Name a Sopranos character",
+ "model": "sonnet",
+ "complete_set": false,
+ "answers": [
+  {
+   "name": "Tony Soprano",
+   "niche": 2,
+   "aliases": [
+    "Anthony Soprano",
+    "T",
+    "Tony",
+    "Anthony John Soprano"
+   ]
+  },
+  {
+   "name": "Carmela Soprano",
+   "niche": 11,
+   "aliases": [
+    "Carmela",
+    "Carm",
+    "Carmela DeAngelis"
+   ]
+  },
+  {
+   "name": "Christopher Moltisanti",
+   "niche": 12,
+   "aliases": [
+    "Christopher",
+    "Chrissy",
+    "Chris Moltisanti"
+   ]
+  },
+  {
+   "name": "Paulie Gualtieri",
+   "niche": 14,
+   "aliases": [
+    "Paulie Walnuts",
+    "Paulie",
+    "Peter Paul Gualtieri"
+   ]
+  },
+  {
+   "name": "Junior Soprano",
+   "niche": 18,
+   "aliases": [
+    "Uncle Junior",
+    "Corrado Soprano",
+    "Corrado John Soprano Jr.",
+    "Junior"
+   ]
+  },
+  {
+   "name": "Silvio Dante",
+   "niche": 19,
+   "aliases": [
+    "Silvio",
+    "Sil"
+   ]
+  },
+  {
+   "name": "Dr. Jennifer Melfi",
+   "niche": 21,
+   "aliases": [
+    "Dr. Melfi",
+    "Jennifer Melfi",
+    "Melfi"
+   ]
+  },
+  {
+   "name": "A.J. Soprano",
+   "niche": 22,
+   "aliases": [
+    "AJ",
+    "Anthony Jr.",
+    "Anthony Soprano Jr.",
+    "A.J."
+   ]
+  },
+  {
+   "name": "Meadow Soprano",
+   "niche": 23,
+   "aliases": [
+    "Meadow",
+    "Med"
+   ]
+  },
+  {
+   "name": "Adriana La Cerva",
+   "niche": 26,
+   "aliases": [
+    "Adriana",
+    "Ade",
+    "Adrianna"
+   ]
+  },
+  {
+   "name": "Livia Soprano",
+   "niche": 27,
+   "aliases": [
+    "Livia",
+    "Livia Pollio"
+   ]
+  },
+  {
+   "name": "Bobby Baccalieri",
+   "niche": 27,
+   "aliases": [
+    "Bobby Bacala",
+    "Bacala",
+    "Bobby Baccala",
+    "Bobby"
+   ]
+  },
+  {
+   "name": "Salvatore Bonpensiero",
+   "niche": 31,
+   "aliases": [
+    "Big Pussy",
+    "Pussy Bonpensiero",
+    "Sal Bonpensiero"
+   ]
+  },
+  {
+   "name": "Janice Soprano",
+   "niche": 32,
+   "aliases": [
+    "Janice",
+    "Parvati",
+    "Janice Baccalieri"
+   ]
+  },
+  {
+   "name": "Phil Leotardo",
+   "niche": 34,
+   "aliases": [
+    "Phil",
+    "Phillip Leotardo"
+   ]
+  },
+  {
+   "name": "Ralph Cifaretto",
+   "niche": 35,
+   "aliases": [
+    "Ralphie",
+    "Ralph",
+    "Ralphie Cifaretto"
+   ]
+  },
+  {
+   "name": "Johnny Sack",
+   "niche": 37,
+   "aliases": [
+    "John Sacrimoni",
+    "Johnny Sacrimoni"
+   ]
+  },
+  {
+   "name": "Artie Bucco",
+   "niche": 40,
+   "aliases": [
+    "Arthur Bucco",
+    "Artie"
+   ]
+  },
+  {
+   "name": "Vito Spatafore",
+   "niche": 41,
+   "aliases": [
+    "Vito"
+   ]
+  },
+  {
+   "name": "Richie Aprile",
+   "niche": 42,
+   "aliases": [
+    "Richie"
+   ]
+  },
+  {
+   "name": "Furio Giunta",
+   "niche": 44,
+   "aliases": [
+    "Furio"
+   ]
+  },
+  {
+   "name": "Tony Blundetto",
+   "niche": 46,
+   "aliases": [
+    "Tony B",
+    "Anthony Blundetto"
+   ]
+  },
+  {
+   "name": "Hesh Rabkin",
+   "niche": 52,
+   "aliases": [
+    "Hesh",
+    "Herman Rabkin"
+   ]
+  },
+  {
+   "name": "Jackie Aprile Jr.",
+   "niche": 52,
+   "aliases": [
+    "Jackie Jr.",
+    "Little Jackie"
+   ]
+  },
+  {
+   "name": "Charmaine Bucco",
+   "niche": 53,
+   "aliases": [
+    "Charmaine"
+   ]
+  },
+  {
+   "name": "Little Carmine Lupertazzi",
+   "niche": 54,
+   "aliases": [
+    "Little Carmine",
+    "Carmine Lupertazzi Jr."
+   ]
+  },
+  {
+   "name": "Gloria Trillo",
+   "niche": 56,
+   "aliases": [
+    "Gloria"
+   ]
+  },
+  {
+   "name": "Jackie Aprile Sr.",
+   "niche": 57,
+   "aliases": [
+    "Jackie Aprile",
+    "Giacomo Aprile"
+   ]
+  },
+  {
+   "name": "Rosalie Aprile",
+   "niche": 57,
+   "aliases": [
+    "Ro",
+    "Rosalie",
+    "Ro Aprile"
+   ]
+  },
+  {
+   "name": "Carmine Lupertazzi Sr.",
+   "niche": 58,
+   "aliases": [
+    "Carmine Lupertazzi",
+    "Carmine Sr."
+   ]
+  },
+  {
+   "name": "Patsy Parisi",
+   "niche": 58,
+   "aliases": [
+    "Patsy",
+    "Pasquale Parisi"
+   ]
+  },
+  {
+   "name": "Brendan Filone",
+   "niche": 61,
+   "aliases": [
+    "Brendan"
+   ]
+  },
+  {
+   "name": "Father Phil Intintola",
+   "niche": 61,
+   "aliases": [
+    "Father Phil",
+    "Father Intintola"
+   ]
+  },
+  {
+   "name": "Mikey Palmice",
+   "niche": 62,
+   "aliases": [
+    "Michael Palmice",
+    "Mikey"
+   ]
+  },
+  {
+   "name": "Dr. Elliot Kupferberg",
+   "niche": 62,
+   "aliases": [
+    "Elliot Kupferberg",
+    "Dr. Kupferberg",
+    "Elliot"
+   ]
+  },
+  {
+   "name": "Valery",
+   "niche": 63,
+   "aliases": [
+    "Valery the Russian",
+    "The Russian"
+   ]
+  },
+  {
+   "name": "Johnny Soprano",
+   "niche": 63,
+   "aliases": [
+    "Johnny Boy",
+    "Giovanni Soprano",
+    "Johnny Boy Soprano"
+   ]
+  },
+  {
+   "name": "Finn DeTrolio",
+   "niche": 63,
+   "aliases": [
+    "Finn"
+   ]
+  },
+  {
+   "name": "Irina Peltsin",
+   "niche": 64,
+   "aliases": [
+    "Irina"
+   ]
+  },
+  {
+   "name": "Svetlana Kirilenko",
+   "niche": 65,
+   "aliases": [
+    "Svetlana"
+   ]
+  },
+  {
+   "name": "Benny Fazio",
+   "niche": 66,
+   "aliases": [
+    "Benny",
+    "Benito Fazio"
+   ]
+  },
+  {
+   "name": "Feech La Manna",
+   "niche": 66,
+   "aliases": [
+    "Feech",
+    "Michele La Manna"
+   ]
+  },
+  {
+   "name": "Hugh De Angelis",
+   "niche": 66,
+   "aliases": [
+    "Hugh"
+   ]
+  },
+  {
+   "name": "Eugene Pontecorvo",
+   "niche": 67,
+   "aliases": [
+    "Eugene",
+    "Gene Pontecorvo"
+   ]
+  },
+  {
+   "name": "Tracee",
+   "niche": 67,
+   "aliases": [
+    "Tracy",
+    "Tracee the stripper"
+   ]
+  },
+  {
+   "name": "Valentina La Paz",
+   "niche": 68,
+   "aliases": [
+    "Valentina"
+   ]
+  },
+  {
+   "name": "Carlo Gervasi",
+   "niche": 68,
+   "aliases": [
+    "Carlo"
+   ]
+  },
+  {
+   "name": "Ginny Sacrimoni",
+   "niche": 68,
+   "aliases": [
+    "Ginny Sack",
+    "Ginny"
+   ]
+  },
+  {
+   "name": "Barbara Soprano Giglione",
+   "niche": 70,
+   "aliases": [
+    "Barbara",
+    "Barbara Giglione"
+   ]
+  },
+  {
+   "name": "Billy Leotardo",
+   "niche": 70,
+   "aliases": [
+    "Billy"
+   ]
+  },
+  {
+   "name": "Jimmy Altieri",
+   "niche": 71,
+   "aliases": [
+    "Jimmy"
+   ]
+  },
+  {
+   "name": "Noah Tannenbaum",
+   "niche": 71,
+   "aliases": [
+    "Noah"
+   ]
+  },
+  {
+   "name": "Agent Dwight Harris",
+   "niche": 71,
+   "aliases": [
+    "Agent Harris",
+    "Dwight Harris"
+   ]
+  },
+  {
+   "name": "Butch DeConcini",
+   "niche": 72,
+   "aliases": [
+    "Butch",
+    "Butchie"
+   ]
+  },
+  {
+   "name": "Mary De Angelis",
+   "niche": 72,
+   "aliases": []
+  },
+  {
+   "name": "Dr. Bruce Cusamano",
+   "niche": 72,
+   "aliases": [
+    "Cusamano",
+    "Bruce Cusamano",
+    "Dr. Cusamano"
+   ]
+  },
+  {
+   "name": "Angie Bonpensiero",
+   "niche": 72,
+   "aliases": [
+    "Angie"
+   ]
+  },
+  {
+   "name": "Davey Scatino",
+   "niche": 72,
+   "aliases": [
+    "David Scatino",
+    "Davey"
+   ]
+  },
+  {
+   "name": "Blanca Selgado",
+   "niche": 73,
+   "aliases": [
+    "Blanca"
+   ]
+  },
+  {
+   "name": "Detective Vin Makazian",
+   "niche": 73,
+   "aliases": [
+    "Vin Makazian",
+    "Makazian"
+   ]
+  },
+  {
+   "name": "Hunter Scangarelo",
+   "niche": 74,
+   "aliases": [
+    "Hunter"
+   ]
+  },
+  {
+   "name": "J.T. Dolan",
+   "niche": 74,
+   "aliases": [
+    "JT"
+   ]
+  },
+  {
+   "name": "Larry Barese",
+   "niche": 75,
+   "aliases": [
+    "Larry Boy",
+    "Larry Boy Barese"
+   ]
+  },
+  {
+   "name": "Gigi Cestone",
+   "niche": 76,
+   "aliases": [
+    "Gigi"
+   ]
+  },
+  {
+   "name": "Matthew Bevilaqua",
+   "niche": 76,
+   "aliases": [
+    "Matt Bevilaqua",
+    "Matt Bevilacqua"
+   ]
+  },
+  {
+   "name": "Little Paulie Germani",
+   "niche": 76,
+   "aliases": [
+    "Little Paulie",
+    "Paulie Germani"
+   ]
+  },
+  {
+   "name": "Raymond Curto",
+   "niche": 77,
+   "aliases": [
+    "Ray Curto"
+   ]
+  },
+  {
+   "name": "Gabriella Dante",
+   "niche": 77,
+   "aliases": [
+    "Gab",
+    "Gabriella"
+   ]
+  },
+  {
+   "name": "Annalisa Zucca",
+   "niche": 77,
+   "aliases": [
+    "Annalisa"
+   ]
+  },
+  {
+   "name": "Albert Barese",
+   "niche": 79,
+   "aliases": [
+    "Ally Boy",
+    "Ally Boy Barese"
+   ]
+  },
+  {
+   "name": "Jean Cusamano",
+   "niche": 80,
+   "aliases": [
+    "Jeannie Cusamano"
+   ]
+  },
+  {
+   "name": "Marie Spatafore",
+   "niche": 80,
+   "aliases": []
+  },
+  {
+   "name": "Jim Witowski",
+   "niche": 80,
+   "aliases": [
+    "Johnny Cakes",
+    "Jim Johnnycakes Witowski"
+   ]
+  },
+  {
+   "name": "Georgie Santorelli",
+   "niche": 80,
+   "aliases": [
+    "Georgie",
+    "Georgie the bartender"
+   ]
+  },
+  {
+   "name": "Assemblyman Ronald Zellman",
+   "niche": 80,
+   "aliases": [
+    "Ron Zellman",
+    "Zellman"
+   ]
+  },
+  {
+   "name": "Julianna Skiff",
+   "niche": 81,
+   "aliases": [
+    "Julianna"
+   ]
+  },
+  {
+   "name": "Rusty Millio",
+   "niche": 81,
+   "aliases": [
+    "Rusty"
+   ]
+  },
+  {
+   "name": "Charles \"Chucky\" Signore",
+   "niche": 82,
+   "aliases": [
+    "Chucky Signore",
+    "Chucky"
+   ]
+  },
+  {
+   "name": "Sean Gismonte",
+   "niche": 82,
+   "aliases": [
+    "Sean"
+   ]
+  },
+  {
+   "name": "Lorraine Calluzzo",
+   "niche": 82,
+   "aliases": [
+    "Lorraine"
+   ]
+  },
+  {
+   "name": "Kelli Moltisanti",
+   "niche": 82,
+   "aliases": [
+    "Kelli",
+    "Kelli Lombardo"
+   ]
+  },
+  {
+   "name": "Rhiannon",
+   "niche": 84,
+   "aliases": [
+    "Rhiannon Flammer"
+   ]
+  },
+  {
+   "name": "Philly Parisi",
+   "niche": 86,
+   "aliases": [
+    "Spoons Parisi",
+    "Philly Spoons"
+   ]
+  },
+  {
+   "name": "Vito Spatafore Jr.",
+   "niche": 86,
+   "aliases": [
+    "Vito Jr."
+   ]
+  },
+  {
+   "name": "Agent Deborah Ciccerone",
+   "niche": 86,
+   "aliases": [
+    "Danielle Ciccolella",
+    "Deborah Ciccerone-Waldrup",
+    "Agent Ciccerone"
+   ]
+  },
+  {
+   "name": "Jason Gervasi",
+   "niche": 87,
+   "aliases": []
+  },
+  {
+   "name": "Murmur",
+   "niche": 87,
+   "aliases": [
+    "Dan Murmur",
+    "Murmur Lupo"
+   ]
+  },
+  {
+   "name": "Walden Belfiore",
+   "niche": 87,
+   "aliases": [
+    "Walden"
+   ]
+  },
+  {
+   "name": "Burt Gervasi",
+   "niche": 87,
+   "aliases": [
+    "Burt"
+   ]
+  },
+  {
+   "name": "Devin Pillsbury",
+   "niche": 88,
+   "aliases": [
+    "Devin"
+   ]
+  },
+  {
+   "name": "Jason Parisi",
+   "niche": 88,
+   "aliases": []
+  },
+  {
+   "name": "Maurice Tiffen",
+   "niche": 88,
+   "aliases": [
+    "Maurice"
+   ]
+  },
+  {
+   "name": "Corky Caporale",
+   "niche": 89,
+   "aliases": [
+    "Corky"
+   ]
+  },
+  {
+   "name": "Agent Robyn Sanseverino",
+   "niche": 89,
+   "aliases": [
+    "Agent Sanseverino"
+   ]
+  },
+  {
+   "name": "Perry Annunziata",
+   "niche": 90,
+   "aliases": [
+    "Perry"
+   ]
+  },
+  {
+   "name": "Dante Greco",
+   "niche": 90,
+   "aliases": [
+    "Dante"
+   ]
+  },
+  {
+   "name": "Allegra Sacrimoni",
+   "niche": 90,
+   "aliases": [
+    "Allegra"
+   ]
+  },
+  {
+   "name": "Herman \"Hesh\" Rabkin's son-in-law Eli Kaplan",
+   "niche": 91,
+   "aliases": [
+    "Eli Kaplan"
+   ]
+  },
+  {
+   "name": "Dino Zerilli",
+   "niche": 92,
+   "aliases": [
+    "Dino"
+   ]
+  },
+  {
+   "name": "Reverend James Jr.",
+   "niche": 93,
+   "aliases": [
+    "Reverend James"
+   ]
+  }
+ ]
+}

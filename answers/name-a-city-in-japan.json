@@ -1,0 +1,528 @@
+{
+ "prompt": "Name a city in Japan",
+ "model": "sonnet",
+ "complete_set": false,
+ "answers": [
+  {
+   "name": "Tokyo",
+   "niche": 1,
+   "aliases": [
+    "Tokio",
+    "Edo"
+   ]
+  },
+  {
+   "name": "Kyoto",
+   "niche": 8,
+   "aliases": [
+    "Kioto"
+   ]
+  },
+  {
+   "name": "Osaka",
+   "niche": 11,
+   "aliases": [
+    "Oosaka"
+   ]
+  },
+  {
+   "name": "Hiroshima",
+   "niche": 16,
+   "aliases": [
+    "Hirosima"
+   ]
+  },
+  {
+   "name": "Nagasaki",
+   "niche": 19,
+   "aliases": []
+  },
+  {
+   "name": "Yokohama",
+   "niche": 23,
+   "aliases": []
+  },
+  {
+   "name": "Sapporo",
+   "niche": 24,
+   "aliases": []
+  },
+  {
+   "name": "Nagoya",
+   "niche": 27,
+   "aliases": []
+  },
+  {
+   "name": "Kobe",
+   "niche": 31,
+   "aliases": []
+  },
+  {
+   "name": "Fukuoka",
+   "niche": 32,
+   "aliases": [
+    "Hakata"
+   ]
+  },
+  {
+   "name": "Nara",
+   "niche": 34,
+   "aliases": []
+  },
+  {
+   "name": "Fukushima",
+   "niche": 41,
+   "aliases": []
+  },
+  {
+   "name": "Sendai",
+   "niche": 42,
+   "aliases": []
+  },
+  {
+   "name": "Nagano",
+   "niche": 43,
+   "aliases": []
+  },
+  {
+   "name": "Okinawa",
+   "niche": 45,
+   "aliases": [
+    "Okinawa City",
+    "Koza"
+   ]
+  },
+  {
+   "name": "Kawasaki",
+   "niche": 48,
+   "aliases": []
+  },
+  {
+   "name": "Kanazawa",
+   "niche": 50,
+   "aliases": []
+  },
+  {
+   "name": "Saitama",
+   "niche": 50,
+   "aliases": []
+  },
+  {
+   "name": "Chiba",
+   "niche": 52,
+   "aliases": []
+  },
+  {
+   "name": "Niigata",
+   "niche": 52,
+   "aliases": []
+  },
+  {
+   "name": "Kumamoto",
+   "niche": 53,
+   "aliases": []
+  },
+  {
+   "name": "Nikko",
+   "niche": 54,
+   "aliases": []
+  },
+  {
+   "name": "Shizuoka",
+   "niche": 55,
+   "aliases": []
+  },
+  {
+   "name": "Kagoshima",
+   "niche": 55,
+   "aliases": []
+  },
+  {
+   "name": "Kitakyushu",
+   "niche": 56,
+   "aliases": []
+  },
+  {
+   "name": "Okayama",
+   "niche": 56,
+   "aliases": []
+  },
+  {
+   "name": "Naha",
+   "niche": 57,
+   "aliases": []
+  },
+  {
+   "name": "Kamakura",
+   "niche": 57,
+   "aliases": []
+  },
+  {
+   "name": "Himeji",
+   "niche": 59,
+   "aliases": []
+  },
+  {
+   "name": "Hamamatsu",
+   "niche": 60,
+   "aliases": []
+  },
+  {
+   "name": "Hakodate",
+   "niche": 61,
+   "aliases": []
+  },
+  {
+   "name": "Takayama",
+   "niche": 61,
+   "aliases": [
+    "Hida-Takayama"
+   ]
+  },
+  {
+   "name": "Aomori",
+   "niche": 61,
+   "aliases": []
+  },
+  {
+   "name": "Akita",
+   "niche": 61,
+   "aliases": []
+  },
+  {
+   "name": "Narita",
+   "niche": 61,
+   "aliases": []
+  },
+  {
+   "name": "Sakai",
+   "niche": 62,
+   "aliases": []
+  },
+  {
+   "name": "Matsuyama",
+   "niche": 62,
+   "aliases": []
+  },
+  {
+   "name": "Toyota",
+   "niche": 63,
+   "aliases": [
+    "Toyota City",
+    "Koromo"
+   ]
+  },
+  {
+   "name": "Otaru",
+   "niche": 64,
+   "aliases": []
+  },
+  {
+   "name": "Miyazaki",
+   "niche": 64,
+   "aliases": []
+  },
+  {
+   "name": "Gifu",
+   "niche": 65,
+   "aliases": []
+  },
+  {
+   "name": "Yokosuka",
+   "niche": 65,
+   "aliases": []
+  },
+  {
+   "name": "Toyama",
+   "niche": 66,
+   "aliases": []
+  },
+  {
+   "name": "Takamatsu",
+   "niche": 66,
+   "aliases": []
+  },
+  {
+   "name": "Utsunomiya",
+   "niche": 67,
+   "aliases": []
+  },
+  {
+   "name": "Wakayama",
+   "niche": 67,
+   "aliases": []
+  },
+  {
+   "name": "Tottori",
+   "niche": 67,
+   "aliases": []
+  },
+  {
+   "name": "Kochi",
+   "niche": 67,
+   "aliases": []
+  },
+  {
+   "name": "Morioka",
+   "niche": 68,
+   "aliases": []
+  },
+  {
+   "name": "Yamagata",
+   "niche": 68,
+   "aliases": []
+  },
+  {
+   "name": "Fukui",
+   "niche": 68,
+   "aliases": []
+  },
+  {
+   "name": "Yamaguchi",
+   "niche": 68,
+   "aliases": []
+  },
+  {
+   "name": "Matsumoto",
+   "niche": 68,
+   "aliases": []
+  },
+  {
+   "name": "Beppu",
+   "niche": 68,
+   "aliases": []
+  },
+  {
+   "name": "Oita",
+   "niche": 69,
+   "aliases": []
+  },
+  {
+   "name": "Tokushima",
+   "niche": 70,
+   "aliases": []
+  },
+  {
+   "name": "Saga",
+   "niche": 70,
+   "aliases": []
+  },
+  {
+   "name": "Tsukuba",
+   "niche": 70,
+   "aliases": []
+  },
+  {
+   "name": "Mito",
+   "niche": 71,
+   "aliases": []
+  },
+  {
+   "name": "Kofu",
+   "niche": 71,
+   "aliases": []
+  },
+  {
+   "name": "Matsue",
+   "niche": 71,
+   "aliases": []
+  },
+  {
+   "name": "Otsu",
+   "niche": 72,
+   "aliases": []
+  },
+  {
+   "name": "Asahikawa",
+   "niche": 72,
+   "aliases": [
+    "Asahigawa"
+   ]
+  },
+  {
+   "name": "Furano",
+   "niche": 72,
+   "aliases": []
+  },
+  {
+   "name": "Suzuka",
+   "niche": 72,
+   "aliases": []
+  },
+  {
+   "name": "Shimonoseki",
+   "niche": 72,
+   "aliases": []
+  },
+  {
+   "name": "Maebashi",
+   "niche": 73,
+   "aliases": []
+  },
+  {
+   "name": "Hachioji",
+   "niche": 73,
+   "aliases": []
+  },
+  {
+   "name": "Noboribetsu",
+   "niche": 77,
+   "aliases": []
+  },
+  {
+   "name": "Hirosaki",
+   "niche": 77,
+   "aliases": []
+  },
+  {
+   "name": "Takasaki",
+   "niche": 77,
+   "aliases": []
+  },
+  {
+   "name": "Obihiro",
+   "niche": 78,
+   "aliases": []
+  },
+  {
+   "name": "Fukuyama",
+   "niche": 78,
+   "aliases": []
+  },
+  {
+   "name": "Iwakuni",
+   "niche": 78,
+   "aliases": []
+  },
+  {
+   "name": "Ishigaki",
+   "niche": 78,
+   "aliases": []
+  },
+  {
+   "name": "Wakkanai",
+   "niche": 79,
+   "aliases": []
+  },
+  {
+   "name": "Ishinomaki",
+   "niche": 79,
+   "aliases": []
+  },
+  {
+   "name": "Aizuwakamatsu",
+   "niche": 79,
+   "aliases": []
+  },
+  {
+   "name": "Koriyama",
+   "niche": 79,
+   "aliases": []
+  },
+  {
+   "name": "Funabashi",
+   "niche": 79,
+   "aliases": []
+  },
+  {
+   "name": "Takarazuka",
+   "niche": 79,
+   "aliases": []
+  },
+  {
+   "name": "Hachinohe",
+   "niche": 80,
+   "aliases": []
+  },
+  {
+   "name": "Iwaki",
+   "niche": 80,
+   "aliases": []
+  },
+  {
+   "name": "Fujisawa",
+   "niche": 80,
+   "aliases": []
+  },
+  {
+   "name": "Fujiyoshida",
+   "niche": 80,
+   "aliases": []
+  },
+  {
+   "name": "Okazaki",
+   "niche": 80,
+   "aliases": []
+  },
+  {
+   "name": "Toyohashi",
+   "niche": 80,
+   "aliases": []
+  },
+  {
+   "name": "Nishinomiya",
+   "niche": 80,
+   "aliases": []
+  },
+  {
+   "name": "Onomichi",
+   "niche": 80,
+   "aliases": []
+  },
+  {
+   "name": "Yokkaichi",
+   "niche": 81,
+   "aliases": []
+  },
+  {
+   "name": "Amagasaki",
+   "niche": 81,
+   "aliases": []
+  },
+  {
+   "name": "Fujinomiya",
+   "niche": 82,
+   "aliases": []
+  },
+  {
+   "name": "Hikone",
+   "niche": 82,
+   "aliases": []
+  },
+  {
+   "name": "Imabari",
+   "niche": 82,
+   "aliases": []
+  },
+  {
+   "name": "Higashiosaka",
+   "niche": 83,
+   "aliases": []
+  },
+  {
+   "name": "Hagi",
+   "niche": 83,
+   "aliases": []
+  },
+  {
+   "name": "Kurume",
+   "niche": 83,
+   "aliases": []
+  },
+  {
+   "name": "Tomakomai",
+   "niche": 85,
+   "aliases": []
+  },
+  {
+   "name": "Ibusuki",
+   "niche": 86,
+   "aliases": []
+  },
+  {
+   "name": "Tsuruoka",
+   "niche": 90,
+   "aliases": []
+  }
+ ]
+}

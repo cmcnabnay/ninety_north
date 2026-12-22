@@ -1,0 +1,675 @@
+{
+ "prompt": "Name an NBA player",
+ "model": "sonnet",
+ "complete_set": false,
+ "answers": [
+  {
+   "name": "LeBron James",
+   "niche": 1,
+   "aliases": [
+    "LeBron",
+    "King James",
+    "LBJ"
+   ]
+  },
+  {
+   "name": "Michael Jordan",
+   "niche": 3,
+   "aliases": [
+    "Jordan",
+    "MJ",
+    "Air Jordan"
+   ]
+  },
+  {
+   "name": "Stephen Curry",
+   "niche": 8,
+   "aliases": [
+    "Steph Curry",
+    "Curry",
+    "Chef Curry"
+   ]
+  },
+  {
+   "name": "Kobe Bryant",
+   "niche": 9,
+   "aliases": [
+    "Kobe",
+    "Black Mamba"
+   ]
+  },
+  {
+   "name": "Shaquille O'Neal",
+   "niche": 14,
+   "aliases": [
+    "Shaq"
+   ]
+  },
+  {
+   "name": "Kevin Durant",
+   "niche": 17,
+   "aliases": [
+    "KD",
+    "Durant"
+   ]
+  },
+  {
+   "name": "Giannis Antetokounmpo",
+   "niche": 21,
+   "aliases": [
+    "Giannis",
+    "Greek Freak"
+   ]
+  },
+  {
+   "name": "Magic Johnson",
+   "niche": 22,
+   "aliases": [
+    "Earvin Johnson",
+    "Magic"
+   ]
+  },
+  {
+   "name": "Larry Bird",
+   "niche": 24,
+   "aliases": [
+    "Bird"
+   ]
+  },
+  {
+   "name": "Luka Doncic",
+   "niche": 25,
+   "aliases": [
+    "Luka"
+   ]
+  },
+  {
+   "name": "Nikola Jokic",
+   "niche": 27,
+   "aliases": [
+    "Jokic",
+    "Joker"
+   ]
+  },
+  {
+   "name": "Kareem Abdul-Jabbar",
+   "niche": 28,
+   "aliases": [
+    "Kareem",
+    "Lew Alcindor"
+   ]
+  },
+  {
+   "name": "James Harden",
+   "niche": 29,
+   "aliases": [
+    "Harden",
+    "The Beard"
+   ]
+  },
+  {
+   "name": "Kyrie Irving",
+   "niche": 30,
+   "aliases": [
+    "Kyrie"
+   ]
+  },
+  {
+   "name": "Wilt Chamberlain",
+   "niche": 32,
+   "aliases": [
+    "Wilt"
+   ]
+  },
+  {
+   "name": "Victor Wembanyama",
+   "niche": 32,
+   "aliases": [
+    "Wemby",
+    "Wembanyama"
+   ]
+  },
+  {
+   "name": "Dwyane Wade",
+   "niche": 33,
+   "aliases": [
+    "D-Wade",
+    "Wade"
+   ]
+  },
+  {
+   "name": "Tim Duncan",
+   "niche": 34,
+   "aliases": [
+    "Duncan"
+   ]
+  },
+  {
+   "name": "Dennis Rodman",
+   "niche": 35,
+   "aliases": [
+    "Rodman",
+    "The Worm"
+   ]
+  },
+  {
+   "name": "Anthony Davis",
+   "niche": 37,
+   "aliases": [
+    "AD"
+   ]
+  },
+  {
+   "name": "Russell Westbrook",
+   "niche": 37,
+   "aliases": [
+    "Westbrook",
+    "Russ"
+   ]
+  },
+  {
+   "name": "Charles Barkley",
+   "niche": 37,
+   "aliases": [
+    "Barkley",
+    "Sir Charles"
+   ]
+  },
+  {
+   "name": "Joel Embiid",
+   "niche": 39,
+   "aliases": [
+    "Embiid"
+   ]
+  },
+  {
+   "name": "Kawhi Leonard",
+   "niche": 39,
+   "aliases": [
+    "Kawhi"
+   ]
+  },
+  {
+   "name": "Damian Lillard",
+   "niche": 40,
+   "aliases": [
+    "Dame",
+    "Lillard"
+   ]
+  },
+  {
+   "name": "Bill Russell",
+   "niche": 40,
+   "aliases": []
+  },
+  {
+   "name": "Scottie Pippen",
+   "niche": 40,
+   "aliases": [
+    "Pippen"
+   ]
+  },
+  {
+   "name": "Allen Iverson",
+   "niche": 40,
+   "aliases": [
+    "AI",
+    "Iverson"
+   ]
+  },
+  {
+   "name": "Shai Gilgeous-Alexander",
+   "niche": 41,
+   "aliases": [
+    "SGA"
+   ]
+  },
+  {
+   "name": "Jayson Tatum",
+   "niche": 42,
+   "aliases": [
+    "Tatum"
+   ]
+  },
+  {
+   "name": "Chris Paul",
+   "niche": 43,
+   "aliases": [
+    "CP3"
+   ]
+  },
+  {
+   "name": "Dirk Nowitzki",
+   "niche": 44,
+   "aliases": [
+    "Dirk"
+   ]
+  },
+  {
+   "name": "Yao Ming",
+   "niche": 45,
+   "aliases": [
+    "Yao"
+   ]
+  },
+  {
+   "name": "Klay Thompson",
+   "niche": 45,
+   "aliases": [
+    "Klay"
+   ]
+  },
+  {
+   "name": "Carmelo Anthony",
+   "niche": 46,
+   "aliases": [
+    "Melo"
+   ]
+  },
+  {
+   "name": "Hakeem Olajuwon",
+   "niche": 47,
+   "aliases": [
+    "Hakeem",
+    "Akeem Olajuwon"
+   ]
+  },
+  {
+   "name": "Zion Williamson",
+   "niche": 47,
+   "aliases": [
+    "Zion"
+   ]
+  },
+  {
+   "name": "Devin Booker",
+   "niche": 48,
+   "aliases": [
+    "Book"
+   ]
+  },
+  {
+   "name": "Draymond Green",
+   "niche": 48,
+   "aliases": [
+    "Draymond"
+   ]
+  },
+  {
+   "name": "Jimmy Butler",
+   "niche": 49,
+   "aliases": [
+    "Jimmy Buckets"
+   ]
+  },
+  {
+   "name": "Kevin Garnett",
+   "niche": 50,
+   "aliases": [
+    "KG"
+   ]
+  },
+  {
+   "name": "Karl Malone",
+   "niche": 51,
+   "aliases": [
+    "The Mailman"
+   ]
+  },
+  {
+   "name": "Paul George",
+   "niche": 51,
+   "aliases": [
+    "PG13"
+   ]
+  },
+  {
+   "name": "Jalen Brunson",
+   "niche": 52,
+   "aliases": [
+    "Brunson"
+   ]
+  },
+  {
+   "name": "Vince Carter",
+   "niche": 52,
+   "aliases": [
+    "Vinsanity"
+   ]
+  },
+  {
+   "name": "Derrick Rose",
+   "niche": 52,
+   "aliases": [
+    "D-Rose"
+   ]
+  },
+  {
+   "name": "Trae Young",
+   "niche": 53,
+   "aliases": []
+  },
+  {
+   "name": "Dwight Howard",
+   "niche": 53,
+   "aliases": []
+  },
+  {
+   "name": "Jerry West",
+   "niche": 56,
+   "aliases": [
+    "The Logo"
+   ]
+  },
+  {
+   "name": "Tracy McGrady",
+   "niche": 57,
+   "aliases": [
+    "T-Mac"
+   ]
+  },
+  {
+   "name": "Karl-Anthony Towns",
+   "niche": 57,
+   "aliases": [
+    "KAT"
+   ]
+  },
+  {
+   "name": "Isiah Thomas",
+   "niche": 58,
+   "aliases": [
+    "Zeke"
+   ]
+  },
+  {
+   "name": "Reggie Miller",
+   "niche": 58,
+   "aliases": []
+  },
+  {
+   "name": "Ray Allen",
+   "niche": 58,
+   "aliases": []
+  },
+  {
+   "name": "Oscar Robertson",
+   "niche": 59,
+   "aliases": [
+    "The Big O"
+   ]
+  },
+  {
+   "name": "David Robinson",
+   "niche": 59,
+   "aliases": [
+    "The Admiral"
+   ]
+  },
+  {
+   "name": "Paul Pierce",
+   "niche": 60,
+   "aliases": [
+    "The Truth"
+   ]
+  },
+  {
+   "name": "Jeremy Lin",
+   "niche": 61,
+   "aliases": [
+    "Linsanity"
+   ]
+  },
+  {
+   "name": "Tony Parker",
+   "niche": 62,
+   "aliases": []
+  },
+  {
+   "name": "Tyrese Haliburton",
+   "niche": 62,
+   "aliases": [
+    "Haliburton"
+   ]
+  },
+  {
+   "name": "Rudy Gobert",
+   "niche": 62,
+   "aliases": [
+    "Gobert"
+   ]
+  },
+  {
+   "name": "Pau Gasol",
+   "niche": 63,
+   "aliases": []
+  },
+  {
+   "name": "Jason Kidd",
+   "niche": 64,
+   "aliases": []
+  },
+  {
+   "name": "Clyde Drexler",
+   "niche": 65,
+   "aliases": [
+    "Clyde the Glide"
+   ]
+  },
+  {
+   "name": "Manu Ginobili",
+   "niche": 65,
+   "aliases": [
+    "Ginobili"
+   ]
+  },
+  {
+   "name": "Gary Payton",
+   "niche": 66,
+   "aliases": [
+    "The Glove"
+   ]
+  },
+  {
+   "name": "Dikembe Mutombo",
+   "niche": 66,
+   "aliases": [
+    "Mutombo"
+   ]
+  },
+  {
+   "name": "Metta World Peace",
+   "niche": 67,
+   "aliases": [
+    "Ron Artest",
+    "Metta Sandiford-Artest"
+   ]
+  },
+  {
+   "name": "Muggsy Bogues",
+   "niche": 68,
+   "aliases": [
+    "Tyrone Bogues"
+   ]
+  },
+  {
+   "name": "Dominique Wilkins",
+   "niche": 68,
+   "aliases": [
+    "The Human Highlight Film"
+   ]
+  },
+  {
+   "name": "Grant Hill",
+   "niche": 68,
+   "aliases": []
+  },
+  {
+   "name": "Pete Maravich",
+   "niche": 70,
+   "aliases": [
+    "Pistol Pete"
+   ]
+  },
+  {
+   "name": "Domantas Sabonis",
+   "niche": 70,
+   "aliases": []
+  },
+  {
+   "name": "Shawn Kemp",
+   "niche": 71,
+   "aliases": [
+    "Reign Man"
+   ]
+  },
+  {
+   "name": "Moses Malone",
+   "niche": 72,
+   "aliases": []
+  },
+  {
+   "name": "Chris Webber",
+   "niche": 72,
+   "aliases": [
+    "C-Webb"
+   ]
+  },
+  {
+   "name": "Boban Marjanovic",
+   "niche": 72,
+   "aliases": [
+    "Boban"
+   ]
+  },
+  {
+   "name": "Alonzo Mourning",
+   "niche": 73,
+   "aliases": [
+    "Zo"
+   ]
+  },
+  {
+   "name": "Elgin Baylor",
+   "niche": 74,
+   "aliases": []
+  },
+  {
+   "name": "Manute Bol",
+   "niche": 74,
+   "aliases": []
+  },
+  {
+   "name": "Tim Hardaway",
+   "niche": 74,
+   "aliases": []
+  },
+  {
+   "name": "George Gervin",
+   "niche": 75,
+   "aliases": [
+    "The Iceman"
+   ]
+  },
+  {
+   "name": "Toni Kukoc",
+   "niche": 76,
+   "aliases": []
+  },
+  {
+   "name": "Bob Cousy",
+   "niche": 76,
+   "aliases": []
+  },
+  {
+   "name": "Brian Scalabrine",
+   "niche": 77,
+   "aliases": [
+    "White Mamba"
+   ]
+  },
+  {
+   "name": "Walt Frazier",
+   "niche": 77,
+   "aliases": [
+    "Clyde Frazier"
+   ]
+  },
+  {
+   "name": "Latrell Sprewell",
+   "niche": 79,
+   "aliases": [
+    "Spree"
+   ]
+  },
+  {
+   "name": "Rick Barry",
+   "niche": 80,
+   "aliases": []
+  },
+  {
+   "name": "George Mikan",
+   "niche": 80,
+   "aliases": []
+  },
+  {
+   "name": "Bernard King",
+   "niche": 84,
+   "aliases": []
+  },
+  {
+   "name": "Bob Pettit",
+   "niche": 85,
+   "aliases": []
+  },
+  {
+   "name": "Detlef Schrempf",
+   "niche": 85,
+   "aliases": []
+  },
+  {
+   "name": "Alex English",
+   "niche": 87,
+   "aliases": []
+  },
+  {
+   "name": "Mark Price",
+   "niche": 87,
+   "aliases": []
+  },
+  {
+   "name": "Artis Gilmore",
+   "niche": 89,
+   "aliases": []
+  },
+  {
+   "name": "Adrian Dantley",
+   "niche": 89,
+   "aliases": []
+  },
+  {
+   "name": "World B. Free",
+   "niche": 92,
+   "aliases": [
+    "Lloyd Free"
+   ]
+  },
+  {
+   "name": "Dolph Schayes",
+   "niche": 93,
+   "aliases": []
+  },
+  {
+   "name": "Fat Lever",
+   "niche": 94,
+   "aliases": [
+    "Lafayette Lever"
+   ]
+  },
+  {
+   "name": "Swen Nater",
+   "niche": 97,
+   "aliases": []
+  }
+ ]
+}

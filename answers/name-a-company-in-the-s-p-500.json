@@ -1,0 +1,767 @@
+{
+ "prompt": "Name a company in the S&P 500",
+ "model": "sonnet",
+ "complete_set": false,
+ "answers": [
+  {
+   "name": "Apple",
+   "niche": 2,
+   "aliases": [
+    "Apple Inc.",
+    "AAPL"
+   ]
+  },
+  {
+   "name": "Microsoft",
+   "niche": 6,
+   "aliases": [
+    "MSFT",
+    "Microsoft Corporation"
+   ]
+  },
+  {
+   "name": "Amazon",
+   "niche": 10,
+   "aliases": [
+    "Amazon.com",
+    "AMZN"
+   ]
+  },
+  {
+   "name": "Alphabet",
+   "niche": 12,
+   "aliases": [
+    "Google",
+    "GOOGL",
+    "GOOG"
+   ]
+  },
+  {
+   "name": "Nvidia",
+   "niche": 12,
+   "aliases": [
+    "NVDA",
+    "Nvidia Corporation"
+   ]
+  },
+  {
+   "name": "Tesla",
+   "niche": 14,
+   "aliases": [
+    "TSLA",
+    "Tesla Motors"
+   ]
+  },
+  {
+   "name": "Meta Platforms",
+   "niche": 17,
+   "aliases": [
+    "Meta",
+    "Facebook"
+   ]
+  },
+  {
+   "name": "Walmart",
+   "niche": 20,
+   "aliases": [
+    "WMT"
+   ]
+  },
+  {
+   "name": "Coca-Cola",
+   "niche": 21,
+   "aliases": [
+    "Coke",
+    "The Coca-Cola Company",
+    "KO"
+   ]
+  },
+  {
+   "name": "JPMorgan Chase",
+   "niche": 23,
+   "aliases": [
+    "JPMorgan",
+    "Chase",
+    "JPM"
+   ]
+  },
+  {
+   "name": "Netflix",
+   "niche": 24,
+   "aliases": [
+    "NFLX"
+   ]
+  },
+  {
+   "name": "McDonald's",
+   "niche": 24,
+   "aliases": [
+    "MCD"
+   ]
+  },
+  {
+   "name": "Disney",
+   "niche": 25,
+   "aliases": [
+    "Walt Disney",
+    "The Walt Disney Company",
+    "DIS"
+   ]
+  },
+  {
+   "name": "Berkshire Hathaway",
+   "niche": 27,
+   "aliases": [
+    "Berkshire",
+    "BRK",
+    "BRK.B"
+   ]
+  },
+  {
+   "name": "Nike",
+   "niche": 28,
+   "aliases": [
+    "NKE"
+   ]
+  },
+  {
+   "name": "Costco",
+   "niche": 28,
+   "aliases": [
+    "Costco Wholesale",
+    "COST"
+   ]
+  },
+  {
+   "name": "Visa",
+   "niche": 30,
+   "aliases": [
+    "Visa Inc."
+   ]
+  },
+  {
+   "name": "ExxonMobil",
+   "niche": 30,
+   "aliases": [
+    "Exxon",
+    "XOM"
+   ]
+  },
+  {
+   "name": "Johnson & Johnson",
+   "niche": 31,
+   "aliases": [
+    "J&J",
+    "JNJ"
+   ]
+  },
+  {
+   "name": "PepsiCo",
+   "niche": 31,
+   "aliases": [
+    "Pepsi",
+    "PEP"
+   ]
+  },
+  {
+   "name": "Bank of America",
+   "niche": 33,
+   "aliases": [
+    "BofA",
+    "BAC"
+   ]
+  },
+  {
+   "name": "Procter & Gamble",
+   "niche": 34,
+   "aliases": [
+    "P&G",
+    "PG"
+   ]
+  },
+  {
+   "name": "Home Depot",
+   "niche": 34,
+   "aliases": [
+    "HD"
+   ]
+  },
+  {
+   "name": "Intel",
+   "niche": 36,
+   "aliases": [
+    "INTC"
+   ]
+  },
+  {
+   "name": "AMD",
+   "niche": 37,
+   "aliases": [
+    "Advanced Micro Devices"
+   ]
+  },
+  {
+   "name": "Pfizer",
+   "niche": 38,
+   "aliases": [
+    "PFE"
+   ]
+  },
+  {
+   "name": "Ford",
+   "niche": 38,
+   "aliases": [
+    "Ford Motor Company",
+    "Ford Motor"
+   ]
+  },
+  {
+   "name": "Target",
+   "niche": 39,
+   "aliases": [
+    "Target Corporation",
+    "TGT"
+   ]
+  },
+  {
+   "name": "Goldman Sachs",
+   "niche": 39,
+   "aliases": [
+    "Goldman"
+   ]
+  },
+  {
+   "name": "Broadcom",
+   "niche": 40,
+   "aliases": [
+    "AVGO"
+   ]
+  },
+  {
+   "name": "Eli Lilly",
+   "niche": 40,
+   "aliases": [
+    "Lilly",
+    "LLY"
+   ]
+  },
+  {
+   "name": "Salesforce",
+   "niche": 41,
+   "aliases": [
+    "CRM"
+   ]
+  },
+  {
+   "name": "Chevron",
+   "niche": 41,
+   "aliases": [
+    "CVX"
+   ]
+  },
+  {
+   "name": "Oracle",
+   "niche": 41,
+   "aliases": [
+    "ORCL"
+   ]
+  },
+  {
+   "name": "Verizon",
+   "niche": 42,
+   "aliases": [
+    "VZ"
+   ]
+  },
+  {
+   "name": "AT&T",
+   "niche": 42,
+   "aliases": [
+    "ATT"
+   ]
+  },
+  {
+   "name": "FedEx",
+   "niche": 46,
+   "aliases": [
+    "Federal Express",
+    "FDX"
+   ]
+  },
+  {
+   "name": "Cisco",
+   "niche": 46,
+   "aliases": [
+    "Cisco Systems",
+    "CSCO"
+   ]
+  },
+  {
+   "name": "American Express",
+   "niche": 46,
+   "aliases": [
+    "Amex",
+    "AXP"
+   ]
+  },
+  {
+   "name": "Palantir",
+   "niche": 47,
+   "aliases": [
+    "Palantir Technologies",
+    "PLTR"
+   ]
+  },
+  {
+   "name": "Lockheed Martin",
+   "niche": 48,
+   "aliases": [
+    "Lockheed",
+    "LMT"
+   ]
+  },
+  {
+   "name": "3M",
+   "niche": 49,
+   "aliases": [
+    "MMM",
+    "Minnesota Mining and Manufacturing"
+   ]
+  },
+  {
+   "name": "General Electric",
+   "niche": 49,
+   "aliases": [
+    "GE",
+    "GE Aerospace"
+   ]
+  },
+  {
+   "name": "Caterpillar",
+   "niche": 50,
+   "aliases": [
+    "CAT"
+   ]
+  },
+  {
+   "name": "Delta Air Lines",
+   "niche": 51,
+   "aliases": [
+    "Delta",
+    "DAL"
+   ]
+  },
+  {
+   "name": "Chipotle",
+   "niche": 51,
+   "aliases": [
+    "Chipotle Mexican Grill",
+    "CMG"
+   ]
+  },
+  {
+   "name": "Hershey",
+   "niche": 54,
+   "aliases": [
+    "The Hershey Company",
+    "Hershey's"
+   ]
+  },
+  {
+   "name": "Kroger",
+   "niche": 55,
+   "aliases": [
+    "KR"
+   ]
+  },
+  {
+   "name": "Honeywell",
+   "niche": 56,
+   "aliases": [
+    "HON"
+   ]
+  },
+  {
+   "name": "BlackRock",
+   "niche": 56,
+   "aliases": [
+    "BLK"
+   ]
+  },
+  {
+   "name": "Southwest Airlines",
+   "niche": 56,
+   "aliases": [
+    "Southwest",
+    "LUV"
+   ]
+  },
+  {
+   "name": "Deere & Company",
+   "niche": 58,
+   "aliases": [
+    "John Deere",
+    "Deere"
+   ]
+  },
+  {
+   "name": "Domino's",
+   "niche": 59,
+   "aliases": [
+    "Domino's Pizza",
+    "DPZ"
+   ]
+  },
+  {
+   "name": "AutoZone",
+   "niche": 61,
+   "aliases": [
+    "AZO"
+   ]
+  },
+  {
+   "name": "Ralph Lauren",
+   "niche": 62,
+   "aliases": [
+    "Polo Ralph Lauren",
+    "RL"
+   ]
+  },
+  {
+   "name": "Tyson Foods",
+   "niche": 62,
+   "aliases": [
+    "Tyson",
+    "TSN"
+   ]
+  },
+  {
+   "name": "Waste Management",
+   "niche": 63,
+   "aliases": [
+    "WM"
+   ]
+  },
+  {
+   "name": "Clorox",
+   "niche": 63,
+   "aliases": [
+    "The Clorox Company",
+    "CLX"
+   ]
+  },
+  {
+   "name": "Northrop Grumman",
+   "niche": 64,
+   "aliases": [
+    "Northrop",
+    "NOC"
+   ]
+  },
+  {
+   "name": "Sherwin-Williams",
+   "niche": 66,
+   "aliases": [
+    "SHW"
+   ]
+  },
+  {
+   "name": "Garmin",
+   "niche": 66,
+   "aliases": [
+    "GRMN"
+   ]
+  },
+  {
+   "name": "Yum! Brands",
+   "niche": 66,
+   "aliases": [
+    "Yum"
+   ]
+  },
+  {
+   "name": "Intuitive Surgical",
+   "niche": 67,
+   "aliases": [
+    "ISRG"
+   ]
+  },
+  {
+   "name": "Cintas",
+   "niche": 70,
+   "aliases": [
+    "CTAS"
+   ]
+  },
+  {
+   "name": "Arista Networks",
+   "niche": 72,
+   "aliases": [
+    "Arista",
+    "ANET"
+   ]
+  },
+  {
+   "name": "Ecolab",
+   "niche": 72,
+   "aliases": [
+    "ECL"
+   ]
+  },
+  {
+   "name": "Fastenal",
+   "niche": 72,
+   "aliases": [
+    "FAST"
+   ]
+  },
+  {
+   "name": "Zoetis",
+   "niche": 73,
+   "aliases": [
+    "ZTS"
+   ]
+  },
+  {
+   "name": "W. W. Grainger",
+   "niche": 73,
+   "aliases": [
+    "Grainger",
+    "GWW"
+   ]
+  },
+  {
+   "name": "Prologis",
+   "niche": 75,
+   "aliases": [
+    "PLD"
+   ]
+  },
+  {
+   "name": "Parker-Hannifin",
+   "niche": 76,
+   "aliases": [
+    "PH"
+   ]
+  },
+  {
+   "name": "Amphenol",
+   "niche": 77,
+   "aliases": [
+    "APH"
+   ]
+  },
+  {
+   "name": "Avery Dennison",
+   "niche": 77,
+   "aliases": [
+    "Avery",
+    "AVY"
+   ]
+  },
+  {
+   "name": "Snap-on",
+   "niche": 79,
+   "aliases": [
+    "SNA"
+   ]
+  },
+  {
+   "name": "Teledyne Technologies",
+   "niche": 82,
+   "aliases": [
+    "Teledyne",
+    "TDY"
+   ]
+  },
+  {
+   "name": "Trimble",
+   "niche": 83,
+   "aliases": [
+    "TRMB"
+   ]
+  },
+  {
+   "name": "F5",
+   "niche": 84,
+   "aliases": [
+    "F5 Networks",
+    "FFIV"
+   ]
+  },
+  {
+   "name": "Rollins",
+   "niche": 85,
+   "aliases": [
+    "Rollins Inc.",
+    "ROL"
+   ]
+  },
+  {
+   "name": "Roper Technologies",
+   "niche": 85,
+   "aliases": [
+    "Roper",
+    "ROP"
+   ]
+  },
+  {
+   "name": "Masco",
+   "niche": 85,
+   "aliases": [
+    "MAS"
+   ]
+  },
+  {
+   "name": "Incyte",
+   "niche": 86,
+   "aliases": [
+    "INCY"
+   ]
+  },
+  {
+   "name": "Expeditors International",
+   "niche": 86,
+   "aliases": [
+    "Expeditors",
+    "EXPD"
+   ]
+  },
+  {
+   "name": "Hubbell",
+   "niche": 87,
+   "aliases": [
+    "HUBB"
+   ]
+  },
+  {
+   "name": "Cincinnati Financial",
+   "niche": 87,
+   "aliases": [
+    "CINF"
+   ]
+  },
+  {
+   "name": "Atmos Energy",
+   "niche": 87,
+   "aliases": [
+    "Atmos",
+    "ATO"
+   ]
+  },
+  {
+   "name": "A. O. Smith",
+   "niche": 89,
+   "aliases": [
+    "AO Smith",
+    "AOS"
+   ]
+  },
+  {
+   "name": "Globe Life",
+   "niche": 89,
+   "aliases": [
+    "Torchmark",
+    "GL"
+   ]
+  },
+  {
+   "name": "Packaging Corporation of America",
+   "niche": 90,
+   "aliases": [
+    "PCA",
+    "PKG"
+   ]
+  },
+  {
+   "name": "Assurant",
+   "niche": 90,
+   "aliases": [
+    "AIZ"
+   ]
+  },
+  {
+   "name": "West Pharmaceutical Services",
+   "niche": 90,
+   "aliases": [
+    "West Pharma",
+    "WST"
+   ]
+  },
+  {
+   "name": "W. R. Berkley",
+   "niche": 91,
+   "aliases": [
+    "Berkley",
+    "WRB"
+   ]
+  },
+  {
+   "name": "Allegion",
+   "niche": 92,
+   "aliases": [
+    "ALLE"
+   ]
+  },
+  {
+   "name": "Nordson",
+   "niche": 92,
+   "aliases": [
+    "NDSN"
+   ]
+  },
+  {
+   "name": "Jack Henry & Associates",
+   "niche": 92,
+   "aliases": [
+    "Jack Henry",
+    "JKHY"
+   ]
+  },
+  {
+   "name": "NiSource",
+   "niche": 92,
+   "aliases": [
+    "NI"
+   ]
+  },
+  {
+   "name": "Evergy",
+   "niche": 92,
+   "aliases": [
+    "EVRG"
+   ]
+  },
+  {
+   "name": "IDEX Corporation",
+   "niche": 93,
+   "aliases": [
+    "IDEX",
+    "IEX"
+   ]
+  },
+  {
+   "name": "Revvity",
+   "niche": 93,
+   "aliases": [
+    "PerkinElmer",
+    "RVTY"
+   ]
+  },
+  {
+   "name": "Regency Centers",
+   "niche": 93,
+   "aliases": [
+    "REG"
+   ]
+  },
+  {
+   "name": "Pinnacle West",
+   "niche": 94,
+   "aliases": [
+    "Pinnacle West Capital",
+    "PNW"
+   ]
+  }
+ ]
+}

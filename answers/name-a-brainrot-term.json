@@ -1,0 +1,709 @@
+{
+ "prompt": "Name a brainrot term",
+ "model": "sonnet",
+ "complete_set": false,
+ "answers": [
+  {
+   "name": "Skibidi",
+   "niche": 2,
+   "aliases": [
+    "skibidi toilet",
+    "skibidy",
+    "skibidi dop dop"
+   ]
+  },
+  {
+   "name": "Rizz",
+   "niche": 6,
+   "aliases": [
+    "rizzler",
+    "w rizz",
+    "rizzing"
+   ]
+  },
+  {
+   "name": "Gyatt",
+   "niche": 12,
+   "aliases": [
+    "gyat",
+    "gyatttt"
+   ]
+  },
+  {
+   "name": "Sigma",
+   "niche": 13,
+   "aliases": [
+    "sigma male",
+    "what the sigma"
+   ]
+  },
+  {
+   "name": "6 7",
+   "niche": 14,
+   "aliases": [
+    "six seven"
+   ]
+  },
+  {
+   "name": "Ohio",
+   "niche": 16,
+   "aliases": [
+    "only in ohio",
+    "ohio rizz"
+   ]
+  },
+  {
+   "name": "Fanum tax",
+   "niche": 20,
+   "aliases": [
+    "fanum"
+   ]
+  },
+  {
+   "name": "No cap",
+   "niche": 24,
+   "aliases": [
+    "cap",
+    "capping"
+   ]
+  },
+  {
+   "name": "Aura",
+   "niche": 24,
+   "aliases": [
+    "aura points",
+    "+1000 aura",
+    "aura farming"
+   ]
+  },
+  {
+   "name": "Mewing",
+   "niche": 27,
+   "aliases": [
+    "mew"
+   ]
+  },
+  {
+   "name": "Tralalero Tralala",
+   "niche": 28,
+   "aliases": [
+    "tralalero",
+    "tralala"
+   ]
+  },
+  {
+   "name": "Bussin",
+   "niche": 30,
+   "aliases": [
+    "bussin bussin"
+   ]
+  },
+  {
+   "name": "Sus",
+   "niche": 30,
+   "aliases": [
+    "suspicious",
+    "sussy",
+    "sussy baka"
+   ]
+  },
+  {
+   "name": "Tung Tung Tung Sahur",
+   "niche": 30,
+   "aliases": [
+    "tung tung",
+    "tung sahur"
+   ]
+  },
+  {
+   "name": "Hawk Tuah",
+   "niche": 32,
+   "aliases": [
+    "hawk tua",
+    "hawk tuah girl"
+   ]
+  },
+  {
+   "name": "Cooked",
+   "niche": 34,
+   "aliases": [
+    "we're cooked",
+    "im cooked"
+   ]
+  },
+  {
+   "name": "Delulu",
+   "niche": 35,
+   "aliases": [
+    "delusional",
+    "delulu is the solulu"
+   ]
+  },
+  {
+   "name": "Bombardiro Crocodilo",
+   "niche": 35,
+   "aliases": [
+    "bombardino crocodilo",
+    "bombardiro"
+   ]
+  },
+  {
+   "name": "Looksmaxxing",
+   "niche": 37,
+   "aliases": [
+    "looksmax",
+    "looksmaxing"
+   ]
+  },
+  {
+   "name": "Italian brainrot",
+   "niche": 38,
+   "aliases": []
+  },
+  {
+   "name": "Mogging",
+   "niche": 38,
+   "aliases": [
+    "mog",
+    "mogged"
+   ]
+  },
+  {
+   "name": "Slay",
+   "niche": 38,
+   "aliases": [
+    "slayed"
+   ]
+  },
+  {
+   "name": "Ballerina Cappuccina",
+   "niche": 42,
+   "aliases": [
+    "ballerina capuchina"
+   ]
+  },
+  {
+   "name": "Yap",
+   "niche": 42,
+   "aliases": [
+    "yapping",
+    "yapper"
+   ]
+  },
+  {
+   "name": "Glazing",
+   "niche": 42,
+   "aliases": [
+    "glaze",
+    "glazer"
+   ]
+  },
+  {
+   "name": "Grimace Shake",
+   "niche": 43,
+   "aliases": [
+    "grimace"
+   ]
+  },
+  {
+   "name": "Mid",
+   "niche": 44,
+   "aliases": []
+  },
+  {
+   "name": "NPC",
+   "niche": 45,
+   "aliases": [
+    "non player character"
+   ]
+  },
+  {
+   "name": "Goon",
+   "niche": 45,
+   "aliases": [
+    "gooning",
+    "gooner"
+   ]
+  },
+  {
+   "name": "Bet",
+   "niche": 46,
+   "aliases": []
+  },
+  {
+   "name": "Kai Cenat",
+   "niche": 46,
+   "aliases": [
+    "kai"
+   ]
+  },
+  {
+   "name": "Sheesh",
+   "niche": 46,
+   "aliases": [
+    "sheeesh"
+   ]
+  },
+  {
+   "name": "Brr Brr Patapim",
+   "niche": 46,
+   "aliases": [
+    "patapim"
+   ]
+  },
+  {
+   "name": "Drip",
+   "niche": 47,
+   "aliases": [
+    "drippy"
+   ]
+  },
+  {
+   "name": "Unc",
+   "niche": 47,
+   "aliases": [
+    "uncle status"
+   ]
+  },
+  {
+   "name": "Lowkey",
+   "niche": 48,
+   "aliases": []
+  },
+  {
+   "name": "Griddy",
+   "niche": 48,
+   "aliases": [
+    "hitting the griddy"
+   ]
+  },
+  {
+   "name": "Edging",
+   "niche": 48,
+   "aliases": [
+    "edge"
+   ]
+  },
+  {
+   "name": "Chat",
+   "niche": 49,
+   "aliases": [
+    "chat is this real"
+   ]
+  },
+  {
+   "name": "Ate",
+   "niche": 49,
+   "aliases": [
+    "ate and left no crumbs",
+    "left no crumbs"
+   ]
+  },
+  {
+   "name": "Pookie",
+   "niche": 49,
+   "aliases": [
+    "pookie bear"
+   ]
+  },
+  {
+   "name": "Brainrot",
+   "niche": 50,
+   "aliases": []
+  },
+  {
+   "name": "Cappuccino Assassino",
+   "niche": 50,
+   "aliases": [
+    "capuchino assassino"
+   ]
+  },
+  {
+   "name": "Crash out",
+   "niche": 50,
+   "aliases": [
+    "crashing out"
+   ]
+  },
+  {
+   "name": "Chill guy",
+   "niche": 50,
+   "aliases": [
+    "just a chill guy"
+   ]
+  },
+  {
+   "name": "Blud",
+   "niche": 50,
+   "aliases": [
+    "blud thinks"
+   ]
+  },
+  {
+   "name": "Baby Gronk",
+   "niche": 52,
+   "aliases": [
+    "gronk"
+   ]
+  },
+  {
+   "name": "Alpha",
+   "niche": 52,
+   "aliases": [
+    "alpha male"
+   ]
+  },
+  {
+   "name": "Huzz",
+   "niche": 52,
+   "aliases": []
+  },
+  {
+   "name": "Chopped",
+   "niche": 52,
+   "aliases": [
+    "chopped chin"
+   ]
+  },
+  {
+   "name": "Demure",
+   "niche": 52,
+   "aliases": [
+    "very demure",
+    "very mindful"
+   ]
+  },
+  {
+   "name": "Ratio",
+   "niche": 55,
+   "aliases": [
+    "L + ratio"
+   ]
+  },
+  {
+   "name": "Cringe",
+   "niche": 55,
+   "aliases": []
+  },
+  {
+   "name": "L",
+   "niche": 56,
+   "aliases": [
+    "take the L"
+   ]
+  },
+  {
+   "name": "Tuff",
+   "niche": 56,
+   "aliases": [
+    "ts tuff"
+   ]
+  },
+  {
+   "name": "Costco Guys",
+   "niche": 57,
+   "aliases": [
+    "we're costco guys"
+   ]
+  },
+  {
+   "name": "Based",
+   "niche": 57,
+   "aliases": []
+  },
+  {
+   "name": "It's giving",
+   "niche": 57,
+   "aliases": []
+  },
+  {
+   "name": "Fein",
+   "niche": 58,
+   "aliases": [
+    "fe!n",
+    "fien"
+   ]
+  },
+  {
+   "name": "Duke Dennis",
+   "niche": 59,
+   "aliases": [
+    "duke"
+   ]
+  },
+  {
+   "name": "Opp",
+   "niche": 60,
+   "aliases": [
+    "opps"
+   ]
+  },
+  {
+   "name": "Ong",
+   "niche": 60,
+   "aliases": [
+    "on god"
+   ]
+  },
+  {
+   "name": "Quandale Dingle",
+   "niche": 60,
+   "aliases": [
+    "quandale"
+   ]
+  },
+  {
+   "name": "Sussy Imposter",
+   "niche": 60,
+   "aliases": [
+    "among us",
+    "impostor",
+    "amogus"
+   ]
+  },
+  {
+   "name": "Prime",
+   "niche": 60,
+   "aliases": [
+    "prime hydration"
+   ]
+  },
+  {
+   "name": "Grindset",
+   "niche": 60,
+   "aliases": [
+    "sigma grindset"
+   ]
+  },
+  {
+   "name": "Freddy Fazbear",
+   "niche": 62,
+   "aliases": [
+    "freddy",
+    "har har har"
+   ]
+  },
+  {
+   "name": "Zesty",
+   "niche": 62,
+   "aliases": []
+  },
+  {
+   "name": "Erm what the sigma",
+   "niche": 64,
+   "aliases": [
+    "erm"
+   ]
+  },
+  {
+   "name": "Boom or Doom",
+   "niche": 65,
+   "aliases": [
+    "big justice boom"
+   ]
+  },
+  {
+   "name": "Periodt",
+   "niche": 65,
+   "aliases": [
+    "period"
+   ]
+  },
+  {
+   "name": "Trippi Troppi",
+   "niche": 65,
+   "aliases": [
+    "trippi troppi troppa trippa"
+   ]
+  },
+  {
+   "name": "Bombombini Gusini",
+   "niche": 66,
+   "aliases": [
+    "bombombini"
+   ]
+  },
+  {
+   "name": "Mogger",
+   "niche": 67,
+   "aliases": [
+    "framemog",
+    "frame mogging"
+   ]
+  },
+  {
+   "name": "Ohio final boss",
+   "niche": 68,
+   "aliases": [
+    "final boss"
+   ]
+  },
+  {
+   "name": "Bop",
+   "niche": 68,
+   "aliases": []
+  },
+  {
+   "name": "Boneca Ambalabu",
+   "niche": 68,
+   "aliases": [
+    "ambalabu"
+   ]
+  },
+  {
+   "name": "Ts pmo",
+   "niche": 68,
+   "aliases": [
+    "pmo",
+    "ts",
+    "icl ts pmo"
+   ]
+  },
+  {
+   "name": "Bonesmashing",
+   "niche": 68,
+   "aliases": []
+  },
+  {
+   "name": "La Vaca Saturno Saturnita",
+   "niche": 70,
+   "aliases": [
+    "vaca saturno"
+   ]
+  },
+  {
+   "name": "Rizzmas",
+   "niche": 70,
+   "aliases": [
+    "merry rizzmas"
+   ]
+  },
+  {
+   "name": "Lunchly",
+   "niche": 72,
+   "aliases": []
+  },
+  {
+   "name": "Clavicular",
+   "niche": 72,
+   "aliases": [
+    "clav"
+   ]
+  },
+  {
+   "name": "Canthal tilt",
+   "niche": 72,
+   "aliases": [
+    "hunter eyes"
+   ]
+  },
+  {
+   "name": "Gurt",
+   "niche": 72,
+   "aliases": [
+    "yo gurt",
+    "gurt yo"
+   ]
+  },
+  {
+   "name": "Jelqing",
+   "niche": 73,
+   "aliases": [
+    "jelq"
+   ]
+  },
+  {
+   "name": "Jestermaxxing",
+   "niche": 75,
+   "aliases": [
+    "jestergooning"
+   ]
+  },
+  {
+   "name": "41",
+   "niche": 75,
+   "aliases": [
+    "forty one"
+   ]
+  },
+  {
+   "name": "Frigo Camelo",
+   "niche": 76,
+   "aliases": [
+    "frigo camello"
+   ]
+  },
+  {
+   "name": "Mango mustard",
+   "niche": 76,
+   "aliases": [
+    "mango phonk",
+    "mustard"
+   ]
+  },
+  {
+   "name": "La Grande Combinasion",
+   "niche": 80,
+   "aliases": [
+    "grande combinasion"
+   ]
+  },
+  {
+   "name": "Level 10 Gyatt",
+   "niche": 80,
+   "aliases": [
+    "level 10"
+   ]
+  },
+  {
+   "name": "Trulimero Trulicina",
+   "niche": 82,
+   "aliases": [
+    "trulimero"
+   ]
+  },
+  {
+   "name": "Foid",
+   "niche": 82,
+   "aliases": [
+    "femoid"
+   ]
+  },
+  {
+   "name": "Thug shaker",
+   "niche": 82,
+   "aliases": []
+  },
+  {
+   "name": "Frulli Frulla",
+   "niche": 83,
+   "aliases": []
+  },
+  {
+   "name": "Glorbo Fruttodrillo",
+   "niche": 84,
+   "aliases": [
+    "glorbo"
+   ]
+  },
+  {
+   "name": "Kevin James smirk",
+   "niche": 85,
+   "aliases": [
+    "kevin james meme"
+   ]
+  },
+  {
+   "name": "Nettspend",
+   "niche": 87,
+   "aliases": []
+  },
+  {
+   "name": "Garamaraman",
+   "niche": 88,
+   "aliases": [
+    "garamaraman dan madudungdung"
+   ]
+  }
+ ]
+}

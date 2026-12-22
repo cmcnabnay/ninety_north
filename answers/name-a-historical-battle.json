@@ -1,0 +1,749 @@
+{
+ "prompt": "Name a historical battle",
+ "model": "sonnet",
+ "complete_set": false,
+ "answers": [
+  {
+   "name": "Battle of Waterloo",
+   "niche": 2,
+   "aliases": [
+    "Waterloo"
+   ]
+  },
+  {
+   "name": "Battle of Gettysburg",
+   "niche": 6,
+   "aliases": [
+    "Gettysburg"
+   ]
+  },
+  {
+   "name": "Battle of Hastings",
+   "niche": 7,
+   "aliases": [
+    "Hastings"
+   ]
+  },
+  {
+   "name": "Battle of Stalingrad",
+   "niche": 13,
+   "aliases": [
+    "Stalingrad"
+   ]
+  },
+  {
+   "name": "Invasion of Normandy",
+   "niche": 15,
+   "aliases": [
+    "D-Day",
+    "Battle of Normandy",
+    "Normandy landings",
+    "Operation Overlord"
+   ]
+  },
+  {
+   "name": "Battle of the Bulge",
+   "niche": 19,
+   "aliases": [
+    "Ardennes Offensive"
+   ]
+  },
+  {
+   "name": "Battle of the Somme",
+   "niche": 22,
+   "aliases": [
+    "The Somme",
+    "Somme Offensive"
+   ]
+  },
+  {
+   "name": "Battle of Thermopylae",
+   "niche": 22,
+   "aliases": [
+    "Thermopylae"
+   ]
+  },
+  {
+   "name": "Battle of Trafalgar",
+   "niche": 25,
+   "aliases": [
+    "Trafalgar"
+   ]
+  },
+  {
+   "name": "Battle of Marathon",
+   "niche": 27,
+   "aliases": [
+    "Marathon"
+   ]
+  },
+  {
+   "name": "Battle of Midway",
+   "niche": 27,
+   "aliases": [
+    "Midway"
+   ]
+  },
+  {
+   "name": "Battle of Britain",
+   "niche": 27,
+   "aliases": []
+  },
+  {
+   "name": "Battle of the Alamo",
+   "niche": 30,
+   "aliases": [
+    "The Alamo"
+   ]
+  },
+  {
+   "name": "Battle of Verdun",
+   "niche": 32,
+   "aliases": [
+    "Verdun"
+   ]
+  },
+  {
+   "name": "Battle of Yorktown",
+   "niche": 32,
+   "aliases": [
+    "Siege of Yorktown",
+    "Yorktown"
+   ]
+  },
+  {
+   "name": "Battle of Agincourt",
+   "niche": 33,
+   "aliases": [
+    "Agincourt",
+    "Azincourt"
+   ]
+  },
+  {
+   "name": "Battle of Antietam",
+   "niche": 35,
+   "aliases": [
+    "Antietam",
+    "Battle of Sharpsburg"
+   ]
+  },
+  {
+   "name": "Attack on Pearl Harbor",
+   "niche": 35,
+   "aliases": [
+    "Pearl Harbor",
+    "Battle of Pearl Harbor"
+   ]
+  },
+  {
+   "name": "Battle of Bunker Hill",
+   "niche": 35,
+   "aliases": [
+    "Bunker Hill",
+    "Breed's Hill"
+   ]
+  },
+  {
+   "name": "Battle of Little Bighorn",
+   "niche": 37,
+   "aliases": [
+    "Custer's Last Stand",
+    "Little Big Horn",
+    "Battle of the Greasy Grass"
+   ]
+  },
+  {
+   "name": "Battle of Iwo Jima",
+   "niche": 38,
+   "aliases": [
+    "Iwo Jima"
+   ]
+  },
+  {
+   "name": "Battle of Saratoga",
+   "niche": 39,
+   "aliases": [
+    "Saratoga"
+   ]
+  },
+  {
+   "name": "Battle of Dunkirk",
+   "niche": 39,
+   "aliases": [
+    "Dunkirk",
+    "Dunkirk evacuation"
+   ]
+  },
+  {
+   "name": "Battle of Gallipoli",
+   "niche": 41,
+   "aliases": [
+    "Gallipoli",
+    "Gallipoli campaign",
+    "Dardanelles campaign"
+   ]
+  },
+  {
+   "name": "Battle of Bannockburn",
+   "niche": 43,
+   "aliases": [
+    "Bannockburn"
+   ]
+  },
+  {
+   "name": "Battle of Austerlitz",
+   "niche": 44,
+   "aliases": [
+    "Austerlitz",
+    "Battle of the Three Emperors"
+   ]
+  },
+  {
+   "name": "Battle of Lexington and Concord",
+   "niche": 44,
+   "aliases": [
+    "Lexington",
+    "Concord",
+    "Lexington and Concord"
+   ]
+  },
+  {
+   "name": "First Battle of Bull Run",
+   "niche": 45,
+   "aliases": [
+    "Bull Run",
+    "First Manassas",
+    "Battle of Manassas"
+   ]
+  },
+  {
+   "name": "Battle of Okinawa",
+   "niche": 46,
+   "aliases": [
+    "Okinawa"
+   ]
+  },
+  {
+   "name": "Battle of Vicksburg",
+   "niche": 46,
+   "aliases": [
+    "Siege of Vicksburg",
+    "Vicksburg"
+   ]
+  },
+  {
+   "name": "Battle of Fort Sumter",
+   "niche": 46,
+   "aliases": [
+    "Fort Sumter"
+   ]
+  },
+  {
+   "name": "Battle of New Orleans",
+   "niche": 47,
+   "aliases": [
+    "New Orleans"
+   ]
+  },
+  {
+   "name": "Fall of Constantinople",
+   "niche": 48,
+   "aliases": [
+    "Siege of Constantinople",
+    "Conquest of Constantinople"
+   ]
+  },
+  {
+   "name": "Battle of Cannae",
+   "niche": 50,
+   "aliases": [
+    "Cannae"
+   ]
+  },
+  {
+   "name": "Battle of the Marne",
+   "niche": 50,
+   "aliases": [
+    "First Battle of the Marne",
+    "The Marne"
+   ]
+  },
+  {
+   "name": "Siege of Leningrad",
+   "niche": 50,
+   "aliases": [
+    "Leningrad"
+   ]
+  },
+  {
+   "name": "Tet Offensive",
+   "niche": 50,
+   "aliases": [
+    "Tet"
+   ]
+  },
+  {
+   "name": "Battle of Bosworth Field",
+   "niche": 52,
+   "aliases": [
+    "Bosworth"
+   ]
+  },
+  {
+   "name": "Battle of El Alamein",
+   "niche": 52,
+   "aliases": [
+    "El Alamein",
+    "Second Battle of El Alamein"
+   ]
+  },
+  {
+   "name": "Battle of Salamis",
+   "niche": 54,
+   "aliases": [
+    "Salamis"
+   ]
+  },
+  {
+   "name": "Battle of Kursk",
+   "niche": 54,
+   "aliases": [
+    "Kursk"
+   ]
+  },
+  {
+   "name": "Battle of Stirling Bridge",
+   "niche": 56,
+   "aliases": [
+    "Stirling Bridge"
+   ]
+  },
+  {
+   "name": "Battle of Trenton",
+   "niche": 56,
+   "aliases": [
+    "Trenton"
+   ]
+  },
+  {
+   "name": "Battle of Actium",
+   "niche": 57,
+   "aliases": [
+    "Actium"
+   ]
+  },
+  {
+   "name": "Battle of Chancellorsville",
+   "niche": 58,
+   "aliases": [
+    "Chancellorsville"
+   ]
+  },
+  {
+   "name": "Battle of Culloden",
+   "niche": 58,
+   "aliases": [
+    "Culloden"
+   ]
+  },
+  {
+   "name": "Battle of the Boyne",
+   "niche": 58,
+   "aliases": [
+    "The Boyne"
+   ]
+  },
+  {
+   "name": "Battle of Vimy Ridge",
+   "niche": 58,
+   "aliases": [
+    "Vimy Ridge"
+   ]
+  },
+  {
+   "name": "Battle of Passchendaele",
+   "niche": 59,
+   "aliases": [
+    "Passchendaele",
+    "Third Battle of Ypres"
+   ]
+  },
+  {
+   "name": "Battle of Tours",
+   "niche": 60,
+   "aliases": [
+    "Battle of Poitiers (732)",
+    "Tours"
+   ]
+  },
+  {
+   "name": "Battle of Jutland",
+   "niche": 61,
+   "aliases": [
+    "Jutland",
+    "Skagerrak"
+   ]
+  },
+  {
+   "name": "Battle of Gaugamela",
+   "niche": 63,
+   "aliases": [
+    "Gaugamela",
+    "Battle of Arbela"
+   ]
+  },
+  {
+   "name": "Battle of Crécy",
+   "niche": 63,
+   "aliases": [
+    "Crecy",
+    "Cressy"
+   ]
+  },
+  {
+   "name": "Battle of Zama",
+   "niche": 64,
+   "aliases": [
+    "Zama"
+   ]
+  },
+  {
+   "name": "Battle of Borodino",
+   "niche": 64,
+   "aliases": [
+    "Borodino"
+   ]
+  },
+  {
+   "name": "Battle of Leipzig",
+   "niche": 65,
+   "aliases": [
+    "Battle of the Nations"
+   ]
+  },
+  {
+   "name": "Battle of Dien Bien Phu",
+   "niche": 65,
+   "aliases": [
+    "Dien Bien Phu"
+   ]
+  },
+  {
+   "name": "Siege of Orléans",
+   "niche": 65,
+   "aliases": [
+    "Orleans"
+   ]
+  },
+  {
+   "name": "Battle of Tippecanoe",
+   "niche": 66,
+   "aliases": [
+    "Tippecanoe"
+   ]
+  },
+  {
+   "name": "Battle of Lepanto",
+   "niche": 66,
+   "aliases": [
+    "Lepanto"
+   ]
+  },
+  {
+   "name": "Battle of Tannenberg",
+   "niche": 68,
+   "aliases": [
+    "Tannenberg"
+   ]
+  },
+  {
+   "name": "Battle of Alesia",
+   "niche": 68,
+   "aliases": [
+    "Siege of Alesia",
+    "Alesia"
+   ]
+  },
+  {
+   "name": "Battle of Stamford Bridge",
+   "niche": 68,
+   "aliases": [
+    "Stamford Bridge"
+   ]
+  },
+  {
+   "name": "Battle of the Plains of Abraham",
+   "niche": 68,
+   "aliases": [
+    "Battle of Quebec",
+    "Plains of Abraham"
+   ]
+  },
+  {
+   "name": "Battle of Balaclava",
+   "niche": 68,
+   "aliases": [
+    "Balaklava"
+   ]
+  },
+  {
+   "name": "Battle of the Milvian Bridge",
+   "niche": 70,
+   "aliases": [
+    "Milvian Bridge"
+   ]
+  },
+  {
+   "name": "Battle of Adrianople",
+   "niche": 72,
+   "aliases": [
+    "Adrianople"
+   ]
+  },
+  {
+   "name": "Battle of the Teutonic Ice",
+   "niche": 72,
+   "aliases": [
+    "Battle on the Ice",
+    "Battle of Lake Peipus"
+   ]
+  },
+  {
+   "name": "Battle of Poitiers (1356)",
+   "niche": 72,
+   "aliases": [
+    "Poitiers 1356"
+   ]
+  },
+  {
+   "name": "Battle of Red Cliffs",
+   "niche": 72,
+   "aliases": [
+    "Chibi",
+    "Battle of Chibi",
+    "Red Cliff"
+   ]
+  },
+  {
+   "name": "Battle of Rorke's Drift",
+   "niche": 72,
+   "aliases": [
+    "Rorke's Drift"
+   ]
+  },
+  {
+   "name": "Battle of Cowpens",
+   "niche": 72,
+   "aliases": [
+    "Cowpens"
+   ]
+  },
+  {
+   "name": "Battle of Pharsalus",
+   "niche": 73,
+   "aliases": [
+    "Pharsalus"
+   ]
+  },
+  {
+   "name": "Battle of Marston Moor",
+   "niche": 76,
+   "aliases": [
+    "Marston Moor"
+   ]
+  },
+  {
+   "name": "Battle of Hattin",
+   "niche": 76,
+   "aliases": [
+    "Hattin",
+    "Horns of Hattin"
+   ]
+  },
+  {
+   "name": "Battle of Grunwald",
+   "niche": 76,
+   "aliases": [
+    "Grunwald",
+    "First Battle of Tannenberg",
+    "Žalgiris"
+   ]
+  },
+  {
+   "name": "Battle of Plassey",
+   "niche": 76,
+   "aliases": [
+    "Plassey",
+    "Palashi"
+   ]
+  },
+  {
+   "name": "Battle of Towton",
+   "niche": 77,
+   "aliases": [
+    "Towton"
+   ]
+  },
+  {
+   "name": "Battle of Manzikert",
+   "niche": 78,
+   "aliases": [
+    "Manzikert",
+    "Malazgirt"
+   ]
+  },
+  {
+   "name": "Battle of Tsushima",
+   "niche": 78,
+   "aliases": [
+    "Tsushima"
+   ]
+  },
+  {
+   "name": "Battle of Isandlwana",
+   "niche": 79,
+   "aliases": [
+    "Isandlwana",
+    "Isandhlwana"
+   ]
+  },
+  {
+   "name": "Battle of Poltava",
+   "niche": 80,
+   "aliases": [
+    "Poltava"
+   ]
+  },
+  {
+   "name": "Battle of Kadesh",
+   "niche": 80,
+   "aliases": [
+    "Kadesh",
+    "Qadesh"
+   ]
+  },
+  {
+   "name": "Battle of Ain Jalut",
+   "niche": 81,
+   "aliases": [
+    "Ain Jalut"
+   ]
+  },
+  {
+   "name": "Battle of Mohács",
+   "niche": 82,
+   "aliases": [
+    "Mohacs"
+   ]
+  },
+  {
+   "name": "Battle of Adwa",
+   "niche": 82,
+   "aliases": [
+    "Adwa",
+    "Adowa"
+   ]
+  },
+  {
+   "name": "Battle of Panipat",
+   "niche": 82,
+   "aliases": [
+    "Panipat",
+    "First Battle of Panipat"
+   ]
+  },
+  {
+   "name": "Battle of Lake Trasimene",
+   "niche": 83,
+   "aliases": [
+    "Trasimene"
+   ]
+  },
+  {
+   "name": "Battle of Megiddo",
+   "niche": 83,
+   "aliases": [
+    "Megiddo"
+   ]
+  },
+  {
+   "name": "Battle of Carrhae",
+   "niche": 84,
+   "aliases": [
+    "Carrhae"
+   ]
+  },
+  {
+   "name": "Battle of Yarmouk",
+   "niche": 84,
+   "aliases": [
+    "Yarmouk",
+    "Yarmuk"
+   ]
+  },
+  {
+   "name": "Battle of Chaeronea",
+   "niche": 85,
+   "aliases": [
+    "Chaeronea"
+   ]
+  },
+  {
+   "name": "Battle of the Catalaunian Plains",
+   "niche": 85,
+   "aliases": [
+    "Battle of Chalons",
+    "Catalaunian Fields"
+   ]
+  },
+  {
+   "name": "Battle of Leuctra",
+   "niche": 86,
+   "aliases": [
+    "Leuctra"
+   ]
+  },
+  {
+   "name": "Battle of Lechfeld",
+   "niche": 90,
+   "aliases": [
+    "Lechfeld"
+   ]
+  },
+  {
+   "name": "Battle of Nagashino",
+   "niche": 90,
+   "aliases": [
+    "Nagashino"
+   ]
+  },
+  {
+   "name": "Battle of Talas",
+   "niche": 91,
+   "aliases": [
+    "Talas"
+   ]
+  },
+  {
+   "name": "Battle of Legnano",
+   "niche": 91,
+   "aliases": [
+    "Legnano"
+   ]
+  },
+  {
+   "name": "Battle of Bouvines",
+   "niche": 91,
+   "aliases": [
+    "Bouvines"
+   ]
+  },
+  {
+   "name": "Battle of Las Navas de Tolosa",
+   "niche": 92,
+   "aliases": [
+    "Las Navas de Tolosa"
+   ]
+  }
+ ]
+}

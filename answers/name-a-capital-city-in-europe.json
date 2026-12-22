@@ -1,0 +1,392 @@
+{
+ "prompt": "Name a capital city in Europe",
+ "model": "sonnet",
+ "complete_set": true,
+ "answers": [
+  {
+   "name": "Paris",
+   "niche": 1,
+   "aliases": []
+  },
+  {
+   "name": "London",
+   "niche": 4,
+   "aliases": []
+  },
+  {
+   "name": "Rome",
+   "niche": 10,
+   "aliases": [
+    "Roma"
+   ]
+  },
+  {
+   "name": "Berlin",
+   "niche": 12,
+   "aliases": []
+  },
+  {
+   "name": "Madrid",
+   "niche": 14,
+   "aliases": []
+  },
+  {
+   "name": "Amsterdam",
+   "niche": 22,
+   "aliases": []
+  },
+  {
+   "name": "Lisbon",
+   "niche": 23,
+   "aliases": [
+    "Lisboa"
+   ]
+  },
+  {
+   "name": "Athens",
+   "niche": 24,
+   "aliases": [
+    "Athina"
+   ]
+  },
+  {
+   "name": "Vienna",
+   "niche": 27,
+   "aliases": [
+    "Wien"
+   ]
+  },
+  {
+   "name": "Brussels",
+   "niche": 28,
+   "aliases": [
+    "Bruxelles",
+    "Brussel"
+   ]
+  },
+  {
+   "name": "Dublin",
+   "niche": 28,
+   "aliases": [
+    "Baile Átha Cliath"
+   ]
+  },
+  {
+   "name": "Moscow",
+   "niche": 32,
+   "aliases": [
+    "Moskva"
+   ]
+  },
+  {
+   "name": "Prague",
+   "niche": 32,
+   "aliases": [
+    "Praha"
+   ]
+  },
+  {
+   "name": "Stockholm",
+   "niche": 33,
+   "aliases": []
+  },
+  {
+   "name": "Oslo",
+   "niche": 34,
+   "aliases": []
+  },
+  {
+   "name": "Copenhagen",
+   "niche": 34,
+   "aliases": [
+    "København",
+    "Kobenhavn"
+   ]
+  },
+  {
+   "name": "Warsaw",
+   "niche": 36,
+   "aliases": [
+    "Warszawa"
+   ]
+  },
+  {
+   "name": "Budapest",
+   "niche": 37,
+   "aliases": []
+  },
+  {
+   "name": "Helsinki",
+   "niche": 39,
+   "aliases": [
+    "Helsingfors"
+   ]
+  },
+  {
+   "name": "Edinburgh",
+   "niche": 42,
+   "aliases": []
+  },
+  {
+   "name": "Kyiv",
+   "niche": 42,
+   "aliases": [
+    "Kiev"
+   ]
+  },
+  {
+   "name": "Reykjavík",
+   "niche": 47,
+   "aliases": []
+  },
+  {
+   "name": "Bern",
+   "niche": 48,
+   "aliases": [
+    "Berne"
+   ]
+  },
+  {
+   "name": "Bucharest",
+   "niche": 48,
+   "aliases": [
+    "București"
+   ]
+  },
+  {
+   "name": "Belgrade",
+   "niche": 49,
+   "aliases": [
+    "Beograd"
+   ]
+  },
+  {
+   "name": "Sofia",
+   "niche": 52,
+   "aliases": [
+    "Sofiya"
+   ]
+  },
+  {
+   "name": "Cardiff",
+   "niche": 52,
+   "aliases": [
+    "Caerdydd"
+   ]
+  },
+  {
+   "name": "Zagreb",
+   "niche": 53,
+   "aliases": []
+  },
+  {
+   "name": "Luxembourg City",
+   "niche": 53,
+   "aliases": [
+    "Luxembourg",
+    "Luxemburg"
+   ]
+  },
+  {
+   "name": "Belfast",
+   "niche": 54,
+   "aliases": []
+  },
+  {
+   "name": "Sarajevo",
+   "niche": 55,
+   "aliases": []
+  },
+  {
+   "name": "Monaco",
+   "niche": 55,
+   "aliases": [
+    "Monaco City",
+    "Monaco-Ville"
+   ]
+  },
+  {
+   "name": "Tallinn",
+   "niche": 56,
+   "aliases": []
+  },
+  {
+   "name": "Riga",
+   "niche": 56,
+   "aliases": []
+  },
+  {
+   "name": "Minsk",
+   "niche": 56,
+   "aliases": []
+  },
+  {
+   "name": "Bratislava",
+   "niche": 58,
+   "aliases": []
+  },
+  {
+   "name": "Vilnius",
+   "niche": 59,
+   "aliases": []
+  },
+  {
+   "name": "Valletta",
+   "niche": 60,
+   "aliases": [
+    "Il-Belt Valletta",
+    "Valetta"
+   ]
+  },
+  {
+   "name": "Vatican City",
+   "niche": 60,
+   "aliases": [
+    "Vatican"
+   ]
+  },
+  {
+   "name": "Ljubljana",
+   "niche": 61,
+   "aliases": []
+  },
+  {
+   "name": "Tirana",
+   "niche": 62,
+   "aliases": [
+    "Tiranë"
+   ]
+  },
+  {
+   "name": "City of San Marino",
+   "niche": 62,
+   "aliases": [
+    "San Marino"
+   ]
+  },
+  {
+   "name": "Nicosia",
+   "niche": 63,
+   "aliases": [
+    "Lefkosia",
+    "Lefkoşa"
+   ]
+  },
+  {
+   "name": "Skopje",
+   "niche": 65,
+   "aliases": []
+  },
+  {
+   "name": "Andorra la Vella",
+   "niche": 68,
+   "aliases": [
+    "Andorra la Vieja"
+   ]
+  },
+  {
+   "name": "Tbilisi",
+   "niche": 68,
+   "aliases": [
+    "Tiflis"
+   ]
+  },
+  {
+   "name": "Vaduz",
+   "niche": 69,
+   "aliases": []
+  },
+  {
+   "name": "Baku",
+   "niche": 69,
+   "aliases": [
+    "Bakı"
+   ]
+  },
+  {
+   "name": "Pristina",
+   "niche": 70,
+   "aliases": [
+    "Prishtina"
+   ]
+  },
+  {
+   "name": "Podgorica",
+   "niche": 72,
+   "aliases": [
+    "Titograd"
+   ]
+  },
+  {
+   "name": "Yerevan",
+   "niche": 72,
+   "aliases": [
+    "Erevan"
+   ]
+  },
+  {
+   "name": "Chișinău",
+   "niche": 73,
+   "aliases": [
+    "Kishinev"
+   ]
+  },
+  {
+   "name": "Gibraltar",
+   "niche": 77,
+   "aliases": []
+  },
+  {
+   "name": "Tórshavn",
+   "niche": 84,
+   "aliases": [
+    "Thorshavn"
+   ]
+  },
+  {
+   "name": "Douglas",
+   "niche": 85,
+   "aliases": [
+    "Doolish"
+   ]
+  },
+  {
+   "name": "Saint Helier",
+   "niche": 87,
+   "aliases": [
+    "St Helier"
+   ]
+  },
+  {
+   "name": "Tiraspol",
+   "niche": 89,
+   "aliases": []
+  },
+  {
+   "name": "Saint Peter Port",
+   "niche": 90,
+   "aliases": [
+    "St Peter Port"
+   ]
+  },
+  {
+   "name": "Mariehamn",
+   "niche": 93,
+   "aliases": [
+    "Maarianhamina"
+   ]
+  },
+  {
+   "name": "Longyearbyen",
+   "niche": 94,
+   "aliases": []
+  },
+  {
+   "name": "Saint Anne",
+   "niche": 99,
+   "aliases": [
+    "St Anne"
+   ]
+  }
+ ]
+}

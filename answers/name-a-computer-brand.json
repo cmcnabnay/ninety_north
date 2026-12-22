@@ -1,0 +1,642 @@
+{
+ "prompt": "Name a computer brand",
+ "model": "sonnet",
+ "complete_set": false,
+ "answers": [
+  {
+   "name": "Apple",
+   "niche": 1,
+   "aliases": [
+    "Mac",
+    "Macintosh",
+    "Apple Computer"
+   ]
+  },
+  {
+   "name": "Dell",
+   "niche": 5,
+   "aliases": [
+    "Dell Technologies"
+   ]
+  },
+  {
+   "name": "HP",
+   "niche": 8,
+   "aliases": [
+    "Hewlett-Packard"
+   ]
+  },
+  {
+   "name": "Lenovo",
+   "niche": 14,
+   "aliases": []
+  },
+  {
+   "name": "Acer",
+   "niche": 18,
+   "aliases": []
+  },
+  {
+   "name": "Asus",
+   "niche": 20,
+   "aliases": [
+    "ASUSTeK"
+   ]
+  },
+  {
+   "name": "Microsoft",
+   "niche": 26,
+   "aliases": [
+    "Surface",
+    "Microsoft Surface"
+   ]
+  },
+  {
+   "name": "IBM",
+   "niche": 29,
+   "aliases": [
+    "International Business Machines"
+   ]
+  },
+  {
+   "name": "Samsung",
+   "niche": 30,
+   "aliases": []
+  },
+  {
+   "name": "Toshiba",
+   "niche": 30,
+   "aliases": [
+    "Dynabook"
+   ]
+  },
+  {
+   "name": "Alienware",
+   "niche": 35,
+   "aliases": []
+  },
+  {
+   "name": "MSI",
+   "niche": 36,
+   "aliases": [
+    "Micro-Star International"
+   ]
+  },
+  {
+   "name": "Sony",
+   "niche": 37,
+   "aliases": [
+    "Vaio",
+    "Sony Vaio"
+   ]
+  },
+  {
+   "name": "Razer",
+   "niche": 42,
+   "aliases": []
+  },
+  {
+   "name": "Compaq",
+   "niche": 44,
+   "aliases": []
+  },
+  {
+   "name": "Gateway",
+   "niche": 45,
+   "aliases": [
+    "Gateway 2000"
+   ]
+  },
+  {
+   "name": "Intel",
+   "niche": 45,
+   "aliases": [
+    "Intel NUC"
+   ]
+  },
+  {
+   "name": "LG",
+   "niche": 47,
+   "aliases": [
+    "LG Gram"
+   ]
+  },
+  {
+   "name": "Google",
+   "niche": 47,
+   "aliases": [
+    "Chromebook",
+    "Pixelbook"
+   ]
+  },
+  {
+   "name": "Huawei",
+   "niche": 50,
+   "aliases": [
+    "MateBook"
+   ]
+  },
+  {
+   "name": "Gigabyte",
+   "niche": 53,
+   "aliases": [
+    "Aorus"
+   ]
+  },
+  {
+   "name": "Fujitsu",
+   "niche": 54,
+   "aliases": []
+  },
+  {
+   "name": "Commodore",
+   "niche": 54,
+   "aliases": [
+    "Commodore 64"
+   ]
+  },
+  {
+   "name": "Panasonic",
+   "niche": 56,
+   "aliases": [
+    "Toughbook"
+   ]
+  },
+  {
+   "name": "Raspberry Pi",
+   "niche": 56,
+   "aliases": [
+    "RPi"
+   ]
+  },
+  {
+   "name": "Packard Bell",
+   "niche": 58,
+   "aliases": []
+  },
+  {
+   "name": "CyberPowerPC",
+   "niche": 58,
+   "aliases": [
+    "CyberPower"
+   ]
+  },
+  {
+   "name": "Xiaomi",
+   "niche": 60,
+   "aliases": [
+    "Mi Notebook",
+    "RedmiBook"
+   ]
+  },
+  {
+   "name": "Atari",
+   "niche": 60,
+   "aliases": []
+  },
+  {
+   "name": "Corsair",
+   "niche": 61,
+   "aliases": []
+  },
+  {
+   "name": "eMachines",
+   "niche": 63,
+   "aliases": []
+  },
+  {
+   "name": "iBuyPower",
+   "niche": 63,
+   "aliases": []
+  },
+  {
+   "name": "NEC",
+   "niche": 63,
+   "aliases": [
+    "Nippon Electric Company"
+   ]
+  },
+  {
+   "name": "Framework",
+   "niche": 65,
+   "aliases": [
+    "Framework Laptop"
+   ]
+  },
+  {
+   "name": "Sharp",
+   "niche": 65,
+   "aliases": []
+  },
+  {
+   "name": "Amiga",
+   "niche": 65,
+   "aliases": [
+    "Commodore Amiga"
+   ]
+  },
+  {
+   "name": "Sinclair",
+   "niche": 66,
+   "aliases": [
+    "ZX Spectrum",
+    "Sinclair Research"
+   ]
+  },
+  {
+   "name": "Sun Microsystems",
+   "niche": 66,
+   "aliases": [
+    "Sun"
+   ]
+  },
+  {
+   "name": "Amstrad",
+   "niche": 67,
+   "aliases": [
+    "Schneider Amstrad"
+   ]
+  },
+  {
+   "name": "Tandy",
+   "niche": 67,
+   "aliases": [
+    "Radio Shack",
+    "TRS-80"
+   ]
+  },
+  {
+   "name": "Texas Instruments",
+   "niche": 68,
+   "aliases": [
+    "TI"
+   ]
+  },
+  {
+   "name": "Medion",
+   "niche": 68,
+   "aliases": []
+  },
+  {
+   "name": "Digital Equipment Corporation",
+   "niche": 68,
+   "aliases": [
+    "DEC",
+    "Digital"
+   ]
+  },
+  {
+   "name": "Cray",
+   "niche": 68,
+   "aliases": [
+    "Cray Research"
+   ]
+  },
+  {
+   "name": "NeXT",
+   "niche": 68,
+   "aliases": [
+    "NeXT Computer"
+   ]
+  },
+  {
+   "name": "Origin PC",
+   "niche": 69,
+   "aliases": []
+  },
+  {
+   "name": "Acorn",
+   "niche": 70,
+   "aliases": [
+    "Acorn Computers",
+    "BBC Micro"
+   ]
+  },
+  {
+   "name": "Silicon Graphics",
+   "niche": 70,
+   "aliases": [
+    "SGI"
+   ]
+  },
+  {
+   "name": "System76",
+   "niche": 70,
+   "aliases": []
+  },
+  {
+   "name": "Olivetti",
+   "niche": 72,
+   "aliases": []
+  },
+  {
+   "name": "Vizio",
+   "niche": 72,
+   "aliases": []
+  },
+  {
+   "name": "ZOTAC",
+   "niche": 73,
+   "aliases": []
+  },
+  {
+   "name": "Clevo",
+   "niche": 75,
+   "aliases": []
+  },
+  {
+   "name": "Chuwi",
+   "niche": 75,
+   "aliases": []
+  },
+  {
+   "name": "Unisys",
+   "niche": 75,
+   "aliases": []
+  },
+  {
+   "name": "Epson",
+   "niche": 75,
+   "aliases": []
+  },
+  {
+   "name": "Zenith Data Systems",
+   "niche": 76,
+   "aliases": [
+    "Zenith",
+    "ZDS"
+   ]
+  },
+  {
+   "name": "Falcon Northwest",
+   "niche": 76,
+   "aliases": []
+  },
+  {
+   "name": "Maingear",
+   "niche": 76,
+   "aliases": []
+  },
+  {
+   "name": "Osborne",
+   "niche": 76,
+   "aliases": [
+    "Osborne Computer"
+   ]
+  },
+  {
+   "name": "Altair",
+   "niche": 76,
+   "aliases": [
+    "MITS",
+    "Altair 8800"
+   ]
+  },
+  {
+   "name": "Micron",
+   "niche": 78,
+   "aliases": [
+    "Micron PC",
+    "MPC"
+   ]
+  },
+  {
+   "name": "Kaypro",
+   "niche": 79,
+   "aliases": []
+  },
+  {
+   "name": "Beelink",
+   "niche": 79,
+   "aliases": []
+  },
+  {
+   "name": "AST Research",
+   "niche": 80,
+   "aliases": [
+    "AST"
+   ]
+  },
+  {
+   "name": "Wang",
+   "niche": 80,
+   "aliases": [
+    "Wang Laboratories"
+   ]
+  },
+  {
+   "name": "Digital Storm",
+   "niche": 80,
+   "aliases": []
+  },
+  {
+   "name": "Minisforum",
+   "niche": 80,
+   "aliases": []
+  },
+  {
+   "name": "Puget Systems",
+   "niche": 81,
+   "aliases": [
+    "Puget"
+   ]
+  },
+  {
+   "name": "GPD",
+   "niche": 81,
+   "aliases": [
+    "GamePad Digital"
+   ]
+  },
+  {
+   "name": "Purism",
+   "niche": 82,
+   "aliases": [
+    "Librem"
+   ]
+  },
+  {
+   "name": "Sager",
+   "niche": 82,
+   "aliases": [
+    "Sager Notebook"
+   ]
+  },
+  {
+   "name": "Getac",
+   "niche": 82,
+   "aliases": []
+  },
+  {
+   "name": "Teclast",
+   "niche": 83,
+   "aliases": []
+  },
+  {
+   "name": "Shuttle",
+   "niche": 83,
+   "aliases": [
+    "Shuttle XPC"
+   ]
+  },
+  {
+   "name": "Eurocom",
+   "niche": 87,
+   "aliases": []
+  },
+  {
+   "name": "Durabook",
+   "niche": 87,
+   "aliases": [
+    "Twinhead"
+   ]
+  },
+  {
+   "name": "Casper",
+   "niche": 87,
+   "aliases": []
+  },
+  {
+   "name": "Hasee",
+   "niche": 87,
+   "aliases": []
+  },
+  {
+   "name": "RM",
+   "niche": 87,
+   "aliases": [
+    "Research Machines",
+    "RM Nimbus"
+   ]
+  },
+  {
+   "name": "Walton",
+   "niche": 88,
+   "aliases": []
+  },
+  {
+   "name": "One-Netbook",
+   "niche": 89,
+   "aliases": [
+    "OneXPlayer",
+    "OneMix"
+   ]
+  },
+  {
+   "name": "Vestel",
+   "niche": 89,
+   "aliases": []
+  },
+  {
+   "name": "Tongfang",
+   "niche": 89,
+   "aliases": [
+    "Tsinghua Tongfang"
+   ]
+  },
+  {
+   "name": "Franklin",
+   "niche": 89,
+   "aliases": [
+    "Franklin Computer",
+    "Franklin Ace"
+   ]
+  },
+  {
+   "name": "Founder",
+   "niche": 90,
+   "aliases": [
+    "Founder Technology"
+   ]
+  },
+  {
+   "name": "Viglen",
+   "niche": 90,
+   "aliases": []
+  },
+  {
+   "name": "Leading Edge",
+   "niche": 90,
+   "aliases": []
+  },
+  {
+   "name": "Oric",
+   "niche": 90,
+   "aliases": [
+    "Tangerine",
+    "Oric-1"
+   ]
+  },
+  {
+   "name": "Tulip",
+   "niche": 91,
+   "aliases": [
+    "Tulip Computers"
+   ]
+  },
+  {
+   "name": "IMSAI",
+   "niche": 91,
+   "aliases": [
+    "IMSAI 8080"
+   ]
+  },
+  {
+   "name": "Dragon Data",
+   "niche": 91,
+   "aliases": [
+    "Dragon 32"
+   ]
+  },
+  {
+   "name": "Elonex",
+   "niche": 92,
+   "aliases": []
+  },
+  {
+   "name": "Maxdata",
+   "niche": 93,
+   "aliases": []
+  },
+  {
+   "name": "Northgate",
+   "niche": 93,
+   "aliases": [
+    "Northgate Computer Systems"
+   ]
+  },
+  {
+   "name": "Cromemco",
+   "niche": 93,
+   "aliases": []
+  },
+  {
+   "name": "Ohio Scientific",
+   "niche": 94,
+   "aliases": [
+    "OSI"
+   ]
+  },
+  {
+   "name": "Exidy",
+   "niche": 94,
+   "aliases": [
+    "Exidy Sorcerer"
+   ]
+  },
+  {
+   "name": "North Star",
+   "niche": 95,
+   "aliases": [
+    "North Star Computers"
+   ]
+  },
+  {
+   "name": "Jupiter Cantab",
+   "niche": 97,
+   "aliases": [
+    "Jupiter Ace"
+   ]
+  }
+ ]
+}

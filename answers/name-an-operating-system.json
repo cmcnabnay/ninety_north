@@ -1,0 +1,669 @@
+{
+ "prompt": "Name an operating system",
+ "model": "sonnet",
+ "complete_set": false,
+ "answers": [
+  {
+   "name": "Windows",
+   "niche": 1,
+   "aliases": [
+    "Microsoft Windows",
+    "Win",
+    "Windows 10",
+    "Windows 11",
+    "Windows XP"
+   ]
+  },
+  {
+   "name": "macOS",
+   "niche": 8,
+   "aliases": [
+    "Mac OS X",
+    "OS X",
+    "Mac"
+   ]
+  },
+  {
+   "name": "Linux",
+   "niche": 10,
+   "aliases": [
+    "GNU/Linux"
+   ]
+  },
+  {
+   "name": "Android",
+   "niche": 14,
+   "aliases": [
+    "Android OS",
+    "Google Android"
+   ]
+  },
+  {
+   "name": "iOS",
+   "niche": 15,
+   "aliases": [
+    "iPhone OS",
+    "Apple iOS"
+   ]
+  },
+  {
+   "name": "Ubuntu",
+   "niche": 27,
+   "aliases": [
+    "Ubuntu Linux"
+   ]
+  },
+  {
+   "name": "Unix",
+   "niche": 30,
+   "aliases": []
+  },
+  {
+   "name": "ChromeOS",
+   "niche": 32,
+   "aliases": [
+    "Google Chrome OS"
+   ]
+  },
+  {
+   "name": "MS-DOS",
+   "niche": 39,
+   "aliases": [
+    "DOS",
+    "Microsoft DOS",
+    "Microsoft Disk Operating System"
+   ]
+  },
+  {
+   "name": "iPadOS",
+   "niche": 42,
+   "aliases": []
+  },
+  {
+   "name": "Debian",
+   "niche": 45,
+   "aliases": [
+    "Debian GNU/Linux"
+   ]
+  },
+  {
+   "name": "watchOS",
+   "niche": 46,
+   "aliases": [
+    "Apple Watch OS"
+   ]
+  },
+  {
+   "name": "Windows Phone",
+   "niche": 51,
+   "aliases": [
+    "WinPhone"
+   ]
+  },
+  {
+   "name": "Fedora",
+   "niche": 52,
+   "aliases": [
+    "Fedora Linux"
+   ]
+  },
+  {
+   "name": "Red Hat Enterprise Linux",
+   "niche": 53,
+   "aliases": [
+    "RHEL",
+    "Red Hat",
+    "Red Hat Linux"
+   ]
+  },
+  {
+   "name": "Windows Server",
+   "niche": 53,
+   "aliases": [
+    "Microsoft Windows Server"
+   ]
+  },
+  {
+   "name": "BlackBerry OS",
+   "niche": 54,
+   "aliases": [
+    "BlackBerry",
+    "RIM OS"
+   ]
+  },
+  {
+   "name": "Arch Linux",
+   "niche": 55,
+   "aliases": [
+    "Arch"
+   ]
+  },
+  {
+   "name": "tvOS",
+   "niche": 57,
+   "aliases": [
+    "Apple TV OS"
+   ]
+  },
+  {
+   "name": "Linux Mint",
+   "niche": 57,
+   "aliases": [
+    "Mint"
+   ]
+  },
+  {
+   "name": "Classic Mac OS",
+   "niche": 57,
+   "aliases": [
+    "System 7",
+    "Mac OS 9",
+    "Macintosh System Software"
+   ]
+  },
+  {
+   "name": "Kali Linux",
+   "niche": 58,
+   "aliases": [
+    "Kali"
+   ]
+  },
+  {
+   "name": "Wear OS",
+   "niche": 59,
+   "aliases": [
+    "Android Wear"
+   ]
+  },
+  {
+   "name": "CentOS",
+   "niche": 60,
+   "aliases": [
+    "Community Enterprise OS"
+   ]
+  },
+  {
+   "name": "HarmonyOS",
+   "niche": 60,
+   "aliases": [
+    "HongmengOS"
+   ]
+  },
+  {
+   "name": "Raspberry Pi OS",
+   "niche": 60,
+   "aliases": [
+    "Raspbian"
+   ]
+  },
+  {
+   "name": "FreeBSD",
+   "niche": 61,
+   "aliases": []
+  },
+  {
+   "name": "SteamOS",
+   "niche": 61,
+   "aliases": []
+  },
+  {
+   "name": "Symbian",
+   "niche": 62,
+   "aliases": [
+    "Symbian OS"
+   ]
+  },
+  {
+   "name": "Fire OS",
+   "niche": 62,
+   "aliases": [
+    "Amazon Fire OS"
+   ]
+  },
+  {
+   "name": "Solaris",
+   "niche": 66,
+   "aliases": [
+    "Oracle Solaris",
+    "SunOS Solaris"
+   ]
+  },
+  {
+   "name": "openSUSE",
+   "niche": 66,
+   "aliases": [
+    "SUSE",
+    "SuSE Linux"
+   ]
+  },
+  {
+   "name": "Gentoo",
+   "niche": 67,
+   "aliases": [
+    "Gentoo Linux"
+   ]
+  },
+  {
+   "name": "Manjaro",
+   "niche": 67,
+   "aliases": [
+    "Manjaro Linux"
+   ]
+  },
+  {
+   "name": "webOS",
+   "niche": 67,
+   "aliases": [
+    "Palm webOS",
+    "LG webOS"
+   ]
+  },
+  {
+   "name": "OS/2",
+   "niche": 68,
+   "aliases": [
+    "IBM OS/2",
+    "OS/2 Warp"
+   ]
+  },
+  {
+   "name": "Palm OS",
+   "niche": 68,
+   "aliases": [
+    "Garnet OS"
+   ]
+  },
+  {
+   "name": "Pop!_OS",
+   "niche": 70,
+   "aliases": []
+  },
+  {
+   "name": "OpenBSD",
+   "niche": 70,
+   "aliases": []
+  },
+  {
+   "name": "AmigaOS",
+   "niche": 70,
+   "aliases": [
+    "Amiga Workbench",
+    "Workbench"
+   ]
+  },
+  {
+   "name": "Tizen",
+   "niche": 70,
+   "aliases": [
+    "Tizen OS"
+   ]
+  },
+  {
+   "name": "Tails",
+   "niche": 72,
+   "aliases": [
+    "The Amnesic Incognito Live System"
+   ]
+  },
+  {
+   "name": "Alpine Linux",
+   "niche": 73,
+   "aliases": [
+    "Alpine"
+   ]
+  },
+  {
+   "name": "TempleOS",
+   "niche": 73,
+   "aliases": [
+    "LoseThos"
+   ]
+  },
+  {
+   "name": "Slackware",
+   "niche": 74,
+   "aliases": [
+    "Slackware Linux"
+   ]
+  },
+  {
+   "name": "Zorin OS",
+   "niche": 74,
+   "aliases": [
+    "Zorin"
+   ]
+  },
+  {
+   "name": "elementary OS",
+   "niche": 74,
+   "aliases": []
+  },
+  {
+   "name": "NixOS",
+   "niche": 74,
+   "aliases": []
+  },
+  {
+   "name": "Firefox OS",
+   "niche": 74,
+   "aliases": [
+    "Boot to Gecko"
+   ]
+  },
+  {
+   "name": "KaiOS",
+   "niche": 75,
+   "aliases": []
+  },
+  {
+   "name": "BeOS",
+   "niche": 77,
+   "aliases": []
+  },
+  {
+   "name": "AlmaLinux",
+   "niche": 78,
+   "aliases": []
+  },
+  {
+   "name": "ReactOS",
+   "niche": 78,
+   "aliases": []
+  },
+  {
+   "name": "FreeRTOS",
+   "niche": 78,
+   "aliases": []
+  },
+  {
+   "name": "Qubes OS",
+   "niche": 79,
+   "aliases": [
+    "Qubes"
+   ]
+  },
+  {
+   "name": "MX Linux",
+   "niche": 79,
+   "aliases": [
+    "MX"
+   ]
+  },
+  {
+   "name": "Parrot OS",
+   "niche": 79,
+   "aliases": [
+    "Parrot Security OS"
+   ]
+  },
+  {
+   "name": "HP-UX",
+   "niche": 79,
+   "aliases": []
+  },
+  {
+   "name": "z/OS",
+   "niche": 79,
+   "aliases": [
+    "IBM z/OS"
+   ]
+  },
+  {
+   "name": "OpenVMS",
+   "niche": 79,
+   "aliases": [
+    "VMS",
+    "VAX/VMS"
+   ]
+  },
+  {
+   "name": "QNX",
+   "niche": 79,
+   "aliases": [
+    "BlackBerry QNX"
+   ]
+  },
+  {
+   "name": "GrapheneOS",
+   "niche": 79,
+   "aliases": []
+  },
+  {
+   "name": "Mandriva Linux",
+   "niche": 80,
+   "aliases": [
+    "Mandrake",
+    "Mandrake Linux",
+    "Mandriva"
+   ]
+  },
+  {
+   "name": "Knoppix",
+   "niche": 80,
+   "aliases": []
+  },
+  {
+   "name": "Haiku",
+   "niche": 80,
+   "aliases": [
+    "Haiku OS"
+   ]
+  },
+  {
+   "name": "Ubuntu Touch",
+   "niche": 80,
+   "aliases": [
+    "Ubuntu Phone"
+   ]
+  },
+  {
+   "name": "EndeavourOS",
+   "niche": 81,
+   "aliases": []
+  },
+  {
+   "name": "MeeGo",
+   "niche": 81,
+   "aliases": []
+  },
+  {
+   "name": "IRIX",
+   "niche": 82,
+   "aliases": [
+    "SGI IRIX"
+   ]
+  },
+  {
+   "name": "VxWorks",
+   "niche": 82,
+   "aliases": []
+  },
+  {
+   "name": "Void Linux",
+   "niche": 83,
+   "aliases": [
+    "Void"
+   ]
+  },
+  {
+   "name": "Sailfish OS",
+   "niche": 83,
+   "aliases": [
+    "Sailfish"
+   ]
+  },
+  {
+   "name": "GNU Hurd",
+   "niche": 83,
+   "aliases": [
+    "Hurd"
+   ]
+  },
+  {
+   "name": "Multics",
+   "niche": 83,
+   "aliases": []
+  },
+  {
+   "name": "Zephyr",
+   "niche": 84,
+   "aliases": [
+    "Zephyr RTOS"
+   ]
+  },
+  {
+   "name": "Plan 9",
+   "niche": 85,
+   "aliases": [
+    "Plan 9 from Bell Labs"
+   ]
+  },
+  {
+   "name": "Bada",
+   "niche": 85,
+   "aliases": [
+    "Samsung Bada"
+   ]
+  },
+  {
+   "name": "Maemo",
+   "niche": 86,
+   "aliases": []
+  },
+  {
+   "name": "DR-DOS",
+   "niche": 86,
+   "aliases": [
+    "Digital Research DOS"
+   ]
+  },
+  {
+   "name": "OS/360",
+   "niche": 86,
+   "aliases": [
+    "IBM OS/360"
+   ]
+  },
+  {
+   "name": "GEOS",
+   "niche": 86,
+   "aliases": [
+    "Graphic Environment Operating System",
+    "PC/GEOS"
+   ]
+  },
+  {
+   "name": "SerenityOS",
+   "niche": 86,
+   "aliases": []
+  },
+  {
+   "name": "Redox",
+   "niche": 87,
+   "aliases": [
+    "Redox OS"
+   ]
+  },
+  {
+   "name": "DragonFly BSD",
+   "niche": 88,
+   "aliases": []
+  },
+  {
+   "name": "Contiki",
+   "niche": 89,
+   "aliases": [
+    "Contiki-NG"
+   ]
+  },
+  {
+   "name": "TinyOS",
+   "niche": 89,
+   "aliases": []
+  },
+  {
+   "name": "postmarketOS",
+   "niche": 89,
+   "aliases": []
+  },
+  {
+   "name": "OpenIndiana",
+   "niche": 90,
+   "aliases": []
+  },
+  {
+   "name": "MorphOS",
+   "niche": 90,
+   "aliases": []
+  },
+  {
+   "name": "RIOT",
+   "niche": 91,
+   "aliases": [
+    "RIOT OS"
+   ]
+  },
+  {
+   "name": "illumos",
+   "niche": 91,
+   "aliases": []
+  },
+  {
+   "name": "RTEMS",
+   "niche": 92,
+   "aliases": []
+  },
+  {
+   "name": "TOPS-20",
+   "niche": 92,
+   "aliases": [
+    "TWENEX"
+   ]
+  },
+  {
+   "name": "KolibriOS",
+   "niche": 92,
+   "aliases": []
+  },
+  {
+   "name": "RSX-11",
+   "niche": 93,
+   "aliases": [
+    "RSX-11M"
+   ]
+  },
+  {
+   "name": "AROS",
+   "niche": 93,
+   "aliases": [
+    "AROS Research Operating System"
+   ]
+  },
+  {
+   "name": "Inferno",
+   "niche": 94,
+   "aliases": [
+    "Inferno OS"
+   ]
+  },
+  {
+   "name": "MenuetOS",
+   "niche": 94,
+   "aliases": []
+  },
+  {
+   "name": "ITS",
+   "niche": 95,
+   "aliases": [
+    "Incompatible Timesharing System"
+   ]
+  },
+  {
+   "name": "RSTS/E",
+   "niche": 95,
+   "aliases": [
+    "RSTS"
+   ]
+  }
+ ]
+}

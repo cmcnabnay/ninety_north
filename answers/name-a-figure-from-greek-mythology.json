@@ -1,0 +1,626 @@
+{
+ "prompt": "Name a figure from Greek mythology",
+ "model": "sonnet",
+ "complete_set": false,
+ "answers": [
+  {
+   "name": "Zeus",
+   "niche": 1,
+   "aliases": [
+    "Dias"
+   ]
+  },
+  {
+   "name": "Hercules",
+   "niche": 7,
+   "aliases": [
+    "Heracles",
+    "Herakles"
+   ]
+  },
+  {
+   "name": "Poseidon",
+   "niche": 10,
+   "aliases": []
+  },
+  {
+   "name": "Hades",
+   "niche": 11,
+   "aliases": [
+    "Aidoneus"
+   ]
+  },
+  {
+   "name": "Athena",
+   "niche": 12,
+   "aliases": [
+    "Athene",
+    "Pallas Athena"
+   ]
+  },
+  {
+   "name": "Apollo",
+   "niche": 14,
+   "aliases": [
+    "Apollon",
+    "Phoebus"
+   ]
+  },
+  {
+   "name": "Aphrodite",
+   "niche": 15,
+   "aliases": [
+    "Cytherea"
+   ]
+  },
+  {
+   "name": "Hera",
+   "niche": 17,
+   "aliases": []
+  },
+  {
+   "name": "Ares",
+   "niche": 18,
+   "aliases": []
+  },
+  {
+   "name": "Artemis",
+   "niche": 21,
+   "aliases": []
+  },
+  {
+   "name": "Hermes",
+   "niche": 21,
+   "aliases": []
+  },
+  {
+   "name": "Medusa",
+   "niche": 22,
+   "aliases": [
+    "Medousa"
+   ]
+  },
+  {
+   "name": "Achilles",
+   "niche": 23,
+   "aliases": [
+    "Achilleus"
+   ]
+  },
+  {
+   "name": "Dionysus",
+   "niche": 27,
+   "aliases": [
+    "Dionysos"
+   ]
+  },
+  {
+   "name": "Perseus",
+   "niche": 29,
+   "aliases": []
+  },
+  {
+   "name": "Demeter",
+   "niche": 30,
+   "aliases": []
+  },
+  {
+   "name": "Hephaestus",
+   "niche": 30,
+   "aliases": [
+    "Hephaistos"
+   ]
+  },
+  {
+   "name": "Odysseus",
+   "niche": 30,
+   "aliases": [
+    "Ulysses"
+   ]
+  },
+  {
+   "name": "Persephone",
+   "niche": 32,
+   "aliases": [
+    "Kore"
+   ]
+  },
+  {
+   "name": "Cronus",
+   "niche": 35,
+   "aliases": [
+    "Kronos",
+    "Cronos"
+   ]
+  },
+  {
+   "name": "Theseus",
+   "niche": 35,
+   "aliases": []
+  },
+  {
+   "name": "Pandora",
+   "niche": 35,
+   "aliases": []
+  },
+  {
+   "name": "Icarus",
+   "niche": 35,
+   "aliases": [
+    "Ikaros"
+   ]
+  },
+  {
+   "name": "Minotaur",
+   "niche": 36,
+   "aliases": [
+    "Asterion"
+   ]
+  },
+  {
+   "name": "Prometheus",
+   "niche": 37,
+   "aliases": []
+  },
+  {
+   "name": "Helen of Troy",
+   "niche": 38,
+   "aliases": [
+    "Helen"
+   ]
+  },
+  {
+   "name": "Atlas",
+   "niche": 39,
+   "aliases": []
+  },
+  {
+   "name": "Narcissus",
+   "niche": 40,
+   "aliases": [
+    "Narkissos"
+   ]
+  },
+  {
+   "name": "Eros",
+   "niche": 42,
+   "aliases": []
+  },
+  {
+   "name": "Hestia",
+   "niche": 43,
+   "aliases": []
+  },
+  {
+   "name": "Midas",
+   "niche": 43,
+   "aliases": [
+    "King Midas"
+   ]
+  },
+  {
+   "name": "Jason",
+   "niche": 43,
+   "aliases": [
+    "Iason"
+   ]
+  },
+  {
+   "name": "Cerberus",
+   "niche": 44,
+   "aliases": [
+    "Kerberos"
+   ]
+  },
+  {
+   "name": "Hector",
+   "niche": 45,
+   "aliases": [
+    "Hektor"
+   ]
+  },
+  {
+   "name": "Orpheus",
+   "niche": 46,
+   "aliases": []
+  },
+  {
+   "name": "Gaia",
+   "niche": 46,
+   "aliases": [
+    "Gaea",
+    "Ge"
+   ]
+  },
+  {
+   "name": "Pan",
+   "niche": 47,
+   "aliases": []
+  },
+  {
+   "name": "Oedipus",
+   "niche": 49,
+   "aliases": [
+    "Oidipous"
+   ]
+  },
+  {
+   "name": "Paris",
+   "niche": 51,
+   "aliases": [
+    "Alexandros"
+   ]
+  },
+  {
+   "name": "Nike",
+   "niche": 52,
+   "aliases": []
+  },
+  {
+   "name": "Daedalus",
+   "niche": 52,
+   "aliases": [
+    "Daidalos"
+   ]
+  },
+  {
+   "name": "Uranus",
+   "niche": 53,
+   "aliases": [
+    "Ouranos"
+   ]
+  },
+  {
+   "name": "Agamemnon",
+   "niche": 53,
+   "aliases": []
+  },
+  {
+   "name": "Circe",
+   "niche": 54,
+   "aliases": [
+    "Kirke"
+   ]
+  },
+  {
+   "name": "Medea",
+   "niche": 55,
+   "aliases": [
+    "Medeia"
+   ]
+  },
+  {
+   "name": "Sisyphus",
+   "niche": 55,
+   "aliases": [
+    "Sisyphos"
+   ]
+  },
+  {
+   "name": "Hecate",
+   "niche": 56,
+   "aliases": [
+    "Hekate"
+   ]
+  },
+  {
+   "name": "Andromeda",
+   "niche": 56,
+   "aliases": []
+  },
+  {
+   "name": "Rhea",
+   "niche": 57,
+   "aliases": [
+    "Rheia"
+   ]
+  },
+  {
+   "name": "Nemesis",
+   "niche": 57,
+   "aliases": []
+  },
+  {
+   "name": "Echo",
+   "niche": 57,
+   "aliases": []
+  },
+  {
+   "name": "Atalanta",
+   "niche": 58,
+   "aliases": [
+    "Atalante"
+   ]
+  },
+  {
+   "name": "Ariadne",
+   "niche": 58,
+   "aliases": []
+  },
+  {
+   "name": "Helios",
+   "niche": 58,
+   "aliases": []
+  },
+  {
+   "name": "Nyx",
+   "niche": 60,
+   "aliases": []
+  },
+  {
+   "name": "Eurydice",
+   "niche": 60,
+   "aliases": []
+  },
+  {
+   "name": "Charon",
+   "niche": 60,
+   "aliases": []
+  },
+  {
+   "name": "Cassandra",
+   "niche": 60,
+   "aliases": [
+    "Kassandra"
+   ]
+  },
+  {
+   "name": "Orion",
+   "niche": 60,
+   "aliases": []
+  },
+  {
+   "name": "Adonis",
+   "niche": 60,
+   "aliases": []
+  },
+  {
+   "name": "Ajax",
+   "niche": 61,
+   "aliases": [
+    "Aias",
+    "Ajax the Great"
+   ]
+  },
+  {
+   "name": "Patroclus",
+   "niche": 61,
+   "aliases": [
+    "Patroklos"
+   ]
+  },
+  {
+   "name": "Calypso",
+   "niche": 61,
+   "aliases": [
+    "Kalypso"
+   ]
+  },
+  {
+   "name": "Penelope",
+   "niche": 61,
+   "aliases": []
+  },
+  {
+   "name": "Antigone",
+   "niche": 66,
+   "aliases": []
+  },
+  {
+   "name": "Priam",
+   "niche": 66,
+   "aliases": [
+    "Priamos"
+   ]
+  },
+  {
+   "name": "Menelaus",
+   "niche": 66,
+   "aliases": [
+    "Menelaos"
+   ]
+  },
+  {
+   "name": "Hyperion",
+   "niche": 67,
+   "aliases": []
+  },
+  {
+   "name": "Electra",
+   "niche": 67,
+   "aliases": [
+    "Elektra"
+   ]
+  },
+  {
+   "name": "Europa",
+   "niche": 67,
+   "aliases": [
+    "Europe"
+   ]
+  },
+  {
+   "name": "Triton",
+   "niche": 67,
+   "aliases": []
+  },
+  {
+   "name": "Tantalus",
+   "niche": 68,
+   "aliases": [
+    "Tantalos"
+   ]
+  },
+  {
+   "name": "Thetis",
+   "niche": 68,
+   "aliases": []
+  },
+  {
+   "name": "Clytemnestra",
+   "niche": 70,
+   "aliases": [
+    "Klytaimnestra"
+   ]
+  },
+  {
+   "name": "Leda",
+   "niche": 70,
+   "aliases": []
+  },
+  {
+   "name": "Tyche",
+   "niche": 71,
+   "aliases": []
+  },
+  {
+   "name": "Io",
+   "niche": 71,
+   "aliases": []
+  },
+  {
+   "name": "Themis",
+   "niche": 72,
+   "aliases": []
+  },
+  {
+   "name": "Calliope",
+   "niche": 72,
+   "aliases": [
+    "Kalliope"
+   ]
+  },
+  {
+   "name": "Mnemosyne",
+   "niche": 74,
+   "aliases": []
+  },
+  {
+   "name": "Hebe",
+   "niche": 74,
+   "aliases": []
+  },
+  {
+   "name": "Niobe",
+   "niche": 75,
+   "aliases": []
+  },
+  {
+   "name": "Amphitrite",
+   "niche": 76,
+   "aliases": []
+  },
+  {
+   "name": "Tiresias",
+   "niche": 76,
+   "aliases": [
+    "Teiresias"
+   ]
+  },
+  {
+   "name": "Diomedes",
+   "niche": 76,
+   "aliases": []
+  },
+  {
+   "name": "Philoctetes",
+   "niche": 76,
+   "aliases": [
+    "Philoktetes"
+   ]
+  },
+  {
+   "name": "Hyacinthus",
+   "niche": 76,
+   "aliases": [
+    "Hyacinth",
+    "Hyakinthos"
+   ]
+  },
+  {
+   "name": "Cadmus",
+   "niche": 78,
+   "aliases": [
+    "Kadmos"
+   ]
+  },
+  {
+   "name": "Phaethon",
+   "niche": 78,
+   "aliases": [
+    "Phaeton"
+   ]
+  },
+  {
+   "name": "Metis",
+   "niche": 79,
+   "aliases": []
+  },
+  {
+   "name": "Deucalion",
+   "niche": 82,
+   "aliases": [
+    "Deukalion"
+   ]
+  },
+  {
+   "name": "Meleager",
+   "niche": 83,
+   "aliases": [
+    "Meleagros"
+   ]
+  },
+  {
+   "name": "Neoptolemus",
+   "niche": 85,
+   "aliases": [
+    "Pyrrhus"
+   ]
+  },
+  {
+   "name": "Philomela",
+   "niche": 85,
+   "aliases": []
+  },
+  {
+   "name": "Eileithyia",
+   "niche": 87,
+   "aliases": [
+    "Ilithyia"
+   ]
+  },
+  {
+   "name": "Palamedes",
+   "niche": 88,
+   "aliases": []
+  },
+  {
+   "name": "Autolycus",
+   "niche": 88,
+   "aliases": [
+    "Autolykos"
+   ]
+  },
+  {
+   "name": "Iphicles",
+   "niche": 89,
+   "aliases": [
+    "Iphikles"
+   ]
+  },
+  {
+   "name": "Britomartis",
+   "niche": 93,
+   "aliases": [
+    "Diktynna"
+   ]
+  },
+  {
+   "name": "Melampus",
+   "niche": 93,
+   "aliases": [
+    "Melampous"
+   ]
+  }
+ ]
+}

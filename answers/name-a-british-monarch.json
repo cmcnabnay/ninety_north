@@ -1,0 +1,775 @@
+{
+ "prompt": "Name a British monarch",
+ "model": "sonnet",
+ "complete_set": false,
+ "answers": [
+  {
+   "name": "Elizabeth II",
+   "niche": 2,
+   "aliases": [
+    "Queen Elizabeth II",
+    "Elizabeth the Second"
+   ]
+  },
+  {
+   "name": "Henry VIII",
+   "niche": 5,
+   "aliases": [
+    "Henry the Eighth",
+    "King Henry VIII"
+   ]
+  },
+  {
+   "name": "Victoria",
+   "niche": 8,
+   "aliases": [
+    "Queen Victoria"
+   ]
+  },
+  {
+   "name": "Charles III",
+   "niche": 10,
+   "aliases": [
+    "King Charles III",
+    "King Charles",
+    "Charles the Third"
+   ]
+  },
+  {
+   "name": "Elizabeth I",
+   "niche": 15,
+   "aliases": [
+    "Queen Elizabeth I",
+    "The Virgin Queen",
+    "Good Queen Bess",
+    "Gloriana"
+   ]
+  },
+  {
+   "name": "William the Conqueror",
+   "niche": 22,
+   "aliases": [
+    "William I",
+    "William of Normandy",
+    "William the Bastard"
+   ]
+  },
+  {
+   "name": "George VI",
+   "niche": 24,
+   "aliases": [
+    "George the Sixth",
+    "Albert Frederick Arthur George"
+   ]
+  },
+  {
+   "name": "George III",
+   "niche": 24,
+   "aliases": [
+    "George the Third",
+    "Mad King George"
+   ]
+  },
+  {
+   "name": "Richard III",
+   "niche": 28,
+   "aliases": [
+    "Richard the Third",
+    "Richard of Gloucester"
+   ]
+  },
+  {
+   "name": "Charles I",
+   "niche": 28,
+   "aliases": [
+    "Charles the First"
+   ]
+  },
+  {
+   "name": "Mary I",
+   "niche": 32,
+   "aliases": [
+    "Bloody Mary",
+    "Mary Tudor",
+    "Mary the First"
+   ]
+  },
+  {
+   "name": "Richard I",
+   "niche": 32,
+   "aliases": [
+    "Richard the Lionheart",
+    "Richard Coeur de Lion"
+   ]
+  },
+  {
+   "name": "George V",
+   "niche": 34,
+   "aliases": [
+    "George the Fifth"
+   ]
+  },
+  {
+   "name": "Charles II",
+   "niche": 35,
+   "aliases": [
+    "Charles the Second",
+    "The Merry Monarch"
+   ]
+  },
+  {
+   "name": "James VI and I",
+   "niche": 35,
+   "aliases": [
+    "James I of England",
+    "James VI of Scotland",
+    "James VI"
+   ]
+  },
+  {
+   "name": "John",
+   "niche": 36,
+   "aliases": [
+    "King John",
+    "John Lackland",
+    "Bad King John"
+   ]
+  },
+  {
+   "name": "Mary, Queen of Scots",
+   "niche": 36,
+   "aliases": [
+    "Mary Stuart",
+    "Mary I of Scotland"
+   ]
+  },
+  {
+   "name": "Edward VIII",
+   "niche": 37,
+   "aliases": [
+    "Edward the Eighth",
+    "Duke of Windsor"
+   ]
+  },
+  {
+   "name": "Henry VII",
+   "niche": 38,
+   "aliases": [
+    "Henry Tudor",
+    "Henry the Seventh"
+   ]
+  },
+  {
+   "name": "Henry V",
+   "niche": 39,
+   "aliases": [
+    "Henry the Fifth",
+    "Prince Hal"
+   ]
+  },
+  {
+   "name": "George IV",
+   "niche": 40,
+   "aliases": [
+    "George the Fourth",
+    "Prince Regent"
+   ]
+  },
+  {
+   "name": "Edward VII",
+   "niche": 41,
+   "aliases": [
+    "Edward the Seventh",
+    "Bertie"
+   ]
+  },
+  {
+   "name": "Anne",
+   "niche": 41,
+   "aliases": [
+    "Queen Anne"
+   ]
+  },
+  {
+   "name": "George I",
+   "niche": 43,
+   "aliases": [
+    "George the First",
+    "George of Hanover"
+   ]
+  },
+  {
+   "name": "Alfred the Great",
+   "niche": 43,
+   "aliases": [
+    "Alfred",
+    "King Alfred"
+   ]
+  },
+  {
+   "name": "Edward I",
+   "niche": 44,
+   "aliases": [
+    "Edward Longshanks",
+    "Hammer of the Scots"
+   ]
+  },
+  {
+   "name": "Harold Godwinson",
+   "niche": 44,
+   "aliases": [
+    "Harold II",
+    "King Harold"
+   ]
+  },
+  {
+   "name": "George II",
+   "niche": 45,
+   "aliases": [
+    "George the Second"
+   ]
+  },
+  {
+   "name": "William III",
+   "niche": 46,
+   "aliases": [
+    "William of Orange",
+    "King Billy",
+    "William III and II"
+   ]
+  },
+  {
+   "name": "Robert the Bruce",
+   "niche": 46,
+   "aliases": [
+    "Robert I",
+    "Robert I of Scotland",
+    "Robert Bruce"
+   ]
+  },
+  {
+   "name": "Edward VI",
+   "niche": 47,
+   "aliases": [
+    "Edward the Sixth"
+   ]
+  },
+  {
+   "name": "Lady Jane Grey",
+   "niche": 47,
+   "aliases": [
+    "Jane",
+    "Queen Jane",
+    "The Nine Days' Queen"
+   ]
+  },
+  {
+   "name": "James II",
+   "niche": 48,
+   "aliases": [
+    "James II of England",
+    "James VII",
+    "James VII and II"
+   ]
+  },
+  {
+   "name": "William IV",
+   "niche": 49,
+   "aliases": [
+    "William the Fourth",
+    "The Sailor King"
+   ]
+  },
+  {
+   "name": "Edward III",
+   "niche": 49,
+   "aliases": [
+    "Edward the Third"
+   ]
+  },
+  {
+   "name": "Richard II",
+   "niche": 50,
+   "aliases": [
+    "Richard the Second"
+   ]
+  },
+  {
+   "name": "Edward II",
+   "niche": 53,
+   "aliases": [
+    "Edward the Second",
+    "Edward of Caernarfon"
+   ]
+  },
+  {
+   "name": "Henry IV",
+   "niche": 53,
+   "aliases": [
+    "Henry Bolingbroke",
+    "Henry the Fourth"
+   ]
+  },
+  {
+   "name": "Henry VI",
+   "niche": 54,
+   "aliases": [
+    "Henry the Sixth"
+   ]
+  },
+  {
+   "name": "Edward IV",
+   "niche": 54,
+   "aliases": [
+    "Edward the Fourth",
+    "Edward of York"
+   ]
+  },
+  {
+   "name": "Edward the Confessor",
+   "niche": 54,
+   "aliases": [
+    "St Edward the Confessor"
+   ]
+  },
+  {
+   "name": "Henry III",
+   "niche": 55,
+   "aliases": [
+    "Henry the Third",
+    "Henry of Winchester"
+   ]
+  },
+  {
+   "name": "Mary II",
+   "niche": 55,
+   "aliases": [
+    "Mary the Second"
+   ]
+  },
+  {
+   "name": "Macbeth",
+   "niche": 56,
+   "aliases": [
+    "Mac Bethad mac Findlaích",
+    "King Macbeth"
+   ]
+  },
+  {
+   "name": "Henry I",
+   "niche": 57,
+   "aliases": [
+    "Henry Beauclerc",
+    "Henry the First"
+   ]
+  },
+  {
+   "name": "Stephen",
+   "niche": 57,
+   "aliases": [
+    "King Stephen",
+    "Stephen of Blois"
+   ]
+  },
+  {
+   "name": "Cnut",
+   "niche": 57,
+   "aliases": [
+    "Canute",
+    "Cnut the Great",
+    "King Canute",
+    "Knut"
+   ]
+  },
+  {
+   "name": "William II",
+   "niche": 58,
+   "aliases": [
+    "William Rufus",
+    "Rufus"
+   ]
+  },
+  {
+   "name": "Edward V",
+   "niche": 60,
+   "aliases": [
+    "Edward the Fifth"
+   ]
+  },
+  {
+   "name": "Æthelred the Unready",
+   "niche": 61,
+   "aliases": [
+    "Ethelred the Unready",
+    "Ethelred II",
+    "Æthelred II"
+   ]
+  },
+  {
+   "name": "James IV of Scotland",
+   "niche": 64,
+   "aliases": [
+    "James IV"
+   ]
+  },
+  {
+   "name": "Æthelstan",
+   "niche": 65,
+   "aliases": [
+    "Athelstan"
+   ]
+  },
+  {
+   "name": "James V of Scotland",
+   "niche": 65,
+   "aliases": [
+    "James V"
+   ]
+  },
+  {
+   "name": "Offa of Mercia",
+   "niche": 66,
+   "aliases": [
+    "Offa",
+    "King Offa"
+   ]
+  },
+  {
+   "name": "Kenneth MacAlpin",
+   "niche": 67,
+   "aliases": [
+    "Kenneth I",
+    "Cináed mac Ailpín"
+   ]
+  },
+  {
+   "name": "James I of Scotland",
+   "niche": 68,
+   "aliases": []
+  },
+  {
+   "name": "Edmund Ironside",
+   "niche": 69,
+   "aliases": [
+    "Edmund II"
+   ]
+  },
+  {
+   "name": "David I of Scotland",
+   "niche": 70,
+   "aliases": [
+    "David I"
+   ]
+  },
+  {
+   "name": "Alexander III of Scotland",
+   "niche": 71,
+   "aliases": [
+    "Alexander III"
+   ]
+  },
+  {
+   "name": "Edward the Elder",
+   "niche": 72,
+   "aliases": []
+  },
+  {
+   "name": "Malcolm III of Scotland",
+   "niche": 72,
+   "aliases": [
+    "Malcolm Canmore",
+    "Malcolm III"
+   ]
+  },
+  {
+   "name": "William the Lion",
+   "niche": 72,
+   "aliases": [
+    "William I of Scotland"
+   ]
+  },
+  {
+   "name": "John Balliol",
+   "niche": 72,
+   "aliases": [
+    "John of Scotland",
+    "Toom Tabard"
+   ]
+  },
+  {
+   "name": "Duncan I of Scotland",
+   "niche": 73,
+   "aliases": [
+    "Duncan I",
+    "King Duncan"
+   ]
+  },
+  {
+   "name": "James II of Scotland",
+   "niche": 73,
+   "aliases": [
+    "James of the Fiery Face"
+   ]
+  },
+  {
+   "name": "Sweyn Forkbeard",
+   "niche": 76,
+   "aliases": [
+    "Svein Forkbeard",
+    "Swein Forkbeard"
+   ]
+  },
+  {
+   "name": "Edmund I",
+   "niche": 77,
+   "aliases": [
+    "Edmund the Magnificent",
+    "Edmund the Elder"
+   ]
+  },
+  {
+   "name": "Alexander II of Scotland",
+   "niche": 77,
+   "aliases": [
+    "Alexander II"
+   ]
+  },
+  {
+   "name": "Harthacnut",
+   "niche": 78,
+   "aliases": [
+    "Hardicanute",
+    "Harthacanute"
+   ]
+  },
+  {
+   "name": "Margaret, Maid of Norway",
+   "niche": 78,
+   "aliases": [
+    "Maid of Norway",
+    "Margaret of Scotland"
+   ]
+  },
+  {
+   "name": "Alexander I of Scotland",
+   "niche": 79,
+   "aliases": [
+    "Alexander I"
+   ]
+  },
+  {
+   "name": "Robert III of Scotland",
+   "niche": 79,
+   "aliases": [
+    "Robert III"
+   ]
+  },
+  {
+   "name": "Æthelwulf",
+   "niche": 81,
+   "aliases": [
+    "Ethelwulf"
+   ]
+  },
+  {
+   "name": "Æthelberht of Kent",
+   "niche": 81,
+   "aliases": [
+    "Ethelbert of Kent"
+   ]
+  },
+  {
+   "name": "Malcolm II of Scotland",
+   "niche": 82,
+   "aliases": [
+    "Malcolm II"
+   ]
+  },
+  {
+   "name": "Malcolm IV of Scotland",
+   "niche": 82,
+   "aliases": [
+    "Malcolm the Maiden",
+    "Malcolm IV"
+   ]
+  },
+  {
+   "name": "Æthelred I of Wessex",
+   "niche": 83,
+   "aliases": [
+    "Ethelred I",
+    "Æthelred I"
+   ]
+  },
+  {
+   "name": "Penda of Mercia",
+   "niche": 83,
+   "aliases": [
+    "Penda"
+   ]
+  },
+  {
+   "name": "Eadred",
+   "niche": 84,
+   "aliases": [
+    "Edred"
+   ]
+  },
+  {
+   "name": "Eadwig",
+   "niche": 84,
+   "aliases": [
+    "Edwy",
+    "Eadwig All-Fair"
+   ]
+  },
+  {
+   "name": "Oswald of Northumbria",
+   "niche": 86,
+   "aliases": [
+    "Oswald",
+    "St Oswald"
+   ]
+  },
+  {
+   "name": "Malcolm I of Scotland",
+   "niche": 86,
+   "aliases": [
+    "Máel Coluim mac Domnaill"
+   ]
+  },
+  {
+   "name": "Kenneth II of Scotland",
+   "niche": 86,
+   "aliases": [
+    "Kenneth II"
+   ]
+  },
+  {
+   "name": "Edgar of Scotland",
+   "niche": 86,
+   "aliases": [
+    "Étgar mac Maíl Choluim"
+   ]
+  },
+  {
+   "name": "Constantine II of Scotland",
+   "niche": 87,
+   "aliases": [
+    "Causantín mac Áeda"
+   ]
+  },
+  {
+   "name": "Duncan II of Scotland",
+   "niche": 87,
+   "aliases": [
+    "Duncan II"
+   ]
+  },
+  {
+   "name": "Æthelbald of Wessex",
+   "niche": 89,
+   "aliases": [
+    "Ethelbald",
+    "Æthelbald"
+   ]
+  },
+  {
+   "name": "Donald I of Scotland",
+   "niche": 89,
+   "aliases": [
+    "Domnall mac Ailpín"
+   ]
+  },
+  {
+   "name": "Æthelberht of Wessex",
+   "niche": 90,
+   "aliases": [
+    "Ethelbert of Wessex"
+   ]
+  },
+  {
+   "name": "Ine of Wessex",
+   "niche": 90,
+   "aliases": [
+    "Ine",
+    "Ini"
+   ]
+  },
+  {
+   "name": "Lulach",
+   "niche": 90,
+   "aliases": [
+    "Lulach the Simple",
+    "Lulach the Fool"
+   ]
+  },
+  {
+   "name": "Constantine I of Scotland",
+   "niche": 91,
+   "aliases": [
+    "Causantín mac Cináeda"
+   ]
+  },
+  {
+   "name": "Donald II of Scotland",
+   "niche": 91,
+   "aliases": [
+    "Domnall mac Causantín"
+   ]
+  },
+  {
+   "name": "Kenneth III of Scotland",
+   "niche": 91,
+   "aliases": [
+    "Kenneth III"
+   ]
+  },
+  {
+   "name": "Constantine III of Scotland",
+   "niche": 93,
+   "aliases": [
+    "Constantine the Bald"
+   ]
+  },
+  {
+   "name": "Áed of Scotland",
+   "niche": 94,
+   "aliases": [
+    "Aed",
+    "Áed mac Cináeda"
+   ]
+  },
+  {
+   "name": "Indulf",
+   "niche": 95,
+   "aliases": [
+    "Indulph",
+    "Ildulb"
+   ]
+  },
+  {
+   "name": "Giric",
+   "niche": 96,
+   "aliases": [
+    "Giric mac Dúngail"
+   ]
+  },
+  {
+   "name": "Dub of Scotland",
+   "niche": 96,
+   "aliases": [
+    "Duff",
+    "Dubh"
+   ]
+  },
+  {
+   "name": "Cuilén",
+   "niche": 96,
+   "aliases": [
+    "Culen",
+    "Colin of Scotland"
+   ]
+  }
+ ]
+}

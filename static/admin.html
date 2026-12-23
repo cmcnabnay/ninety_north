@@ -156,10 +156,13 @@ function card(c, data) {
     const matched = h.matched
       ? `<div class="matched">Matched: <b>${esc(h.matched)}</b></div>` : "";
     const comment = h.comment ? `<div class="comment">${esc(h.comment)}</div>` : "";
-    const usedLlm = !!(h.llm_response || h.llm_reasoning || h.llm_provider);
+    const usedLlm = !!(h.llm_response || h.llm_reasoning || h.llm_provider || h.llm_session_id);
     const llmMeta = [h.llm_provider, h.llm_model].filter(Boolean).join(" · ");
+    const sessionLabel = h.llm_provider === "openrouter" ? "LLM request ID" : "Session UUID";
     const llm = usedLlm ? `<div class="llm">
       ${llmMeta ? `<div class="plabel">LLM · ${esc(llmMeta)}</div>` : ""}
+      <div class="matched">${esc(sessionLabel)}:
+        <b class="mono">${esc(h.llm_session_id || "not returned")}</b></div>
       <div class="plabel">LLM reasoning</div>
       ${h.llm_reasoning
         ? `<pre>${esc(h.llm_reasoning)}</pre>`

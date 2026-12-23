@@ -82,6 +82,7 @@ class PresenceAnswer(BaseModel):
     comment: str = Field(default="", max_length=300)
     llm_provider: str = Field(default="", max_length=60)
     llm_model: str = Field(default="", max_length=120)
+    llm_session_id: str = Field(default="", max_length=120)
     llm_reasoning: str = Field(default="", max_length=4000)
     llm_response: str = Field(default="", max_length=2000)
 

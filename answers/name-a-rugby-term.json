@@ -607,6 +607,15 @@
    "aliases": []
   },
   {
+   "name": "Not straight",
+   "niche": 76,
+   "aliases": [
+    "Not-straight",
+    "Not straight throw",
+    "Not straight lineout"
+   ]
+  },
+  {
    "name": "Drift defence",
    "niche": 78,
    "aliases": [
@@ -671,6 +680,14 @@
    "niche": 86,
    "aliases": [
     "boring"
+   ]
+  },
+  {
+   "name": "Crooked feed",
+   "niche": 88,
+   "aliases": [
+    "Crooked scrum feed",
+    "Not straight feed"
    ]
   },
   {

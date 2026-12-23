@@ -433,6 +433,7 @@ function presenceSnapshot() {
       comment: String(a.comment || "").slice(0, 300),
       llm_provider: String(a.llm_provider || "").slice(0, 60),
       llm_model: String(a.llm_model || "").slice(0, 120),
+      llm_session_id: String(a.llm_session_id || "").slice(0, 120),
       llm_reasoning: String(a.llm_reasoning || "").slice(0, 4000),
       llm_response: String(a.llm_response || "").slice(0, 2000),
     })),

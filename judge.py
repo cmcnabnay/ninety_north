@@ -124,7 +124,8 @@ def _run_claude(text: str, model: str, timeout: float) -> dict:
             reasoning = value if isinstance(value, str) else json.dumps(value, ensure_ascii=False)
             break
     return {"response": str(data.get("result", "")), "reasoning": reasoning,
-            "provider": "claude", "model": model}
+            "provider": "claude", "model": model,
+            "session_id": str(data.get("session_id", "") or "")}
 
 
 def run_claude(text: str, model: str, timeout: float) -> str:
@@ -174,7 +175,8 @@ def _run_openrouter(text: str, model: str, timeout: float) -> dict:
             reasoning = json.dumps(details, ensure_ascii=False)
         else:
             reasoning = ""
-    return {"response": content, "reasoning": reasoning, "provider": "openrouter", "model": model}
+    return {"response": content, "reasoning": reasoning, "provider": "openrouter", "model": model,
+            "session_id": str(data.get("id", "") or "")}
 
 
 def run_openrouter(text: str, model: str, timeout: float) -> str:
@@ -211,9 +213,11 @@ def extract_json(text: str) -> dict:
 def _from_list(entry: dict, answer: str, source: str, llm: dict | None = None) -> dict:
     out = {"valid": True, "niche": entry["niche"], "matched": entry["name"], "source": source,
            "comment": answer_bank.comment_for(entry, answer),
-           "llm_provider": "", "llm_model": "", "llm_reasoning": "", "llm_response": ""}
+           "llm_provider": "", "llm_model": "", "llm_session_id": "",
+           "llm_reasoning": "", "llm_response": ""}
     if llm:
         out.update({"llm_provider": llm["provider"], "llm_model": llm["model"],
+                    "llm_session_id": llm["session_id"],
                     "llm_reasoning": llm["reasoning"], "llm_response": llm["response"]})
     return out
 
@@ -252,4 +256,5 @@ def score(prompt: str, answer: str) -> dict:
     comment = str(verdict.get("comment", ""))[:200]
     return {"valid": valid, "niche": niche, "comment": comment, "matched": None, "source": "ai",
             "llm_provider": detail["provider"], "llm_model": detail["model"],
+            "llm_session_id": detail["session_id"],
             "llm_reasoning": detail["reasoning"], "llm_response": detail["response"]}

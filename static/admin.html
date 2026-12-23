@@ -173,10 +173,10 @@ function card(c, data) {
   const renderPast = (h, i) => {
     const n = h.round || i + 1;
     const pending = h.source === "pending" || !!h.pending;
-    const score = pending ? "…" : h.valid ? `+${Number(h.degrees).toFixed(1)}°` : h.expired ? "⏱ 0°" : "✗ 0°";
-    const niche = pending ? "pending" : `niche ${Number(h.niche) || 0}/100`;
+    const score = h.valid ? `+${Number(h.degrees).toFixed(1)}°` : h.expired ? "⏱ 0°" : "✗ 0°";
+    const niche = `niche ${Number(h.niche) || 0}/100`;
     const bad = !pending && !h.valid;
-    const route = pending ? ["pending", "Pending · waiting for LLM"]
+    const route = pending ? ["", ""]
       : h.expired || h.source === "timeout" ? ["timeout", "Timed out"]
       : h.source === "list" ? ["list", "List match · no LLM"]
       : h.source === "list+ai" ? ["list-ai", "LLM matched list entry"]
@@ -206,8 +206,8 @@ function card(c, data) {
       <div class="pprompt">${esc(h.prompt || "—")}</div>
       <div class="plabel">Answer ${esc(n)}</div>
       <div class="panswer${bad ? " bad" : ""}"><span>${esc(h.answer || "—")}</span>
-        <span class="score">${esc(niche)} · ${esc(score)}</span></div>
-      <span class="src ${esc(route[0])}">${esc(route[1])}</span>
+        <span class="score">${pending ? "Pending" : `${esc(niche)} · ${esc(score)}`}</span></div>
+      ${pending ? "" : `<span class="src ${esc(route[0])}">${esc(route[1])}</span>`}
       ${matched}${comment}${llm}
     </div>`;
   };

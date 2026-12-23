@@ -82,6 +82,7 @@
   .past .src.list-ai { background: #f6e7b8; color: var(--gold-ink); }
   .past .src.ai { background: #dce9f2; color: #27506b; }
   .past .src.timeout { background: #f6dcd8; color: var(--red); }
+  .past .src.pending { background: #eee7d4; color: var(--muted); }
   .past .matched, .past .comment { font-size: 12px; margin-top: 4px; color: var(--muted); }
   .past .comment { font-style: italic; }
   .llm { margin-top: 8px; padding-top: 8px; border-top: 1px dashed var(--line); }
@@ -171,10 +172,12 @@ function card(c, data) {
   const attempts = [...new Set([...byAttempt.keys(), currentAttempt])].sort((a, b) => b - a);
   const renderPast = (h, i) => {
     const n = h.round || i + 1;
-    const score = h.valid ? `+${Number(h.degrees).toFixed(1)}°` : h.expired ? "⏱ 0°" : "✗ 0°";
-    const niche = `niche ${Number(h.niche) || 0}/100`;
-    const bad = !h.valid;
-    const route = h.expired || h.source === "timeout" ? ["timeout", "Timed out"]
+    const pending = h.source === "pending" || !!h.pending;
+    const score = pending ? "…" : h.valid ? `+${Number(h.degrees).toFixed(1)}°` : h.expired ? "⏱ 0°" : "✗ 0°";
+    const niche = pending ? "pending" : `niche ${Number(h.niche) || 0}/100`;
+    const bad = !pending && !h.valid;
+    const route = pending ? ["pending", "Pending · waiting for LLM"]
+      : h.expired || h.source === "timeout" ? ["timeout", "Timed out"]
       : h.source === "list" ? ["list", "List match · no LLM"]
       : h.source === "list+ai" ? ["list-ai", "LLM matched list entry"]
       : h.source === "ai" ? ["ai", "Not on list · LLM scored"]

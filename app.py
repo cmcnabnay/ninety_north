@@ -53,6 +53,7 @@ app.mount("/static", StaticFiles(directory=HERE / "static"), name="static")
 RUNS: dict[str, dict] = {}
 FAILS: dict[str, int] = {}   # name -> number of failed runs so far
 CLIENTS: dict[str, dict] = {}  # client_id -> live presence reported by a connected page
+PENDING: dict[str, dict[int, dict]] = {}  # run_id -> {round: pending answer awaiting the judge}
 LOCK = threading.Lock()
 PRESENCE_LOCK = threading.Lock()
 SERVER_STARTED = time.time()
@@ -249,6 +250,19 @@ def presence(req: PresenceRequest, request: Request) -> dict:
         # Keep earlier attempts' answers when the page starts a new attempt and resets its list.
         kept = [h for h in (prev.get("history", []) if prev else [])
                 if h.get("attempt") != attempt]
+        merged = kept + incoming
+        # Show an answer as pending on /admin while the judge is still working on it.
+        if req.run_id:
+            pend = PENDING.get(req.run_id)
+            if pend:
+                for rnd, item in list(pend.items()):
+                    if any(h.get("attempt") == attempt and h.get("round") == item["round"]
+                           for h in incoming):
+                        pend.pop(rnd, None)
+                    elif item["attempt"] == attempt:
+                        merged.append(item)
+                if not pend:
+                    PENDING.pop(req.run_id, None)
         CLIENTS[req.client_id] = {
             "client_id": req.client_id,
             "ip": _client_ip(request),
@@ -260,7 +274,7 @@ def presence(req: PresenceRequest, request: Request) -> dict:
             "round": req.round,
             "prompt": req.prompt,
             "typed": req.typed,
-            "history": (kept + incoming)[-MAX_HISTORY:],
+            "history": merged[-MAX_HISTORY:],
             "box_lat": round(req.box_lat, 1),
             "climbed": round(req.climbed, 1),
             "tier": req.tier,
@@ -275,7 +289,9 @@ def presence(req: PresenceRequest, request: Request) -> dict:
 def presence_leave(req: LeaveRequest) -> dict:
     """Remove a page immediately when it closes or navigates away."""
     with PRESENCE_LOCK:
-        CLIENTS.pop(req.client_id, None)
+        prev = CLIENTS.pop(req.client_id, None)
+        if prev and prev.get("run_id"):
+            PENDING.pop(prev["run_id"], None)
     return {"ok": True}
 
 
@@ -285,7 +301,15 @@ def admin_live() -> dict:
     with PRESENCE_LOCK:
         stale = [cid for cid, c in CLIENTS.items() if now - c["last_seen"] > PRESENCE_TTL]
         for cid in stale:
-            CLIENTS.pop(cid, None)
+            gone = CLIENTS.pop(cid, None)
+            if gone and gone.get("run_id"):
+                PENDING.pop(gone["run_id"], None)
+        for run_id in list(PENDING):
+            for rnd, item in list(PENDING[run_id].items()):
+                if now - item["pending_since"] > PRESENCE_TTL:
+                    PENDING[run_id].pop(rnd, None)
+            if not PENDING[run_id]:
+                PENDING.pop(run_id, None)
         clients = sorted(CLIENTS.values(), key=lambda c: (
             {"playing": 0, "rules": 1, "name": 2, "finished": 3, "revealed": 4}.get(c["phase"], 5),
             c["name"].lower(), c["connected_since"]))
@@ -350,9 +374,23 @@ def answer(run_id: str, req: AnswerRequest) -> dict:
             raise HTTPException(409, "There's still time on the clock.")
         if not text:
             raise HTTPException(400, "Type an answer first.")
+        # Record the answer as pending before the judge runs so /admin can show it immediately.
+        pending_item = {
+            "attempt": run["attempt"], "round": req.round + 1,
+            "prompt": run["prompts"][req.round], "answer": text,
+            "valid": False, "expired": False, "niche": 0, "degrees": 0.0,
+            "matched": "", "source": "pending", "comment": "",
+            "llm_provider": "", "llm_model": "", "llm_session_id": "",
+            "llm_reasoning": "", "llm_response": "",
+            "pending": True, "pending_since": time.time(),
+        }
+        with PRESENCE_LOCK:
+            PENDING.setdefault(run_id, {})[req.round] = pending_item
         try:
             verdict = judge.score(run["prompts"][req.round], text)
         except judge.JudgeError as e:
+            with PRESENCE_LOCK:
+                PENDING.get(run_id, {}).pop(req.round, None)
             print(f"[judge] {e}")
             raise HTTPException(503, "The judge is unavailable. Try again.")
         verdict = _record(run, req.round, text, verdict)

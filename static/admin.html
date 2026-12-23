@@ -131,6 +131,7 @@ const fmtDuration = (s) => {
   const m = Math.floor(s / 60);
   return m < 60 ? `${m}m ${s % 60}s` : `${Math.floor(m / 60)}h ${m % 60}m`;
 };
+const fmtWhen = (epoch) => new Date(epoch * 1000).toLocaleString();
 
 function card(c, data) {
   const phase = PHASES[c.phase] || c.phase;
@@ -145,6 +146,7 @@ function card(c, data) {
   const past = (c.history || []).map((h, i) => {
     const n = h.round || i + 1;
     const score = h.valid ? `+${Number(h.degrees).toFixed(1)}°` : h.expired ? "⏱ 0°" : "✗ 0°";
+    const niche = `niche ${Number(h.niche) || 0}/100`;
     const bad = !h.valid;
     const route = h.expired || h.source === "timeout" ? ["timeout", "Timed out"]
       : h.source === "list" ? ["list", "List match · no LLM"]
@@ -172,7 +174,7 @@ function card(c, data) {
       <div class="pprompt">${esc(h.prompt || "—")}</div>
       <div class="plabel">Answer ${esc(n)}</div>
       <div class="panswer${bad ? " bad" : ""}"><span>${esc(h.answer || "—")}</span>
-        <span class="score">${esc(score)}</span></div>
+        <span class="score">${esc(niche)} · ${esc(score)}</span></div>
       <span class="src ${esc(route[0])}">${esc(route[1])}</span>
       ${matched}${comment}${llm}
     </div>`;
@@ -216,7 +218,7 @@ function card(c, data) {
       <div class="bar"><i style="width:${pct}%"></i></div>
     </div>
     <footer>
-      <span>session ${esc(c.client_id.slice(0, 8))}</span>
+      <span>server started ${esc(fmtWhen(data.server_started))}</span>
       <span>seen ${esc(Math.max(0, Math.round(data.now - c.last_seen)))}s ago</span>
     </footer>
   </article>`;

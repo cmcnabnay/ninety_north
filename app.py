@@ -54,6 +54,7 @@ FAILS: dict[str, int] = {}   # name -> number of failed runs so far
 CLIENTS: dict[str, dict] = {}  # client_id -> live presence reported by a connected page
 LOCK = threading.Lock()
 PRESENCE_LOCK = threading.Lock()
+SERVER_STARTED = time.time()
 
 db.init()
 
@@ -74,6 +75,7 @@ class PresenceAnswer(BaseModel):
     answer: str = Field(default="", max_length=120)
     valid: bool = False
     expired: bool = False
+    niche: int = Field(default=0, ge=0, le=100)
     degrees: float = Field(default=0.0, ge=0.0, le=GOAL_DEG)
     matched: str = Field(default="", max_length=200)
     source: str = Field(default="", max_length=40)
@@ -275,7 +277,8 @@ def admin_live() -> dict:
         clients = sorted(CLIENTS.values(), key=lambda c: (
             {"playing": 0, "rules": 1, "name": 2, "finished": 3, "revealed": 4}.get(c["phase"], 5),
             c["name"].lower(), c["connected_since"]))
-    return {"now": now, "rounds": ROUNDS, "goal_deg": GOAL_DEG,
+    return {"now": now, "server_started": SERVER_STARTED,
+            "rounds": ROUNDS, "goal_deg": GOAL_DEG,
             "prompt_seconds": PROMPT_SECONDS, "clients": clients}
 
 

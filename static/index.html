@@ -426,6 +426,7 @@ function presenceSnapshot() {
       answer: String(a.answer || "").slice(0, 120),
       valid: !!a.valid,
       expired: !!a.expired,
+      niche: Number(a.niche) || 0,
       degrees: Number(a.degrees) || 0,
       matched: String(a.matched || "").slice(0, 200),
       source: String(a.source || "").slice(0, 40),

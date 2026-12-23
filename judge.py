@@ -16,6 +16,7 @@ import re
 import shutil
 import subprocess
 import tempfile
+import time
 import urllib.error
 import urllib.request
 
@@ -27,7 +28,21 @@ FALLBACK_MODEL = (os.environ.get("REVEAL_JUDGE_FALLBACK_MODEL")
 FALLBACK_URL = "https://openrouter.ai/api/v1/chat/completions"
 TIMEOUT_S = 45
 # Sessions run in an empty folder so no project files or CLAUDE.md are loaded.
-_WORKDIR = tempfile.mkdtemp(prefix="niche-judge-")
+# Name the folder with the server start time instead of a random suffix, so the matching
+# ~/.claude/projects/-tmp-niche-judge-<timestamp> folder is easy to identify.
+def _make_workdir() -> str:
+    base = os.path.join(tempfile.gettempdir(), f"niche-judge-{time.strftime('%Y-%m-%d-%H-%M-%S')}")
+    path, n = base, 1
+    while True:
+        try:
+            os.mkdir(path)
+            return path
+        except FileExistsError:
+            n += 1
+            path = f"{base}-{n}"
+
+
+_WORKDIR = _make_workdir()
 
 BANDS = """    0-9    the single most obvious answer; almost everyone says it first
     10-19  one of the top handful of obvious answers

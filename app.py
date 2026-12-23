@@ -33,6 +33,7 @@ MAX_ANSWER = 80
 PROMPT_SECONDS = 30    # each prompt expires this long after it is shown; a late answer scores 0
 GRACE_SECONDS = 1.5    # allowance for network delay on an answer sent just before the buzzer
 PRESENCE_TTL = 30.0    # a connected page is dropped from the live view after this many silent seconds
+MAX_HISTORY = 40       # keep the latest answers across attempts for the live /admin view
 
 
 def degrees_for(niche: float, exponent: float = EXPONENTS[0]) -> float:
@@ -70,6 +71,7 @@ class AnswerRequest(BaseModel):
 
 
 class PresenceAnswer(BaseModel):
+    attempt: int = Field(default=1, ge=0, le=10000)
     round: int = Field(default=0, ge=0, le=ROUNDS)
     prompt: str = Field(default="", max_length=200)
     answer: str = Field(default="", max_length=120)
@@ -236,8 +238,17 @@ def _device_label(user_agent: str) -> str:
 def presence(req: PresenceRequest, request: Request) -> dict:
     """Record what a connected page is doing, for the live /admin view."""
     now = time.time()
+    attempt = req.attempt if req.attempt > 0 else 1
+    incoming = []
+    for h in req.history[-ROUNDS:]:
+        item = h.model_dump()
+        item["attempt"] = attempt
+        incoming.append(item)
     with PRESENCE_LOCK:
         prev = CLIENTS.get(req.client_id)
+        # Keep earlier attempts' answers when the page starts a new attempt and resets its list.
+        kept = [h for h in (prev.get("history", []) if prev else [])
+                if h.get("attempt") != attempt]
         CLIENTS[req.client_id] = {
             "client_id": req.client_id,
             "ip": _client_ip(request),
@@ -249,7 +260,7 @@ def presence(req: PresenceRequest, request: Request) -> dict:
             "round": req.round,
             "prompt": req.prompt,
             "typed": req.typed,
-            "history": [h.model_dump() for h in req.history[:ROUNDS]],
+            "history": (kept + incoming)[-MAX_HISTORY:],
             "box_lat": round(req.box_lat, 1),
             "climbed": round(req.climbed, 1),
             "tier": req.tier,

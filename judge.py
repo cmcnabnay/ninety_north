@@ -70,6 +70,8 @@ Judge it:
   (valid: false). Decide validity first, before thinking about how niche it is.
 - niche: 0-100, using these bands (pick the band first, then a number inside it):
 {bands}
+  Use the whole 90-100 band. Give exactly 100 to an answer you know is real that is about as
+  obscure as the list's own 100 entry, or more so. Don't hold back to 90-98 just to be safe.
   Use 0 if invalid.
 - comment: one short, playful sentence (max 20 words) explaining the score.
 

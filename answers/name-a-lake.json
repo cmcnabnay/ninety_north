@@ -71,10 +71,26 @@
    ]
   },
   {
+   "name": "Lake Lewisville",
+   "niche": 27,
+   "aliases": [
+    "Lewisville Lake",
+    "Lewisville"
+   ]
+  },
+  {
    "name": "Lake Titicaca",
    "niche": 28,
    "aliases": [
     "Titicaca"
+   ]
+  },
+  {
+   "name": "Grapevine Lake",
+   "niche": 29,
+   "aliases": [
+    "Lake Grapevine",
+    "Grapevine"
    ]
   },
   {

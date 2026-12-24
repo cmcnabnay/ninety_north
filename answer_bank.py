@@ -31,14 +31,36 @@ def slug(prompt: str) -> str:
     return re.sub(r"[^a-z0-9]+", "-", text.lower()).strip("-")
 
 
-def key(text: str) -> str:
-    """Compact comparison key: 'The Spider-Man ' and 'spiderman' both become 'spiderman'."""
+def words(text: str) -> list[str]:
+    """Plain lowercase words, without accents, punctuation or a leading article."""
     text = unicodedata.normalize("NFKD", text).encode("ascii", "ignore").decode().casefold()
     text = text.replace("&", " and ")
     text = re.sub(r"[^a-z0-9 ]+", " ", text).split()
     if len(text) > 1 and text[0] in ("the", "a", "an"):
         text = text[1:]
-    return "".join(text)
+    return text
+
+
+def key(text: str) -> str:
+    """Compact comparison key: 'The Spider-Man ' and 'spiderman' both become 'spiderman'."""
+    return "".join(words(text))
+
+
+def _ratio(a: str, b: str) -> float:
+    return difflib.SequenceMatcher(None, a, b).ratio()
+
+
+def extra_word(a: list[str], b: list[str]) -> bool:
+    """True when one name has a whole word the other lacks ('Mt Brighton' and 'Brighton').
+
+    That is usually a different thing, not a misspelling. A stray space ('whis tler') is not
+    an extra word: dropping either piece makes the match worse, not better.
+    """
+    if len(a) == len(b):
+        return False
+    longer, shorter = (a, b) if len(a) > len(b) else (b, a)
+    target, full = "".join(shorter), _ratio("".join(longer), "".join(shorter))
+    return any(_ratio("".join(longer[:i] + longer[i + 1:]), target) > full for i in range(len(longer)))
 
 
 def path_for(prompt: str) -> Path:
@@ -50,6 +72,7 @@ class Bank:
         self.entries = entries
         self.by_name = {e["name"]: e for e in entries}
         self.keys: dict[str, dict] = {}
+        self.words = {key(t): words(t) for e in entries for t in [*e.get("aliases", []), e["name"]]}
         owners: dict[str, set[str]] = {}
         for e in entries:
             for alias in e.get("aliases", []):
@@ -77,6 +100,8 @@ class Bank:
         best_ratio, best = scored[0]
         rivals = [r for r, c in scored[1:] if self.keys[c] is not self.keys[best]]
         if rivals and best_ratio - rivals[0] < FUZZY_MARGIN:
+            return None
+        if extra_word(words(answer), self.words[best]):
             return None
         return self.keys[best], "spelling"
 

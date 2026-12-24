@@ -29,7 +29,7 @@ The settings are `ROUNDS`, `GOAL_DEG`, `MAX_ANSWER_DEG` and `NICHE_EXPONENT` in 
 | `static/admin.html` | live `/admin` dashboard of connected players |
 
 ## Answer lists
-Every prompt has a list in `answers/<slug>.json` of up to 100 valid answers. Claude rated each one from 1 to 100 for how niche it is, using the same scale as the judge. Each list has exactly one 1 (the most obvious answer) and one 100 (the most niche), so the judge scores unlisted answers from 2 to 99. Each answer also has aliases (other names for the same thing). An answer is scored like this:
+Every prompt has a list in `answers/<slug>.json` of up to 100 valid answers. Claude rated each one from 1 to 100 for how niche it is, using the same scale as the judge. Each list has exactly one 1 (the most obvious answer) and one 100 (the most niche). The judge can still score an unlisted answer anywhere from 0 to 100. Each answer also has aliases (other names for the same thing). An answer is scored like this:
 
 1. **On the list.** If it matches a name or alias (case, accents, punctuation and a leading "the" don't matter) or is a close misspelling, it gets the list's score right away, with no Claude call. An alias that two entries share (for example "Adams" for the presidents) doesn't count for either one.
 2. **Another name for a list entry.** Otherwise `claude -p` sees the whole list. If the answer is the same thing under another name, or a misspelling too loose to match in step 1, Claude names the entry and the list's score is used. The comment says "Counted as …".

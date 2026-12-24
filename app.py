@@ -32,7 +32,8 @@ EXPONENTS = (1.0, 0.8, 0.6, 0.4, 0.2)
 MAX_ANSWER = 80
 PROMPT_SECONDS = 30    # each prompt expires this long after it is shown; a late answer scores 0
 GRACE_SECONDS = 1.5    # allowance for network delay on an answer sent just before the buzzer
-PRESENCE_TTL = 30.0    # a connected page is dropped from the live view after this many silent seconds
+PRESENCE_TTL = 30.0    # an open page this many seconds silent is shown as asleep on /admin
+PRESENCE_MAX_SILENCE = 12 * 3600.0  # a page that never said goodbye (crash, dead battery) is dropped after this
 MAX_HISTORY = 40       # keep the latest answers across attempts for the live /admin view
 
 
@@ -53,6 +54,7 @@ app.mount("/static", StaticFiles(directory=HERE / "static"), name="static")
 RUNS: dict[str, dict] = {}
 FAILS: dict[str, int] = {}   # name -> number of failed runs so far
 CLIENTS: dict[str, dict] = {}  # client_id -> live presence reported by a connected page
+LEFT_PAGES: dict[str, float] = {}  # page_id -> when that page load closed, so a late report can't bring it back
 PENDING: dict[str, dict[int, dict]] = {}  # run_id -> {round: pending answer awaiting the judge}
 LOCK = threading.Lock()
 PRESENCE_LOCK = threading.Lock()
@@ -92,6 +94,7 @@ class PresenceAnswer(BaseModel):
 
 class PresenceRequest(BaseModel):
     client_id: str = Field(min_length=1, max_length=80)
+    page_id: str = Field(default="", max_length=80)  # one page load; a refresh keeps client_id only
     name: str = Field(default="", max_length=120)
     phase: str = Field(default="loading", max_length=40)
     round: int = Field(default=0, ge=0, le=ROUNDS)
@@ -108,6 +111,7 @@ class PresenceRequest(BaseModel):
 
 class LeaveRequest(BaseModel):
     client_id: str = Field(min_length=1, max_length=80)
+    page_id: str = Field(default="", max_length=80)
 
 
 TIMES_UP = {"valid": False, "niche": 0, "comment": "Time's up! The prompt expired.", "expired": True,
@@ -246,6 +250,8 @@ def presence(req: PresenceRequest, request: Request) -> dict:
         item["attempt"] = attempt
         incoming.append(item)
     with PRESENCE_LOCK:
+        if req.page_id in LEFT_PAGES:
+            return {"ok": True}
         prev = CLIENTS.get(req.client_id)
         # Keep earlier attempts' answers when the page starts a new attempt and resets its list.
         kept = [h for h in (prev.get("history", []) if prev else [])
@@ -265,6 +271,7 @@ def presence(req: PresenceRequest, request: Request) -> dict:
                     PENDING.pop(req.run_id, None)
         CLIENTS[req.client_id] = {
             "client_id": req.client_id,
+            "page_id": req.page_id,
             "ip": _client_ip(request),
             "device": _device_label(request.headers.get("user-agent", "")),
             "connected_since": prev["connected_since"] if prev else now,
@@ -289,6 +296,14 @@ def presence(req: PresenceRequest, request: Request) -> dict:
 def presence_leave(req: LeaveRequest) -> dict:
     """Remove a page immediately when it closes or navigates away."""
     with PRESENCE_LOCK:
+        now = time.time()
+        for pid in [p for p, t in LEFT_PAGES.items() if now - t > 300]:
+            LEFT_PAGES.pop(pid)
+        if req.page_id:
+            LEFT_PAGES[req.page_id] = now
+            current = CLIENTS.get(req.client_id)
+            if current and current["page_id"] != req.page_id:
+                return {"ok": True}  # the tab was refreshed and its new page already reported in
         prev = CLIENTS.pop(req.client_id, None)
         if prev and prev.get("run_id"):
             PENDING.pop(prev["run_id"], None)
@@ -299,7 +314,7 @@ def presence_leave(req: LeaveRequest) -> dict:
 def admin_live() -> dict:
     now = time.time()
     with PRESENCE_LOCK:
-        stale = [cid for cid, c in CLIENTS.items() if now - c["last_seen"] > PRESENCE_TTL]
+        stale = [cid for cid, c in CLIENTS.items() if now - c["last_seen"] > PRESENCE_MAX_SILENCE]
         for cid in stale:
             gone = CLIENTS.pop(cid, None)
             if gone and gone.get("run_id"):
@@ -315,7 +330,7 @@ def admin_live() -> dict:
             c["name"].lower(), c["connected_since"]))
         # Once a player has revealed their gift, send it along. It comes from the server's own run
         # record, never from what the page reports.
-        clients = [{**c, "reveal": RUNS.get(c["run_id"], {}).get("reveal")
+        clients = [{**c, "asleep": now - c["last_seen"] > PRESENCE_TTL, "reveal": RUNS.get(c["run_id"], {}).get("reveal")
                     if c["phase"] == "revealed" else None} for c in clients]
     return {"now": now, "server_started": SERVER_STARTED,
             "rounds": ROUNDS, "goal_deg": GOAL_DEG,

@@ -410,11 +410,27 @@ async function api(path, body) {
 const err = (msg) => { const e = $("error"); if (e) e.textContent = msg || ""; };
 
 /* ================= live presence for /admin ================= */
-let presenceTimer = 0;
+let stopTicker = null;
+const newPageId = () => `${Date.now().toString(36)}-${Math.random().toString(36).slice(2)}`;
+let pageId = newPageId();   // this page load; CLIENT_ID stays the same when the tab is refreshed
+// Browsers slow a hidden tab's timers to about one a minute, but not a worker's, so tick from there.
+function startTicker(fn) {
+  try {
+    const url = URL.createObjectURL(new Blob(["setInterval(() => postMessage(0), 1000)"],
+                                             { type: "text/javascript" }));
+    const worker = new Worker(url);
+    worker.onmessage = fn;
+    return () => { worker.terminate(); URL.revokeObjectURL(url); };
+  } catch {
+    const timer = setInterval(fn, 1000);
+    return () => clearInterval(timer);
+  }
+}
 function presenceSnapshot() {
   const input = $("answer");
   return {
     client_id: CLIENT_ID,
+    page_id: pageId,
     name: S.name,
     phase: S.phase,
     round: S.phase === "playing" ? S.round + 1 : 0,
@@ -453,12 +469,18 @@ function sendPresence() {
 }
 function startPresence() {
   sendPresence();
-  presenceTimer = setInterval(sendPresence, 1000);
+  stopTicker = startTicker(sendPresence);
   document.addEventListener("visibilitychange", sendPresence);
   addEventListener("focus", sendPresence);
+  addEventListener("pageshow", (e) => {   // back button restored this page after it said goodbye
+    if (!e.persisted) return;
+    pageId = newPageId();
+    stopTicker = startTicker(sendPresence);
+    sendPresence();
+  });
   addEventListener("pagehide", () => {
-    clearInterval(presenceTimer);
-    const body = JSON.stringify({ client_id: CLIENT_ID });
+    stopTicker();
+    const body = JSON.stringify({ client_id: CLIENT_ID, page_id: pageId });
     if (navigator.sendBeacon)
       navigator.sendBeacon("/api/presence/leave", new Blob([body], { type: "application/json" }));
     else

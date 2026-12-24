@@ -41,6 +41,9 @@
   .badge.playing { background: #f6e7b8; color: var(--gold-ink); }
   .badge.rules, .badge.name { background: #dce9f2; color: #27506b; }
   .badge.finished { background: #f6dcd8; color: var(--red); }
+  .badges { flex: none; display: flex; gap: 6px; flex-wrap: wrap; justify-content: flex-end; }
+  .badge.asleep { background: #e4e1ee; color: #574b7a; }
+  .card.asleep { opacity: .75; }
   .badge.revealed { background: #d9f0e3; color: #1d6b43; }
   .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px 14px; margin-bottom: 10px; }
   .field { min-width: 0; }
@@ -243,15 +246,16 @@ function card(c, data) {
     <span class="label">Past prompts &amp; answers</span>
     ${attemptHtml}
   </div>`;
-  const seconds = playing && c.seconds_left != null
+  const seconds = playing && !c.asleep && c.seconds_left != null
     ? `<div class="value mono">${fmtTime(c.seconds_left)} left</div>` : "—";
   const pct = Math.min(100, Math.max(0, c.climbed / data.goal_deg * 100));
   const attempt = c.attempt ? `Attempt ${c.attempt}` : "—";
   const connected = fmtDuration(data.now - c.connected_since);
-  return `<article class="card">
+  return `<article class="card${c.asleep ? " asleep" : ""}">
     <div class="top">
       <div class="who">${esc(c.name || "No name selected")}</div>
-      <span class="badge ${esc(c.phase)}">${esc(phase)}</span>
+      <span class="badges">${c.asleep ? '<span class="badge asleep">Asleep</span> ' : ""}<span
+        class="badge ${esc(c.phase)}">${esc(phase)}</span></span>
     </div>
     <div class="grid">
       <div class="field"><span class="label">Attempt</span><div class="value">${esc(attempt)}</div></div>
@@ -276,7 +280,7 @@ function card(c, data) {
     ${history}
     <footer>
       <span>server started ${esc(fmtWhen(data.server_started))}</span>
-      <span>seen ${esc(Math.max(0, Math.round(data.now - c.last_seen)))}s ago</span>
+      <span>seen ${esc(fmtDuration(data.now - c.last_seen))} ago</span>
     </footer>
   </article>`;
 }

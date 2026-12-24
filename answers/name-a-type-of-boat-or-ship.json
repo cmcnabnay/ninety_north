@@ -5,7 +5,7 @@
  "answers": [
   {
    "name": "Sailboat",
-   "niche": 3,
+   "niche": 1,
    "aliases": [
     "sailing boat"
    ]
@@ -627,6 +627,11 @@
   {
    "name": "Luzzu",
    "niche": 92,
+   "aliases": []
+  },
+  {
+   "name": "Bragozzo",
+   "niche": 100,
    "aliases": []
   }
  ]

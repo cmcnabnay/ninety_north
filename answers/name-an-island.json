@@ -5,7 +5,7 @@
  "answers": [
   {
    "name": "Hawaii",
-   "niche": 8,
+   "niche": 1,
    "aliases": [
     "Big Island",
     "Island of Hawaii"
@@ -609,6 +609,14 @@
    "name": "Inaccessible Island",
    "niche": 93,
    "aliases": []
+  },
+  {
+   "name": "Kaffeklubben Island",
+   "niche": 100,
+   "aliases": [
+    "Kaffeklubben",
+    "Coffee Club Island"
+   ]
   }
  ]
 }

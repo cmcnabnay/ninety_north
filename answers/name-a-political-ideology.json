@@ -5,7 +5,7 @@
  "answers": [
   {
    "name": "Communism",
-   "niche": 2,
+   "niche": 1,
    "aliases": [
     "Communist"
    ]
@@ -646,6 +646,14 @@
    "niche": 95,
    "aliases": [
     "Posadist"
+   ]
+  },
+  {
+   "name": "Makhaevism",
+   "niche": 100,
+   "aliases": [
+    "Machajskism",
+    "Makhaevshchina"
    ]
   }
  ]

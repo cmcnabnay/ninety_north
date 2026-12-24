@@ -5,7 +5,7 @@
  "answers": [
   {
    "name": "Dollar",
-   "niche": 2,
+   "niche": 1,
    "aliases": [
     "US dollar",
     "USD",
@@ -821,6 +821,13 @@
    "aliases": [
     "ekuele",
     "Equatorial Guinean ekwele"
+   ]
+  },
+  {
+   "name": "Lundy puffin",
+   "niche": 100,
+   "aliases": [
+    "Puffin"
    ]
   }
  ]

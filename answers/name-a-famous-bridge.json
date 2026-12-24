@@ -5,7 +5,7 @@
  "answers": [
   {
    "name": "Golden Gate Bridge",
-   "niche": 2,
+   "niche": 1,
    "aliases": [
     "Golden Gate"
    ]
@@ -682,6 +682,11 @@
    "aliases": [
     "Ponte Hercílio Luz"
    ]
+  },
+  {
+   "name": "Karamagara Bridge",
+   "niche": 100,
+   "aliases": []
   }
  ]
 }

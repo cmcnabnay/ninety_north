@@ -5,7 +5,7 @@
  "answers": [
   {
    "name": "Christopher Columbus",
-   "niche": 2,
+   "niche": 1,
    "aliases": [
     "Columbus",
     "Cristoforo Colombo",
@@ -717,6 +717,13 @@
    "aliases": [
     "Quirós",
     "Queiros"
+   ]
+  },
+  {
+   "name": "Euthymenes",
+   "niche": 100,
+   "aliases": [
+    "Euthymenes of Massalia"
    ]
   }
  ]

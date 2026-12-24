@@ -5,7 +5,7 @@
  "answers": [
   {
    "name": "Alabama Crimson Tide",
-   "niche": 2,
+   "niche": 1,
    "aliases": [
     "Alabama",
     "Bama",
@@ -805,6 +805,13 @@
    "aliases": [
     "Saint John's (MN)",
     "Johnnies"
+   ]
+  },
+  {
+   "name": "Finlandia Lions",
+   "niche": 100,
+   "aliases": [
+    "Finlandia University Lions"
    ]
   }
  ]

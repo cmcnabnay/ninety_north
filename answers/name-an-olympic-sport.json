@@ -5,7 +5,7 @@
  "answers": [
   {
    "name": "Swimming",
-   "niche": 4,
+   "niche": 1,
    "aliases": [
     "Pool swimming"
    ]
@@ -659,6 +659,13 @@
    "name": "Water skiing",
    "niche": 98,
    "aliases": []
+  },
+  {
+   "name": "Kaatsen",
+   "niche": 100,
+   "aliases": [
+    "Frisian handball"
+   ]
   }
  ]
 }

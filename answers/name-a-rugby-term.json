@@ -5,7 +5,7 @@
  "answers": [
   {
    "name": "Try",
-   "niche": 2,
+   "niche": 1,
    "aliases": [
     "touchdown try"
    ]
@@ -702,6 +702,13 @@
    "niche": 94,
    "aliases": [
     "ninety-nine call"
+   ]
+  },
+  {
+   "name": "Goal from mark",
+   "niche": 100,
+   "aliases": [
+    "Goal from a mark"
    ]
   }
  ]

@@ -548,9 +548,7 @@
   {
    "name": "Dave Clark",
    "niche": 88,
-   "aliases": [
-    "Dave"
-   ]
+   "aliases": []
   },
   {
    "name": "Charlie Rose",
@@ -599,6 +597,13 @@
    "aliases": []
   },
   {
+   "name": "Max Arciniega",
+   "niche": 93,
+   "aliases": [
+    "Maximino Arciniega"
+   ]
+  },
+  {
    "name": "Herr Herzog",
    "niche": 94,
    "aliases": [
@@ -631,6 +636,35 @@
    "aliases": []
   },
   {
+   "name": "Dave",
+   "niche": 96,
+   "aliases": [
+    "Dave the therapist",
+    "Marie's therapist",
+    "Marie's therapist Dave"
+   ]
+  },
+  {
+   "name": "Farley",
+   "niche": 97,
+   "aliases": []
+  },
+  {
+   "name": "Stephanie Doswell",
+   "niche": 97,
+   "aliases": [
+    "Marie's realtor"
+   ]
+  },
+  {
+   "name": "Bobby Kee",
+   "niche": 98,
+   "aliases": [
+    "Officer Bobby Kee",
+    "Officer Kee"
+   ]
+  },
+  {
    "name": "Gomez's wife Blanca",
    "niche": 99,
    "aliases": [
@@ -644,43 +678,10 @@
   },
   {
    "name": "Mrs. Peyketewa",
-   "niche": 99,
-   "aliases": []
-  },
-  {
-   "name": "Max Arciniega",
    "niche": 100,
-   "aliases": []
-  },
-  {
-   "name": "Skyler's divorce lawyer Pamela's colleague Sobchak",
-   "niche": 100,
-   "aliases": []
-  },
-  {
-   "name": "Gray Matter receptionist Farley",
-   "niche": 100,
-   "aliases": []
-  },
-  {
-   "name": "Rival dealer Gaz",
-   "niche": 100,
-   "aliases": []
-  },
-  {
-   "name": "Saul's bodyguard A-Train",
-   "niche": 100,
-   "aliases": []
-  },
-  {
-   "name": "Skyler's sister's therapist Dave",
-   "niche": 100,
-   "aliases": []
-  },
-  {
-   "name": "Sobbing hitman Jaguar",
-   "niche": 100,
-   "aliases": []
+   "aliases": [
+    "Peyketewa"
+   ]
   }
  ]
 }

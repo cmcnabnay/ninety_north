@@ -5,7 +5,7 @@
  "answers": [
   {
    "name": "Plus sign",
-   "niche": 2,
+   "niche": 1,
    "aliases": [
     "plus",
     "addition sign"
@@ -721,6 +721,14 @@
    "name": "Wreath product",
    "niche": 95,
    "aliases": []
+  },
+  {
+   "name": "Pitchfork",
+   "niche": 100,
+   "aliases": [
+    "Transversality symbol",
+    "Transverse intersection"
+   ]
   }
  ]
 }

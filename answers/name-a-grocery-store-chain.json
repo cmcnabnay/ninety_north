@@ -5,7 +5,7 @@
  "answers": [
   {
    "name": "Walmart",
-   "niche": 6,
+   "niche": 1,
    "aliases": [
     "Walmart Supercenter",
     "Walmart Neighborhood Market"
@@ -619,6 +619,11 @@
    "aliases": [
     "Checkers"
    ]
+  },
+  {
+   "name": "Pisiffik",
+   "niche": 100,
+   "aliases": []
   }
  ]
 }

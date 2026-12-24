@@ -5,7 +5,7 @@
  "answers": [
   {
    "name": "Habsburg",
-   "niche": 3,
+   "niche": 1,
    "aliases": [
     "Hapsburg",
     "House of Austria",
@@ -758,6 +758,13 @@
    "niche": 93,
    "aliases": [
     "House of Sverker"
+   ]
+  },
+  {
+   "name": "Svetoslavić",
+   "niche": 100,
+   "aliases": [
+    "House of Svetoslavić"
    ]
   }
  ]

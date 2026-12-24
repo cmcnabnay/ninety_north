@@ -5,7 +5,7 @@
  "answers": [
   {
    "name": "Wolfgang Amadeus Mozart",
-   "niche": 2,
+   "niche": 1,
    "aliases": [
     "Mozart",
     "W. A. Mozart"
@@ -710,6 +710,13 @@
    "niche": 96,
    "aliases": [
     "Kraus"
+   ]
+  },
+  {
+   "name": "Grimace",
+   "niche": 100,
+   "aliases": [
+    "Magister Grimace"
    ]
   }
  ]

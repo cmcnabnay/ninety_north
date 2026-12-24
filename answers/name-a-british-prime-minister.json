@@ -5,7 +5,7 @@
  "answers": [
   {
    "name": "Winston Churchill",
-   "niche": 2,
+   "niche": 1,
    "aliases": [
     "Churchill",
     "Sir Winston Churchill",
@@ -507,7 +507,7 @@
   },
   {
    "name": "Lord Wilmington",
-   "niche": 95,
+   "niche": 100,
    "aliases": [
     "Wilmington",
     "Spencer Compton",

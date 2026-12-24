@@ -5,7 +5,7 @@
  "answers": [
   {
    "name": "George Washington",
-   "niche": 3,
+   "niche": 1,
    "aliases": [
     "Washington",
     "General Washington"
@@ -740,6 +740,14 @@
    "niche": 94,
    "aliases": [
     "Peyton March"
+   ]
+  },
+  {
+   "name": "Zealous Bates Tower",
+   "niche": 100,
+   "aliases": [
+    "Zealous B. Tower",
+    "Zealous Tower"
    ]
   }
  ]

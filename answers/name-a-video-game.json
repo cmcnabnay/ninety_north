@@ -5,7 +5,7 @@
  "answers": [
   {
    "name": "Minecraft",
-   "niche": 3,
+   "niche": 1,
    "aliases": [
     "MC"
    ]
@@ -619,6 +619,13 @@
    "niche": 95,
    "aliases": [
     "SGGG"
+   ]
+  },
+  {
+   "name": "Germs: Nerawareta Machi",
+   "niche": 100,
+   "aliases": [
+    "Germs"
    ]
   }
  ]

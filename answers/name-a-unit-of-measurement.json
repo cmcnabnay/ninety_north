@@ -1,0 +1,701 @@
+{
+ "prompt": "Name a unit of measurement",
+ "model": "sonnet",
+ "complete_set": false,
+ "answers": [
+  {
+   "name": "Meter",
+   "niche": 1,
+   "aliases": [
+    "metre",
+    "m"
+   ]
+  },
+  {
+   "name": "Inch",
+   "niche": 6,
+   "aliases": [
+    "inches",
+    "in"
+   ]
+  },
+  {
+   "name": "Foot",
+   "niche": 7,
+   "aliases": [
+    "feet",
+    "ft"
+   ]
+  },
+  {
+   "name": "Kilogram",
+   "niche": 9,
+   "aliases": [
+    "kg",
+    "kilo"
+   ]
+  },
+  {
+   "name": "Centimeter",
+   "niche": 11,
+   "aliases": [
+    "centimetre",
+    "cm"
+   ]
+  },
+  {
+   "name": "Mile",
+   "niche": 12,
+   "aliases": [
+    "miles",
+    "mi",
+    "statute mile"
+   ]
+  },
+  {
+   "name": "Pound",
+   "niche": 13,
+   "aliases": [
+    "lb",
+    "lbs",
+    "pound mass"
+   ]
+  },
+  {
+   "name": "Liter",
+   "niche": 14,
+   "aliases": [
+    "litre",
+    "L"
+   ]
+  },
+  {
+   "name": "Gram",
+   "niche": 15,
+   "aliases": [
+    "gramme",
+    "g"
+   ]
+  },
+  {
+   "name": "Second",
+   "niche": 17,
+   "aliases": [
+    "sec",
+    "s"
+   ]
+  },
+  {
+   "name": "Kilometer",
+   "niche": 18,
+   "aliases": [
+    "kilometre",
+    "km",
+    "klick"
+   ]
+  },
+  {
+   "name": "Yard",
+   "niche": 20,
+   "aliases": [
+    "yd",
+    "yards"
+   ]
+  },
+  {
+   "name": "Gallon",
+   "niche": 22,
+   "aliases": [
+    "gal"
+   ]
+  },
+  {
+   "name": "Ounce",
+   "niche": 23,
+   "aliases": [
+    "oz"
+   ]
+  },
+  {
+   "name": "Millimeter",
+   "niche": 24,
+   "aliases": [
+    "millimetre",
+    "mm"
+   ]
+  },
+  {
+   "name": "Hour",
+   "niche": 25,
+   "aliases": [
+    "hr",
+    "h"
+   ]
+  },
+  {
+   "name": "Minute",
+   "niche": 27,
+   "aliases": [
+    "min"
+   ]
+  },
+  {
+   "name": "Degree Celsius",
+   "niche": 28,
+   "aliases": [
+    "celsius",
+    "centigrade",
+    "°C"
+   ]
+  },
+  {
+   "name": "Ton",
+   "niche": 29,
+   "aliases": [
+    "short ton",
+    "long ton"
+   ]
+  },
+  {
+   "name": "Milliliter",
+   "niche": 30,
+   "aliases": [
+    "millilitre",
+    "ml"
+   ]
+  },
+  {
+   "name": "Cup",
+   "niche": 31,
+   "aliases": [
+    "cups"
+   ]
+  },
+  {
+   "name": "Watt",
+   "niche": 32,
+   "aliases": [
+    "W"
+   ]
+  },
+  {
+   "name": "Degree Fahrenheit",
+   "niche": 33,
+   "aliases": [
+    "fahrenheit",
+    "°F"
+   ]
+  },
+  {
+   "name": "Volt",
+   "niche": 34,
+   "aliases": [
+    "V"
+   ]
+  },
+  {
+   "name": "Pint",
+   "niche": 35,
+   "aliases": [
+    "pt"
+   ]
+  },
+  {
+   "name": "Ampere",
+   "niche": 36,
+   "aliases": [
+    "amp",
+    "A"
+   ]
+  },
+  {
+   "name": "Joule",
+   "niche": 37,
+   "aliases": [
+    "J"
+   ]
+  },
+  {
+   "name": "Newton",
+   "niche": 38,
+   "aliases": [
+    "N"
+   ]
+  },
+  {
+   "name": "Kelvin",
+   "niche": 39,
+   "aliases": [
+    "K"
+   ]
+  },
+  {
+   "name": "Hertz",
+   "niche": 40,
+   "aliases": [
+    "Hz"
+   ]
+  },
+  {
+   "name": "Quart",
+   "niche": 40,
+   "aliases": [
+    "qt"
+   ]
+  },
+  {
+   "name": "Acre",
+   "niche": 41,
+   "aliases": [
+    "acres"
+   ]
+  },
+  {
+   "name": "Byte",
+   "niche": 42,
+   "aliases": [
+    "B"
+   ]
+  },
+  {
+   "name": "Calorie",
+   "niche": 42,
+   "aliases": [
+    "cal"
+   ]
+  },
+  {
+   "name": "Teaspoon",
+   "niche": 43,
+   "aliases": [
+    "tsp"
+   ]
+  },
+  {
+   "name": "Light-year",
+   "niche": 43,
+   "aliases": [
+    "ly"
+   ]
+  },
+  {
+   "name": "Mole",
+   "niche": 46,
+   "aliases": [
+    "mol"
+   ]
+  },
+  {
+   "name": "Ohm",
+   "niche": 47,
+   "aliases": []
+  },
+  {
+   "name": "Decibel",
+   "niche": 47,
+   "aliases": [
+    "dB"
+   ]
+  },
+  {
+   "name": "Pascal",
+   "niche": 48,
+   "aliases": [
+    "Pa"
+   ]
+  },
+  {
+   "name": "Stone",
+   "niche": 49,
+   "aliases": [
+    "st"
+   ]
+  },
+  {
+   "name": "Horsepower",
+   "niche": 49,
+   "aliases": [
+    "hp"
+   ]
+  },
+  {
+   "name": "Bit",
+   "niche": 50,
+   "aliases": [
+    "binary digit"
+   ]
+  },
+  {
+   "name": "Hectare",
+   "niche": 50,
+   "aliases": [
+    "ha"
+   ]
+  },
+  {
+   "name": "Knot",
+   "niche": 52,
+   "aliases": [
+    "kn",
+    "kt"
+   ]
+  },
+  {
+   "name": "Candela",
+   "niche": 53,
+   "aliases": [
+    "cd"
+   ]
+  },
+  {
+   "name": "Carat",
+   "niche": 55,
+   "aliases": [
+    "ct",
+    "metric carat"
+   ]
+  },
+  {
+   "name": "Nautical mile",
+   "niche": 55,
+   "aliases": [
+    "nmi"
+   ]
+  },
+  {
+   "name": "Parsec",
+   "niche": 56,
+   "aliases": [
+    "pc"
+   ]
+  },
+  {
+   "name": "Fathom",
+   "niche": 57,
+   "aliases": [
+    "fathoms"
+   ]
+  },
+  {
+   "name": "Furlong",
+   "niche": 57,
+   "aliases": [
+    "furlongs"
+   ]
+  },
+  {
+   "name": "Lumen",
+   "niche": 58,
+   "aliases": [
+    "lm"
+   ]
+  },
+  {
+   "name": "Coulomb",
+   "niche": 59,
+   "aliases": []
+  },
+  {
+   "name": "Astronomical unit",
+   "niche": 60,
+   "aliases": [
+    "AU"
+   ]
+  },
+  {
+   "name": "Cubit",
+   "niche": 60,
+   "aliases": [
+    "cubits"
+   ]
+  },
+  {
+   "name": "Bushel",
+   "niche": 60,
+   "aliases": [
+    "bu"
+   ]
+  },
+  {
+   "name": "Radian",
+   "niche": 60,
+   "aliases": [
+    "rad"
+   ]
+  },
+  {
+   "name": "Tesla",
+   "niche": 61,
+   "aliases": [
+    "T"
+   ]
+  },
+  {
+   "name": "League",
+   "niche": 61,
+   "aliases": [
+    "leagues"
+   ]
+  },
+  {
+   "name": "Farad",
+   "niche": 62,
+   "aliases": []
+  },
+  {
+   "name": "Atmosphere",
+   "niche": 63,
+   "aliases": [
+    "atm",
+    "standard atmosphere"
+   ]
+  },
+  {
+   "name": "Angstrom",
+   "niche": 64,
+   "aliases": [
+    "Å"
+   ]
+  },
+  {
+   "name": "Electronvolt",
+   "niche": 66,
+   "aliases": [
+    "eV"
+   ]
+  },
+  {
+   "name": "Henry",
+   "niche": 68,
+   "aliases": [
+    "henries"
+   ]
+  },
+  {
+   "name": "Sievert",
+   "niche": 68,
+   "aliases": [
+    "Sv"
+   ]
+  },
+  {
+   "name": "Hand",
+   "niche": 68,
+   "aliases": [
+    "hands"
+   ]
+  },
+  {
+   "name": "Gauss",
+   "niche": 69,
+   "aliases": [
+    "Gs"
+   ]
+  },
+  {
+   "name": "Becquerel",
+   "niche": 70,
+   "aliases": [
+    "Bq"
+   ]
+  },
+  {
+   "name": "Weber",
+   "niche": 70,
+   "aliases": [
+    "Wb"
+   ]
+  },
+  {
+   "name": "Grain",
+   "niche": 70,
+   "aliases": [
+    "gr"
+   ]
+  },
+  {
+   "name": "Peck",
+   "niche": 71,
+   "aliases": []
+  },
+  {
+   "name": "Gray",
+   "niche": 72,
+   "aliases": [
+    "Gy"
+   ]
+  },
+  {
+   "name": "Siemens",
+   "niche": 72,
+   "aliases": [
+    "mho"
+   ]
+  },
+  {
+   "name": "Rod",
+   "niche": 72,
+   "aliases": [
+    "perch",
+    "pole"
+   ]
+  },
+  {
+   "name": "Chain",
+   "niche": 74,
+   "aliases": [
+    "Gunter's chain",
+    "surveyor's chain"
+   ]
+  },
+  {
+   "name": "Dram",
+   "niche": 74,
+   "aliases": [
+    "drachm"
+   ]
+  },
+  {
+   "name": "Dyne",
+   "niche": 75,
+   "aliases": [
+    "dyn"
+   ]
+  },
+  {
+   "name": "Gill",
+   "niche": 76,
+   "aliases": []
+  },
+  {
+   "name": "Roentgen",
+   "niche": 76,
+   "aliases": [
+    "röntgen"
+   ]
+  },
+  {
+   "name": "Hogshead",
+   "niche": 76,
+   "aliases": []
+  },
+  {
+   "name": "Steradian",
+   "niche": 77,
+   "aliases": [
+    "sr"
+   ]
+  },
+  {
+   "name": "Barleycorn",
+   "niche": 80,
+   "aliases": []
+  },
+  {
+   "name": "Firkin",
+   "niche": 82,
+   "aliases": []
+  },
+  {
+   "name": "Barn",
+   "niche": 82,
+   "aliases": []
+  },
+  {
+   "name": "Poise",
+   "niche": 83,
+   "aliases": []
+  },
+  {
+   "name": "Maxwell",
+   "niche": 83,
+   "aliases": [
+    "Mx"
+   ]
+  },
+  {
+   "name": "Smoot",
+   "niche": 84,
+   "aliases": [
+    "smoots"
+   ]
+  },
+  {
+   "name": "Katal",
+   "niche": 85,
+   "aliases": [
+    "kat"
+   ]
+  },
+  {
+   "name": "Oersted",
+   "niche": 85,
+   "aliases": [
+    "Oe"
+   ]
+  },
+  {
+   "name": "Stokes",
+   "niche": 86,
+   "aliases": [
+    "stoke"
+   ]
+  },
+  {
+   "name": "Scruple",
+   "niche": 86,
+   "aliases": []
+  },
+  {
+   "name": "Jansky",
+   "niche": 88,
+   "aliases": [
+    "Jy"
+   ]
+  },
+  {
+   "name": "Svedberg",
+   "niche": 89,
+   "aliases": [
+    "Svedberg unit"
+   ]
+  },
+  {
+   "name": "Darcy",
+   "niche": 90,
+   "aliases": []
+  },
+  {
+   "name": "Sverdrup",
+   "niche": 90,
+   "aliases": []
+  },
+  {
+   "name": "Langley",
+   "niche": 92,
+   "aliases": [
+    "Ly (langley)"
+   ]
+  },
+  {
+   "name": "Rayl",
+   "niche": 93,
+   "aliases": []
+  },
+  {
+   "name": "Kayser",
+   "niche": 93,
+   "aliases": []
+  },
+  {
+   "name": "Shake",
+   "niche": 94,
+   "aliases": []
+  },
+  {
+   "name": "Potrzebie",
+   "niche": 100,
+   "aliases": []
+  }
+ ]
+}

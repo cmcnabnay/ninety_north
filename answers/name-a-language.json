@@ -654,6 +654,11 @@
    "name": "Ubykh",
    "niche": 96,
    "aliases": []
+  },
+  {
+   "name": "Njerep",
+   "niche": 100,
+   "aliases": []
   }
  ]
 }

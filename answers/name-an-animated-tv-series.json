@@ -5,7 +5,7 @@
  "answers": [
   {
    "name": "The Simpsons",
-   "niche": 2,
+   "niche": 1,
    "aliases": []
   },
   {
@@ -578,6 +578,11 @@
   {
    "name": "Calvin and the Colonel",
    "niche": 98,
+   "aliases": []
+  },
+  {
+   "name": "Bucky and Pepito",
+   "niche": 100,
    "aliases": []
   }
  ]

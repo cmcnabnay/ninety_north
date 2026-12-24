@@ -5,7 +5,7 @@
  "answers": [
   {
    "name": "Goldman Sachs",
-   "niche": 2,
+   "niche": 1,
    "aliases": [
     "Goldman",
     "GS",
@@ -708,6 +708,14 @@
    "niche": 94,
    "aliases": [
     "Halsey Stuart"
+   ]
+  },
+  {
+   "name": "Hallgarten & Company",
+   "niche": 100,
+   "aliases": [
+    "Hallgarten & Co.",
+    "Hallgarten"
    ]
   }
  ]

@@ -5,7 +5,7 @@
  "answers": [
   {
    "name": "Peter Griffin",
-   "niche": 2,
+   "niche": 1,
    "aliases": [
     "Peter",
     "Petah"
@@ -578,6 +578,13 @@
    "aliases": []
   },
   {
+   "name": "Pearl Burton",
+   "niche": 90,
+   "aliases": [
+    "Pearl"
+   ]
+  },
+  {
    "name": "Anthony",
    "niche": 91,
    "aliases": []
@@ -656,13 +663,11 @@
   {
    "name": "Bert",
    "niche": 96,
-   "aliases": [
-    "Bert Griffin"
-   ]
+   "aliases": []
   },
   {
-   "name": "Harvey the Clown",
-   "niche": 97,
+   "name": "Randy Fulcher",
+   "niche": 100,
    "aliases": []
   }
  ]

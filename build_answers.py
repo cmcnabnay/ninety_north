@@ -44,7 +44,9 @@ For each answer give:
 - niche: 1-100, how niche it is as an answer to this category, using these bands:
 {bands}
   Score each one on its own merits, comparing it to the rest of the list. The most obvious
-  answer should be in the single digits.
+  answer should be in the single digits. Exactly one entry, the single most obvious, scores 1,
+  and exactly one, the most obscure of all, scores 100. Every entry must be real: if you are not
+  certain it exists, leave it out.
 - aliases: other names players might type for the SAME thing (alternate or full names,
   nicknames, translations, abbreviations, common variant spellings). Up to 6; an empty list
   is fine. An alias must never be the name of a different entry.
@@ -88,6 +90,10 @@ def _clean(raw: dict) -> tuple[list[dict], bool]:
             bands.setdefault(min(e["niche"], 99) // 10, []).append(i)
         crowded = max(bands.values(), key=len)
         del out[crowded[len(crowded) // 2]]
+    if len(out) > 1:  # exactly one 1 (the most obvious answer) and one 100 (the most niche)
+        for e in out[1:-1]:
+            e["niche"] = max(2, min(99, e["niche"]))
+        out[0]["niche"], out[-1]["niche"] = 1, 100
     return out, bool(raw.get("complete_set"))
 
 

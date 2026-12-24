@@ -5,7 +5,7 @@
  "answers": [
   {
    "name": "Mewing",
-   "niche": 2,
+   "niche": 1,
    "aliases": [
     "mew",
     "tongue posture",
@@ -21,12 +21,19 @@
     "mogs"
    ]
   },
+ {
+   "name": "Chad",
+   "niche": 12,
+   "aliases": [
+    "gigachad's little brother",
+    "chads"
+   ]
+  },
   {
-   "name": "Looksmaxxing",
+   "name": "Foid",
    "niche": 14,
    "aliases": [
-    "looksmax",
-    "looks maxing"
+    "femoid"
    ]
   },
   {
@@ -50,14 +57,6 @@
    "niche": 19,
    "aliases": [
     "hunter eye"
-   ]
-  },
-  {
-   "name": "Chad",
-   "niche": 20,
-   "aliases": [
-    "gigachad's little brother",
-    "chads"
    ]
   },
   {
@@ -105,13 +104,6 @@
    "name": "Heightmaxxing",
    "niche": 36,
    "aliases": []
-  },
-  {
-   "name": "Foid",
-   "niche": 37,
-   "aliases": [
-    "femoid"
-   ]
   },
   {
    "name": "PSL scale",
@@ -804,6 +796,13 @@
    "aliases": [
     "lefort 1",
     "Le Fort osteotomy"
+   ]
+  },
+  {
+   "name": "Zygomatic sandwich osteotomy",
+   "niche": 100,
+   "aliases": [
+    "ZSO"
    ]
   }
  ]

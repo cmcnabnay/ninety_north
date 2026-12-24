@@ -5,7 +5,7 @@
  "answers": [
   {
    "name": "Oxygen",
-   "niche": 2,
+   "niche": 1,
    "aliases": [
     "O",
     "O2"
@@ -732,6 +732,13 @@
    "aliases": [
     "Lv",
     "Ununhexium"
+   ]
+  },
+  {
+   "name": "Meitnerium",
+   "niche": 100,
+   "aliases": [
+    "Mt"
    ]
   }
  ]

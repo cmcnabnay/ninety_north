@@ -5,7 +5,7 @@
  "answers": [
   {
    "name": "Roman Empire",
-   "niche": 2,
+   "niche": 1,
    "aliases": [
     "Rome",
     "Imperial Rome",
@@ -761,6 +761,14 @@
    "aliases": [
     "Mandinka Empire",
     "Samori's Empire"
+   ]
+  },
+  {
+   "name": "Empire of Kitara",
+   "niche": 100,
+   "aliases": [
+    "Kitara",
+    "Kitara Empire"
    ]
   }
  ]

@@ -5,7 +5,7 @@
  "answers": [
   {
    "name": "Python",
-   "niche": 2,
+   "niche": 1,
    "aliases": [
     "Python 3",
     "CPython"
@@ -620,6 +620,11 @@
    "aliases": [
     "Red-lang"
    ]
+  },
+  {
+   "name": "COWSEL",
+   "niche": 100,
+   "aliases": []
   }
  ]
 }

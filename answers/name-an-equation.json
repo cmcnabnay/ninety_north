@@ -5,7 +5,7 @@
  "answers": [
   {
    "name": "Mass–energy equivalence",
-   "niche": 3,
+   "niche": 1,
    "aliases": [
     "E=mc^2",
     "Einstein's equation"
@@ -653,6 +653,13 @@
    "name": "Breit–Wheeler cross-section formula",
    "niche": 97,
    "aliases": []
+  },
+  {
+   "name": "Degasperis–Procesi equation",
+   "niche": 100,
+   "aliases": [
+    "Degasperis-Procesi"
+   ]
   }
  ]
 }

@@ -5,7 +5,7 @@
  "answers": [
   {
    "name": "Louis XIV",
-   "niche": 3,
+   "niche": 1,
    "aliases": [
     "Louis the Great",
     "The Sun King",
@@ -683,7 +683,7 @@
   },
   {
    "name": "Childebert the Adopted",
-   "niche": 97,
+   "niche": 100,
    "aliases": [
     "Childebertus Adoptivus"
    ]

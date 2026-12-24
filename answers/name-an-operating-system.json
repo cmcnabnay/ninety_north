@@ -664,6 +664,13 @@
    "aliases": [
     "RSTS"
    ]
+  },
+  {
+   "name": "EMAS",
+   "niche": 100,
+   "aliases": [
+    "Edinburgh Multiple Access System"
+   ]
   }
  ]
 }

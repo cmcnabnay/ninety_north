@@ -5,7 +5,7 @@
  "answers": [
   {
    "name": "Ming dynasty",
-   "niche": 2,
+   "niche": 1,
    "aliases": [
     "Ming",
     "Great Ming"
@@ -684,6 +684,14 @@
    "niche": 98,
    "aliases": [
     "Wang Yanzheng's Yin"
+   ]
+  },
+  {
+   "name": "Datianxing",
+   "niche": 100,
+   "aliases": [
+    "Da Tianxing",
+    "Xingyuan"
    ]
   }
  ]

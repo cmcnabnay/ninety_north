@@ -252,7 +252,9 @@ def score(prompt: str, answer: str) -> dict:
         niche = int(verdict.get("niche", 0))
     except (TypeError, ValueError):
         niche = 0
-    niche = max(0, min(100, niche)) if valid else 0
+    # 1 and 100 are reserved for the list's single most obvious and single most niche entries.
+    low, high = (2, 99) if bank else (0, 100)
+    niche = max(low, min(high, niche)) if valid else 0
     comment = str(verdict.get("comment", ""))[:200]
     return {"valid": valid, "niche": niche, "comment": comment, "matched": None, "source": "ai",
             "llm_provider": detail["provider"], "llm_model": detail["model"],

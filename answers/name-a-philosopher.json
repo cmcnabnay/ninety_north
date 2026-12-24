@@ -5,7 +5,7 @@
  "answers": [
   {
    "name": "Socrates",
-   "niche": 2,
+   "niche": 1,
    "aliases": []
   },
   {
@@ -685,6 +685,13 @@
    "niche": 95,
    "aliases": [
     "Zara Yaqob"
+   ]
+  },
+  {
+   "name": "Walda Heywat",
+   "niche": 100,
+   "aliases": [
+    "Wolde Hiwot"
    ]
   }
  ]

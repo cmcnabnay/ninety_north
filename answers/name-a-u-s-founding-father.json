@@ -5,7 +5,7 @@
  "answers": [
   {
    "name": "George Washington",
-   "niche": 2,
+   "niche": 1,
    "aliases": [
     "Washington",
     "General Washington"
@@ -558,6 +558,11 @@
   {
    "name": "Jacob Broom",
    "niche": 91,
+   "aliases": []
+  },
+  {
+   "name": "William Clingan",
+   "niche": 100,
    "aliases": []
   }
  ]

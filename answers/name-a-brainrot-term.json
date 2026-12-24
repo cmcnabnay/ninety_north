@@ -5,7 +5,7 @@
  "answers": [
   {
    "name": "Skibidi",
-   "niche": 2,
+   "niche": 1,
    "aliases": [
     "skibidi toilet",
     "skibidy",
@@ -704,6 +704,11 @@
    "aliases": [
     "garamaraman dan madudungdung"
    ]
+  },
+  {
+   "name": "Zibra Zubra Zibralini",
+   "niche": 100,
+   "aliases": []
   }
  ]
 }

@@ -5,7 +5,7 @@
  "answers": [
   {
    "name": "Boeing",
-   "niche": 2,
+   "niche": 1,
    "aliases": [
     "The Boeing Company"
    ]
@@ -674,6 +674,11 @@
   {
    "name": "Meggitt",
    "niche": 87,
+   "aliases": []
+  },
+  {
+   "name": "JP Aerospace",
+   "niche": 100,
    "aliases": []
   }
  ]

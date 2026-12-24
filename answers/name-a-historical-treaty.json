@@ -5,7 +5,7 @@
  "answers": [
   {
    "name": "Treaty of Versailles",
-   "niche": 2,
+   "niche": 1,
    "aliases": [
     "Versailles Treaty",
     "Peace of Versailles"
@@ -703,6 +703,13 @@
    "niche": 92,
    "aliases": [
     "Peace of Melno"
+   ]
+  },
+  {
+   "name": "Treaty of Christmemel",
+   "niche": 100,
+   "aliases": [
+    "Christmemel"
    ]
   }
  ]

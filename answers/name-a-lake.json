@@ -5,7 +5,7 @@
  "answers": [
   {
    "name": "Lake Superior",
-   "niche": 6,
+   "niche": 1,
    "aliases": [
     "Superior"
    ]
@@ -695,6 +695,13 @@
    "niche": 93,
    "aliases": [
     "Matano"
+   ]
+  },
+  {
+   "name": "Lake Untersee",
+   "niche": 100,
+   "aliases": [
+    "Untersee"
    ]
   }
  ]

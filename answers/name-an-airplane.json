@@ -788,9 +788,16 @@
   },
   {
    "name": "Bartini Beriev VVA-14",
-   "niche": 100,
+   "niche": 99,
    "aliases": [
     "VVA-14"
+   ]
+  },
+  {
+   "name": "Sack AS-6",
+   "niche": 100,
+   "aliases": [
+    "AS-6"
    ]
   }
  ]

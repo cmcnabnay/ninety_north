@@ -727,10 +727,17 @@
   },
   {
    "name": "Gates of the Arctic National Park",
-   "niche": 100,
+   "niche": 99,
    "aliases": [
     "Gates of the Arctic",
     "Gates of the Arctic National Park and Preserve"
+   ]
+  },
+  {
+   "name": "Indre Wijdefjorden National Park",
+   "niche": 100,
+   "aliases": [
+    "Indre Wijdefjorden"
    ]
   }
  ]

@@ -5,7 +5,7 @@
  "answers": [
   {
    "name": "Leonardo da Vinci",
-   "niche": 3,
+   "niche": 1,
    "aliases": [
     "Da Vinci",
     "Leonardo"
@@ -701,6 +701,13 @@
    "aliases": [
     "Seghers",
     "Hercules Seghers"
+   ]
+  },
+  {
+   "name": "Jacobus Vrel",
+   "niche": 100,
+   "aliases": [
+    "Vrel"
    ]
   }
  ]

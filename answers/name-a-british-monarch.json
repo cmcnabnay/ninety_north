@@ -5,7 +5,7 @@
  "answers": [
   {
    "name": "Elizabeth II",
-   "niche": 2,
+   "niche": 1,
    "aliases": [
     "Queen Elizabeth II",
     "Elizabeth the Second"
@@ -769,6 +769,15 @@
    "aliases": [
     "Culen",
     "Colin of Scotland"
+   ]
+  },
+  {
+   "name": "Amlaíb of Scotland",
+   "niche": 100,
+   "aliases": [
+    "Amlaíb mac Illuilb",
+    "Amlaíb",
+    "Olaf of Scotland"
    ]
   }
  ]

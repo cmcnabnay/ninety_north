@@ -5,7 +5,7 @@
  "answers": [
   {
    "name": "Nile",
-   "niche": 4,
+   "niche": 1,
    "aliases": [
     "River Nile",
     "Nile River"
@@ -691,6 +691,13 @@
    "aliases": [
     "Kızılırmak",
     "Halys"
+   ]
+  },
+  {
+   "name": "Onyx River",
+   "niche": 100,
+   "aliases": [
+    "Onyx"
    ]
   }
  ]

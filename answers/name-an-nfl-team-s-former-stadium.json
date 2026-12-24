@@ -5,7 +5,7 @@
  "answers": [
   {
    "name": "Candlestick Park",
-   "niche": 8,
+   "niche": 1,
    "aliases": [
     "The Stick",
     "3Com Park",
@@ -648,6 +648,11 @@
   {
    "name": "Commercial Field",
    "niche": 98,
+   "aliases": []
+  },
+  {
+   "name": "Bosse Field",
+   "niche": 100,
    "aliases": []
   }
  ]

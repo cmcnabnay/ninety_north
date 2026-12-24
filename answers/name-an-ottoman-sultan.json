@@ -5,7 +5,7 @@
  "answers": [
   {
    "name": "Suleiman the Magnificent",
-   "niche": 2,
+   "niche": 1,
    "aliases": [
     "Suleiman I",
     "Süleyman I",
@@ -275,7 +275,7 @@
   },
   {
    "name": "Ahmed II",
-   "niche": 85,
+   "niche": 100,
    "aliases": [
     "Ahmet II"
    ]

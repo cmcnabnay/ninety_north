@@ -5,7 +5,7 @@
  "answers": [
   {
    "name": "To Kill a Mockingbird",
-   "niche": 3,
+   "niche": 1,
    "aliases": [
     "Mockingbird"
    ]
@@ -601,6 +601,11 @@
   {
    "name": "Hebdomeros",
    "niche": 98,
+   "aliases": []
+  },
+  {
+   "name": "Irene Iddesleigh",
+   "niche": 100,
    "aliases": []
   }
  ]

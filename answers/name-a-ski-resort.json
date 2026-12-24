@@ -5,7 +5,7 @@
  "answers": [
   {
    "name": "Aspen Snowmass",
-   "niche": 3,
+   "niche": 1,
    "aliases": [
     "Aspen",
     "Snowmass",
@@ -632,6 +632,11 @@
    "aliases": [
     "Lost Trail"
    ]
+  },
+  {
+   "name": "Tikjda",
+   "niche": 100,
+   "aliases": []
   }
  ]
 }

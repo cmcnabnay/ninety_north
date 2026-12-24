@@ -5,7 +5,7 @@
  "answers": [
   {
    "name": "Apple",
-   "niche": 2,
+   "niche": 1,
    "aliases": [
     "Apple Inc.",
     "AAPL"
@@ -761,6 +761,13 @@
    "aliases": [
     "Pinnacle West Capital",
     "PNW"
+   ]
+  },
+  {
+   "name": "Erie Indemnity",
+   "niche": 100,
+   "aliases": [
+    "Erie Insurance"
    ]
   }
  ]

@@ -635,6 +635,13 @@
    "name": "Cyclops Dennis",
    "niche": 99,
    "aliases": []
+  },
+  {
+   "name": "Sergeant Roderick",
+   "niche": 100,
+   "aliases": [
+    "Sergeant Sam Roderick"
+   ]
   }
  ]
 }

@@ -637,6 +637,11 @@
    "aliases": [
     "Jupiter Ace"
    ]
+  },
+  {
+   "name": "Tiki Data",
+   "niche": 100,
+   "aliases": []
   }
  ]
 }

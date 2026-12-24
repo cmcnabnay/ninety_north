@@ -5,7 +5,7 @@
  "answers": [
   {
    "name": "Budweiser",
-   "niche": 3,
+   "niche": 1,
    "aliases": [
     "Bud"
    ]
@@ -677,6 +677,11 @@
    "aliases": [
     "Petite Orval"
    ]
+  },
+  {
+   "name": "Bilk",
+   "niche": 100,
+   "aliases": []
   }
  ]
 }

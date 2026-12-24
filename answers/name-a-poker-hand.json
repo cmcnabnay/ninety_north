@@ -5,7 +5,7 @@
  "answers": [
   {
    "name": "Royal flush",
-   "niche": 2,
+   "niche": 1,
    "aliases": [
     "royal straight flush",
     "royal"
@@ -748,6 +748,13 @@
    "name": "Alternate straight",
    "niche": 99,
    "aliases": []
+  },
+  {
+   "name": "Skeet flush",
+   "niche": 100,
+   "aliases": [
+    "pelter flush"
+   ]
   }
  ]
 }

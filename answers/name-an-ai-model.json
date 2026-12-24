@@ -5,7 +5,7 @@
  "answers": [
   {
    "name": "ChatGPT",
-   "niche": 2,
+   "niche": 1,
    "aliases": []
   },
   {
@@ -639,6 +639,13 @@
    "niche": 94,
    "aliases": [
     "LG EXAONE"
+   ]
+  },
+  {
+   "name": "GPT-SW3",
+   "niche": 100,
+   "aliases": [
+    "GPT SW3"
    ]
   }
  ]

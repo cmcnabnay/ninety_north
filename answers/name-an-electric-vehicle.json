@@ -5,7 +5,7 @@
  "answers": [
   {
    "name": "Tesla Model 3",
-   "niche": 3,
+   "niche": 1,
    "aliases": [
     "Model 3",
     "Tesla 3"
@@ -714,6 +714,13 @@
    "name": "Electrobat",
    "niche": 95,
    "aliases": []
+  },
+  {
+   "name": "Witkar",
+   "niche": 100,
+   "aliases": [
+    "Witkars"
+   ]
   }
  ]
 }

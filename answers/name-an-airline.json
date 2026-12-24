@@ -5,7 +5,7 @@
  "answers": [
   {
    "name": "American Airlines",
-   "niche": 4,
+   "niche": 1,
    "aliases": [
     "American",
     "AA"
@@ -627,6 +627,11 @@
    "aliases": [
     "Royal Bhutan Airlines"
    ]
+  },
+  {
+   "name": "Air Saint-Pierre",
+   "niche": 100,
+   "aliases": []
   }
  ]
 }

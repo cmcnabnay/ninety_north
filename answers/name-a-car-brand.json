@@ -5,7 +5,7 @@
  "answers": [
   {
    "name": "Toyota",
-   "niche": 2,
+   "niche": 1,
    "aliases": []
   },
   {
@@ -571,6 +571,11 @@
    "aliases": [
     "Facel"
    ]
+  },
+  {
+   "name": "Leata",
+   "niche": 100,
+   "aliases": []
   }
  ]
 }

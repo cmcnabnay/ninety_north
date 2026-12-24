@@ -610,6 +610,11 @@
    "aliases": [
     "OVID"
    ]
+  },
+  {
+   "name": "Dekkoo",
+   "niche": 100,
+   "aliases": []
   }
  ]
 }

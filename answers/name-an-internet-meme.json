@@ -5,7 +5,7 @@
  "answers": [
   {
    "name": "Rickroll",
-   "niche": 4,
+   "niche": 1,
    "aliases": [
     "Rickrolling",
     "Never Gonna Give You Up",
@@ -691,6 +691,14 @@
    "niche": 93,
    "aliases": [
     "I Kiss You"
+   ]
+  },
+  {
+   "name": "Hatten är din",
+   "niche": 100,
+   "aliases": [
+    "Hatt-baby",
+    "Hatten ar din"
    ]
   }
  ]

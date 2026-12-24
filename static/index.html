@@ -59,6 +59,9 @@
                 background: var(--card); transform: translateX(-50%) rotate(45deg); border-radius: 2px; }
   #box.below { transform: translate(-50%, 14px); }                 /* near the top: hang under the line */
   #box.below::after { bottom: auto; top: -8px; }
+  /* computers only (frame() adds this): a box taller than the window scrolls inside itself */
+  #box.scrolls { overflow-y: auto; overscroll-behavior: contain; touch-action: pan-y; }
+  #box.scrolls::after { display: none; }
   #box h1 { margin: 0 0 4px; font: 600 30px/1.15 var(--serif); }
   #box h2 { margin: 0 0 6px; font: 600 24px/1.2 var(--serif); }
   .sub { color: var(--muted); margin: 0 0 18px; }
@@ -188,7 +191,12 @@ let boxLat = -90, camLat = -90;      // where the box is, where the camera is lo
 let nudge = 0;                       // extra vertical px from the player dragging the map
 let hudInset = 0;                    // on phones, space kept below the fixed HUDs at the top
 const yOf = (lat) => (90 - lat) / 180 * Hm;
-const baseTy = () => vh * 0.68 - yOf(camLat);
+// Mouse/trackpad computers only. Phones and tablets keep their own finger-drag scrolling.
+const desk = matchMedia("(hover: hover) and (pointer: fine)");
+// Where the box's line rests on screen: lower on a computer if a tall box needs the room above it.
+const lineAt = () => desk.matches
+  ? Math.max(vh * 0.68, Math.min(vh - 8, box.offsetHeight + 22 + topLimit())) : vh * 0.68;
+const baseTy = () => lineAt() - yOf(camLat);
 const topLimit = () => hudInset;
 function measureHud() {
   if (vw > 640) { hudInset = 0; return; }
@@ -252,12 +260,19 @@ function drawLines() {
 
 /* camera + everything that follows latitude; the camera never shows past either pole */
 function frame() {
+  if (desk.matches) {   // never let the box be taller than the window
+    const maxH = Math.max(120, vh - topLimit() - 30);
+    box.style.maxHeight = maxH + "px";
+    box.classList.toggle("scrolls", box.offsetHeight >= maxH - 1);
+  } else { box.style.maxHeight = ""; box.classList.remove("scrolls"); }
   const ty = clamp(baseTy() + nudge, vh - Hm, topLimit());
   scrollTo(0, 0);   // focus() must never scroll the page itself
   world.style.transform = `translate3d(0, ${ty}px, 0)`;
   const y = yOf(boxLat);
   box.style.top = y + "px";
-  box.classList.toggle("below", y + ty - box.offsetHeight - 14 < (topLimit() ? topLimit() + 8 : 8));
+  const line = y + ty, noRoomAbove = line - box.offsetHeight - 14 < (topLimit() ? topLimit() + 8 : 8);
+  // On a computer only hang the box under the line when there is more room there than above it.
+  box.classList.toggle("below", noRoomAbove && (!desk.matches || vh - line > line - topLimit()));
   $("here").style.top = y + "px";
   $("trail").style.top = y + "px";
   $("trail").style.height = (Hm - y) + "px";
@@ -326,9 +341,21 @@ const endBoxPan = (e) => {
 };
 box.addEventListener("pointerup", endBoxPan);
 box.addEventListener("pointercancel", endBoxPan);
+/* computers: scrolling with the cursor over the box scrolls the box if it's too tall, else the map */
+box.addEventListener("wheel", (e) => {
+  if (!desk.matches || e.ctrlKey) return;
+  const dy = e.deltaY * (e.deltaMode === 1 ? 16 : e.deltaMode === 2 ? vh : 1);
+  if (!box.classList.contains("scrolls")) { nudge = clampNudge(clampNudge(nudge) - dy); frame(); return; }
+  const r = box.getBoundingClientRect(), top = topLimit() + 8;   // bring a cut-off edge into view first
+  const move = dy > 0 ? Math.min(dy, Math.max(0, r.bottom - (vh - 8)))
+                      : Math.max(dy, Math.min(0, r.top - top));
+  if (Math.abs(move) < 1) return;
+  e.preventDefault();
+  nudge = clampNudge(clampNudge(nudge) - move); frame();
+}, { passive: false });
 addEventListener("wheel", (e) => {
   if (e.target.closest && e.target.closest("#box")) return;
-  nudge = clampNudge(nudge - e.deltaY); frame();
+  nudge = clampNudge(clampNudge(nudge) - e.deltaY); frame();
 }, { passive: true });
 function showTip(e, name) { const t = $("tip"); t.textContent = name; t.style.display = "block";
   t.style.left = e.clientX + 12 + "px"; t.style.top = e.clientY + 12 + "px"; }
@@ -490,7 +517,7 @@ function startPresence() {
 }
 
 /* ================= box screens ================= */
-const h = (html) => { box.innerHTML = html + '<div class="error" id="error"></div>'; frame(); };
+const h = (html) => { box.scrollTop = 0; box.innerHTML = html + '<div class="error" id="error"></div>'; frame(); };
 const meter = () => `<div class="meter"><i style="width:${S.climbed / S.cfg.goal_deg * 100}%"></i></div>`;
 
 function screenName(names) {

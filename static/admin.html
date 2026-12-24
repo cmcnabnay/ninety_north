@@ -54,6 +54,8 @@
   .prompt { font: 600 16px/1.3 var(--serif); }
   .typed { font-family: var(--mono); font-size: 13px; white-space: pre-wrap; }
   .typed.empty, .prompt.empty { color: var(--muted); font-weight: 400; font-style: italic; }
+  .prompt.gift { background: #d9f0e3; border-color: #a9d9be; color: #1d6b43; }
+  .why { font-family: var(--sans); }
   .history { margin-top: 12px; padding-top: 10px; border-top: 1px solid var(--line); }
   .history > .label { margin-bottom: 6px; }
   .attempt-current { margin-top: 4px; }
@@ -162,6 +164,16 @@ function card(c, data) {
   const typed = c.typed
     ? `<div class="typed">${esc(c.typed)}</div>`
     : `<div class="typed empty">Nothing typed</div>`;
+  // After the reveal, the gift takes the place of the current prompt and typed answer.
+  const now = c.reveal
+    ? `<span class="label">Revealed gift</span>
+    <div class="prompt gift">${esc(c.reveal.gift)}</div>
+    <span class="label" style="margin-top:10px">Why it's theirs</span>
+    <div class="typed why">${esc(c.reveal.reasoning)}</div>`
+    : `<span class="label">Current prompt</span>
+    ${prompt}
+    <span class="label" style="margin-top:10px">Typed answer</span>
+    ${typed}`;
   const currentAttempt = c.attempt || 1;
   const byAttempt = new Map();
   (c.history || []).forEach((h, i) => {
@@ -260,10 +272,7 @@ function card(c, data) {
         <span class="tier">Map position</span></div>
       <div class="bar"><i style="width:${pct}%"></i></div>
     </div>
-    <span class="label">Current prompt</span>
-    ${prompt}
-    <span class="label" style="margin-top:10px">Typed answer</span>
-    ${typed}
+    ${now}
     ${history}
     <footer>
       <span>server started ${esc(fmtWhen(data.server_started))}</span>

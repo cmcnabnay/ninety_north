@@ -47,7 +47,7 @@ uv run python build_answers.py --only "Name a cheese" --force   # rebuild one li
 To add a prompt, add it to `prompts.json` and run `build_answers.py`. You can hand-edit a list file to change a score or add an alias. Restart the server afterwards, because the lists are cached.
 
 ## API
-- `GET /admin` — live dashboard of every connected page: player name, prompt, typed answer, map position, attempt, and clock.
+- `GET /admin` — live dashboard of every connected page: player name, prompt, typed answer, map position, attempt, and clock. Once a player reveals their gift, the gift and its reasoning replace the prompt and typed answer.
 - `POST /api/presence` / `POST /api/presence/leave` — pages report their live state once a second; `GET /api/admin/live` feeds the dashboard. Presence is in memory and drops a page after 30s without a report.
 - `GET /api/names`, `GET /api/config`
 - `POST /api/challenge/start {name}` → `{run_id}`. Prompts are not sent up front.

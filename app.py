@@ -313,6 +313,10 @@ def admin_live() -> dict:
         clients = sorted(CLIENTS.values(), key=lambda c: (
             {"playing": 0, "rules": 1, "name": 2, "finished": 3, "revealed": 4}.get(c["phase"], 5),
             c["name"].lower(), c["connected_since"]))
+        # Once a player has revealed their gift, send it along. It comes from the server's own run
+        # record, never from what the page reports.
+        clients = [{**c, "reveal": RUNS.get(c["run_id"], {}).get("reveal")
+                    if c["phase"] == "revealed" else None} for c in clients]
     return {"now": now, "server_started": SERVER_STARTED,
             "rounds": ROUNDS, "goal_deg": GOAL_DEG,
             "prompt_seconds": PROMPT_SECONDS, "clients": clients}
@@ -415,4 +419,5 @@ def result(run_id: str) -> dict:
         if reveal is None:
             raise HTTPException(404, f"There's no gift on file for {run['name']} yet.")
         out["reveal"] = reveal
+        run["reveal"] = reveal  # the player has now seen it, so /admin may show it too
     return out

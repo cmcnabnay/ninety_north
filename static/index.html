@@ -59,7 +59,7 @@
                 background: var(--card); transform: translateX(-50%) rotate(45deg); border-radius: 2px; }
   #box.below { transform: translate(-50%, 14px); }                 /* near the top: hang under the line */
   #box.below::after { bottom: auto; top: -8px; }
-  /* computers only (frame() adds this): a box taller than the window scrolls inside itself */
+  /* frame() adds this: a box taller than the window scrolls inside itself */
   #box.scrolls { overflow-y: auto; overscroll-behavior: contain; touch-action: pan-y; }
   #box.scrolls::after { display: none; }
   #box h1 { margin: 0 0 4px; font: 600 30px/1.15 var(--serif); }
@@ -185,6 +185,7 @@ const degOf = (niche) => niche > 0
   ? S.cfg.max_answer_deg * Math.pow(Math.min(100, niche) / 100, S.cfg.niche_exponent) : 0;
 
 /* ================= geometry ================= */
+let fullW = 0, fullH = 0;            // window size without the on-screen keyboard
 let vw, vh, Hm;                      // viewport, map height pole to pole (= the whole world layer)
 let lon0 = -65;                      // map centre longitude (start under the Americas)
 let boxLat = -90, camLat = -90;      // where the box is, where the camera is looking
@@ -193,9 +194,11 @@ let hudInset = 0;                    // on phones, space kept below the fixed HU
 const yOf = (lat) => (90 - lat) / 180 * Hm;
 // Mouse/trackpad computers only. Phones and tablets keep their own finger-drag scrolling.
 const desk = matchMedia("(hover: hover) and (pointer: fine)");
-// Where the box's line rests on screen: lower on a computer if a tall box needs the room above it.
-const lineAt = () => desk.matches
-  ? Math.max(vh * 0.68, Math.min(vh - 8, box.offsetHeight + 22 + topLimit())) : vh * 0.68;
+const android = /Android/i.test(navigator.userAgent);
+if (android)   // the keyboard shrinks the page (and so the box) instead of covering the answer field
+  document.querySelector("meta[name=viewport]").content += ", interactive-widget=resizes-content";
+// Where the box's line rests on screen: lower if a tall box needs the room above it.
+const lineAt = () => Math.max(vh * 0.68, Math.min(vh - 8, box.offsetHeight + 22 + topLimit()));
 const baseTy = () => lineAt() - yOf(camLat);
 const topLimit = () => hudInset;
 function measureHud() {
@@ -214,12 +217,17 @@ const gLines = svg.append("g");
 
 function layout() {
   vw = innerWidth; vh = innerHeight;
-  Hm = Math.max(vh * 3, 2100);       // ~60° of latitude per screen
+  if (vw !== fullW) { fullW = vw; fullH = 0; }
+  fullH = android ? Math.max(fullH, vh) : vh;   // Android: the keyboard opening mustn't rescale the map
+  Hm = Math.max(fullH * 3, 2100);    // ~60° of latitude per screen
   world.style.height = Hm + "px";
   svg.attr("width", vw).attr("height", Hm);
   gOcean.attr("width", vw).attr("height", Hm);
   proj.scale(Hm / Math.PI).translate([vw / 2, Hm / 2]);
   measureHud(); drawLand(); drawLines(); placeChips(); frame();
+  const typing = document.activeElement;
+  if (android && typing && typing.id === "answer" && box.classList.contains("scrolls"))
+    box.scrollTop += typing.getBoundingClientRect().bottom + 70 - box.getBoundingClientRect().bottom;
 }
 
 function drawLand() {
@@ -260,19 +268,17 @@ function drawLines() {
 
 /* camera + everything that follows latitude; the camera never shows past either pole */
 function frame() {
-  if (desk.matches) {   // never let the box be taller than the window
-    const maxH = Math.max(120, vh - topLimit() - 30);
-    box.style.maxHeight = maxH + "px";
-    box.classList.toggle("scrolls", box.offsetHeight >= maxH - 1);
-  } else { box.style.maxHeight = ""; box.classList.remove("scrolls"); }
+  const maxH = Math.max(120, vh - topLimit() - 30);   // never let the box be taller than the window
+  box.style.maxHeight = maxH + "px";
+  box.classList.toggle("scrolls", box.offsetHeight >= maxH - 1);
   const ty = clamp(baseTy() + nudge, vh - Hm, topLimit());
   scrollTo(0, 0);   // focus() must never scroll the page itself
   world.style.transform = `translate3d(0, ${ty}px, 0)`;
   const y = yOf(boxLat);
   box.style.top = y + "px";
   const line = y + ty, noRoomAbove = line - box.offsetHeight - 14 < (topLimit() ? topLimit() + 8 : 8);
-  // On a computer only hang the box under the line when there is more room there than above it.
-  box.classList.toggle("below", noRoomAbove && (!desk.matches || vh - line > line - topLimit()));
+  // Only hang the box under the line when there is more room there than above it.
+  box.classList.toggle("below", noRoomAbove && vh - line > line - topLimit());
   $("here").style.top = y + "px";
   $("trail").style.top = y + "px";
   $("trail").style.height = (Hm - y) + "px";
@@ -324,6 +330,7 @@ let boxPan = null;
 box.addEventListener("pointerdown", (e) => {
   if (e.pointerType === "mouse") return;
   if (e.target.closest("input, select, button, textarea, a")) return;
+  if (box.classList.contains("scrolls")) return;   // the finger scrolls the box itself
   nudge = clampNudge(nudge);
   boxPan = { id: e.pointerId, y: e.clientY, nudge };
   box.classList.add("panning");

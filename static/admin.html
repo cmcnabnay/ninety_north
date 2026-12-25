@@ -285,6 +285,48 @@ function card(c, data) {
   </article>`;
 }
 
+/* Every card keeps the spot it first got, whatever its player does; new players go at the end. */
+const CARDS = new Map();        // client_id -> { el, seen }
+const GONE_AFTER = 4000;        // ms: a player refreshing their tab drops out briefly, so hold the spot
+function showCards(data) {
+  const main = $("players"), t = performance.now();
+  const joined = data.clients.filter((c) => !CARDS.has(c.client_id))
+    .sort((a, b) => a.connected_since - b.connected_since || (a.client_id < b.client_id ? -1 : 1));
+  for (const c of joined) CARDS.set(c.client_id, { el: null, seen: t });
+  for (const c of data.clients) {
+    const slot = CARDS.get(c.client_id), tpl = document.createElement("template");
+    tpl.innerHTML = card(c, data);
+    slot.seen = t;
+    if (slot.el) morph(slot.el, tpl.content.firstElementChild);
+    else slot.el = tpl.content.firstElementChild;
+  }
+  for (const [id, slot] of CARDS)
+    if (t - slot.seen > GONE_AFTER) { slot.el.remove(); CARDS.delete(id); }
+  if (!CARDS.size) {
+    main.innerHTML = `<div class="empty"><b>No players connected</b>Open the game in another tab or on another device and they'll appear here.</div>`;
+    return;
+  }
+  main.querySelector(":scope > .empty")?.remove();
+  for (const { el } of CARDS.values()) if (el.parentNode !== main) main.append(el);
+}
+/* Change only what differs, so scrolling, selected text and opened attempts are left alone. */
+function morph(from, to) {
+  for (const { name } of [...from.attributes])
+    if (name !== "open" && !to.hasAttribute(name)) from.removeAttribute(name);
+  for (const { name, value } of [...to.attributes])
+    if (name !== "open" && from.getAttribute(name) !== value) from.setAttribute(name, value);
+  const olds = [...from.childNodes], news = [...to.childNodes];
+  news.forEach((n, i) => {
+    const o = olds[i];
+    if (!o) from.append(n);
+    else if (o.nodeType !== n.nodeType || o.nodeName !== n.nodeName
+             || (o.dataset && o.dataset.key !== n.dataset.key)) o.replaceWith(n);
+    else if (o.nodeType === Node.ELEMENT_NODE) morph(o, n);
+    else if (o.nodeValue !== n.nodeValue) o.nodeValue = n.nodeValue;
+  });
+  olds.slice(news.length).forEach((o) => o.remove());
+}
+
 async function refresh() {
   try {
     const res = await fetch("/api/admin/live", { cache: "no-store" });
@@ -296,9 +338,7 @@ async function refresh() {
     $("n-playing").textContent = data.clients.filter((c) => c.phase === "playing").length;
     $("n-done").textContent = data.clients.filter(
       (c) => c.phase === "finished" || c.phase === "revealed").length;
-    $("players").innerHTML = data.clients.length
-      ? data.clients.map((c) => card(c, data)).join("")
-      : `<div class="empty"><b>No players connected</b>Open the game in another tab or on another device and they'll appear here.</div>`;
+    showCards(data);
   } catch (e) {
     $("dot").classList.add("off");
     $("status").textContent = "Disconnected · retrying";

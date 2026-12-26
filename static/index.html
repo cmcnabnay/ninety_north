@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Gift Reveal</title>
+<title>Ninety North</title>
 <script src="https://cdn.jsdelivr.net/npm/d3@7"></script>
 <script src="https://cdn.jsdelivr.net/npm/topojson-client@3"></script>
 <style>
@@ -68,9 +68,9 @@
   .kicker { font: 600 12px var(--sans); letter-spacing: 1.5px; text-transform: uppercase; color: var(--muted);
             display: flex; justify-content: space-between; margin-bottom: 6px; }
   .prompt { font: 600 26px/1.2 var(--serif); margin: 2px 0 14px; }
-  select, input[type=text] { width: 100%; padding: 12px 14px; font: inherit; border: 1px solid var(--line);
-                             border-radius: 10px; background: #fff; }
-  input[type=text]:focus, select:focus { outline: 2px solid var(--gold); border-color: transparent; }
+  input[type=text] { width: 100%; padding: 12px 14px; font: inherit; border: 1px solid var(--line);
+                     border-radius: 10px; background: #fff; }
+  input[type=text]:focus { outline: 2px solid var(--gold); border-color: transparent; }
   button { margin-top: 14px; width: 100%; padding: 13px; font: 600 16px/1 var(--sans); color: #fff;
            background: var(--ocean); border: 0; border-radius: 10px; cursor: pointer; }
   button.gold { background: var(--gold); color: var(--ink); }
@@ -92,9 +92,6 @@
   table.ladder td:first-child { font-family: var(--mono); color: var(--muted); width: 92px; }
   table.recap td:last-child { text-align: right; font: 600 13px var(--mono); }
   .big { font: 700 46px/1 var(--mono); margin: 6px 0 2px; }
-  .giftbox { border: 2px dashed var(--gold); border-radius: 12px; padding: 14px 16px; margin-top: 12px; background: #fff; }
-  .giftbox h3 { margin: 0 0 4px; font: 600 12px var(--sans); text-transform: uppercase; letter-spacing: 1.5px; color: var(--muted); }
-  .giftbox p { margin: 0; font: 20px/1.35 var(--serif); white-space: pre-wrap; }
   .error { color: var(--red); font-size: 14px; margin-top: 10px; }
 
   /* ---------- HUD ---------- */
@@ -103,7 +100,6 @@
   .hud .v { font: 700 20px var(--mono); display: block; }
   #hud-lat { left: 14px; }
   #hud-climb { right: 14px; text-align: right; }
-  #attempt-v, #left-v { display: block; }
   #home { position: fixed; left: 50%; bottom: 40px; transform: translateX(-50%); width: auto; margin: 0;
           padding: 10px 18px; background: var(--gold); color: var(--ink); border-radius: 999px;
           box-shadow: 0 8px 24px rgba(0,0,0,.4); display: none; z-index: 4; }
@@ -119,8 +115,6 @@
     .hud .v { font-size: 16px; }
     #hud-lat { left: 8px; }
     #hud-climb { right: 8px; }
-    #attempt-v, #left-v { display: inline; }
-    #attempt-v:not(:empty)::after { content: " · "; }
     #box { width: calc(100vw - 20px); padding: 18px 16px 16px; }
     #box h1 { font-size: 26px; }
     #box h2 { font-size: 21px; }
@@ -139,7 +133,7 @@
   <div id="box"></div>
 </div>
 <div class="hud" id="hud-lat"><span class="v" id="lat-v">90.0°S</span><span id="tier-v">Pack Ice</span></div>
-<div class="hud" id="hud-climb"><span class="v" id="climb-v">0° / 180°</span><span id="attempt-v"></span><span id="left-v">5 answers left</span></div>
+<div class="hud" id="hud-climb"><span class="v" id="climb-v">0° / 180°</span><span id="left-v">5 answers left</span></div>
 <button id="home">Back to your box</button>
 <div id="tip"></div>
 <div id="hint">Drag the map to look around · hover a country for its name</div>
@@ -155,10 +149,10 @@ const TIERS = [
   { max: 179.9, name: "Tundra",       blurb: "Above the treeline. The pole was in sight." },
   { max: 180,   name: "Ninety North", blurb: "Flag planted on the North Pole." },
 ];
-const S = { cfg: { rounds: 5, goal_deg: 180, max_answer_deg: 72, niche_exponent: 1,
-                   niche_exponents: [1, 0.8, 0.6, 0.4, 0.2], max_answer: 80, prompt_seconds: 30 },
-            name: "", runId: "", prompts: [], round: 0, answers: [], climbed: 0, reveal: null,
-            busy: false, timer: 0, deadline: 0, prompt: "", attempt: 0, phase: "loading" };
+const S = { cfg: { rounds: 5, goal_deg: 180, max_answer_deg: 72,
+                   max_answer: 80, prompt_seconds: 30 },
+            runId: "", round: 0, answers: [], climbed: 0,
+            busy: false, timer: 0, deadline: 0, prompt: "", phase: "loading" };
 const CLIENT_ID = (() => {
   const fresh = () => (crypto.randomUUID ? crypto.randomUUID()
                        : Math.random().toString(36).slice(2) + Date.now().toString(36));
@@ -181,8 +175,7 @@ const latOf = (deg) => -90 + clamp(deg, 0, 180);
 const fmtLat = (lat) => `${Math.abs(lat).toFixed(1)}°${lat < -0.05 ? "S" : lat > 0.05 ? "N" : ""}`;
 const fmtDeg = (d) => `${(+d).toFixed(d % 1 ? 1 : 0)}°`;
 const fmtTime = (s) => `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).padStart(2, "0")}`;
-const degOf = (niche) => niche > 0
-  ? S.cfg.max_answer_deg * Math.pow(Math.min(100, niche) / 100, S.cfg.niche_exponent) : 0;
+const degOf = (niche) => S.cfg.max_answer_deg * clamp(niche, 0, 100) / 100;
 
 /* ================= geometry ================= */
 let fullW = 0, fullH = 0;            // window size without the on-screen keyboard
@@ -261,7 +254,7 @@ function drawLines() {
     lo = t.max;
   }
   gLines.append("text").attr("class", "pole-label").attr("x", vw - 14).attr("y", 166)
-    .attr("text-anchor", "end").text("North Pole · 90°N · your gift");
+    .attr("text-anchor", "end").text("North Pole · 90°N · finish");
   gLines.append("text").attr("class", "pole-label").attr("x", vw - 14).attr("y", Hm - 14)
     .attr("text-anchor", "end").text("South Pole · 90°S · start");
 }
@@ -427,7 +420,6 @@ function stopTimer() {
 }
 function hudClimb() {
   $("climb-v").textContent = `${fmtDeg(S.climbed)} / ${fmtDeg(S.cfg.goal_deg)}`;
-  $("attempt-v").textContent = S.attempt ? `Attempt ${S.attempt}` : "";
   const left = S.cfg.rounds - S.answers.length;
   $("left-v").textContent = `${left} answer${left === 1 ? "" : "s"} left`;
   measureHud();
@@ -465,7 +457,6 @@ function presenceSnapshot() {
   return {
     client_id: CLIENT_ID,
     page_id: pageId,
-    name: S.name,
     phase: S.phase,
     round: S.phase === "playing" ? S.round + 1 : 0,
     prompt: S.phase === "playing" ? S.prompt : "",
@@ -490,7 +481,6 @@ function presenceSnapshot() {
     box_lat: boxLat,
     climbed: S.climbed,
     tier: tierOf(boxLat + 90).name,
-    attempt: S.attempt,
     run_id: S.runId,
     seconds_left: S.timer ? Math.max(0, (S.deadline - performance.now()) / 1000) : null,
   };
@@ -527,37 +517,16 @@ function startPresence() {
 const h = (html) => { box.scrollTop = 0; box.innerHTML = html + '<div class="error" id="error"></div>'; frame(); };
 const meter = () => `<div class="meter"><i style="width:${S.climbed / S.cfg.goal_deg * 100}%"></i></div>`;
 
-function screenName(names) {
-  S.phase = "name"; S.round = 0; S.prompt = "";
-  h(`<h1>Ninety North</h1>
-     <p class="sub">Your gift is waiting at the North Pole. Name niche things to climb there.</p>
-     <select id="name"><option value="">Choose your name…</option></select>
-     <button id="go">Continue</button>`);
-  sendPresence();
-  for (const n of names) $("name").add(new Option(n, n));
-  if (S.name) $("name").value = S.name;
-  $("go").onclick = async () => {
-    S.name = $("name").value;
-    if (!S.name) return err("Pick your name first.");
-    try {
-      const lv = await api(`/api/level?name=${encodeURIComponent(S.name)}`);
-      S.attempt = lv.attempt;
-      S.cfg.niche_exponent = lv.exponent;
-    } catch (e) { return err(e.message); }
-    screenRules();
-  };
-}
-
 function screenRules() {
   S.phase = "rules"; sendPresence();
   const c = S.cfg, maxPer = c.max_answer_deg;
-  h(`<h2>How to climb</h2>
-     <p class="sub">Attempt ${S.attempt}</p>
+  h(`<h1>Ninety North</h1>
+     <p class="sub">Name niche things to climb from the South Pole to the North Pole.</p>
      <ol class="rules">
        <li>You start at the South Pole. The North Pole is <b>${fmtDeg(c.goal_deg)}</b> of latitude away.</li>
        <li>Each round gives you a category. Name <b>one</b> thing that fits.</li>
        <li>An AI judge rates how obscure (but correct) it is, and you climb up to <b>${fmtDeg(maxPer)}</b> per answer.</li>
-       <li>Reach the pole within <b>${c.rounds}</b> answers and your gift is revealed on the spot.</li>
+       <li>Reach the pole within <b>${c.rounds}</b> answers to win.</li>
        <li>Each prompt expires after <b>${c.prompt_seconds} seconds</b>. If the clock runs out, that round scores <b>0°</b>.</li>
      </ol>
      <table class="ladder" id="ladder"></table>
@@ -573,11 +542,10 @@ function screenRules() {
 async function startRun() {
   err("");
   try {
-    const r = await api("/api/challenge/start", { name: S.name });
+    const r = await api("/api/challenge/start", {});
     clearChips();
     if (boxLat > -89.9) { box.style.visibility = "hidden"; await travel(-90, 1400); box.style.visibility = ""; }
-    S.cfg.niche_exponent = r.exponent; S.attempt = r.attempt;
-    Object.assign(S, { runId: r.run_id, round: 0, answers: [], climbed: 0, reveal: null,
+    Object.assign(S, { runId: r.run_id, round: 0, answers: [], climbed: 0,
                        phase: "playing", prompt: "" });
     hudClimb(); screenRound(); sendPresence();
   } catch (e) { err(e.message); }
@@ -630,7 +598,7 @@ async function submit(timedOut = false) {
     sendPresence();
     box.querySelector(".meter i").style.width = `${S.climbed / S.cfg.goal_deg * 100}%`;
     $("k-togo").textContent = `${fmtDeg(S.cfg.goal_deg - S.climbed)} to the pole`;
-    if (v.done && S.climbed >= S.cfg.goal_deg) { S.busy = false; return finish(); }   // made it: reveal now
+    if (v.done && S.climbed >= S.cfg.goal_deg) { S.busy = false; return finish(); }   // made it: end the run now
     go.disabled = false;
     go.textContent = v.done ? "See where you landed" : "Next category";
     go.onclick = v.done ? finish : next; go.focus({ preventScroll: true });
@@ -647,7 +615,7 @@ function next() { S.round += 1; screenRound(); }
 async function finish() {
   try {
     const r = await api(`/api/challenge/${S.runId}/result`);
-    if (r.passed) { S.reveal = r.reveal; return screenReveal(r); }
+    if (r.passed) return screenWon(r);
     S.phase = "finished"; S.prompt = ""; sendPresence();
     const t = tierOf(r.climbed);
     h(`<div class="kicker"><span>Out of answers at</span><span>${fmtLat(latOf(r.climbed))}</span></div>
@@ -672,15 +640,16 @@ function recap() {
   }
 }
 
-function screenReveal(r) {
-  S.phase = "revealed"; S.prompt = ""; sendPresence();
-  h(`<div class="kicker"><span>North Pole · ${r.answers_used} answer${r.answers_used === 1 ? "" : "s"}</span><span>${fmtLat(90)}</span></div>
-     <h2 id="for"></h2>
-     <div class="giftbox"><h3>Your gift</h3><p id="gift"></p></div>
-     <div class="giftbox"><h3>Why it's yours</h3><p id="why"></p></div>`);
-  $("for").textContent = `For ${S.name}`;
-  $("gift").textContent = S.reveal.gift;
-  $("why").textContent = S.reveal.reasoning;
+function screenWon(r) {
+  S.phase = "won"; S.prompt = ""; sendPresence();
+  const t = tierOf(r.climbed);
+  h(`<div class="kicker"><span>North Pole · ${r.answers_used} answer${r.answers_used === 1 ? "" : "s"} · ${fmtTime(r.elapsed)}</span><span>${fmtLat(90)}</span></div>
+     <h2>You made it!</h2>
+     <p class="sub" style="margin:0">${t.blurb}</p>
+     <table class="recap" id="recap"></table>
+     <button id="go" class="gold">Play again with new categories</button>`);
+  recap();
+  $("go").onclick = startRun;
 }
 
 /* ================= boot ================= */
@@ -689,12 +658,10 @@ function screenReveal(r) {
   startPresence();
   // keep the card on the right side of the latitude line when its height changes (e.g. recap rows)
   new ResizeObserver(() => frame()).observe(box);
-  let names = [];
   try {
-    const [n, cfg] = await Promise.all([api("/api/names"), api("/api/config")]);
-    names = n; S.cfg = cfg; drawLines(); hudClimb();
+    S.cfg = await api("/api/config"); drawLines(); hudClimb();
   } catch (e) { console.error(e); }
-  screenName(names);
+  screenRules();
   try {
     const topo = await (await fetch(MAP_URL)).json();
     countries = topojson.feature(topo, topo.objects.countries).features;

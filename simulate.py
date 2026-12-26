@@ -8,7 +8,7 @@ Rank 1 is the most obvious answer (lowest niche score), rank N the most obscure.
 knowledge-depth knob: larger tau means the player reaches further down the list.
 
 The simulation picks 5 random prompts, draws one rank per prompt, looks up that answer's niche
-score, converts it with the same curve as app.py, and repeats many times. Pass rate is the share
+score, converts it to degrees the same way as app.py, and repeats many times. Pass rate is the share
 of runs whose 5-round total reaches GOAL_DEG.
 
 Examples:
@@ -31,7 +31,7 @@ import random
 import statistics
 
 import answer_bank
-from app import EXPONENTS, GOAL_DEG, ROUNDS, degrees_for
+from app import GOAL_DEG, ROUNDS, degrees_for
 
 PROMPTS: list[str] = json.loads((answer_bank.HERE / "prompts.json").read_text())
 BANKS = [(p, answer_bank.get(p)) for p in PROMPTS]
@@ -88,7 +88,7 @@ def percentile(values: list[float], p: float) -> float:
 
 
 def simulate(tau: float, runs: int, rounds: int, miss_rate: float, seed: int,
-             uniform_top: int | None = None, exponent: float = EXPONENTS[0]) -> dict:
+             uniform_top: int | None = None) -> dict:
     rng = random.Random(seed)
     totals: list[float] = []
     niches: list[float] = []
@@ -105,7 +105,7 @@ def simulate(tau: float, runs: int, rounds: int, miss_rate: float, seed: int,
                 k = sample_rank(rng, n, tau)
             niche = bank.entries[k - 1]["niche"]
             niches.append(niche)
-            total += degrees_for(niche, exponent)
+            total += degrees_for(niche)
         totals.append(total)
     passed = sum(t >= GOAL_DEG for t in totals)
     return {
@@ -145,8 +145,6 @@ def main() -> int:
     ap.add_argument("--rounds", type=int, default=ROUNDS)
     ap.add_argument("--miss-rate", type=float, default=0.0,
                     help="chance per round of an invalid/blank answer (scores 0)")
-    ap.add_argument("--exponent", type=float, default=EXPONENTS[0],
-                    help="scoring curve exponent (attempt 1: 1.0, then 0.8, 0.6, 0.4, 0.2)")
     ap.add_argument("--seed", type=int, default=1)
     ap.add_argument("--hist", action="store_true", help="print the distribution of run totals")
     args = ap.parse_args()
@@ -172,10 +170,10 @@ def main() -> int:
         raise SystemExit(2)
 
     result = simulate(tau, args.runs, args.rounds, args.miss_rate, args.seed,
-                      args.top_k if args.selection == "uniform" else None, args.exponent)
+                      args.top_k if args.selection == "uniform" else None)
     print(f"Selection: {label}")
     print(f"Target mean niche/round: {target:.2f}")
-    print(f"Runs: {args.runs:,}  rounds/run: {args.rounds}  miss/round: {args.miss_rate:.0%}  exponent: {args.exponent}")
+    print(f"Runs: {args.runs:,}  rounds/run: {args.rounds}  miss/round: {args.miss_rate:.0%}")
     print(f"Pass rate: {result['pass_rate'] * 100:.1f}%  (about 1 in {result['tries']:.1f} runs)")
     print(f"Mean niche/answer: {result['mean_niche']:.1f}")
     print(f"Total degrees: mean {result['mean_total']:.1f}°, median {result['median_total']:.1f}°, "

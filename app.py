@@ -1,5 +1,5 @@
-"""Reveal page: pick your name, climb 180° from the South Pole to the North Pole by naming
-niche things (at most 5 answers), see your gift.
+"""Ninety North: climb 180° from the South Pole to the North Pole by naming niche things
+(at most 5 answers).
 
 Run locally:  uv run uvicorn app:app --port 8800
 """
@@ -17,54 +17,42 @@ from fastapi.responses import FileResponse
 from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, Field
 
-import db
 import judge
 
 HERE = Path(__file__).resolve().parent
 ROUNDS = 5             # at most this many questions
 GOAL_DEG = 180.0       # degrees of latitude from 90°S to 90°N
-# Each answer's niche score (0-100) becomes degrees climbed, on a concave curve:
-# degrees = MAX_ANSWER_DEG * (niche / 100) ** exponent. The first attempt is hard (exponent 1);
-# each failed attempt softens the curve through 0.8, 0.6, 0.4 and then stays at 0.2.
+# Each answer's niche score (0-100) becomes degrees climbed, in direct proportion:
+# degrees = MAX_ANSWER_DEG * niche / 100, the same in every round of every run.
 # The most one answer can earn is 72°, so it takes at least 3 answers to reach the pole.
 MAX_ANSWER_DEG = 72.0
-EXPONENTS = (1.0, 0.8, 0.6, 0.4, 0.2)
 MAX_ANSWER = 80
 PROMPT_SECONDS = 30    # each prompt expires this long after it is shown; a late answer scores 0
 GRACE_SECONDS = 1.5    # allowance for network delay on an answer sent just before the buzzer
 PRESENCE_TTL = 30.0    # an open page this many seconds silent is shown as asleep on /admin
 PRESENCE_MAX_SILENCE = 12 * 3600.0  # a page that never said goodbye (crash, dead battery) is dropped after this
-MAX_HISTORY = 40       # keep the latest answers across attempts for the live /admin view
 
 
-def degrees_for(niche: float, exponent: float = EXPONENTS[0]) -> float:
+def degrees_for(niche: float) -> float:
     """Convert a 0-100 niche score to degrees climbed (0 for invalid/zero)."""
     niche = max(0.0, min(100.0, float(niche)))
-    return MAX_ANSWER_DEG * (niche / 100.0) ** exponent if niche else 0.0
+    return MAX_ANSWER_DEG * niche / 100.0
 
-NAMES: list[str] = json.loads((HERE / "names.json").read_text())
+
 PROMPTS: list[str] = json.loads((HERE / "prompts.json").read_text())
 
-app = FastAPI(title="Reveal page")
+app = FastAPI(title="Ninety North")
 app.mount("/static", StaticFiles(directory=HERE / "static"), name="static")
 
-# run_id -> {"name", "prompts", "opened": [float | None] * ROUNDS, "scores": [dict | None] * ROUNDS,
-#            "started", "finished", "exponent", "attempt"}.
-# In memory: a restart clears runs and difficulty progress.
+# run_id -> {"prompts", "opened": [float | None] * ROUNDS, "scores": [dict | None] * ROUNDS,
+#            "started", "finished"}. In memory: a restart clears runs.
 RUNS: dict[str, dict] = {}
-FAILS: dict[str, int] = {}   # name -> number of failed runs so far
 CLIENTS: dict[str, dict] = {}  # client_id -> live presence reported by a connected page
 LEFT_PAGES: dict[str, float] = {}  # page_id -> when that page load closed, so a late report can't bring it back
 PENDING: dict[str, dict[int, dict]] = {}  # run_id -> {round: pending answer awaiting the judge}
 LOCK = threading.Lock()
 PRESENCE_LOCK = threading.Lock()
 SERVER_STARTED = time.time()
-
-db.init()
-
-
-class StartRequest(BaseModel):
-    name: str
 
 
 class AnswerRequest(BaseModel):
@@ -74,7 +62,6 @@ class AnswerRequest(BaseModel):
 
 
 class PresenceAnswer(BaseModel):
-    attempt: int = Field(default=1, ge=0, le=10000)
     round: int = Field(default=0, ge=0, le=ROUNDS)
     prompt: str = Field(default="", max_length=200)
     answer: str = Field(default="", max_length=120)
@@ -95,7 +82,6 @@ class PresenceAnswer(BaseModel):
 class PresenceRequest(BaseModel):
     client_id: str = Field(min_length=1, max_length=80)
     page_id: str = Field(default="", max_length=80)  # one page load; a refresh keeps client_id only
-    name: str = Field(default="", max_length=120)
     phase: str = Field(default="loading", max_length=40)
     round: int = Field(default=0, ge=0, le=ROUNDS)
     prompt: str = Field(default="", max_length=200)
@@ -104,7 +90,6 @@ class PresenceRequest(BaseModel):
     box_lat: float = Field(default=-90.0, ge=-90.0, le=90.0)
     climbed: float = Field(default=0.0, ge=0.0, le=GOAL_DEG)
     tier: str = Field(default="", max_length=40)
-    attempt: int = Field(default=0, ge=0, le=10000)
     run_id: str = Field(default="", max_length=80)
     seconds_left: float | None = Field(default=None, ge=0.0, le=PROMPT_SECONDS)
 
@@ -125,13 +110,9 @@ def _run(run_id: str) -> dict:
     return run
 
 
-def _exponent_for_fails(fails: int) -> float:
-    return EXPONENTS[min(max(0, fails), len(EXPONENTS) - 1)]
-
-
 def _climbed(run: dict) -> float:
     """Degrees climbed so far, capped at the pole."""
-    total = sum(degrees_for(s["niche"], run["exponent"]) for s in run["scores"] if s)
+    total = sum(degrees_for(s["niche"]) for s in run["scores"] if s)
     return min(GOAL_DEG, round(total, 1))
 
 
@@ -156,14 +137,10 @@ def _record(run: dict, rnd: int, text: str, verdict: dict) -> dict:
     with LOCK:
         if run["scores"][rnd] is None:
             run["scores"][rnd] = {"answer": text, "expired": False, **verdict,
-                                  "degrees": round(degrees_for(verdict["niche"], run["exponent"]), 1),
+                                  "degrees": round(degrees_for(verdict["niche"]), 1),
                                   "secs": round(min(time.time() - run["opened"][rnd], PROMPT_SECONDS), 1)}
             if _done(run) and not run["finished"]:
                 run["finished"] = time.time()
-                if _climbed(run) < GOAL_DEG:
-                    FAILS[run["name"]] = FAILS.get(run["name"], 0) + 1
-                else:
-                    FAILS.pop(run["name"], None)
         return run["scores"][rnd]
 
 
@@ -181,16 +158,10 @@ def admin() -> FileResponse:
     return FileResponse(HERE / "static" / "admin.html")
 
 
-@app.get("/api/names")
-def names() -> list[str]:
-    return NAMES
-
-
 @app.get("/api/config")
 def config() -> dict:
     return {"rounds": ROUNDS, "goal_deg": GOAL_DEG,
-            "max_answer_deg": MAX_ANSWER_DEG, "niche_exponent": EXPONENTS[0],
-            "niche_exponents": list(EXPONENTS),
+            "max_answer_deg": MAX_ANSWER_DEG,
             "max_answer": MAX_ANSWER, "prompt_seconds": PROMPT_SECONDS}
 
 
@@ -243,30 +214,21 @@ def _device_label(user_agent: str) -> str:
 def presence(req: PresenceRequest, request: Request) -> dict:
     """Record what a connected page is doing, for the live /admin view."""
     now = time.time()
-    attempt = req.attempt if req.attempt > 0 else 1
-    incoming = []
-    for h in req.history[-ROUNDS:]:
-        item = h.model_dump()
-        item["attempt"] = attempt
-        incoming.append(item)
+    history = [h.model_dump() for h in req.history[-ROUNDS:]]
+    scored = {h["round"] for h in history}
     with PRESENCE_LOCK:
         if req.page_id in LEFT_PAGES:
             return {"ok": True}
         prev = CLIENTS.get(req.client_id)
-        # Keep earlier attempts' answers when the page starts a new attempt and resets its list.
-        kept = [h for h in (prev.get("history", []) if prev else [])
-                if h.get("attempt") != attempt]
-        merged = kept + incoming
         # Show an answer as pending on /admin while the judge is still working on it.
         if req.run_id:
             pend = PENDING.get(req.run_id)
             if pend:
                 for rnd, item in list(pend.items()):
-                    if any(h.get("attempt") == attempt and h.get("round") == item["round"]
-                           for h in incoming):
+                    if item["round"] in scored:
                         pend.pop(rnd, None)
-                    elif item["attempt"] == attempt:
-                        merged.append(item)
+                    else:
+                        history.append(item)
                 if not pend:
                     PENDING.pop(req.run_id, None)
         CLIENTS[req.client_id] = {
@@ -276,16 +238,14 @@ def presence(req: PresenceRequest, request: Request) -> dict:
             "device": _device_label(request.headers.get("user-agent", "")),
             "connected_since": prev["connected_since"] if prev else now,
             "last_seen": now,
-            "name": req.name.strip(),
             "phase": req.phase,
             "round": req.round,
             "prompt": req.prompt,
             "typed": req.typed,
-            "history": merged[-MAX_HISTORY:],
+            "history": history,
             "box_lat": round(req.box_lat, 1),
             "climbed": round(req.climbed, 1),
             "tier": req.tier,
-            "attempt": req.attempt,
             "run_id": req.run_id,
             "seconds_left": round(req.seconds_left, 1) if req.seconds_left is not None else None,
         }
@@ -326,40 +286,21 @@ def admin_live() -> dict:
             if not PENDING[run_id]:
                 PENDING.pop(run_id, None)
         clients = sorted(CLIENTS.values(), key=lambda c: (
-            {"playing": 0, "rules": 1, "name": 2, "finished": 3, "revealed": 4}.get(c["phase"], 5),
-            c["name"].lower(), c["connected_since"]))
-        # Once a player has revealed their gift, send it along. It comes from the server's own run
-        # record, never from what the page reports.
-        clients = [{**c, "asleep": now - c["last_seen"] > PRESENCE_TTL, "reveal": RUNS.get(c["run_id"], {}).get("reveal")
-                    if c["phase"] == "revealed" else None} for c in clients]
+            {"playing": 0, "rules": 1, "finished": 2, "won": 3}.get(c["phase"], 4),
+            c["connected_since"]))
+        clients = [{**c, "asleep": now - c["last_seen"] > PRESENCE_TTL} for c in clients]
     return {"now": now, "server_started": SERVER_STARTED,
             "rounds": ROUNDS, "goal_deg": GOAL_DEG,
             "prompt_seconds": PROMPT_SECONDS, "clients": clients}
 
 
-@app.get("/api/level")
-def level(name: str) -> dict:
-    if name not in NAMES:
-        raise HTTPException(400, "Pick a name from the list.")
-    with LOCK:
-        fails = FAILS.get(name, 0)
-    return {"attempt": fails + 1, "exponent": _exponent_for_fails(fails)}
-
-
 @app.post("/api/challenge/start")
-def start(req: StartRequest) -> dict:
-    if req.name not in NAMES:
-        raise HTTPException(400, "Pick a name from the list.")
+def start() -> dict:
     run_id = uuid.uuid4().hex
-    prompts = random.sample(PROMPTS, ROUNDS)
     with LOCK:
-        fails = FAILS.get(req.name, 0)
-        attempt = fails + 1
-        exponent = _exponent_for_fails(fails)
-        RUNS[run_id] = {"name": req.name, "prompts": prompts, "opened": [None] * ROUNDS,
-                        "scores": [None] * ROUNDS, "started": time.time(), "finished": None,
-                        "exponent": exponent, "attempt": attempt}
-    return {"run_id": run_id, "attempt": attempt, "exponent": exponent}  # prompts are revealed by /open
+        RUNS[run_id] = {"prompts": random.sample(PROMPTS, ROUNDS), "opened": [None] * ROUNDS,
+                        "scores": [None] * ROUNDS, "started": time.time(), "finished": None}
+    return {"run_id": run_id}  # prompts are revealed by /open
 
 
 @app.post("/api/challenge/{run_id}/round/{rnd}/open")
@@ -395,7 +336,7 @@ def answer(run_id: str, req: AnswerRequest) -> dict:
             raise HTTPException(400, "Type an answer first.")
         # Record the answer as pending before the judge runs so /admin can show it immediately.
         pending_item = {
-            "attempt": run["attempt"], "round": req.round + 1,
+            "round": req.round + 1,
             "prompt": run["prompts"][req.round], "answer": text,
             "valid": False, "expired": False, "niche": 0, "degrees": 0.0,
             "matched": "", "source": "pending", "comment": "",
@@ -422,17 +363,5 @@ def result(run_id: str) -> dict:
     if not _done(run):
         raise HTTPException(409, "Keep climbing first.")
     climbed = _climbed(run)
-    passed = climbed >= GOAL_DEG
-    out = {"passed": passed, "climbed": climbed, "goal_deg": GOAL_DEG,
-           "answers_used": _answered(run), "elapsed": _elapsed(run),
-           "attempt": run["attempt"], "exponent": run["exponent"]}
-    if not passed:
-        with LOCK:
-            out["next_exponent"] = _exponent_for_fails(FAILS.get(run["name"], 0))
-    if passed:
-        reveal = db.get_reveal(run["name"])
-        if reveal is None:
-            raise HTTPException(404, f"There's no gift on file for {run['name']} yet.")
-        out["reveal"] = reveal
-        run["reveal"] = reveal  # the player has now seen it, so /admin may show it too
-    return out
+    return {"passed": climbed >= GOAL_DEG, "climbed": climbed, "goal_deg": GOAL_DEG,
+            "answers_used": _answered(run), "elapsed": _elapsed(run)}

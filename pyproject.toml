@@ -1,16 +1,13 @@
 [project]
 name = "reveal-page"
 version = "0.1.0"
-description = "Pick your name, beat the Niche Hunt challenge, see your gift."
+description = "Ninety North: name niche things to climb from the South Pole to the North Pole."
 requires-python = ">=3.11"
 dependencies = [
   "fastapi>=0.115",
   "uvicorn>=0.30",
   "pydantic>=2",
 ]
-
-[project.optional-dependencies]
-aws = ["boto3"]   # only needed when REVEAL_DB=dynamodb
 
 [dependency-groups]
 dev = ["pytest", "httpx"]
